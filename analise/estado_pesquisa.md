@@ -7,6 +7,29 @@ IoU ≥ 0,30 e centro ≤ 10 px aprovadas como diagnóstico fixo; treinos da
 Etapa B executados pelo Claude até o final sem confirmações intermediárias;
 horizonte de 2 a 6 semanas. Registro em `proposta_geometria_yolo_20261116.md`, seção 5.1.
 
+**Decisões posteriores do pesquisador em 16/11/2026 (mesma conversa):**
+commit e push autorizados e feitos (`20714dc`, `96435e2` em
+`apenasavaliacao-deteccao`); continuar até o TCC estar completo. Escopo final:
+**detecção + rastreamento multiobjeto** sobre o melhor detector, avaliado com
+os IDs de `labels_ftid` (MOTA/IDF1/HOTA); fluxo óptico e predição ficam como
+trabalhos futuros. Redação da monografia pelo Claude, começando já, em
+`monografia/` com o modelo `bcc.cls`. Validação cruzada do YOLO agrupada pelos
+20 participantes (5 treinos) autorizada para depois do round1, como análise
+complementar, sem ajustar nada pelos folds. Fora do Git: modelos SVM, `tmp/`,
+`scripts/apresentacao-publica/` e pacotes da apresentação acima de 20 MB.
+
+**Rastreamento multiobjeto: concluído e auditado (16/11/2026).** Rastreamento
+por detecção sobre caixas salvas, sem inferência. Seis condições de um fator.
+Congelado na seleção: YOLO t06 (dois estágios por confiança), Blobs híbrido t05
+(centros). Final: YOLO HOTA 0,5773, MOTA 0,7329, IDF1 0,7701, 270 trocas;
+Blobs híbrido HOTA 0,4950; oráculo 0,9922 (associação quase resolvida; o limite
+é a detecção). Por centros ≤ 10 px: YOLO HOTA 0,7516, MOTA 0,8452.
+[Plano](plano_rastreamento_20261116.md), [análise](analise_rastreamento_20261116.md),
+[auditoria](auditoria_rastreamento_20261116.json), índice
+`resultados/rastreamento_20261116.json`. 14 testes; 2 PDFs/8 páginas.
+Pendente: conferir métricas contra TrackEval (instalação bloqueada), vídeos MP4
+das trajetórias, e reaplicar a condição congelada se o round1 mudar o detector.
+
 **Etapa A — calibração de geometria: concluída e auditada.** Caixas salvas,
 sem inferência nem treino. Constante de treino 20×20 px; a = 1,0/0,5/0,0.
 Congelado nos vídeos de seleção: YOLO a=0,5 (0,6392 → 0,6624), Blobs híbrido

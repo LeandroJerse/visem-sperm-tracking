@@ -1,0 +1,255 @@
+{
+  "cycle": "rastreamento_20261116",
+  "plan_sha256": "2afadd3d2eb42fd1799d88fe295422c6aaac210d3639a7e01203b1c4e4280c01",
+  "freezes": {
+    "yolo": {
+      "winner": "t06",
+      "hota": {
+        "t01": 0.4630633288550515,
+        "t02": 0.46467896095753214,
+        "t03": 0.4794254723531847,
+        "t04": 0.4799893618005669,
+        "t05": 0.48025793005286704,
+        "t06": 0.5111922567316484
+      },
+      "rule": "Per detector, on selection videos: the condition with the highest combined HOTA (IoU similarity); ties keep the lowest condition ID. Frozen before the final panel is read.",
+      "no_further_tuning": true
+    },
+    "blobs_hibrido": {
+      "winner": "t05",
+      "hota": {
+        "t01": 0.34880953000818027,
+        "t02": 0.34567219927238046,
+        "t03": 0.4416199773126652,
+        "t04": 0.4420130469832054,
+        "t05": 0.44391011960009036
+      },
+      "rule": "Per detector, on selection videos: the condition with the highest combined HOTA (IoU similarity); ties keep the lowest condition ID. Frozen before the final panel is read.",
+      "no_further_tuning": true
+    },
+    "oraculo": {
+      "winner": "t03",
+      "hota": {
+        "t01": 0.9986299681454717,
+        "t02": 0.9986137418638199,
+        "t03": 0.9988079922443619,
+        "t04": 0.9954728700037925,
+        "t05": 0.9956546849706281
+      },
+      "rule": "Per detector, on selection videos: the condition with the highest combined HOTA (IoU similarity); ties keep the lowest condition ID. Frozen before the final panel is read.",
+      "no_further_tuning": true
+    }
+  },
+  "panels": {
+    "selection": {
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\rastreamento\\selection\\batch__20261116T215113184945Z",
+      "track_files": 64,
+      "frozen_recomputed": {
+        "yolo/t06/13": {
+          "tp": 51129,
+          "fp": 7538,
+          "fn": 11517,
+          "id_switches": 41,
+          "hota": 0.5683471825503886,
+          "recomputed_from_files_equal": true
+        },
+        "yolo/t06/29": {
+          "tp": 3437,
+          "fp": 459,
+          "fn": 911,
+          "id_switches": 0,
+          "hota": 0.5639711181159767,
+          "recomputed_from_files_equal": true
+        },
+        "yolo/t06/52": {
+          "tp": 12897,
+          "fp": 5373,
+          "fn": 4045,
+          "id_switches": 20,
+          "hota": 0.5159642705237434,
+          "recomputed_from_files_equal": true
+        },
+        "yolo/t06/54": {
+          "tp": 12180,
+          "fp": 23280,
+          "fn": 27143,
+          "id_switches": 26,
+          "hota": 0.39618681689442736,
+          "recomputed_from_files_equal": true
+        },
+        "blobs_hibrido/t05/13": {
+          "tp": 44784,
+          "fp": 9050,
+          "fn": 17862,
+          "id_switches": 130,
+          "hota": 0.49605654491976464,
+          "recomputed_from_files_equal": true
+        },
+        "blobs_hibrido/t05/29": {
+          "tp": 3084,
+          "fp": 1425,
+          "fn": 1264,
+          "id_switches": 0,
+          "hota": 0.502171267631811,
+          "recomputed_from_files_equal": true
+        },
+        "blobs_hibrido/t05/52": {
+          "tp": 11734,
+          "fp": 7315,
+          "fn": 5208,
+          "id_switches": 44,
+          "hota": 0.46601397671265604,
+          "recomputed_from_files_equal": true
+        },
+        "blobs_hibrido/t05/54": {
+          "tp": 10468,
+          "fp": 30227,
+          "fn": 28855,
+          "id_switches": 80,
+          "hota": 0.33677497395560557,
+          "recomputed_from_files_equal": true
+        },
+        "oraculo/t03/13": {
+          "tp": 62646,
+          "fp": 0,
+          "fn": 0,
+          "id_switches": 14,
+          "hota": 0.9995075039687591,
+          "recomputed_from_files_equal": true
+        },
+        "oraculo/t03/29": {
+          "tp": 4348,
+          "fp": 0,
+          "fn": 0,
+          "id_switches": 0,
+          "hota": 1.0,
+          "recomputed_from_files_equal": true
+        },
+        "oraculo/t03/52": {
+          "tp": 16942,
+          "fp": 0,
+          "fn": 0,
+          "id_switches": 2,
+          "hota": 0.999885553596094,
+          "recomputed_from_files_equal": true
+        },
+        "oraculo/t03/54": {
+          "tp": 39323,
+          "fp": 0,
+          "fn": 0,
+          "id_switches": 9,
+          "hota": 0.9970953423816173,
+          "recomputed_from_files_equal": true
+        }
+      },
+      "pdf_pages": 4,
+      "pdf_sha256": "379591c1f662195d5a949af4af7df9286725faa89841d167b766ce3f9c4deb89"
+    },
+    "final": {
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\rastreamento\\final\\batch__20261116T215229953800Z",
+      "track_files": 64,
+      "frozen_recomputed": {
+        "yolo/t06/14": {
+          "tp": 4452,
+          "fp": 3016,
+          "fn": 577,
+          "id_switches": 21,
+          "hota": 0.48174166964346704,
+          "recomputed_from_files_equal": true
+        },
+        "yolo/t06/24": {
+          "tp": 81094,
+          "fp": 10611,
+          "fn": 10502,
+          "id_switches": 172,
+          "hota": 0.5844958580542862,
+          "recomputed_from_files_equal": true
+        },
+        "yolo/t06/38": {
+          "tp": 15636,
+          "fp": 1435,
+          "fn": 1196,
+          "id_switches": 40,
+          "hota": 0.554569613734123,
+          "recomputed_from_files_equal": true
+        },
+        "yolo/t06/82": {
+          "tp": 35353,
+          "fp": 4336,
+          "fn": 10642,
+          "id_switches": 37,
+          "hota": 0.583567489245966,
+          "recomputed_from_files_equal": true
+        },
+        "blobs_hibrido/t05/14": {
+          "tp": 4194,
+          "fp": 3766,
+          "fn": 835,
+          "id_switches": 16,
+          "hota": 0.4825139370011245,
+          "recomputed_from_files_equal": true
+        },
+        "blobs_hibrido/t05/24": {
+          "tp": 69686,
+          "fp": 12978,
+          "fn": 21910,
+          "id_switches": 494,
+          "hota": 0.4704308563380824,
+          "recomputed_from_files_equal": true
+        },
+        "blobs_hibrido/t05/38": {
+          "tp": 15113,
+          "fp": 955,
+          "fn": 1719,
+          "id_switches": 44,
+          "hota": 0.6110829546827014,
+          "recomputed_from_files_equal": true
+        },
+        "blobs_hibrido/t05/82": {
+          "tp": 34959,
+          "fp": 6972,
+          "fn": 11036,
+          "id_switches": 169,
+          "hota": 0.49832199309044817,
+          "recomputed_from_files_equal": true
+        },
+        "oraculo/t03/14": {
+          "tp": 5029,
+          "fp": 0,
+          "fn": 0,
+          "id_switches": 9,
+          "hota": 0.9831349993785254,
+          "recomputed_from_files_equal": true
+        },
+        "oraculo/t03/24": {
+          "tp": 91596,
+          "fp": 0,
+          "fn": 0,
+          "id_switches": 13,
+          "hota": 0.9985726515315917,
+          "recomputed_from_files_equal": true
+        },
+        "oraculo/t03/38": {
+          "tp": 16832,
+          "fp": 0,
+          "fn": 0,
+          "id_switches": 10,
+          "hota": 0.9703031905777021,
+          "recomputed_from_files_equal": true
+        },
+        "oraculo/t03/82": {
+          "tp": 45995,
+          "fp": 0,
+          "fn": 0,
+          "id_switches": 6,
+          "hota": 0.9882866398549564,
+          "recomputed_from_files_equal": true
+        }
+      },
+      "pdf_pages": 4,
+      "pdf_sha256": "697e181d962139e36ed346c76c19c2dc93a919b3df0f8fd16ad88e732825df07"
+    }
+  },
+  "all_checks_equal": true,
+  "scope": "Track files hashed against the summary; frozen conditions re-read from CSV and re-evaluated against labels_ftid. Same metric code; no cross-check against a reference implementation."
+}

@@ -1,0 +1,139 @@
+{
+  "cycle": "rastreamento_20261116",
+  "authorization": "Researcher set detection + tracking scope on 2026-11-16",
+  "conditions": {
+    "t01": {
+      "association": "iou",
+      "threshold": 0.3,
+      "motion": "none",
+      "max_age": 1,
+      "min_hits": 1,
+      "high_score": null,
+      "process_noise": 1.0,
+      "measurement_noise": 1.0
+    },
+    "t02": {
+      "association": "iou",
+      "threshold": 0.3,
+      "motion": "kalman",
+      "max_age": 1,
+      "min_hits": 1,
+      "high_score": null,
+      "process_noise": 1.0,
+      "measurement_noise": 1.0
+    },
+    "t03": {
+      "association": "iou",
+      "threshold": 0.3,
+      "motion": "kalman",
+      "max_age": 30,
+      "min_hits": 1,
+      "high_score": null,
+      "process_noise": 1.0,
+      "measurement_noise": 1.0
+    },
+    "t04": {
+      "association": "iou",
+      "threshold": 0.3,
+      "motion": "kalman",
+      "max_age": 30,
+      "min_hits": 3,
+      "high_score": null,
+      "process_noise": 1.0,
+      "measurement_noise": 1.0
+    },
+    "t05": {
+      "association": "centre",
+      "threshold": 10.0,
+      "motion": "kalman",
+      "max_age": 30,
+      "min_hits": 1,
+      "high_score": null,
+      "process_noise": 1.0,
+      "measurement_noise": 1.0
+    },
+    "t06": {
+      "association": "iou",
+      "threshold": 0.3,
+      "motion": "kalman",
+      "max_age": 30,
+      "min_hits": 1,
+      "high_score": 0.5,
+      "process_noise": 1.0,
+      "measurement_noise": 1.0
+    }
+  },
+  "detectors": {
+    "yolo": [
+      "t01",
+      "t02",
+      "t03",
+      "t04",
+      "t05",
+      "t06"
+    ],
+    "blobs_hibrido": [
+      "t01",
+      "t02",
+      "t03",
+      "t04",
+      "t05"
+    ],
+    "oraculo": [
+      "t01",
+      "t02",
+      "t03",
+      "t04",
+      "t05"
+    ]
+  },
+  "sources": {
+    "yolo": {
+      "selection": {
+        "path": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\geometria\\selection\\batch__20261116T212103720441Z\\yolo\\predicoes_a050.json",
+        "sha256": "821e507edbdd8da6da54739ec6cfc700d5c4da37bf21ec4f103a2c2be836bba3"
+      },
+      "final": {
+        "path": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\geometria\\final\\batch__20261116T212328308496Z\\yolo\\predicoes_a050.json",
+        "sha256": "feb606ffc572687846511b253e7cc25304c96f864569bfed4d7d880e3028f403"
+      }
+    },
+    "blobs_hibrido": {
+      "selection": {
+        "path": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\geometria\\selection\\batch__20261116T212103720441Z\\blobs_hibrido\\predicoes_a050.json",
+        "sha256": "512e13a94b855453e2d8016215b87361ed6f5678835fd0be8c9e5fcfbff60c79"
+      },
+      "final": {
+        "path": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\geometria\\final\\batch__20261116T212328308496Z\\blobs_hibrido\\predicoes_a050.json",
+        "sha256": "3f73defb27e35e0bac76db5a778b80b2cfd0d67246d87aa393ccb7bb9ec02480"
+      }
+    }
+  },
+  "oracle": "annotated boxes used as detections; upper bound, not a candidate",
+  "geometry_index_sha256": "8e8a211caeaf4bf6c9ecfe42e1a5dba0144fa6419d442f97f36dd9d27a1118b3",
+  "inventory_sha256": "75d00f0d1d46244d81483c892f803589877ad63b4d222f57becd34c580ff627c",
+  "criteria": {
+    "iou": {
+      "kind": "iou"
+    },
+    "centro_10px": {
+      "kind": "centre",
+      "limit": 10.0
+    }
+  },
+  "primary": "HOTA with IoU similarity, combined over videos",
+  "matching_threshold": 0.5,
+  "decision": "Per detector, on selection videos: the condition with the highest combined HOTA (IoU similarity); ties keep the lowest condition ID. Frozen before the final panel is read.",
+  "phases": [
+    "selection",
+    "final"
+  ],
+  "code": {
+    "algoritmos/rastreamento/rastreador.py": "270f9bd7f4e668dcc27f1bf958e027a1990406c9c603155352970193de93fb5b",
+    "scripts/rastreamento/executar.py": "21a51d3becaad966ec3e5f2f945f4e3876bec199983de0ea778742fc98d3df9c",
+    "scripts/analise/avaliacao_rastreamento.py": "f2d6497e7d0faceb551ead485addaa18b3be92fd0a7806d134a67c687c65fe1f"
+  },
+  "reference": "labels_ftid, classes 0 and 2; clusters excluded without ignore region",
+  "historical_exposure": "Videos were used by the detection cycles; tracking had not used them before.",
+  "budget": "16 detector-condition pairs x 11760 frames; no inference, no fitting; one attempt"
+}
