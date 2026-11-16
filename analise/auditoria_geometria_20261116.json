@@ -1,0 +1,390 @@
+{
+  "cycle": "geometria_20261116",
+  "plan_sha256": "8f89e07d1fe52b9a371afe61801ae00176b19e1ba946dbe723d5d8d70346a46c",
+  "panels": {
+    "selection_images": {
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\geometria\\selection_images\\batch__20261116T212045341329Z",
+      "conditions": {
+        "yolo/a100": {
+          "frames": 60,
+          "tp": 836,
+          "fp": 467,
+          "fn": 424,
+          "f1": 0.6523605150214592,
+          "independent_recount_equal": true
+        },
+        "yolo/a050": {
+          "frames": 60,
+          "tp": 852,
+          "fp": 451,
+          "fn": 408,
+          "f1": 0.6648458837300039,
+          "independent_recount_equal": true
+        },
+        "yolo/a000": {
+          "frames": 60,
+          "tp": 796,
+          "fp": 507,
+          "fn": 464,
+          "f1": 0.6211470932500975,
+          "independent_recount_equal": true
+        },
+        "limiarizacao_hibrido/a100": {
+          "frames": 60,
+          "tp": 693,
+          "fp": 206,
+          "fn": 567,
+          "f1": 0.6419638721630384,
+          "independent_recount_equal": true
+        },
+        "limiarizacao_hibrido/a050": {
+          "frames": 60,
+          "tp": 684,
+          "fp": 215,
+          "fn": 576,
+          "f1": 0.6336266790180639,
+          "independent_recount_equal": true
+        },
+        "limiarizacao_hibrido/a000": {
+          "frames": 60,
+          "tp": 589,
+          "fp": 310,
+          "fn": 671,
+          "f1": 0.5456229735988883,
+          "independent_recount_equal": true
+        },
+        "blobs_hibrido/a100": {
+          "frames": 60,
+          "tp": 669,
+          "fp": 538,
+          "fn": 591,
+          "f1": 0.542359140656668,
+          "independent_recount_equal": true
+        },
+        "blobs_hibrido/a050": {
+          "frames": 60,
+          "tp": 715,
+          "fp": 492,
+          "fn": 545,
+          "f1": 0.5796513984596676,
+          "independent_recount_equal": true
+        },
+        "blobs_hibrido/a000": {
+          "frames": 60,
+          "tp": 705,
+          "fp": 502,
+          "fn": 555,
+          "f1": 0.5715443858937982,
+          "independent_recount_equal": true
+        },
+        "watershed_hibrido/a100": {
+          "frames": 60,
+          "tp": 310,
+          "fp": 268,
+          "fn": 950,
+          "f1": 0.3373231773667029,
+          "independent_recount_equal": true
+        },
+        "watershed_hibrido/a050": {
+          "frames": 60,
+          "tp": 334,
+          "fp": 244,
+          "fn": 926,
+          "f1": 0.3634385201305767,
+          "independent_recount_equal": true
+        },
+        "watershed_hibrido/a000": {
+          "frames": 60,
+          "tp": 288,
+          "fp": 290,
+          "fn": 972,
+          "f1": 0.3133841131664853,
+          "independent_recount_equal": true
+        }
+      },
+      "gallery_images": 720,
+      "missing_images": [],
+      "pdf_pages": 6,
+      "pdf_sha256": "1a628bceeca12ce740a149cd1b0d36961b31e25e63077b0c553429f7ea6aea8c"
+    },
+    "selection": {
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\geometria\\selection\\batch__20261116T212103720441Z",
+      "conditions": {
+        "yolo/a100": {
+          "frames": 5850,
+          "tp": 80469,
+          "fp": 48040,
+          "fn": 42790,
+          "f1": 0.6392313558514188,
+          "independent_recount_equal": true
+        },
+        "yolo/a050": {
+          "frames": 5850,
+          "tp": 83390,
+          "fp": 45119,
+          "fn": 39869,
+          "f1": 0.6624352578564393,
+          "independent_recount_equal": true
+        },
+        "yolo/a000": {
+          "frames": 5850,
+          "tp": 78809,
+          "fp": 49700,
+          "fn": 44450,
+          "f1": 0.6260446125003972,
+          "independent_recount_equal": true
+        },
+        "limiarizacao_hibrido/a100": {
+          "frames": 5850,
+          "tp": 66643,
+          "fp": 21523,
+          "fn": 56616,
+          "f1": 0.6304174056994206,
+          "independent_recount_equal": true
+        },
+        "limiarizacao_hibrido/a050": {
+          "frames": 5850,
+          "tp": 66620,
+          "fp": 21546,
+          "fn": 56639,
+          "f1": 0.6301998344566632,
+          "independent_recount_equal": true
+        },
+        "limiarizacao_hibrido/a000": {
+          "frames": 5850,
+          "tp": 56746,
+          "fp": 31420,
+          "fn": 66513,
+          "f1": 0.5367955539789524,
+          "independent_recount_equal": true
+        },
+        "blobs_hibrido/a100": {
+          "frames": 5850,
+          "tp": 65065,
+          "fp": 53022,
+          "fn": 58194,
+          "f1": 0.5391844074482278,
+          "independent_recount_equal": true
+        },
+        "blobs_hibrido/a050": {
+          "frames": 5850,
+          "tp": 70072,
+          "fp": 48015,
+          "fn": 53187,
+          "f1": 0.5806767048138357,
+          "independent_recount_equal": true
+        },
+        "blobs_hibrido/a000": {
+          "frames": 5850,
+          "tp": 70168,
+          "fp": 47919,
+          "fn": 53091,
+          "f1": 0.5814722431695574,
+          "independent_recount_equal": true
+        },
+        "watershed_hibrido/a100": {
+          "frames": 5850,
+          "tp": 31063,
+          "fp": 26733,
+          "fn": 92196,
+          "f1": 0.34313330203529313,
+          "independent_recount_equal": true
+        },
+        "watershed_hibrido/a050": {
+          "frames": 5850,
+          "tp": 32661,
+          "fp": 25135,
+          "fn": 90598,
+          "f1": 0.3607853967026594,
+          "independent_recount_equal": true
+        },
+        "watershed_hibrido/a000": {
+          "frames": 5850,
+          "tp": 29010,
+          "fp": 28786,
+          "fn": 94249,
+          "f1": 0.32045511032559165,
+          "independent_recount_equal": true
+        }
+      },
+      "gallery_images": 768,
+      "missing_images": [],
+      "pdf_pages": 6,
+      "pdf_sha256": "1e4a5f6ef2e26f41617afdba39b9cba42b6cf08458456523288d3c94f8f51120"
+    },
+    "final": {
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\geometria\\final\\batch__20261116T212328308496Z",
+      "conditions": {
+        "yolo/a100": {
+          "frames": 5910,
+          "tp": 130739,
+          "fp": 31845,
+          "fn": 28713,
+          "f1": 0.8119527009402675,
+          "independent_recount_equal": true
+        },
+        "yolo/a050": {
+          "frames": 5910,
+          "tp": 139470,
+          "fp": 23114,
+          "fn": 19982,
+          "f1": 0.8661764523221006,
+          "independent_recount_equal": true
+        },
+        "yolo/a000": {
+          "frames": 5910,
+          "tp": 140264,
+          "fp": 22320,
+          "fn": 19188,
+          "f1": 0.8711075780347539,
+          "independent_recount_equal": true
+        },
+        "limiarizacao_hibrido/a100": {
+          "frames": 5910,
+          "tp": 59031,
+          "fp": 42087,
+          "fn": 100421,
+          "f1": 0.4530912998426527,
+          "independent_recount_equal": true
+        },
+        "limiarizacao_hibrido/a050": {
+          "frames": 5910,
+          "tp": 82877,
+          "fp": 18241,
+          "fn": 76575,
+          "f1": 0.6361208120658556,
+          "independent_recount_equal": true
+        },
+        "limiarizacao_hibrido/a000": {
+          "frames": 5910,
+          "tp": 86489,
+          "fp": 14629,
+          "fn": 72963,
+          "f1": 0.663844648271098,
+          "independent_recount_equal": true
+        },
+        "blobs_hibrido/a100": {
+          "frames": 5910,
+          "tp": 120460,
+          "fp": 28163,
+          "fn": 38992,
+          "f1": 0.7820173659011604,
+          "independent_recount_equal": true
+        },
+        "blobs_hibrido/a050": {
+          "frames": 5910,
+          "tp": 123956,
+          "fp": 24667,
+          "fn": 35496,
+          "f1": 0.8047131380345695,
+          "independent_recount_equal": true
+        },
+        "blobs_hibrido/a000": {
+          "frames": 5910,
+          "tp": 124601,
+          "fp": 24022,
+          "fn": 34851,
+          "f1": 0.8089004300900755,
+          "independent_recount_equal": true
+        },
+        "watershed_hibrido/a100": {
+          "frames": 5910,
+          "tp": 81753,
+          "fp": 27824,
+          "fn": 77699,
+          "f1": 0.6077634753130703,
+          "independent_recount_equal": true
+        },
+        "watershed_hibrido/a050": {
+          "frames": 5910,
+          "tp": 88031,
+          "fp": 21546,
+          "fn": 71421,
+          "f1": 0.6544350237335008,
+          "independent_recount_equal": true
+        },
+        "watershed_hibrido/a000": {
+          "frames": 5910,
+          "tp": 86613,
+          "fp": 22964,
+          "fn": 72839,
+          "f1": 0.6438934092607117,
+          "independent_recount_equal": true
+        }
+      },
+      "gallery_images": 768,
+      "missing_images": [],
+      "pdf_pages": 6,
+      "pdf_sha256": "7c9c790609ac626686601c8afbf6da08133e981175b5e87d8b9dd0a3beea429d"
+    }
+  },
+  "freezes": {
+    "yolo": {
+      "winner": "a050",
+      "promoted": true,
+      "control": "a100",
+      "rule": "Per system, on selection videos: among alpha < 1 with grouped 0/2 F1 strictly above the control and class-2 localized count not below the control, choose the highest F1; ties between candidates keep the larger alpha; otherwise keep the control. Frozen before the final panel is read; the researcher decides promotion.",
+      "f1": {
+        "a100": 0.6392313558514188,
+        "a050": 0.6624352578564393,
+        "a000": 0.6260446125003972
+      },
+      "small_located": {
+        "a100": 564,
+        "a050": 737,
+        "a000": 853
+      }
+    },
+    "limiarizacao_hibrido": {
+      "winner": "a100",
+      "promoted": false,
+      "control": "a100",
+      "rule": "Per system, on selection videos: among alpha < 1 with grouped 0/2 F1 strictly above the control and class-2 localized count not below the control, choose the highest F1; ties between candidates keep the larger alpha; otherwise keep the control. Frozen before the final panel is read; the researcher decides promotion.",
+      "f1": {
+        "a100": 0.6304174056994206,
+        "a050": 0.6301998344566632,
+        "a000": 0.5367955539789524
+      },
+      "small_located": {
+        "a100": 105,
+        "a050": 1,
+        "a000": 1
+      }
+    },
+    "blobs_hibrido": {
+      "winner": "a050",
+      "promoted": true,
+      "control": "a100",
+      "rule": "Per system, on selection videos: among alpha < 1 with grouped 0/2 F1 strictly above the control and class-2 localized count not below the control, choose the highest F1; ties between candidates keep the larger alpha; otherwise keep the control. Frozen before the final panel is read; the researcher decides promotion.",
+      "f1": {
+        "a100": 0.5391844074482278,
+        "a050": 0.5806767048138357,
+        "a000": 0.5814722431695574
+      },
+      "small_located": {
+        "a100": 417,
+        "a050": 418,
+        "a000": 409
+      }
+    },
+    "watershed_hibrido": {
+      "winner": "a100",
+      "promoted": false,
+      "control": "a100",
+      "rule": "Per system, on selection videos: among alpha < 1 with grouped 0/2 F1 strictly above the control and class-2 localized count not below the control, choose the highest F1; ties between candidates keep the larger alpha; otherwise keep the control. Frozen before the final panel is read; the researcher decides promotion.",
+      "f1": {
+        "a100": 0.34313330203529313,
+        "a050": 0.3607853967026594,
+        "a000": 0.32045511032559165
+      },
+      "small_located": {
+        "a100": 42,
+        "a050": 3,
+        "a000": 3
+      }
+    }
+  },
+  "freeze_file_sha256": "8b7fcc469fc6c067faa29207942332c37398d066eec6cd6cb1843566a0ccdf1d",
+  "all_recounts_equal": true,
+  "scope": "Saved boxes only; no inference or fitting. Recount uses the vectorized matcher of sensibilidade_individuos at IoU 0.50, independent of avaliacao_individuos."
+}

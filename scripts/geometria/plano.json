@@ -1,0 +1,234 @@
+{
+  "cycle": "geometria_20261116",
+  "authorization": "Researcher approved stage A on 2026-11-16",
+  "hypothesis": "Annotated boxes follow a near-constant size centred on the head; detector sizes diverge per participant. Shrinking sizes toward a training constant raises TP and lowers FP.",
+  "conditions": {
+    "a100": 1.0,
+    "a050": 0.5,
+    "a000": 0.0
+  },
+  "control": "a100",
+  "image_size": [
+    640,
+    480
+  ],
+  "reference": {
+    "reference_size": [
+      20.0,
+      20.0
+    ],
+    "per_participant": {
+      "11": {
+        "width": 17.0,
+        "height": 18.0,
+        "boxes": 53854
+      },
+      "15": {
+        "width": 17.0,
+        "height": 16.0,
+        "boxes": 24437
+      },
+      "19": {
+        "width": 22.0,
+        "height": 21.0,
+        "boxes": 27130
+      },
+      "21": {
+        "width": 21.0,
+        "height": 20.0,
+        "boxes": 32510
+      },
+      "22": {
+        "width": 17.33333333333333,
+        "height": 16.0,
+        "boxes": 15983
+      },
+      "23": {
+        "width": 18.0,
+        "height": 17.0,
+        "boxes": 3227
+      },
+      "35": {
+        "width": 30.0,
+        "height": 30.999999999999982,
+        "boxes": 45752
+      },
+      "36": {
+        "width": 20.0,
+        "height": 20.0,
+        "boxes": 66528
+      },
+      "60": {
+        "width": 27.0,
+        "height": 28.0,
+        "boxes": 20401
+      }
+    },
+    "participants": [
+      "11",
+      "15",
+      "19",
+      "21",
+      "22",
+      "23",
+      "35",
+      "36",
+      "60"
+    ],
+    "labels_manifest_sha256": "b446c923e80747d51837de357483624ecf08c71eccaf1e0dafb4fee42998421f",
+    "rule": "median over training participants of per-participant medians; classes 0 and 2"
+  },
+  "scope": "labels 0/2 only; class-1 detections unchanged",
+  "systems": [
+    "yolo",
+    "limiarizacao_hibrido",
+    "blobs_hibrido",
+    "watershed_hibrido"
+  ],
+  "phases": [
+    "selection_images",
+    "selection",
+    "final"
+  ],
+  "sources": {
+    "yolo": {
+      "selection_images": {
+        "path": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\modernos\\yolo\\selection_images\\batch__20261026T222159599480Z\\predicoes_yolo.json",
+        "sha256": "ad476d4f83b5d75c52751f8cb56115fff7bb94d1c7b3a880b6d13f25e53658e3",
+        "registered_control": {
+          "tp": 836,
+          "fp": 467,
+          "fn": 424
+        }
+      },
+      "selection": {
+        "path": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\modernos\\yolo\\selection\\batch__20261026T222312691507Z\\predicoes_yolo.json",
+        "sha256": "5127e9e74fe8e9001175f7d496c39e11f2ccce9204500ec6143390e94853edba",
+        "registered_control": {
+          "tp": 80469,
+          "fp": 48040,
+          "fn": 42790
+        }
+      },
+      "final": {
+        "path": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\modernos\\yolo\\final\\batch__20261026T223107667644Z\\predicoes_yolo.json",
+        "sha256": "86e9bb10d60410c130ea4e4a99991e36baea69dabccd66445d45cfa6d680afcd",
+        "registered_control": {
+          "tp": 130739,
+          "fp": 31845,
+          "fn": 28713
+        }
+      }
+    },
+    "limiarizacao_hibrido": {
+      "selection_images": {
+        "path": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\limiarizacao_hibrido_pequenos\\selecao_imagens\\batch__20261020T130802616368Z\\predicoes_frozen.json",
+        "sha256": "33653ae0e7094c71eab8cd326a3dad806f2b43a1efe48abfa863f2ebc04d8fa1",
+        "registered_control": {
+          "tp": 693,
+          "fp": 206,
+          "fn": 567
+        }
+      },
+      "selection": {
+        "path": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\limiarizacao_hibrido_pequenos\\selecao\\batch__20261020T131213421165Z\\predicoes_frozen.json",
+        "sha256": "73d45397ef09b89aedfad53be74edc00082f64347ab7d304e5ff0346f7bfb181",
+        "registered_control": {
+          "tp": 66643,
+          "fp": 21523,
+          "fn": 56616
+        }
+      },
+      "final": {
+        "path": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\limiarizacao_hibrido_pequenos\\final\\batch__20261020T165653785564Z\\predicoes_frozen.json",
+        "sha256": "5a232f8d8278f1bba2d82f35beb31e3e97e9c7102a81eb9ad334fbd1478c6324",
+        "registered_control": {
+          "tp": 59031,
+          "fp": 42087,
+          "fn": 100421
+        }
+      }
+    },
+    "blobs_hibrido": {
+      "selection_images": {
+        "path": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\blobs_hibrido_pequenos\\selecao_imagens\\batch__20261020T130802530468Z\\predicoes_frozen.json",
+        "sha256": "36576013094da9cb508caa4e32a2c3be6fc15560f04f75fdb8e71471dfa86a7c",
+        "registered_control": {
+          "tp": 669,
+          "fp": 538,
+          "fn": 591
+        }
+      },
+      "selection": {
+        "path": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\blobs_hibrido_pequenos\\selecao\\batch__20261020T131934299057Z\\predicoes_frozen.json",
+        "sha256": "37f3f1fbc93f4fa3a9d81c3c2911d946a3eec07c9aeb89dc9e3920428d421da3",
+        "registered_control": {
+          "tp": 65065,
+          "fp": 53022,
+          "fn": 58194
+        }
+      },
+      "final": {
+        "path": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\blobs_hibrido_pequenos\\final\\batch__20261020T170527647696Z\\predicoes_frozen.json",
+        "sha256": "4fc0c61c9508b72960c4df7c165de04a57c7f2cc306c8a4c1d82e051f52c8b55",
+        "registered_control": {
+          "tp": 120460,
+          "fp": 28163,
+          "fn": 38992
+        }
+      }
+    },
+    "watershed_hibrido": {
+      "selection_images": {
+        "path": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\watershed_hibrido_pequenos\\selecao_imagens\\batch__20261020T130055118977Z\\predicoes_r4c01.json",
+        "sha256": "45dc2b54aaa1dfbf260f717533d8e080510bfea64d8576accc390711cbc9331b",
+        "registered_control": {
+          "tp": 310,
+          "fp": 268,
+          "fn": 950
+        }
+      },
+      "selection": {
+        "path": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\watershed_hibrido_pequenos\\selecao\\batch__20261020T135142147174Z\\predicoes_r4c01.json",
+        "sha256": "37913e0de59285877f40a7910bb76573d9168e138ef7b2dd9e15bb2704e08e79",
+        "registered_control": {
+          "tp": 31063,
+          "fp": 26733,
+          "fn": 92196
+        }
+      },
+      "final": {
+        "path": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\watershed_hibrido_pequenos\\final\\batch__20261020T173326873341Z\\predicoes_r4c01.json",
+        "sha256": "59e18c1373ead7fcdb368772df3d1725e6f0eae7bd4140f06cbb2d69e465456a",
+        "registered_control": {
+          "tp": 81753,
+          "fp": 27824,
+          "fn": 77699
+        }
+      }
+    }
+  },
+  "decision": "Per system, on selection videos: among alpha < 1 with grouped 0/2 F1 strictly above the control and class-2 localized count not below the control, choose the highest F1; ties between candidates keep the larger alpha; otherwise keep the control. Frozen before the final panel is read; the researcher decides promotion.",
+  "primary_metric": "grouped individuals 0/2 F1, exclusive matching, IoU >= 0.50",
+  "sensitivity": {
+    "iou_030": {
+      "kind": "iou",
+      "threshold": 0.3
+    },
+    "centro_10px": {
+      "kind": "centre",
+      "threshold": 10.0
+    }
+  },
+  "inventory_sha256": "75d00f0d1d46244d81483c892f803589877ad63b4d222f57becd34c580ff627c",
+  "code": {
+    "algoritmos/geometria/calibracao.py": "730290afb35752b3e1149eb3e51ec16c6ae412634357b85825a1e21e61823318",
+    "scripts/geometria/executar.py": "b51669f33329f96ffd226c771774d76ee1e806b03afb57241f58b05ccff47314",
+    "scripts/analise/sensibilidade_individuos.py": "bec82705fcb4020ad8eb170c30798538de6306dc0f0eedef581a75f2b07fcdfe",
+    "scripts/analise/avaliacao_temporal.py": "74f8da4dca5e4bcd1631c4617a5b458bd537e4b12d1b5662539a56f3e4341e4a",
+    "scripts/analise/avaliacao_individuos.py": "b3c53009cd80e8da1d3600f8097ebd15a683190c2922a9684e62160482032165",
+    "scripts/analise/avaliacao_deteccao.py": "b90ebfa185a903c514ac084f6025c005192e36032e3e95707990632724a29ce9"
+  },
+  "historical_exposure": "Selection and final panels were read by the exploratory diagnosis of 2026-11-16; final results are descriptive, not independent confirmation.",
+  "budget": "3 conditions x 4 systems x 11820 frames re-evaluated; zero inference, zero fitting; one attempt"
+}

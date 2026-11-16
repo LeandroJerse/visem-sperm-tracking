@@ -1,11 +1,830 @@
 # Estado da pesquisa e continuidade
 
-Atualizado em 21/09/2026. Síntese das decisões vigentes, resultados e próximo
-trabalho. Os documentos vinculados preservam os detalhes e as justificativas.
+## Estado vigente — Etapa A concluída, YOLO round1 em treino (16/11/2026)
+
+Decisões do pesquisador em 16/11/2026: Etapa A autorizada; sensibilidades
+IoU ≥ 0,30 e centro ≤ 10 px aprovadas como diagnóstico fixo; treinos da
+Etapa B executados pelo Claude até o final sem confirmações intermediárias;
+horizonte de 2 a 6 semanas. Registro em `proposta_geometria_yolo_20261116.md`, seção 5.1.
+
+**Etapa A — calibração de geometria: concluída e auditada.** Caixas salvas,
+sem inferência nem treino. Constante de treino 20×20 px; a = 1,0/0,5/0,0.
+Congelado nos vídeos de seleção: YOLO a=0,5 (0,6392 → 0,6624), Blobs híbrido
+a=0,5 (0,5392 → 0,5807); Limiar e Watershed híbridos mantêm o controle (a
+calibração reduz pequenos localizados). Final com escolhas congeladas:
+YOLO 0,8120 → 0,8662; Blobs híbrido 0,7820 → 0,8047; Limiar híbrido 0,4531;
+Watershed híbrido 0,6078. Classe 2 no final inalterada (YOLO 0/2936).
+Hipótese sustentada em parte: constante única ajuda 13/29 e piora 54.
+[Análise](analise_geometria_20261116.md), [auditoria](auditoria_geometria_20261116.json),
+índice `resultados/geometria_20261116.json`. 3 PDFs/18 páginas inspecionadas,
+2.256 imagens, 36 condições recontadas; 14 testes. MP4 calibrados não gerados.
+
+**Etapa B — YOLO round1: em execução.** [Plano](plano_yolo_round1_20261116.md).
+r1c02 (mosaic 1,0, scale 0,5) e r1c03 (duas classes) treinam em sequência,
+iniciados às 21:25 UTC; logs em `tmp/yolo_round1_r1c0{2,3}_treino.log`; pesos
+em `algoritmos/modernos/yolo/modelos/round1/`. Depois: seleção em imagens e
+vídeos por condição, decisão do round em
+`resultados/modernos/yolo_round1/congelamento_round1.json`, e só então final.
+Não iniciar outro treino enquanto este processo estiver ativo.
+Um segundo processo aguarda o fim dos dois treinos e executa
+`python -m scripts.modernos.yolo.executar_round1 --stage all` (log em
+`tmp/yolo_round1_paineis.log`): não disparar outra instância em paralelo.
+Ensaio prévio em pasta temporária: a avaliação do round1 com os pesos do
+round0 reproduziu confiança 0,20 e TP/FP/FN 836/467/424 das imagens de seleção.
+Ao terminar faltará: inspecionar o PDF do round e os vídeos, auditar, escrever
+a análise e atualizar este estado.
+
+Pendências anteriores continuam: QA visual da apresentação (`design-qa.md`),
+duas ressalvas da auditoria de 28/10 e trabalho desde 23/09 sem commit.
+
+## Histórico — diagnóstico de geometria e proposta (16/11/2026, antes da aprovação)
+
+Pedido do pesquisador: melhorar híbridos e modernos até resultados adequados
+para iniciar a escrita. Sessão conduzida pelo Claude Code; Codex CLI não
+estava disponível no PATH e não foi consultado.
+
+**Executado:** somente diagnóstico exploratório de leitura sobre caixas salvas
+(YOLO e Blobs híbrido congelados, seleção e final) e `labels/` originais.
+Nenhuma inferência, treino, seleção, commit ou alteração de resultados. O
+pareamento exploratório reproduziu exatamente os TP registrados.
+
+**Achado:** o erro dominante em IoU ≥ 0,50 é o tamanho da caixa, não a perda do
+indivíduo. Centros com mediana ~2 px de distância; 64–72% dos FN do YOLO têm
+detecção sobreposta com IoU 0,3–0,5. F1 YOLO final 0,812 → 0,918 em IoU ≥ 0,30;
+seleção 0,639 → 0,880. Blobs híbrido 0,782 → 0,886 e 0,539 → 0,805. A classe 2
+não é caixa pequena e soma 36 identidades na base (quatro no final, todas no 82).
+
+**Aguardando aprovação:** [proposta do ciclo de geometria e round1 do YOLO](proposta_geometria_yolo_20261116.md).
+Etapa A recalibra o tamanho das caixas salvas, sem inferência; Etapa B são dois
+treinos YOLO com um fator cada. Numeração/destino dos rounds, métricas de
+sensibilidade e executor dos treinos são decisões pendentes do pesquisador.
+Scripts exploratórios: `tmp/diagnostico_geometria_20261116/`.
+
+**Ressalva:** o diagnóstico leu seleção e final; ganhos futuros no final são
+descritivos. Pendências anteriores continuam: QA visual da apresentação
+(`design-qa.md` bloqueado), duas ressalvas da auditoria de 28/10 e o trabalho
+desde 23/09 ainda sem commit no repositório principal.
+
+## Atualização — síntese científica e CSVs YOLO (28/10/2026)
+
+Apresentação solicitada em HTML interativo: [abrir](sintese_global_20261028/index.html).
+Análise global, evidências e hashes estão na mesma pasta. Revisão textual do
+Claude recebida após autorização explícita; sugestões conferidas criticamente.
+YOLO foi reavaliado das caixas salvas contra as anotações originais nas três
+etapas, reproduzindo integralmente TP/FP/FN e F1. Cada lote possui agora
+csv_individuos/ com resumo, por_quadro, pares_tp, erros_fp_fn e deteccoes.
+Total: 11820 quadros avaliados; nenhuma nova inferência ou treinamento necessário.
+F1 micro final YOLO 0,811953; macro 0,707772. Blobs híbrido macro 0,767267.
+A inversão micro/macro e o suporte classe2 restrito ao participante82 são explícitos.
+Código JavaScript, links e contagens CSV conferidos. Inspeção visual/interação
+no navegador pendente: política do navegador bloqueia o protocolo file local.
+A apresentação em Spaces iniciada foi substituída pelo HTML a pedido do usuário.
+
+
+## Estado vigente — YOLO treinado e avaliação concluída (26/10/2026)
+
+Esta seção substitui o estado de preparação abaixo, preservado como histórico.
+O pesquisador concluiu o treinamento. A seleção posterior escolheu confiança
+0,20 pelo F1 de indivíduos 0/2 agrupados, com pareamento exclusivo e IoU >= 0,50.
+Confiança, pesos e NMS permaneceram congelados nos vídeos de seleção e finais.
+
+- F1: imagens de seleção 0,6524; vídeos de seleção 0,6392; vídeos finais 0,8120.
+- Melhor controle final: Blobs híbrido, F1 0,7820. Ganho agregado de 2,99 pontos
+  percentuais, com IC95% exploratório incluindo zero; não prova superioridade geral.
+- Limitação central: 0/2936 ocorrências pequenas localizadas no final. Nos vídeos
+  de seleção, Blobs clássico foi superior ao YOLO. Dados historicamente expostos.
+- Entregues e auditados: 8 MP4, 248 imagens (60 brutas diagnósticas), 3 PDFs com
+  15 páginas revisadas visualmente. Conferidos métricas, controles, hashes,
+  congelamento, quadros, mídias e proveniência; 15 testes passaram.
+- [Painel com vídeos, imagens e PDFs](../resultados/modernos/yolo/index.html).
+- [Análise consolidada](conclusao_yolo_20261026.md) e
+  [registro de execução](execucao_yolo_selecao_final_20261026.md).
+
+## Estado vigente — fechamento auditado e YOLO preparado (26/10/2026)
+
+Esta seção substitui as pendências operacionais dos checkpoints históricos
+abaixo. Ciclos temporais e de pequenos: implementados, rounds0–5 concluídos;
+seleção, congelamento e vídeos finais das seis trilhas agora concluídos.
+
+- Auditoria conjunta terminou com exit0:18 painéis,144 MP4,3864 imagens,
+  18 PDFs/108 páginas e211680 frames codificados. Métricas recalculadas,
+  hashes/originais/modelos conferidos, mídias reabertas e revisão visual registrada.
+- Seis painéis finais:72 MP4. Blobs clássico recuperado em novo lote
+  batch__20261026T183500052565Z, com replay certificado para condição idêntica.
+  A tentativa parcial anterior permanece preservada; nenhum processo encerrado.
+- Nenhum novo ajuste SVM ou escolha por métricas finais. Na seleção somente
+  Watershed híbrido promoveu r4c01; as outras cinco trilhas mantiveram frozen.
+- F1 final das escolhas congeladas: limiarização clássico0,019524/híbrido0,453091;
+  Blobs clássico0,496590/híbrido0,782017; Watershed clássico0,577389/híbrido0,607763.
+  Não há demonstração de melhora geral dos pequenos; dados historicamente expostos.
+- [Vídeos, imagens e PDFs](../resultados/paineis_pequenos_20261020.html),
+  [análise consolidada](analise_paineis_pequenos_20261020.md),
+  [auditoria](auditoria_paineis_pequenos_20261020.json).
+
+YOLO preparado, **não treinado**: YOLO11s,0/2→uma classe indivíduo, classe1
+não-alvo. Dataset derivado com1312 imagens de treino e444 de validação;
+17 posições sem anotação excluídas explicitamente, sem criar rótulos vazios.
+Participantes de seleção/final não entram no treino. Originais preservados.
+Ambiente .venv-yolo separado, CUDA/RTX4070Ti conferida, uma inferência sintética
+passou, leitores nativos conferiram1756 imagens e10 testes passaram.
+Pipeline pós-treino implementado e testado sinteticamente: seleção de confiança,
+comparações com seis controles, galerias, vídeos e PDF. Sem resultados reais YOLO
+até treinamento e avaliação; gráficos internos de mAP não substituem F1 do projeto.
+
+Comando autorizado para o pesquisador executar na raiz:
+`& .\scripts\modernos\yolo\treinar.ps1`
+
+[Instruções completas](../algoritmos/modernos/yolo/README.md),
+[proveniência da preparação](preparacao_yolo_20261026.json),
+[plano e decisões](plano_fechamento_yolo_20261026.md).
+Próxima etapa: pesquisador executa treino; depois comparar via selection_images
+→ vídeos de seleção → congelamento → vídeos finais. Não ajustar pelo final.
+
+## Checkpoints históricos (não representam o estado vigente)
+
+## Etapa atual — seleção e vídeos em execução (20/10/2026)
+
+Autorizado pelo pesquisador: seleção e vídeos, seis trilhas independentes,
+controles históricos, foco na localização 0+2. Plano operacional e evidências:
+[execução dos painéis](execucao_paineis_pequenos_20261020.md).
+Seis painéis de seleção em imagens e seis painéis de vídeos de seleção
+concluídos e auditados:72 MP4,2712 imagens,12 PDFs/72 páginas.
+Auditoria: `analise/auditoria_etapa_selecao_pequenos_20261020.json`.
+Análise: [seleção](analise_selecao_pequenos_20261020.md).
+Somente Watershed híbrido supera os dois controles em F1 pontual
+(0,3411→0,3431); intervalo inclui zero e pequenos caem44→42.
+Ainda não foram executados os vídeos finais deste ciclo.
+Transição de controlador pendente de autorização específica: a revisão
+automática bloqueou interromper o cálculo duplicado do Blobs. Lote substituto
+idêntico já auditado; o controlador antigo continua ativo e não deve disputar
+o índice com outro. Pergunta assíncrona enviada ao pesquisador.
+Índice navegável: [painéis](../resultados/paineis_pequenos_20261020.html).
+48 testes passaram. PDFs revisados a partir das saídas salvas,
+sem repetir inferência ou treinamento. O estado abaixo registra o fechamento
+anterior dos rounds e deve ser lido como histórico.
+
+## Etapa atual — rounds1–5 concluídos e auditados (19/10/2026)
+
+Autorização atual: executar round1 até round5 nas seis trilhas independentes,
+sem perguntas, priorizando localização0+2. Os30 lotes terminaram com exit0;
+a auditoria final também terminou com exit0. Métricas recalculadas, imagens
+decodificadas, hashes e separação de participantes conferidos. Log:
+tmp/auditoria_pequenos_final.log.
+
+- Seis trilhas: limiarização, Blobs e Watershed, clássico/híbrido separados.
+- 130 condições de saída,17290 imagens,30 PDFs/180 páginas,2242 ajustes de
+  pipeline SVM. Dezoito condições do round1 excederam o orçamento de propostas.
+- 39 testes passaram;32 modelos completos conferidos em288 casos de inferência.
+- Todas as180 páginas atuais foram inspecionadas; revisão documental dos15
+  PDFs clássicos preservou versões anteriores e resultados.
+- F1 do round5, controle → procedimento: limiarização clássica0,0599→0,2122;
+  híbrida0,4017→0,4792; Blobs clássico0,4496→0,4625; híbrido0,6419→0,6302;
+  Watershed clássico0,4108→0,4108; híbrido0,4964→0,5280.
+- Pequenos:3→10,15→16,3→3,1→1,9→9,6→1, respectivamente, sobre93 ocorrências.
+  Não foi demonstrada melhora ampla dos pequenos. Nenhuma promoção automática.
+- Round5 é nested LOGO exploratório condicionado à shortlist adaptativa;
+  não é teste independente. Originais preservados; seleção/final não avaliados.
+
+[Índice de PDFs e galerias](../resultados/ciclo_pequenos_20261019.html),
+[análise consolidada](analise_pequenos_round1_5_20261019.md),
+[auditoria](auditoria_pequenos_round1_5_20261019.json),
+[registro de execução](execucao_pequenos_20261019.md).
+
+O round0 anterior continua auditado:1197 imagens,6 PDFs/30 páginas, sem novos
+fits, diagnóstico com modelos completos congelados (não OOF). O planejamento
+original é preservado por hash em [desenho](desenho_pequenos_20261019.md) e
+[plano](plano_pequenos_20261019.md); este estado atualiza sua execução sem
+reescrever retrospectivamente os documentos usados nos lotes.
+
+Próxima etapa do ciclo: seleção em imagens/vídeos, congelamento e painel final,
+ainda não iniciados. Não repetir rounds concluídos nem ajustar pelo final.
+YOLO é etapa posterior: planejar uma classe indivíduo0+2, sem alvo tipo1;
+fornecer comando de treino para execução pelo pesquisador. Não iniciar treino
+YOLO automaticamente.
+
+## Ciclo anterior concluído
+
+## Fechamento atual — 19/10/2026
+
+**Ciclo temporal concluído tecnicamente.** Retomada autorizada pelo pesquisador; nenhum treino ou round repetido.
+
+- Seis linhas independentes: limiarização, Blobs e Watershed, cada uma clássico/híbrido.
+- 36 rounds (round0–round5), 60 lotes auditados, 96 MP4 e 35.400 imagens comparativas.
+- 1.224 ajustes de pipeline SVM; seleção em imagens e vídeos, congelamento e painel final concluídos.
+- 315 páginas dos PDFs de lote conferidas, mais síntese de quatro páginas gerada e inspecionada.
+- 59 testes aprovados no checkpoint de implementação; dois testes de relatório reexecutados após a correção da página vazia (subconjunto, não 61 testes únicos).
+- 720 casos imagem/vídeo de seleção e 1.650 controles repetidos exatos.
+- Métrica principal: localização 0+2 agrupada, IoU >= 0,50, pareamento exclusivo. Originais preservados.
+- Galerias verificadas em disco; interação dos filtros no navegador não verificada.
+
+| Pipeline | F1 k=1 | F1 temporal | Escolha congelada |
+|---|---:|---:|---|
+| Limiarização clássica | 0.019524 | 0.046264 | k1 |
+| Limiarização híbrida | 0.427949 | 0.453091 | aligned_median_k7 |
+| Blobs clássico | 0.489895 | 0.496590 | aligned_median_k9 |
+| Blobs híbrido | 0.766282 | 0.782017 | extreme_k3 |
+| Watershed clássico | 0.577389 | 0.597947 | k1 |
+| Watershed híbrido | 0.607943 | 0.636261 | k1 |
+
+O Blobs híbrido tem o maior F1 do painel, mas localiza apenas 2/2.936 ocorrências da classe 2. Não considerar resolvida a detecção dos pequenos. Os dados têm exposição histórica; quatro participantes finais não demonstram generalização independente. Escolhas congeladas preservadas, sem ajuste pelo final.
+
+Entregas: [PDF de síntese](conclusao_ciclo_temporal_20261018.pdf), [métricas e hashes](conclusao_ciclo_temporal_20261018.json), [índice de vídeos, PDFs e imagens](../resultados/ciclo_temporal_20261018.html).
+
+Próximo ciclo sugerido, ainda não executado: propostas multiescala e geometria das caixas para pequenos, com contrastes no desenvolvimento e nova seleção prospectiva. Aceite científico permanece com o pesquisador.
+
+## Histórico de checkpoints (preservado)
+
+## Pausa solicitada pelo pesquisador — 19/10/2026
+
+O pesquisador pediu pausa e retomada amanhã. Não iniciar novas ações experimentais até a retomada.
+
+- Executor temporal terminou com código 0: todas as seis linhas, round0–round5, seleção e vídeos finais computados.
+- Nenhum treino/round precisa ser repetido. Índice: resultados/ciclo_temporal_20261018.json.
+- 59 lotes já estavam auditados. Último lote: resultados/videos/watershed_hibrido_temporal/final/batch__20261019T011037282640Z.
+- As cinco páginas do último PDF foram inspecionadas visualmente e estão legíveis; falta registrar o fechamento dessa auditoria e atualizar os registros globais.
+- Auditoria de contagens do último lote concluída com código 0: 5.910 quadros por condição e resumo preservado byte a byte. Falta somente registrar a inspeção visual e fechar os registros globais; não repetir a recontagem.
+- Watershed híbrido final: k1 F1 0,607943497; NLM k9 0,636260658. K1 permanece congelado pela seleção. Pequenos: 1/2936 e 0/2936, respectivamente.
+- Correção de página vazia do gerador promovida somente após o executor terminar. Dois testes de relatório passaram. Registro: analise/correcao_pdfs_round0_temporais.json.
+- Novo scripts/analise/consolidar_temporal.py foi escrito, mas AINDA NÃO EXECUTADO. Deve gerar síntese PDF/JSON/MD a partir das saídas salvas, após fechar os 60 lotes.
+- Pendências: fechar auditoria final; verificar proveniência/galerias dos 60 lotes; atualizar status do índice; gerar e inspecionar as quatro páginas da síntese; atualizar plano/validação/análise e entregar links de vídeos.
+- A síntese ainda não existe. Não anunciar conclusão documental completa.
+- F1 principal do ciclo: indivíduos 0+2 agrupados, IoU >=0,50, pareamento exclusivo. Preservar escolhas congeladas e originais.
+- Não há autorização para novos ajustes sobre o painel final. A retomada continua o fechamento já autorizado.
+
+## Checkpoint anterior (histórico)
+
+Atualizado em 19/10/2026.
 
 ## Ponto de retomada
 
-**Blobs concluído; watershed com vídeos de seleção preparados para execução.**
+**18/10/2026 — execução temporal autorizada em andamento.**
+
+- 36 rounds computados: round0 até round5 nas seis linhas independentes.
+- 12 painéis de imagens computados, com métricas e anotações reconciliadas e
+  PDFs inspecionados.
+- 1.224 ajustes de pipeline SVM; auditorias dos modelos concluídas.
+- 59 testes aprovados no checkpoint de implementação.
+- 35.272 imagens comparativas conferidas quanto a existência e dimensões,
+  em 59 galerias. As seis galerias de vídeos também têm PNGs e associação
+  às previsões salvas conferidos; interação no navegador não verificada.
+- Blobs híbrido: quatro vídeos de seleção concluídos e auditados, oito MP4.
+  F1 agrupado: k=1 0,514251; máximo k=3 0,539184. Recall dos pequenos ainda baixo.
+- Limiarização clássica: seleção completa/auditada, oito MP4; k=1 vence
+  NLM k=7 (F1 0,257230 contra 0,234478).
+- Limiarização híbrida: seleção completa/auditada, oito MP4; F1 0,595166
+  para 0,630417 com mediana alinhada k=7; custo de inferência 27,7 vezes maior.
+- Watershed clássico: seleção completa/auditada, oito MP4; k=1 vence
+  NLM k=9 (F1 0,338306 contra 0,317935).
+- Blobs clássico: seleção completa/auditada, oito MP4; F1 0,668702 para
+  0,669405 com mediana alinhada k=9, ganho pequeno e incerto; custo 153,4 vezes.
+- Watershed híbrido: seleção completa/auditada, oito MP4; k=1 vence NLM k=9
+  (F1 0,341069 contra 0,330539). Total: 48 MP4 de seleção concluídos.
+- Seis escolhas congeladas antes de todos os seis planos finais;
+  hashes e decisões conferidos em `congelamento_temporal_20261018.json`.
+  Vídeos finais em execução, incluindo watershed híbrido.
+- Blobs híbrido final concluído: oito MP4 e PDF de cinco páginas conferidos.
+  F1 k=1 0,766282; máximo k=3 0,782017. Intervalo exploratório do ganho
+  [0,006929; 0,018319], bootstrap de quatro participantes; pequenos ainda
+  quase não localizados. Não comparar diretamente com F1 de seleção.
+- Limiarização clássica final concluída/auditada: oito MP4 e cinco páginas.
+  F1 k=1 0,019524; NLM k=7 0,046264. Controle continua selecionado;
+  ambos têm desempenho insuficiente, com falhas por participante registradas.
+- Limiarização híbrida final concluída/auditada: oito MP4 e cinco páginas.
+  F1 k=1 0,427949; mediana alinhada k=7 0,453091. Melhora nos quatro
+  participantes; apenas 3 de 2.936 anotações da classe 2 localizadas.
+- Watershed clássico final concluído/auditado: oito MP4 e cinco páginas.
+  F1 k=1 0,577389; NLM k=9 0,597947. K=1 permanece congelado pela
+  seleção; NLM localiza menos pequenos (425 contra 445 de 2.936).
+- Blobs clássico final concluído/auditado: oito MP4 e cinco páginas.
+  F1 k=1 0,489895; mediana alinhada k=9 0,496590. Custo 117,6 vezes;
+  pequenos localizados caem de 30 para 27 entre 2.936 anotações.
+- Todos os 720 casos comuns entre imagens e vídeos de seleção têm igualdade exata.
+- Seis PDFs do round0 corrigidos com gerador isolado e versionado: quatro
+  páginas de conteúdo idênticas; página vazia removida, sem inferência/treino.
+  Após o processo ativo, promover a correção do gerador para a fonte principal.
+
+Retomada após interrupção do assistente em 18/10/2026 à noite: o executor
+continuou ativo; nenhum treino ou lote foi reiniciado. Limiarização clássica
+e os híbridos de limiarização/Blobs finais completos/auditados; apenas Watershed híbrido
+final em execução.
+
+Checkpoint de retomada em 19/10/2026: 59 de 60 lotes auditados, 310
+páginas de PDF conferidas; só o lote final de Watershed híbrido continua,
+no participante 82 (último vídeo). Pasta:
+`resultados/videos/watershed_hibrido_temporal/final/batch__20261019T011037282640Z`.
+Não repetir rounds, treino ou os cinco lotes finais concluídos.
+
+Executor ativo: `python -m scripts.temporais.painel`, até quatro processos.
+Não iniciar outra instância nem modificar as fontes carregadas durante a execução.
+Índice canônico: `resultados/ciclo_temporal_20261018.json`.
+Documentos: `analise_temporal_round5_20261018.md` e
+`metodologia_ciclo_temporal_20261018.md`.
+
+## Checkpoints anteriores desta mesma execução
+
+Os registros abaixo preservam o histórico; não descrevem pendências atuais
+quando já superadas pelo ponto de retomada acima.
+
+**18/10/2026 — ciclo temporal completo autorizado e em execução.**
+Checkpoint atual:36rounds computados (0–5 nas seis linhas). Treinamento:
+252 ajustes no round4 e972 no round5; auditoria de modelos dos três híbridos
+concluída. Suite atual59testes aprovados. Painéis históricos/imagens de seleção
+e vídeos em execução por `python -m scripts.temporais.painel`, até4processos
+e4threads OpenCV por processo, com equivalência de pixels/detecções conferida.
+
+Round5 agrupado: limiarização híbrida0,401698→0,415535; blobs híbrido
+0,641857→0,630937; watershed híbrido0,496406→0,489564. Coluna alternativa
+do índice mostra perdas também; não há promessa de melhora universal.
+33PDFs anteriores regenerados com gráficos por participante, matriz0/2 e
+proveniência do gerador; nova conferência visual em andamento. Os seis PDFs
+do piloto apresentam página final vazia, a remover no fechamento, sem nova
+inferência. Originais, previsões e entradas congeladas não foram alterados.
+
+Checkpoint atual: rounds0–3 concluídos nas seis linhas,24batches e27.984
+imagens comparativas; PDFs conferidos integralmente.1.650 controles repetidos
+exatos em caixas/classes/escores/anotações. Rounds4–5 iniciados pelo executor
+`python -m scripts.temporais.ciclo_treino`; ainda sem conclusão de treino.
+Vídeos e painéis externos permanecem posteriores a esta validação.
+
+Checkpoint posterior: seis round2 concluídos e PDFs integralmente conferidos.
+Round3 em execução (primeira passagem NLM); rounds4/5 e painéis ainda pendentes.
+Análise por participante em `analise_temporal_round2_20261018.md`. O ganho do
+Blobs clássico foi consistente (8 melhoras,1 empate); o ganho agregado do
+híbrido ocultou perdas em5/9 participantes. Não houve promoção final.
+Galerias e PDFs acessíveis pelo índice `resultados/ciclo_temporal_20261018.html`.
+Vídeos planejados com até4processos/32CPUs lógicas; isolamento por família
+e congelamento anterior ao final preservados.
+
+Atualização posterior: os seis round1 terminaram e seus PDFs foram conferidos.
+Round2 iniciado, seguido de round3 no mesmo executor. Atributos k1 dos três
+híbridos preparados, sem fit. Diagnóstico das propostas salvas: cobertura
+não exclusiva de pequenos (93 anotações) =33 limiarização,7 blobs,9 watershed.
+No blobs,65 pequenos não têm sequer centro de proposta dentro da caixa GT;
+21 têm centro dentro, mas IoU<0,50. Logo, ajustes só no SVM são insuficientes.
+Resultados em `cobertura_propostas_controles_temporais.json` e
+`geometria_propostas_controles_temporais.json`; script de análise em
+`scripts/analise/diagnostico_propostas_temporais.py`.
+
+O texto a seguir registra checkpoints anteriores da mesma execução.
+Seis round0 computados, 18 páginas de PDF inicial inspecionadas e galerias
+geradas. Round1 em andamento; índice durável em
+`resultados/ciclo_temporal_20261018.json`. Treinamento temporal e painéis
+ainda não executados neste registro. Os relatórios ganharam gráficos adicionais
+e serão regenerados das predições, sem repetir inferência.
+
+Watershed k=1: 14 comparações sintéticas exatas com controles nativos salvos.
+Suite temporal atual: 46 testes aprovados. Implementados treinamento por
+participante, seleção aninhada exploratória, cache de imagens com hashes,
+painéis separados e exportador MP4 com conferência de decodificação completa.
+Revisão independente global em andamento antes dos treinos/painéis reais.
+
+Resultado parcial de desenvolvimento, ainda exploratório: limiarização
+clássica k1 F1=0,0598673; média k7 F1=0,0634823 (+12TP, -3FP, -12FN).
+Limiarização híbrida congelada mantém k1 como melhor, F1=0,3440654.
+Não houve promoção de candidato nem consulta a desempenho dos vídeos finais.
+
+**18/10/2026 — integração temporal do blobs concluída (tarefa4).**
+Despacho scripts/temporais/blobs.py; clássico, recovery e binário histórico
+mantêm rotas nativas independentes.53 testes aprovados e21 comparações sintéticas
+k=1 exatamente iguais aos originais. Limiarização reconferida:14 comparações.
+Evidências: analise/verificacao_temporal_blobs.json e validacao_implementacao_temporal.md.
+Binário identificado como treinado em classe0, sem alegar retreino para0+2.
+Sem treino, rounds ou medição de F1. Próxima unidade: tarefa5, watershed temporal.
+
+**18/10/2026 — integração temporal da limiarização concluída (tarefa3).**
+Clássico e híbrido independentes. Adaptadores em algoritmos/classicos/temporal.py
+e algoritmos/hibridos/temporal.py; despacho scripts/temporais/limiarizacao.py.
+47 testes aprovados;14 comparações sintéticas com clássico s068 e híbrido s017
+confirmaram k=1 exatamente equivalente ao nativo. Não houve escolha de novo
+campeão, treinamento, round ou medição de F1. Evidências:
+analise/verificacao_temporal_limiarizacao.json e validacao_implementacao_temporal.md.
+Próxima unidade: tarefa4, integração temporal do blobs e teste de identidade k=1.
+
+**18/10/2026 — leitor temporal e conferência concluídos (tarefa2).**
+Scripts em scripts/temporais/; evidências em analise/validacao_implementacao_temporal.md.
+31 testes aprovados. Conferidos238 alvos,20 vídeos por metadados/hash e11.760
+anotações dos vídeos. Nenhum vizinho superou o alvo esperado na comparação JPEG/MP4.
+Saídas: resultados/conferencia_temporal/batch__20261018T144903670203Z/.
+Sem treinamento, detecção ou alteração de originais; pixels finais não avaliados.
+Próxima unidade: tarefa3, integração temporal da limiarização e equivalência k=1.
+
+**18/10/2026 — núcleo temporal implementado e testado (tarefa1).**
+Autorização posterior: execução direta começando pelo núcleo e testes sintéticos.
+Código: algoritmos/temporal/agregacao.py. Evidências:
+analise/validacao_implementacao_temporal.md. Dez testes sintéticos e13 regressões
+do avaliador aprovados. Famílias não alteradas; sem treinamento ou round real.
+Próxima unidade: tarefa2, inventário e leitura de janelas dos vídeos.
+
+**18/10/2026 — desenho temporal aprovado e plano de implementação preparado.**
+Plano: analise/plano_implementacao_temporal_20261018.md. Autorização desta etapa:
+planejamento; implementação, testes novos e experimentos ainda não iniciados.
+O pesquisador solicitou comparar o melhor clássico e híbrido de cada família,
+separadamente, nos vídeos existentes, variando k e a combinação de frames.
+Métrica principal atual para este novo ciclo: F1 de indivíduos 0+2 agrupados;
+trocas 0/2 são acertos de localização e erros de classificação. Rótulos intactos.
+Desenho: analise/proposta_agregacao_temporal_20261018.md. Nenhum treino ou round
+temporal iniciado. A definição dos seis controles exige reavaliação das caixas
+dos finalistas de seleção sob a métrica agrupada; não selecionar pelos finais.
+
+**18/10/2026 — watershed híbrido concluído, autorizado nesta conversa.**
+Plano: analise/plano_watershed_hibrido_classe0.md. Métrica classe0 estrita.
+Reavaliação do round0 concluída sem treino: F1 externo SVM0,616362 e melhor
+clássico s0630,582831. Novos rounds1–5 usarão LOGO; não comparar diretamente
+OOF antigo (dois folds) com LOGO como se apenas algoritmo tivesse mudado.
+Rounds1–5 concluídos: 291 ajustes, melhor F1 interno0,481355, aninhado0,474991,
+controle0,441397. Ganho de precisão com perda de recall, não ganho de TP.
+Seleção60 imagens concluída; controle0,361254, candidatos0,352008/0,356477.
+Vídeos de seleção concluídos: s0000,357360; s0010,346535; s0020,354014.
+Controle s000 congelado como campeão, sem promoção dos novos binários.
+Quatro vídeos finais concluídos, índice ciclo_classe0.json.
+Clássicos finais reavaliados, melhor F1 descritivo s0980,592485.
+F1 final híbrido preservado0,613798, contra clássico s0980,592485.
+35 testes aprovados; 4.075 imagens,16 MP4s e80 páginas de PDFs conferidas.
+Todas as23.460 avaliações híbridas dos vídeos reconstruídas das caixas.
+Fontes preservadas. Novos candidatos não promovidos; nenhum ajuste no final.
+Entrega: resultados/frame-to-frame/watershed_hibrido/classe0.html.
+Conclusão: analise/conclusao_watershed_hibrido_classe0.md.
+Metodologia: analise/metodologia_watershed_classe0_20261018.md.
+Código anterior e originais preservados; nenhuma revisão Blobs transferida.
+Graphiti indisponível; contexto recuperado dos documentos locais.
+
+### Histórico concluído em 06/10/2026
+
+**Execução autorizada em 06/10/2026: reavaliação, novo ciclo Blobs classe0
+round0–round5, seleção, vídeos completos de seleção/final e exemplos para TCC.**
+Plano: analise/plano_blobs_classe0_rounds_videos.md. Índice novo:
+resultados/frame-to-frame/blobs_hibrido/ciclo_classe0.json. Não depende da antiga
+condição de avanço para vídeos: a solicitação atual inclui vídeos, mesmo que
+documentem limitações. Nenhuma promoção sem evidência.
+Reavaliação salva em reavaliacao_classe0/batch__20261006T171308633303Z:
+F1 classe0 externo base=0,699470, clássico s082=0,701340. Métrica estrita.
+Rounds0–5 concluídos, 283 ajustes reais. Controle OOF F1=0,607730;
+melhor configuração OOF=0,658097; seleção aninhada da grade final=0,651464.
+O ganho de F1 resulta de menos falsos positivos, com perda de recall.
+Modelos completos s000 (controle), s001 (C10) e s002 (C1) salvos com hashes.
+Seleção em 60 imagens: F1 controle=0,515539, s001=0,539722, s002=0,541787.
+Ciclo inteiro concluído: 12 vídeos de seleção e 8 finais H.264 conferidos.
+Campeão s002 congelado antes do final. F1 seleção=0,526636 (controle=0,505038).
+F1 final=0,766655 (controle híbrido=0,734824; melhor clássico=0,598938).
+Precisão final=0,769388; recall=0,763941, abaixo dos 0,828069 do controle.
+Índice visual: analise/apresentacao_tcc_classe0.html. Método detalhado em
+analise/metodologia_blobs_classe0_20261006.md. Resumos e vídeos pelo ciclo_classe0.json.
+Verificados 29 testes, inferência de modelos carregados, hashes/alinhamento,
+decodificação integral dos 20 MP4 e igualdade entre predições salvas e resumos.
+Nenhum novo ajuste após congelamento. Vídeos da limiarização são históricos,
+com métrica agrupada 0/2. Nenhum vídeo de watershed híbrido encontrado.
+Da revisão, 41 negativos seguros aceitos; 22 excluídos por conflito geométrico
+com anotações. Inclusão dos revisados não elevou F1 no contraste do round2.
+
+**Regra aprovada em 06/10/2026 e implementada: F1 da classe 0 principal.**
+Classes 1 e 2 relatadas separadamente. IoU >= 0,50, pareamento exclusivo e classe
+correta. Troca 0/2 não conta como TP0. Base original intacta. Resultados anteriores
+abaixo são históricos e podem usar agrupamento 0/2; não comparar diretamente.
+Graphiti indisponível na sessão; decisão persistida nos documentos locais.
+
+**Revisão parcial atual aceita para análise, a pedido de Leandro:**
+`revisao_5e92dcdd4911.json` em revisao_erros/respostas_recebidas, 151 casos completos
+de 11/15/19/60 e 235 pendentes. Não exigir terminar os 386 para analisar.
+As 46 respostas anteriores estão preservadas sem alterações. Contagens:
+70 indivíduos, 63 artefatos, 5 aglomerados, 13 incertos. Problemas principais:
+22 possíveis falhas de anotação, 21 duplicações, 8 caixas inadequadas, 32 adequadas,
+68 incertos. Relatório estruturado: revisao_erros/analise_parcial_5e92dcdd4911.json.
+Há conflitos com referência: 7 dos 15 pequenos recuperados revisados e 3 dos 5
+pequenos perdidos revisados foram marcados como artefato. Conferir esses conflitos
+antes de converter respostas em rótulos; não aplicar negativos sobre anotações
+positivas automaticamente. Cotas diagnósticas e apenas quatro participantes:
+não estimar prevalência global nem afirmar generalização. Nenhum treino ou
+alteração de anotação executado. Próxima etapa de treinamento ainda não definida.
+
+Recebido JSON parcial em 06/10/2026: 46 respostas completas, todas do participante
+60, e 340 pendentes. Cópia íntegra em revisao_erros/respostas_recebidas/
+revisao_898b3b9762c2.json. Interface ganhou botão “Continuar pendentes (todos)”
+para sair do último caso de um filtro; teste de regressão passou mantendo as 46
+respostas. Mesmo dataset_id e chave de armazenamento local. Backup da interface
+e registro correcao_navegacao.json preservados. Nenhum rótulo aplicado ao treino.
+
+**Revisão humana extensa preparada em 06/10/2026; respostas pendentes.**
+386 casos / 129 quadros / nove participantes de treino, a partir de OOF base,
+RBF HOG e RBF compacto do round5. Interface com contexto, filtros, salvamento
+local, exportação/importação JSON. Nenhum treino ou inferência novo.
+Página no batch `round5/batch__20261006T133355275814Z/revisao_erros/index.html`.
+Resumo e instruções: `analise/revisao_erros_blobs_round5.md`.
+Três testes Python e testes JavaScript em memória aprovados; PNGs/hashes/links
+conferidos. Inspeção interativa indisponível por bloqueio de URL local no navegador
+integrado; três mosaicos inspecionados diretamente. Próximo passo: receber e
+analisar `revisao_erros_blobs_round5.json`, sem aplicar respostas automaticamente.
+
+**Ciclo concluído até round5, em 06/10/2026; nenhum avanço para vídeos.**
+Round4: batch `batch__20261006T133022079644Z`, 38 ajustes, 1109 imagens,
+PDF de quatro páginas conferido. RBF HOG/corte1: F1 0,485573, 25/93 pequenos;
+controle: F1 0,601470, 6/93 pequenos. Nenhuma alternativa elegível.
+Tentativa anterior preservada: escores divergiam em até 4,44e-16, caixas/classes
+iguais; comparação numérica corrigida e sete testes relevantes aprovados.
+Round5: batch `batch__20261006T133355275814Z`, 135 ajustes concluídos;
+seleção aninhada manteve `r5c01` nos nove participantes. Mesmas métricas da base:
+F1 interno/aninhado 0,601470, recall 0,731197, pequenos 6/93. Externo: F1
+0,677419, pequenos 0/41; clássico s082: F1 0,679389. Sem superioridade comprovada.
+PDF de quatro páginas e 1109 imagens do round5 conferidos. Galeria geral contém
+5686 imagens dos rounds0–5. Hashes dos originais preservados. 7980 conferências
+de preservação da base no round5; métricas do round4 reproduzidas exatamente.
+`advance_to_videos=false`: a melhora interna exigida não ocorreu. Nenhuma nova
+seleção em vídeos, congelamento ou avaliação final foi executada neste ciclo.
+Conclusão e próxima hipótese delimitada (não executada):
+`analise/conclusao_round4_round5_blobs_rbf.md`.
+RBF C=1 com atributos compactos/HOG e cortes0/0,5/1, preservando a base.
+Round4: LOGO exploratório, até38 ajustes; round5: confirmação aninhada da
+grade completa, até135 ajustes.31 testes aprovados.
+Plano: `analise/plano_round4_round5_blobs_rbf.md`.
+Índices: `round4_rbf.json` e `round5_rbf.json` em resultados/frame-to-frame/blobs_hibrido.
+Usuário autoriza seleção/vídeos se houver ganho justificado. Porta definida
+no plano: melhora interna, confirmação aninhada e checagem externa sem regressão
+em F1/recall/pequenos; não escolher novos parâmetros pelo externo.
+
+### Etapa anterior: round3
+
+**Round3 de preservação da base concluído e conferido em06/10/2026.**
+Batch: `round3/batch__20261006T130958326544Z`.90 ajustes,30 testes aprovados.
+Preservação melhorou contra recuperação conjunta, mas não contra controle.
+Corte1,5:TP2288/FP5431/F1 0,428304/41 pequenos; controle TP2168/FP2076/
+F1 0,601470/6 pequenos. Corte6 empata com controle. Nenhuma promoção.
+Trocas0/2 contam como TP e erro de classificação; exemplo:24 dos41 pequenos
+localizados foram classificados como0. PDF de quatro páginas e1109 imagens
+conferidos. Conclusão: `analise/conclusao_round3_blobs_preservacao.md`.
+Galeria geral atualizada com round3; limite atual é excesso de falsos positivos.
+
+### Escopo do round3 executado
+Sete condições, LOGO aninhado, até90 ajustes reais. Controle e recuperação
+conjunta versus preservação da base nos cortes1,5/3/6, sem mineração.
+Plano: `analise/plano_round3_blobs_preservacao.md`.
+Índice: `resultados/frame-to-frame/blobs_hibrido/round3_preservacao_base.json`.
+30 testes aprovados, incluindo troca0/2 como TP e erro de classificação.
+PDF e galeria de imagens integrados. Nenhuma promoção ou vídeo autorizado.
+Regra0/2 reafirmada pelo pesquisador e registrada em AGENTS; Graphiti não
+disponível nesta sessão, portanto decisão registrada localmente.
+
+### Histórico anterior
+
+**Imagens comparativas adicionadas em 06/10/2026, a pedido do pesquisador.**
+Galeria: `resultados/frame-to-frame/blobs_hibrido/imagens_ciclo_recuperacao.html`.
+2359 PNGs das predições já salvas: round0=538, round1=356, round2=1465.
+Mesmo desenho dos clássicos (anotações/detecções lado a lado, cores por classe).
+OOF/aninhadas e externo separados; nenhuma inferência ou treinamento repetido.
+Todos os PNGs reabertos e comparados aos pixels gerados; originais e anotações
+conferidos por hashes e conteúdo. Duas imagens inspecionadas visualmente;
+inicialização e troca de configuração da galeria verificadas em teste JavaScript.
+Gerador: `scripts/analise/imagens_round_hibrido.py`, integrado aos três executores
+do ciclo. Versões antes/depois arquivadas. Protocolo visual registrado em AGENTS.
+Auditoria: `analise/verificacao_imagens_blobs_recuperacao.json`.
+Os resultados experimentais abaixo permanecem inalterados.
+
+**Round2 de cortes da recuperação concluído e conferido em 06/10/2026.**
+Batch: `round2/batch__20261006T124418151252Z`. 180 ajustes reais concluídos.
+Controle r2c01 mantido em todos os nove folds e na escolha final. Melhor F1
+da recuperação:0,576267 (sem mineração, corte6), abaixo do controle0,601470;
+pequenos caíram de75/93 no corte0 para6/93 no corte6. Com mineração, F1 menor
+em todos os cortes pareados. Nenhuma promoção. PDF de cinco páginas conferido.
+Conclusão: `analise/conclusao_round2_blobs_cortes.md`.
+Próxima proposta: diagnóstico por ramo e etapa dos pequenos perdidos e falsos
+alarmes, antes de alterar atributos/treino. Ainda não executada.
+
+### Escopo do round2 executado
+Nove condições: controle sem recuperação e cortes0/1,5/3/6 sem/com mineração.
+LOGO aninhado, até180 ajustes reais, com reutilização entre cortes equivalentes.
+26 testes aprovados. Plano: `analise/plano_round2_blobs_cortes.md`.
+Índice: `resultados/frame-to-frame/blobs_hibrido/round2_cortes_recuperacao.json`.
+Seleção interna somente; painel externo descritivo e PDF obrigatório no fechamento.
+Nenhuma promoção, exclusão ou vídeo nesta etapa.
+
+### Etapa anterior: round1
+
+**Round1 de negativos revisados concluído e conferido em 06/10/2026.**
+Batch: `round1/batch__20261006T122701922194Z`. Alteração rejeitada: F1 LOGO
+0,257629 -> 0,223266; externo 0,299445 -> 0,253850. FP aumentaram e pequenos
+caíram de75 para74/93 e de23 para20/41. Nenhum modelo promovido.
+16 negativos foram aprendidos no treino (todos abaixo do corte após ajuste),
+mas não houve melhora de generalização. Não atribuir a piora à revisão humana.
+30 ajustes concluídos; PDF de quatro páginas conferido. Conclusão detalhada:
+`analise/conclusao_round1_blobs_negativos.md`.
+
+### Escopo do round1 executado
+Contraste fixo r0c03 sem/com mineração dos 16 negativos; dois possíveis indivíduos
+excluídos. Plano: `analise/plano_round1_blobs_negativos.md`.
+Índice: `resultados/frame-to-frame/blobs_hibrido/round1_negativos_revisados.json`.
+24 testes aprovados; até30 ajustes de pipeline. LOGO exploratório sem busca,
+comparação externa descritiva e PDF. Sem promoção, vídeos ou exclusão.
+
+### Etapa anterior
+
+**Novo ciclo de recuperação do Blobs: round0 concluído e conferido em 06/10/2026.**
+Batch: `round0/batch__20261006T031327884937Z`. Foram executados 184 ajustes.
+A seleção interna manteve r0c01: F1 LOGO 0,601470; externo 0,677419.
+r0c03 recuperou 75/93 pequenos no LOGO e 23/41 no externo, mas aumentou
+fortemente os falsos positivos (12.793 e 2.127), reduzindo F1 para 0,257629
+e 0,299445. Portanto, recuperação melhorou; desempenho global não.
+PDF de quatro páginas conferido visualmente. Revisão humana: 18 casos pendentes
+em `revisao_negativos/index.html` dentro do batch. Sem mineração nesta execução.
+Conclusão: `analise/conclusao_round0_blobs_recuperacao.md`.
+
+Atualização da revisão humana em 06/10/2026: recebidas as 18 respostas;
+16 negativos confirmados e dois possíveis indivíduos (n011 e n012).
+Cópia preservada em `revisao_negativos/revisao_recebida_20261006.json` no batch.
+Identificadores, caixas e campos de hashes conferidos contra o lote original.
+As duas suspeitas não são negativos nem novas anotações positivas confirmadas.
+Nenhum treinamento adicional foi realizado após esta revisão.
+Leandro aprovou o método de revisão visual e autorizou novos lotes de revisão
+quando necessários, com sua participação. Priorizar lotes pequenos e diversos;
+treinamento e novos rounds continuam sujeitos a escopo específico.
+Graphiti indisponível nesta sessão; preferência registrada neste documento.
+
+### Escopo executado
+O pesquisador escolheu iniciar no round0 com batches separados dos anteriores.
+Plano: `analise/plano_round0_blobs_recuperacao.md`; índice exato:
+`resultados/frame-to-frame/blobs_hibrido/ciclo_recuperacao_aninhada.json`.
+Quatro condições, LOGO aninhado, até180 ajustes mais quatro modelos completos;
+comparação nas mesmas45 imagens externas, sem selecionar por elas. Mineração
+desativada até revisão explícita dos negativos. Revisão visual até18 casos e
+PDF automático fazem parte do fechamento. Nenhuma exclusão/promoção autorizada.
+
+### Preparação anterior preservada
+
+**Correção de recuperação/treino/seleção do Blobs implementada e testada.**
+[Conclusão e estado preciso](conclusao_correcao_blobs_recuperacao.md).
+20 testes aprovados; 532 conferências de propostas nos 133 quadros de treino.
+Base + escuros com margem 6 cobriu 78/93 pequenos (base: 7/93), com positivos
+em sete participantes, mas propostas subiram de 6.569 para 26.766. Não é F1
+nem recall final. Novo SVM ainda não treinado/avaliado na base real.
+Plano atual: `analise/plano_executavel_blobs_recuperacao_revisao2.json`.
+Seleção LOGO aninhada/Pareto pronta; negativos difíceis exigem revisão explícita
+ainda ausente. Próxima rodada/numeração e execução experimental a definir.
+O candidato não substitui modelos atuais e nenhum resultado anterior foi apagado.
+
+### Ciclo de imagens encerrado antes desta correção
+
+**Novo ciclo do blobs escalas/LOGO concluído e conferido até round5; não promovido.**
+
+Plano: [escalas e validação por participante](plano_blobs_escalas_logo.md).
+Índice executável: `resultados/frame-to-frame/blobs_hibrido/ciclo_escalas_logo.json`.
+Novos batches em round0–round5 preservam todos os antigos. Implementação candidata
+em `algoritmos/hibridos/blobs_escalas.py`; módulo antigo intacto.
+[Conclusão e limites](conclusao_blobs_escalas_logo.md) e
+[comparação com PDFs antigos/novos](../resultados/frame-to-frame/blobs_hibrido/comparacao_escalas_logo.html).
+48 condições contando controles/reprodução, seis testes direcionados aprovados,
+6.654 avaliações de quadros auditadas mais 1.068 dos controles. Seis PDFs/32 páginas
+revisados. Round5 reproduz exatamente caixas/classes de round4 após retreino.
+Busca nos 133 quadros/nove participantes com LOGO; 45 externos descritivos.
+F1 externo novo 0,677419; round5 antigo 0,668213; clássico s082 0,679389.
+Pequenos externos: 0/41. O critério de substituição não foi cumprido; preservar
+antigo e candidato. Nenhum vídeo novo neste ciclo. Não há execução pendente
+neste escopo; próxima hipótese de recuperação de pequenos depende de novo plano.
+
+### Registro anterior
+
+**Blobs híbrido concluído até vídeos finais, com desempenho insuficiente.**
+
+[Conclusão, metodologia, resultados e arquivos](conclusao_fluxo_blobs_hibrido.md).
+[Assistir aos40 vídeos e acessar os sete PDFs](../resultados/videos/blobs_hibrido/assistir.html).
+Rounds2–5 e seleção concluídos. s004 escolhido antes do final: F1 seleção vídeos0,712458;
+final0,506888, recall0,480878, pequenos3/2.936. Supera s052(escolhido na seleção clássica,
+F1 final0,489895), mas perde para o melhor clássico observado no final s103(0,656233).
+A melhora de F1 sobre s052 decorre de menos FP; houve perda de TP e de pequenos.
+Não foi atingida a meta de superioridade geral no encontro de indivíduos.
+
+40 MP4s integralmente decodificados;58.800 avaliações de vídeo auditadas;1.800 avaliações
+nas imagens de seleção;2.394 OOF e180 externas nos rounds2–5. Sete PDFs/27 páginas revisados.
+Galeria com links conferidos; arquitetura preservada. Nenhum retreino/ajuste nos finais.
+Não há tarefa de execução pendente neste escopo. Novos experimentos exigem novo plano
+que reconheça a exposição destes dados. Watershed não foi executado nesta continuação.
+
+### Registro anterior preservado
+
+**Reorganização conferida; blobs híbrido round1 executado e validado em 05/10/2026.**
+
+Fontes ativas em `algoritmos/` e `scripts/`; avaliadores e geradores de PDFs
+agora em `scripts/analise/`. Nenhum `.py` em `analise/` ou `resultados/`.
+[Mapa, preservação de versões e verificações](reorganizacao_codigo_20261005.md).
+Foram aprovados 178 testes direcionados e reproduzidas 135 predições antigas;
+44 modelos existentes carregaram. A bateria geral não foi concluída.
+
+Blobs: [conclusão do round1](conclusao_round1_blobs_hibrido.md),
+[plano](plano_round1_blobs_hibrido.md) e
+[auditoria](verificacao_round1_blobs_hibrido.json).
+Batch `resultados/frame-to-frame/blobs_hibrido/round1/batch__20261005T215956555596Z`.
+Escolha r1c04: margem 4 pixels, demais parâmetros do round0 preservados.
+F1 OOF 0,482143 → 0,570547; F1 externo 0,626798 → 0,666667.
+TP 414 → 443; FP 274 → 253; FN 219 → 190. Pequenos externos: 0/41.
+OOF pequenos: 4/93 → 2/93. Vídeo 47 piorou; não há ganho uniforme.
+Melhor clássico salvo no painel: F1 0,679389, ainda superior.
+665 avaliações OOF e 45 externas auditadas; PDF de três páginas revisado.
+
+Próxima etapa proposta: round2 de geração de propostas pequenas, testando
+área mínima com margem 4 fixa e seleção apenas no treino. Não iniciado.
+Watershed permanece no round0. Nenhum vídeo novo de blobs foi executado.
+
+### Registro anterior: fluxo de vídeos da limiarização híbrida
+
+**Fluxo de vídeos da limiarização híbrida concluído e conferido em 05/10/2026.**
+Seleção em imagens concluída: 36 configurações nos mesmos 60 JPEGs clássicos;
+treino restrito aos 133 quadros de nove participantes. Batch
+`resultados/frame-to-frame/limiarizacao_hibrido/selecao/batch__20261005T203812339611Z`.
+Cinco modelos promovidos: s017, s016, s004, s012 e s008.
+
+Vídeos de seleção concluídos em
+`resultados/videos/limiarizacao_hibrido/selecao/batch__20261005T204316319914Z`:
+20 MP4s assistíveis, PDF, CSVs e 29.250 avaliações auditadas a partir das caixas.
+S017 liderou com F1 0,599001, recall 0,731695 e pequenos 818/5973.
+`congelamento_final.json` registra s017 como referência antes do conjunto final.
+
+Vídeos finais concluídos no batch
+`resultados/videos/limiarizacao_hibrido/final/batch__20261005T210821249542Z`.
+Vinte MP4s finais e 29.550 avaliações auditadas; total de 40 MP4s, 60.960
+avaliações conferidas e três PDFs com onze páginas visualmente revisadas.
+As cinco configurações e os modelos permaneceram idênticos à seleção.
+
+S017, escolhido antes do final: F1 final 0,448025, recall 0,475635 e
+pequenos 807/2936. S004 teve o maior F1 final (0,628425), contra 0,566796
+do melhor clássico registrado, mas é um resultado descritivo: não substitui
+retrospectivamente a escolha anterior. A seleção não transferiu a liderança.
+
+[Assistir aos 40 vídeos](../resultados/videos/limiarizacao_hibrido/assistir.html).
+[Conclusão, tabelas, metodologia e PDFs](conclusao_fluxo_limiarizacao_hibrida.md).
+Próxima decisão: revisão visual e desenho de um novo experimento que trate
+geometria e representatividade da seleção; nenhuma nova etapa iniciada.
+
+### Registro anterior: conclusão dos rounds em imagens
+
+**Limiarização híbrida: rounds1–5 executados e conferidos. Blobs e watershed: round0.**
+
+[Conclusão, metodologia, PDFs e modelos](conclusao_rounds_limiarizacao_hibrida.md).
+Round5 reproduziu round4: F1 externo 0,646109, TP 440, FP 289, FN 193.
+Comparado ao round0, F1 subiu (0,577859), mas TP caiu (475) e recall caiu
+(0,7504 para 0,6951). Pequenos: 6/41 externos; 0/93 no treino OOF.
+Resultado experimental congelado, não aceitação final nem solução satisfatória
+para pequenos. Não houve avaliação inédita ou execução de vídeos finais.
+
+Seleção no treino OOF por participante: margem 2, área mínima 24, Sauvola,
+atributos compactos, SVM RBF C=10, corte 1. Round4 não melhorou o controle.
+29 condições, 28 testes, 3.857 avaliações OOF reavaliadas e 225 externas;
+225 predições reproduzidas e 20 páginas de PDF conferidas. Originais preservados.
+
+[Plano da sequência](plano_rounds_limiarizacao_hibrida.md).
+Nenhum round6 iniciado. Próxima decisão: propostas pequenas e aceitação por
+escala, com discussão explícita do compromisso F1/recall antes de mudar critérios.
+Código/modelos em algoritmos/hibridos; executores em scripts/hibridos;
+resultados por família/round/batch. Nenhuma fusão ativa.
+
+O lote hibridos_v2 foi apagado pelo pesquisador. Documentos antigos descrevem
+seu estado na época; não representam arquivos atualmente disponíveis.
+[Reconstrução do round0 das três famílias](padronizacao_hibridos_round0.md).
+
+### Registro anterior: clássicos em 03/10/2026
+
+**Watershed: avaliação final executada e analisada.**
+
+- Batch `batch__20261003T173630992371Z`: **29.550 avaliações**, vinte MP4s,
+  quatro vídeos e cinco configurações congeladas, sem ajuste nesta partição.
+- [Análise final](analise_videos_final_watershed.md) e
+  [PDF consolidado](relatorios/watershed_videos_final_20261003/analise_videos_final_watershed.pdf):
+  s098 tem o maior F1 final (**0,587248**); s063 tem **0,577389** e maior recall.
+  Sem o vídeo 14, s063 lidera. Não há declaração de superioridade estatística.
+- Conferidos 138 hashes de saídas, 5.975 de origens e todas as tabelas de
+  caixas, pares e pendentes, sem divergências. Cardinalidade máxima conferida;
+  o desempate pela soma de IoUs não foi recalculado.
+- Próxima etapa proposta: consolidar a comparação com limiarização e blobs,
+  mediante autorização. Nenhum novo algoritmo ou experimento foi iniciado.
+
+### Histórico: preparação final em 03/10/2026
+
+O registro abaixo descreve a preparação anterior à execução já concluída.
+
+- Preparação final autorizada em 03/10/2026. O
+  [plano final](plano_videos_final_watershed.md) mantém s063, s064, s061,
+  s062 e s098 nos vídeos 14, 24, 38 e 82: **29.550 avaliações previstas**.
+- Próximo comando, a executar pelo pesquisador:
+  `.venv/Scripts/python.exe scripts/watershed/executar_videos.py --etapa final`.
+  Saídas em `resultados/videos/watershed/final/batch__<UTC>/`, com vinte
+  MP4 comparativos e PDF automático de quatro páginas no padrão vigente.
+- Passaram 98 testes e a conferência real `--etapa final --conferir`.
+  Plano reproduzido byte a byte e quatro páginas da prévia fictícia revisadas.
+  Nenhum experimento final real foi executado; alinhamento e decodificação
+  integral permanecem para a execução.
+
+### Seleção em vídeos analisada em 03/10/2026
+
+- Batch `batch__20260922T025735666411Z`: 29.250 avaliações e vinte MP4s.
+  A [análise dos vídeos](analise_videos_selecao_watershed.md) registra a
+  conferência de 117 hashes de saídas e 5.894 de origens, sem divergências,
+  e a reconciliação das tabelas de caixas, pares e perdas de todos os quadros.
+- Ranking: s063, s064, s061, s062 e s098. s063 lidera com F1 **0,338306**;
+  sua cobertura de pequenos é 2,23%. A liderança muda ao retirar os vídeos
+  52 ou 54. A análise é descritiva, sem nova busca ou ajuste de parâmetros.
+- [PDF de sete páginas](relatorios/watershed_videos_selecao_20261003/analise_videos_selecao_watershed.pdf)
+  e [estatísticas](estatisticas_videos_selecao_watershed.json) disponíveis.
+- Após essa análise, foi autorizada e concluída a preparação final acima.
+  Não é necessário repetir a seleção.
+
+### Histórico: preparação dos vídeos de seleção em 21/09/2026
+
+O registro abaixo descreve a preparação anterior à execução agora analisada.
 
 - Aprovadas **s063, s064, s061, s062 e s098**, mantendo os parâmetros da
   seleção em imagens. [Plano e comandos](plano_videos_watershed.md).
