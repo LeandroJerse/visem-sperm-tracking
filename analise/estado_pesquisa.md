@@ -18,6 +18,23 @@ trabalhos futuros. Redação da monografia pelo Claude, começando já, em
 complementar, sem ajustar nada pelos folds. Fora do Git: modelos SVM, `tmp/`,
 `scripts/apresentacao-publica/` e pacotes da apresentação acima de 20 MB.
 
+**Monografia: em redação desde 16/11/2026.** Fonte em `monografia/`
+(`monografia.tex`, modelo `bcc.cls`, compila com `tectonic -X compile`).
+Regras e fatos fixos em `monografia/GUIA_REDACAO.md`. Tabelas de resultados
+geradas por `python -m scripts.monografia.gerar_tabelas` a partir dos JSONs;
+não editar à mão. Capítulos de introdução, fundamentação, trabalhos
+relacionados e método em redação por subagentes; resultados, conclusão e
+resumo dependem do round1 e da validação cruzada. Título novo a confirmar com
+o orientador. Em 16/11 chegaram os rascunhos de introdução (4 p.), fundamentação
+(12 p.), trabalhos relacionados (5,5 p.) e método (15,5 p.); bibliografia de 48
+entradas conferida por DOI; documento compila. Rascunhos ainda **não revisados**
+pelo Claude; restam 11 marcadores `ev{}`. **`monografia/` está fora do Git**
+por regra local em `.git/info/exclude` (repositório público): sem cópia de
+segurança além do disco. Commit local `02fac7f` (rastreamento) ainda sem push.
+
+**Validação cruzada pelos 20 participantes: autorizada, não iniciada.**
+Depende da configuração escolhida no round1; exige plano próprio antes.
+
 **Rastreamento multiobjeto: concluído e auditado (16/11/2026).** Rastreamento
 por detecção sobre caixas salvas, sem inferência. Seis condições de um fator.
 Congelado na seleção: YOLO t06 (dois estágios por confiança), Blobs híbrido t05
