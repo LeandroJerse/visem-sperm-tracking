@@ -157,7 +157,7 @@ def ler_quadro(item: dict, cv2, np):
 
 
 def converter_objetos(registros: list[dict], indice: str):
-    from analise.avaliacao_deteccao import Objeto
+    from scripts.analise.avaliacao_deteccao import Objeto
     return [Objeto(item[indice], item["classe"], *(item[campo] for campo in CAMPOS_CAIXA)) for item in registros]
 
 
@@ -223,8 +223,8 @@ def resumo_configuracao(identificador: str, pasta: Path, resultado: dict, tempo_
 
 def executar_configuracao(item_config: dict, config, plano: dict, pasta: Path, metadados: dict, cv2, np) -> tuple[dict, dict]:
     from algoritmos.classicos.limiarizacao import detectar
-    from analise.agregacao_deteccao import agregar
-    from analise.avaliacao_deteccao import avaliar
+    from scripts.analise.agregacao_deteccao import agregar
+    from scripts.analise.avaliacao_deteccao import avaliar
 
     inicio = agora()
     registro = {
@@ -344,8 +344,8 @@ def executar_plano(
         import scipy
         from algoritmos.classicos.classificacao import ConfiguracaoArea
         from algoritmos.classicos.limiarizacao import ConfiguracaoLimiarizacao, ConfiguracaoMorfologia
-        from analise.agregacao_deteccao import agregar  # Valida a disponibilidade antes da execução.
-        from analise.relatorio_rodada import gerar_relatorio, verificar_dependencias
+        from scripts.analise.agregacao_deteccao import agregar  # Valida a disponibilidade antes da execução.
+        from scripts.analise.relatorio_rodada import gerar_relatorio, verificar_dependencias
     except ModuleNotFoundError as erro:
         raise ValueError("Instale as dependências com: python -m pip install -r algoritmos/classicos/requirements.txt -r analise/requirements.txt") from erro
     # Confere o gerador de PDF antes de iniciar uma rodada longa.

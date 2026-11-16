@@ -108,7 +108,7 @@ class VariantesExecutorTest(unittest.TestCase):
         dados["entradas"] = dados["entradas"][:1]
         dados["plano_bytes"] = bytes_json(dados["plano"])
         with patch.object(executor, "congelar_entradas", return_value=dados), \
-             patch("analise.relatorio_rodada_blobs.gerar_relatorio", side_effect=RuntimeError("PDF simulado")), \
+             patch("scripts.analise.relatorio_rodada_blobs.gerar_relatorio", side_effect=RuntimeError("PDF simulado")), \
              redirect_stdout(StringIO()):
             pasta = executor.executar(caminho)
         manifesto = json.loads((pasta / "execucao.json").read_text(encoding="utf8"))

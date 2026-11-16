@@ -1,0 +1,200 @@
+{
+  "limiarizacao_classico/round0": {
+    "contacts": [
+      "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\limiarizacao_temporal\\round0\\batch__20261018T154703522627Z\\relatorios\\contato_01.png"
+    ],
+    "pages": 5
+  },
+  "limiarizacao_hibrido/round0": {
+    "contacts": [
+      "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\limiarizacao_hibrido_temporal\\round0\\batch__20261018T154740137641Z\\relatorios\\contato_01.png"
+    ],
+    "pages": 5
+  },
+  "blobs_classico/round0": {
+    "contacts": [
+      "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\blobs_temporal\\round0\\batch__20261018T154743333781Z\\relatorios\\contato_01.png"
+    ],
+    "pages": 5
+  },
+  "blobs_hibrido/round0": {
+    "contacts": [
+      "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\blobs_hibrido_temporal\\round0\\batch__20261018T154745194007Z\\relatorios\\contato_01.png"
+    ],
+    "pages": 5
+  },
+  "watershed_classico/round0": {
+    "contacts": [
+      "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\watershed_temporal\\round0\\batch__20261018T154747462748Z\\relatorios\\contato_01.png"
+    ],
+    "pages": 5
+  },
+  "watershed_hibrido/round0": {
+    "contacts": [
+      "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\watershed_hibrido_temporal\\round0\\batch__20261018T154749552071Z\\relatorios\\contato_01.png"
+    ],
+    "pages": 5
+  },
+  "limiarizacao_classico/round1": {
+    "contacts": [
+      "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\limiarizacao_temporal\\round1\\batch__20261018T154842976124Z\\relatorios\\contato_01.png"
+    ],
+    "pages": 6
+  },
+  "limiarizacao_hibrido/round1": {
+    "contacts": [
+      "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\limiarizacao_hibrido_temporal\\round1\\batch__20261018T155241774341Z\\relatorios\\contato_01.png"
+    ],
+    "pages": 6
+  },
+  "blobs_classico/round1": {
+    "contacts": [
+      "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\blobs_temporal\\round1\\batch__20261018T155910697188Z\\relatorios\\contato_01.png"
+    ],
+    "pages": 6
+  },
+  "blobs_hibrido/round1": {
+    "contacts": [
+      "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\blobs_hibrido_temporal\\round1\\batch__20261018T160344951588Z\\relatorios\\contato_01.png"
+    ],
+    "pages": 6
+  },
+  "watershed_classico/round1": {
+    "contacts": [
+      "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\watershed_temporal\\round1\\batch__20261018T160938074119Z\\relatorios\\contato_01.png"
+    ],
+    "pages": 6
+  },
+  "watershed_hibrido/round1": {
+    "contacts": [
+      "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\watershed_hibrido_temporal\\round1\\batch__20261018T161511307491Z\\relatorios\\contato_01.png"
+    ],
+    "pages": 6
+  },
+  "limiarizacao_classico/round2": {
+    "contacts": [
+      "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\limiarizacao_temporal\\round2\\batch__20261018T162247265023Z\\relatorios\\contato_01.png"
+    ],
+    "pages": 6
+  },
+  "limiarizacao_hibrido/round2": {
+    "contacts": [
+      "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\limiarizacao_hibrido_temporal\\round2\\batch__20261018T164959083229Z\\relatorios\\contato_01.png"
+    ],
+    "pages": 6
+  },
+  "blobs_classico/round2": {
+    "contacts": [
+      "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\blobs_temporal\\round2\\batch__20261018T165430053265Z\\relatorios\\contato_01.png"
+    ],
+    "pages": 6
+  },
+  "blobs_hibrido/round2": {
+    "contacts": [
+      "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\blobs_hibrido_temporal\\round2\\batch__20261018T165723812829Z\\relatorios\\contato_01.png"
+    ],
+    "pages": 6
+  },
+  "watershed_classico/round2": {
+    "contacts": [
+      "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\watershed_temporal\\round2\\batch__20261018T170103141167Z\\relatorios\\contato_01.png"
+    ],
+    "pages": 6
+  },
+  "watershed_hibrido/round2": {
+    "contacts": [
+      "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\watershed_hibrido_temporal\\round2\\batch__20261018T170430287731Z\\relatorios\\contato_01.png"
+    ],
+    "pages": 6
+  },
+  "limiarizacao_classico/round3": {
+    "contacts": [
+      "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\limiarizacao_temporal\\round3\\batch__20261018T170836194903Z\\relatorios\\contato_01.png"
+    ],
+    "pages": 5
+  },
+  "limiarizacao_hibrido/round3": {
+    "contacts": [
+      "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\limiarizacao_hibrido_temporal\\round3\\batch__20261018T172608676251Z\\relatorios\\contato_01.png"
+    ],
+    "pages": 5
+  },
+  "blobs_classico/round3": {
+    "contacts": [
+      "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\blobs_temporal\\round3\\batch__20261018T172842217180Z\\relatorios\\contato_01.png"
+    ],
+    "pages": 5
+  },
+  "blobs_hibrido/round3": {
+    "contacts": [
+      "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\blobs_hibrido_temporal\\round3\\batch__20261018T173025498313Z\\relatorios\\contato_01.png"
+    ],
+    "pages": 5
+  },
+  "watershed_classico/round3": {
+    "contacts": [
+      "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\watershed_temporal\\round3\\batch__20261018T173237428879Z\\relatorios\\contato_01.png"
+    ],
+    "pages": 5
+  },
+  "watershed_hibrido/round3": {
+    "contacts": [
+      "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\watershed_hibrido_temporal\\round3\\batch__20261018T173443279875Z\\relatorios\\contato_01.png"
+    ],
+    "pages": 5
+  },
+  "limiarizacao_classico/round4": {
+    "contacts": [
+      "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\limiarizacao_temporal\\round4\\batch__20261018T173813068897Z\\relatorios\\contato_01.png"
+    ],
+    "pages": 5
+  },
+  "limiarizacao_hibrido/round4": {
+    "contacts": [
+      "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\limiarizacao_hibrido_temporal\\round4\\batch__20261018T173830864628Z\\relatorios\\contato_01.png"
+    ],
+    "pages": 6
+  },
+  "blobs_classico/round4": {
+    "contacts": [
+      "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\blobs_temporal\\round4\\batch__20261018T174019722159Z\\relatorios\\contato_01.png"
+    ],
+    "pages": 5
+  },
+  "blobs_hibrido/round4": {
+    "contacts": [
+      "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\blobs_hibrido_temporal\\round4\\batch__20261018T174037069676Z\\relatorios\\contato_01.png"
+    ],
+    "pages": 6
+  },
+  "watershed_classico/round4": {
+    "contacts": [
+      "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\watershed_temporal\\round4\\batch__20261018T174300877027Z\\relatorios\\contato_01.png"
+    ],
+    "pages": 5
+  },
+  "watershed_hibrido/round4": {
+    "contacts": [
+      "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\watershed_hibrido_temporal\\round4\\batch__20261018T174318150719Z\\relatorios\\contato_01.png"
+    ],
+    "pages": 6
+  },
+  "limiarizacao_classico/round5": {
+    "contacts": [
+      "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\limiarizacao_temporal\\round5\\batch__20261018T174504296947Z\\relatorios\\contato_01.png"
+    ],
+    "pages": 6
+  },
+  "limiarizacao_hibrido/round5": {
+    "contacts": [
+      "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\limiarizacao_hibrido_temporal\\round5\\batch__20261018T174517085752Z\\relatorios\\contato_01.png"
+    ],
+    "pages": 6
+  },
+  "blobs_classico/round5": {
+    "contacts": [
+      "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\blobs_temporal\\round5\\batch__20261018T174834778428Z\\relatorios\\contato_01.png"
+    ],
+    "pages": 6
+  }
+}

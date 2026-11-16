@@ -14,7 +14,7 @@ import numpy as np
 
 from scripts.watershed import executar_inspecao as runner
 from scripts.limiarizacao.inspecionar_imagem import ler_anotacoes, sha256
-from analise import relatorio_inspecao_watershed as relatorio
+from scripts.analise import relatorio_inspecao_watershed as relatorio
 
 
 class InspecaoWatershedTest(unittest.TestCase):

@@ -123,7 +123,7 @@ class ExecutarRound4BlobsTest(unittest.TestCase):
              patch("algoritmos.classicos.blobs.detectar", return_value=self.resultado()) as sbd, \
              patch("skimage.feature.blob_log", return_value=np.array([[40, 40, sigmas["log"]]])) as log, \
              patch("skimage.feature.blob_dog", return_value=np.array([[40, 40, sigmas["dog"]]])) as dog, \
-             patch("analise.relatorio_rodada_blobs.gerar_relatorio", side_effect=RuntimeError("PDF sintético")), \
+             patch("scripts.analise.relatorio_rodada_blobs.gerar_relatorio", side_effect=RuntimeError("PDF sintético")), \
              redirect_stdout(StringIO()), redirect_stderr(StringIO()):
             pasta = executor.executar(self.caminho_plano)
         self.assertEqual((sbd.call_count, log.call_count, dog.call_count), (2, 2, 2))

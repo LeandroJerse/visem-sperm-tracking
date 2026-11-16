@@ -17,7 +17,7 @@ from zipfile import ZipFile
 import cv2
 import numpy as np
 
-from analise.avaliacao_individuos import CRITERIOS
+from scripts.analise.avaliacao_individuos import CRITERIOS
 from algoritmos.classicos.caixas_blobs import configuracao_caixa_de_dict
 from algoritmos.classicos.comum import Caixa, ClasseObjeto, Deteccao, MedidasBlob, ResultadoDeteccao
 from scripts.blobs import executar_rodada as rodada
@@ -429,7 +429,7 @@ class VideosBlobsTest(unittest.TestCase):
         registro = pasta / "execucao.json"
         registro.write_bytes(bytes_json({"tipo": "videos_final_blobs", "particao": "final", "situacao": "concluida"}))
         antes = registro.read_bytes()
-        with patch("analise.relatorio_videos_blobs.gerar_relatorio", side_effect=self.pdf_sintetico) as pdf, \
+        with patch("scripts.analise.relatorio_videos_blobs.gerar_relatorio", side_effect=self.pdf_sintetico) as pdf, \
                 patch.object(script, "congelar_entradas", side_effect=AssertionError("Preflight indevido")), \
                 patch.object(script, "executar", side_effect=AssertionError("Execução indevida")), \
                 patch.object(cv2, "VideoCapture", side_effect=AssertionError("Decodificação indevida")), \

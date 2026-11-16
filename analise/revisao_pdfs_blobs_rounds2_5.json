@@ -1,0 +1,30 @@
+[
+  {
+    "round": 2,
+    "pdf": "resultados/frame-to-frame/blobs_hibrido/round2/batch__20261005T225243897307Z/relatorio.pdf",
+    "sha256": "02676d994e735bf66becded338d2ea804cb231df7e97f98c87f07b1a7555e02e",
+    "pages": 4,
+    "visual_review": "Todas as páginas renderizadas e inspecionadas; sem cortes ou sobreposição; métricas reconciliadas."
+  },
+  {
+    "round": 3,
+    "pdf": "resultados/frame-to-frame/blobs_hibrido/round3/batch__20261005T225341845689Z/relatorio.pdf",
+    "sha256": "573a6fcc1e0ae8da92d88bd6d953b98348406a2f85dd6e2ce06bb13bd38c9064",
+    "pages": 4,
+    "visual_review": "Todas as páginas renderizadas e inspecionadas; sem cortes ou sobreposição; métricas reconciliadas."
+  },
+  {
+    "round": 4,
+    "pdf": "resultados/frame-to-frame/blobs_hibrido/round4/batch__20261005T225353210733Z/relatorio.pdf",
+    "sha256": "956e8bca273efee51c9c51af94e9d177c9b2f07157faac8d1d078c4ecd2e2bb1",
+    "pages": 4,
+    "visual_review": "Todas as páginas renderizadas e inspecionadas; sem cortes ou sobreposição; métricas reconciliadas."
+  },
+  {
+    "round": 5,
+    "pdf": "resultados/frame-to-frame/blobs_hibrido/round5/batch__20261005T225409762273Z/relatorio.pdf",
+    "sha256": "9259a551c5b741efeb78eeabb684131b2ae42b87c2f0cb22d65db1eaf3780949",
+    "pages": 4,
+    "visual_review": "Todas as páginas renderizadas e inspecionadas; sem cortes ou sobreposição; métricas reconciliadas."
+  }
+]

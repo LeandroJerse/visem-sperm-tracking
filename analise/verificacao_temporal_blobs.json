@@ -1,0 +1,254 @@
+{
+  "status": "passed",
+  "scope": "synthetic compatibility only; no baseline selection or F1 measurement",
+  "references": [
+    {
+      "id": "historical/classic/s052",
+      "family": "blobs",
+      "variant": "classico",
+      "loader": "native_classic",
+      "config": {
+        "family": "blobs",
+        "classic": {
+          "bloco": "exploracao",
+          "caixa": {
+            "modo": "margem",
+            "pixels": 6
+          },
+          "id": "s052",
+          "metodo": "simpleblob",
+          "parametros": {
+            "area_maxima": 500,
+            "area_minima": 32,
+            "circularidade_minima": null,
+            "classificacao": {
+              "area_maxima_pequeno": 28.274333882308138,
+              "area_minima_aglomerado": 452.3893421169302
+            },
+            "convexidade_minima": null,
+            "distancia_minima": 12,
+            "inercia_minima": 0.4,
+            "limiar_maximo": 220,
+            "limiar_minimo": 80,
+            "passo_limiar": 5,
+            "polaridade": "claro",
+            "repetibilidade_minima": 2
+          },
+          "perfil_forma": "inercia_04",
+          "preprocessamento": {
+            "metodo": "nenhum"
+          },
+          "referencia": "r1c29"
+        }
+      },
+      "config_sha256": "c54428e860ce5ca470cde8d58ecae83eea3b3b754621cb2900d4b491da1df7e9"
+    },
+    {
+      "id": "historical/20261006T172901590925Z/s000",
+      "family": "blobs",
+      "variant": "hibrido",
+      "loader": "algoritmos.hibridos.blobs_recuperacao",
+      "config": {
+        "family": "blobs",
+        "schema": "recovery_v1",
+        "base": {
+          "family": "blobs",
+          "backend": "simpleblob",
+          "sigma_min": 1.0,
+          "sigma_max": 8.0,
+          "response": 0.04,
+          "polarity": "bright",
+          "preprocess": "none",
+          "scale": 1.0,
+          "margin": 6.0,
+          "max_candidates": 192,
+          "repeatability": 3
+        },
+        "recovery": null,
+        "recovery_threshold": 0.0
+      },
+      "config_sha256": "ef0612c3e8883cd79ca8cfc0c3aa222c351fd7215e66bab0be51db046b255541",
+      "model_path": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\classe0\\batch__20261006T172901590925Z\\s000",
+      "model_sha256": "7cf5650a5712852ea90649e1699862d78701242895668ba0788016df4ae164f1",
+      "metadata_sha256": "3caa86b22eb0e318d15afdfbfc066908ba35b8631bd2f5532bfc87acddd9f04e"
+    },
+    {
+      "id": "historical/20261006T172901590925Z/s002",
+      "family": "blobs",
+      "variant": "hibrido",
+      "loader": "algoritmos.hibridos.blobs_classe0",
+      "config": {
+        "family": "blobs",
+        "schema": "recovery_v1",
+        "base": {
+          "family": "blobs",
+          "backend": "simpleblob",
+          "sigma_min": 1.0,
+          "sigma_max": 8.0,
+          "response": 0.04,
+          "polarity": "bright",
+          "preprocess": "none",
+          "scale": 1.0,
+          "margin": 6.0,
+          "max_candidates": 192,
+          "repeatability": 3
+        },
+        "recovery": null,
+        "recovery_threshold": 0.0
+      },
+      "config_sha256": "ef0612c3e8883cd79ca8cfc0c3aa222c351fd7215e66bab0be51db046b255541",
+      "model_path": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\classe0\\batch__20261006T172901590925Z\\s002",
+      "model_sha256": "4b0e5c66f070109f9abdb2d96135e338a267fdfd69318a3249950df5ab42513b",
+      "metadata_sha256": "67be5a728bdc1df18702282f094a2bdc83ed40c7a91b4ad8d731171870eeda51"
+    }
+  ],
+  "checks": [
+    {
+      "reference": "historical/classic/s052",
+      "scene": 0,
+      "detections": 3,
+      "exact_equal": true,
+      "label_semantics": "native_classes"
+    },
+    {
+      "reference": "historical/classic/s052",
+      "scene": 1,
+      "detections": 0,
+      "exact_equal": true,
+      "label_semantics": "native_classes"
+    },
+    {
+      "reference": "historical/classic/s052",
+      "scene": 2,
+      "detections": 3,
+      "exact_equal": true,
+      "label_semantics": "native_classes"
+    },
+    {
+      "reference": "historical/classic/s052",
+      "scene": 3,
+      "detections": 0,
+      "exact_equal": true,
+      "label_semantics": "native_classes"
+    },
+    {
+      "reference": "historical/classic/s052",
+      "scene": 4,
+      "detections": 3,
+      "exact_equal": true,
+      "label_semantics": "native_classes"
+    },
+    {
+      "reference": "historical/classic/s052",
+      "scene": 5,
+      "detections": 0,
+      "exact_equal": true,
+      "label_semantics": "native_classes"
+    },
+    {
+      "reference": "historical/classic/s052",
+      "scene": 6,
+      "detections": 0,
+      "exact_equal": true,
+      "label_semantics": "native_classes"
+    },
+    {
+      "reference": "historical/20261006T172901590925Z/s000",
+      "scene": 0,
+      "detections": 4,
+      "exact_equal": true,
+      "label_semantics": "native_classes"
+    },
+    {
+      "reference": "historical/20261006T172901590925Z/s000",
+      "scene": 1,
+      "detections": 0,
+      "exact_equal": true,
+      "label_semantics": "native_classes"
+    },
+    {
+      "reference": "historical/20261006T172901590925Z/s000",
+      "scene": 2,
+      "detections": 4,
+      "exact_equal": true,
+      "label_semantics": "native_classes"
+    },
+    {
+      "reference": "historical/20261006T172901590925Z/s000",
+      "scene": 3,
+      "detections": 0,
+      "exact_equal": true,
+      "label_semantics": "native_classes"
+    },
+    {
+      "reference": "historical/20261006T172901590925Z/s000",
+      "scene": 4,
+      "detections": 4,
+      "exact_equal": true,
+      "label_semantics": "native_classes"
+    },
+    {
+      "reference": "historical/20261006T172901590925Z/s000",
+      "scene": 5,
+      "detections": 0,
+      "exact_equal": true,
+      "label_semantics": "native_classes"
+    },
+    {
+      "reference": "historical/20261006T172901590925Z/s000",
+      "scene": 6,
+      "detections": 0,
+      "exact_equal": true,
+      "label_semantics": "native_classes"
+    },
+    {
+      "reference": "historical/20261006T172901590925Z/s002",
+      "scene": 0,
+      "detections": 4,
+      "exact_equal": true,
+      "label_semantics": "individual_only"
+    },
+    {
+      "reference": "historical/20261006T172901590925Z/s002",
+      "scene": 1,
+      "detections": 0,
+      "exact_equal": true,
+      "label_semantics": "individual_only"
+    },
+    {
+      "reference": "historical/20261006T172901590925Z/s002",
+      "scene": 2,
+      "detections": 4,
+      "exact_equal": true,
+      "label_semantics": "individual_only"
+    },
+    {
+      "reference": "historical/20261006T172901590925Z/s002",
+      "scene": 3,
+      "detections": 0,
+      "exact_equal": true,
+      "label_semantics": "individual_only"
+    },
+    {
+      "reference": "historical/20261006T172901590925Z/s002",
+      "scene": 4,
+      "detections": 3,
+      "exact_equal": true,
+      "label_semantics": "individual_only"
+    },
+    {
+      "reference": "historical/20261006T172901590925Z/s002",
+      "scene": 5,
+      "detections": 0,
+      "exact_equal": true,
+      "label_semantics": "individual_only"
+    },
+    {
+      "reference": "historical/20261006T172901590925Z/s002",
+      "scene": 6,
+      "detections": 0,
+      "exact_equal": true,
+      "label_semantics": "individual_only"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "family": "limiarizacao",
+    "batch": "resultados\\frame-to-frame\\limiarizacao_hibrido\\round0\\batch__20261005T192847259332Z",
+    "reproduced_frames": 45,
+    "original_files_unchanged": 356,
+    "pdf_pages": 3,
+    "source_code_in_results": false,
+    "files": {
+      "atributos_treino.joblib": "60fd4c5d06616acf57604a1c98fdf7f0caedf3192a01928a3b58ffb70aaaefde",
+      "execucao.json": "07870e23b4d5e3e71f7a924245f578407e78bb5791db0e6de8bd199f04d13403",
+      "plano.json": "10c008953119dea03af25e9b0d386be8ff358611af41fe575561f9f1c43c4961",
+      "predicoes_oof.json": "cfd16d00d0e3038c949318c901edeb175cc9e179ba6bfc79eab7e934907149f3",
+      "predicoes_s067.json": "b72a51466ec9d3cf48cb5c025f00f87caf358f8a4ee29eabc3c6d5a91e0f7ecd",
+      "predicoes_s068.json": "24769288033ad468bcfa70c0a98a6e2ef23ff1d1b0ccbea7407b7d81d887a9be",
+      "predicoes_s090.json": "2c54e47375460ab47a92c47a7edeebe96ed1fd83c0678d2d8f62fb7c96fe4eb3",
+      "predicoes_s099.json": "73722b099f74914d6bc4e8ff91a5ea31e6194d5f9d9e633eb203e4cf4e17a172",
+      "predicoes_s101.json": "686f7aff1f30cf6a5ff79092cd69787f5072ee5a52d3ef246053eac995135e27",
+      "predicoes_SVM.json": "65b142a3a2fa24943acebd0478ea2efd53039fed916b638265e33d8217209668",
+      "procedencia.json": "0627bb6520262956b71154411bf07fb552461ededecbba821357489d3e0cd593",
+      "relatorio.pdf": "8101bd1d10cffce6ad3646e5b7ca0de19345c7990a7d732b4b62a01463026ff2",
+      "resumo.json": "3966f00291b5c34eccb906fef91d9d75bdb57089fdf496aabafd30f19d25218b",
+      "selecao_interna.json": "24200a43382a0e780746a6a70edc756a558b59a92edf5914082db4e579584e68"
+    }
+  },
+  {
+    "family": "blobs",
+    "batch": "resultados\\frame-to-frame\\blobs_hibrido\\round0\\batch__20261005T192905562703Z",
+    "reproduced_frames": 45,
+    "original_files_unchanged": 356,
+    "pdf_pages": 3,
+    "source_code_in_results": false,
+    "files": {
+      "atributos_treino.joblib": "7e3deb4ea6a871e9b9b5ff838370899735c90044bd9075d1290168e6489a8170",
+      "execucao.json": "9661cfb6d47c98ded71675c2e43eff4446e6eace6cba085618a56145d2d38e4e",
+      "plano.json": "9c797ea497ac29d902a95c4b6b58d64cee25a7259e040c1a860036ec318c0539",
+      "predicoes_oof.json": "32659027828b5394480c3068986278b110786505ea70c59cb130071c1a3c4ccf",
+      "predicoes_s051.json": "1cbf73d76b1533359e3be754d942bcdf3cf868ccc36bd894954b6884b27001a0",
+      "predicoes_s052.json": "09f8e625cd1c2e544d8153e6185c325ecbf5fca9ac75d020210789316c8fcae3",
+      "predicoes_s082.json": "dec18015504367fada1e0ef496439b5e457fda95975e7eca09b677751cd73e5d",
+      "predicoes_s084.json": "d7053361484ab215366a253b87b5c680988b343de243bcdb80aca68e2afc1590",
+      "predicoes_s103.json": "76c87ac193349b75bdf1f4fb9e1031a10050630c8af74dbbf945cf235e9051f9",
+      "predicoes_SVM.json": "9b7eb3ec5ee97ae5e963775c402fbbf60a4795482a262a6c4dd46dd91c4b4c39",
+      "procedencia.json": "0627bb6520262956b71154411bf07fb552461ededecbba821357489d3e0cd593",
+      "relatorio.pdf": "14d07787bc0e90a37ff7dac8277a016305436670406c758af6aabbb90cece9fd",
+      "resumo.json": "b11751343e10ba8be3de0470210aa6b9e6a9ad4fd3415f6cece44b59597070f3",
+      "selecao_interna.json": "7bcd0109cbd8c76fa755243bbd8a9c82b19e281a1d1f27e70b5f01d1db533396"
+    }
+  },
+  {
+    "family": "watershed",
+    "batch": "resultados\\frame-to-frame\\watershed_hibrido\\round0\\batch__20261005T192917175282Z",
+    "reproduced_frames": 45,
+    "original_files_unchanged": 356,
+    "pdf_pages": 3,
+    "source_code_in_results": false,
+    "files": {
+      "atributos_treino.joblib": "e9100c608d06d1164369ac511e8180534ba90cfe96487004c4ec0b0739850436",
+      "execucao.json": "f58f92a25d4c4076c1e66f43c4aea9db47ea74252a2967ecb4ab40192f142278",
+      "plano.json": "8b4846e0090d7abcf00cae0fa3f03b88272f1b79c89a5fc511286e2355b55dbc",
+      "predicoes_oof.json": "876e25952dbc3d486fda116f7883a47071a46736febbd424c69d8e9bec147e70",
+      "predicoes_s061.json": "f1c509d2a096b1f26ee9f6ace54107d97c7066d5106d3c580d9622235f83f12f",
+      "predicoes_s062.json": "d8619d8330d274f2348d837d999784d23586132ed7a1576628d8748c5c046754",
+      "predicoes_s063.json": "1167dc737645b07d638569a2c3dcd1b281641e032e2f64b4ebb66ed794431fe0",
+      "predicoes_s064.json": "fd088e46b78ede2aed8c61fa6f232286bf7a9c66a2db8850d9b03c5325e851c0",
+      "predicoes_s098.json": "7e4995d7664d96c931ba0402a72693201b5ad525cefe778ba5d0db082c3d34cd",
+      "predicoes_SVM.json": "66f80d73d9a147efe756cc4f1c824d9a574a25b51f6d15d55de0fd8dedc0d73d",
+      "procedencia.json": "0627bb6520262956b71154411bf07fb552461ededecbba821357489d3e0cd593",
+      "relatorio.pdf": "94b64222c7a4399fdc44a79c8948699503be8063f0c35249d31e4182520a79e5",
+      "resumo.json": "94ec98eb8d62b4c9feadbc7ede87519d501d46045632683b7fd1d88747d4a734",
+      "selecao_interna.json": "305da146e882cc177fd74457da6321d853ba87c2c53242815d57ab25affe44a1"
+    }
+  }
+]

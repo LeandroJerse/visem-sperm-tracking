@@ -16,7 +16,7 @@ from time import perf_counter_ns
 RAIZ = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(RAIZ))
 
-from analise.avaliacao_individuos import CRITERIOS, agregar, avaliar
+from scripts.analise.avaliacao_individuos import CRITERIOS, agregar, avaliar
 from scripts.blobs.arquivos import gravar_json, substituir_arquivo
 from scripts.blobs.executar_inspecao import (
     CAMPOS_BLOBS, CAMPOS_CAIXA, FONTES_CODIGO as FONTES_INSPECAO,
@@ -30,7 +30,7 @@ from scripts.limiarizacao.inspecionar_imagem import (
 SAIDA = RAIZ / "resultados/frame-to-frame/blobs"
 FONTES_CODIGO = tuple(dict.fromkeys((*FONTES_INSPECAO,
     "scripts/blobs/executar_rodada.py", "scripts/blobs/planejamento.py",
-    "algoritmos/classicos/caixas_blobs.py", "analise/relatorio_rodada_blobs.py",
+    "algoritmos/classicos/caixas_blobs.py", "scripts/analise/relatorio_rodada_blobs.py",
     "scripts/blobs/arquivos.py",
     "scripts/blobs/planejamento_round2.py", "scripts/blobs/planejamento_round3.py",
     "scripts/blobs/planejamento_round4.py",
@@ -350,7 +350,7 @@ def ordenar_por_f1(resumos: list[dict]) -> list[dict]:
 
 def atualizar_relatorio(pasta: Path) -> Path:
     """Atualiza o apontador do último relatório; preserva PDFs e métricas anteriores."""
-    from analise.relatorio_rodada_blobs import gerar_relatorio
+    from scripts.analise.relatorio_rodada_blobs import gerar_relatorio
     pasta = Path(pasta).expanduser().resolve(strict=True)
     if (pasta.parent.parent != SAIDA.resolve()
             or not pasta.is_relative_to(RAIZ.resolve())

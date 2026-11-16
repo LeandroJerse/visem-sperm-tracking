@@ -1,0 +1,1430 @@
+{
+  "version": 1,
+  "exposure_note": "Dados previamente usados em experimentos do projeto. IDs de participante mapeados por videos.csv do VISEM; coincidem com IDs de video. Divisao aprovada: treino 11,15,19,21,22,23,35,36,60; validacao 12,30,47. Nao representa teste inedito. Extracao autorizada apenas no treino; treinamento ainda nao autorizado.",
+  "samples": [
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/11/images/11_frame_0.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/11/labels/11_frame_0.txt",
+      "video_id": "11",
+      "group_id": "11",
+      "frame": 0,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/11/images/11_frame_100.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/11/labels/11_frame_100.txt",
+      "video_id": "11",
+      "group_id": "11",
+      "frame": 100,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/11/images/11_frame_200.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/11/labels/11_frame_200.txt",
+      "video_id": "11",
+      "group_id": "11",
+      "frame": 200,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/11/images/11_frame_300.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/11/labels/11_frame_300.txt",
+      "video_id": "11",
+      "group_id": "11",
+      "frame": 300,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/11/images/11_frame_400.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/11/labels/11_frame_400.txt",
+      "video_id": "11",
+      "group_id": "11",
+      "frame": 400,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/11/images/11_frame_500.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/11/labels/11_frame_500.txt",
+      "video_id": "11",
+      "group_id": "11",
+      "frame": 500,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/11/images/11_frame_600.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/11/labels/11_frame_600.txt",
+      "video_id": "11",
+      "group_id": "11",
+      "frame": 600,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/11/images/11_frame_700.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/11/labels/11_frame_700.txt",
+      "video_id": "11",
+      "group_id": "11",
+      "frame": 700,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/11/images/11_frame_800.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/11/labels/11_frame_800.txt",
+      "video_id": "11",
+      "group_id": "11",
+      "frame": 800,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/11/images/11_frame_900.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/11/labels/11_frame_900.txt",
+      "video_id": "11",
+      "group_id": "11",
+      "frame": 900,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/11/images/11_frame_1000.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/11/labels/11_frame_1000.txt",
+      "video_id": "11",
+      "group_id": "11",
+      "frame": 1000,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/11/images/11_frame_1100.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/11/labels/11_frame_1100.txt",
+      "video_id": "11",
+      "group_id": "11",
+      "frame": 1100,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/11/images/11_frame_1200.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/11/labels/11_frame_1200.txt",
+      "video_id": "11",
+      "group_id": "11",
+      "frame": 1200,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/11/images/11_frame_1300.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/11/labels/11_frame_1300.txt",
+      "video_id": "11",
+      "group_id": "11",
+      "frame": 1300,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/11/images/11_frame_1400.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/11/labels/11_frame_1400.txt",
+      "video_id": "11",
+      "group_id": "11",
+      "frame": 1400,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/12/images/12_frame_0.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/12/labels/12_frame_0.txt",
+      "video_id": "12",
+      "group_id": "12",
+      "frame": 0,
+      "split": "validation"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/12/images/12_frame_100.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/12/labels/12_frame_100.txt",
+      "video_id": "12",
+      "group_id": "12",
+      "frame": 100,
+      "split": "validation"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/12/images/12_frame_200.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/12/labels/12_frame_200.txt",
+      "video_id": "12",
+      "group_id": "12",
+      "frame": 200,
+      "split": "validation"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/12/images/12_frame_300.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/12/labels/12_frame_300.txt",
+      "video_id": "12",
+      "group_id": "12",
+      "frame": 300,
+      "split": "validation"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/12/images/12_frame_400.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/12/labels/12_frame_400.txt",
+      "video_id": "12",
+      "group_id": "12",
+      "frame": 400,
+      "split": "validation"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/12/images/12_frame_500.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/12/labels/12_frame_500.txt",
+      "video_id": "12",
+      "group_id": "12",
+      "frame": 500,
+      "split": "validation"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/12/images/12_frame_600.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/12/labels/12_frame_600.txt",
+      "video_id": "12",
+      "group_id": "12",
+      "frame": 600,
+      "split": "validation"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/12/images/12_frame_700.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/12/labels/12_frame_700.txt",
+      "video_id": "12",
+      "group_id": "12",
+      "frame": 700,
+      "split": "validation"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/12/images/12_frame_800.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/12/labels/12_frame_800.txt",
+      "video_id": "12",
+      "group_id": "12",
+      "frame": 800,
+      "split": "validation"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/12/images/12_frame_900.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/12/labels/12_frame_900.txt",
+      "video_id": "12",
+      "group_id": "12",
+      "frame": 900,
+      "split": "validation"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/12/images/12_frame_1000.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/12/labels/12_frame_1000.txt",
+      "video_id": "12",
+      "group_id": "12",
+      "frame": 1000,
+      "split": "validation"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/12/images/12_frame_1100.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/12/labels/12_frame_1100.txt",
+      "video_id": "12",
+      "group_id": "12",
+      "frame": 1100,
+      "split": "validation"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/12/images/12_frame_1200.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/12/labels/12_frame_1200.txt",
+      "video_id": "12",
+      "group_id": "12",
+      "frame": 1200,
+      "split": "validation"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/12/images/12_frame_1300.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/12/labels/12_frame_1300.txt",
+      "video_id": "12",
+      "group_id": "12",
+      "frame": 1300,
+      "split": "validation"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/12/images/12_frame_1400.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/12/labels/12_frame_1400.txt",
+      "video_id": "12",
+      "group_id": "12",
+      "frame": 1400,
+      "split": "validation"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/15/images/15_frame_0.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/15/labels/15_frame_0.txt",
+      "video_id": "15",
+      "group_id": "15",
+      "frame": 0,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/15/images/15_frame_100.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/15/labels/15_frame_100.txt",
+      "video_id": "15",
+      "group_id": "15",
+      "frame": 100,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/15/images/15_frame_200.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/15/labels/15_frame_200.txt",
+      "video_id": "15",
+      "group_id": "15",
+      "frame": 200,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/15/images/15_frame_300.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/15/labels/15_frame_300.txt",
+      "video_id": "15",
+      "group_id": "15",
+      "frame": 300,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/15/images/15_frame_400.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/15/labels/15_frame_400.txt",
+      "video_id": "15",
+      "group_id": "15",
+      "frame": 400,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/15/images/15_frame_500.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/15/labels/15_frame_500.txt",
+      "video_id": "15",
+      "group_id": "15",
+      "frame": 500,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/15/images/15_frame_600.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/15/labels/15_frame_600.txt",
+      "video_id": "15",
+      "group_id": "15",
+      "frame": 600,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/15/images/15_frame_700.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/15/labels/15_frame_700.txt",
+      "video_id": "15",
+      "group_id": "15",
+      "frame": 700,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/15/images/15_frame_800.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/15/labels/15_frame_800.txt",
+      "video_id": "15",
+      "group_id": "15",
+      "frame": 800,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/15/images/15_frame_900.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/15/labels/15_frame_900.txt",
+      "video_id": "15",
+      "group_id": "15",
+      "frame": 900,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/15/images/15_frame_1000.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/15/labels/15_frame_1000.txt",
+      "video_id": "15",
+      "group_id": "15",
+      "frame": 1000,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/15/images/15_frame_1100.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/15/labels/15_frame_1100.txt",
+      "video_id": "15",
+      "group_id": "15",
+      "frame": 1100,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/15/images/15_frame_1200.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/15/labels/15_frame_1200.txt",
+      "video_id": "15",
+      "group_id": "15",
+      "frame": 1200,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/15/images/15_frame_1300.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/15/labels/15_frame_1300.txt",
+      "video_id": "15",
+      "group_id": "15",
+      "frame": 1300,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/15/images/15_frame_1400.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/15/labels/15_frame_1400.txt",
+      "video_id": "15",
+      "group_id": "15",
+      "frame": 1400,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/19/images/19_frame_0.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/19/labels/19_frame_0.txt",
+      "video_id": "19",
+      "group_id": "19",
+      "frame": 0,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/19/images/19_frame_100.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/19/labels/19_frame_100.txt",
+      "video_id": "19",
+      "group_id": "19",
+      "frame": 100,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/19/images/19_frame_200.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/19/labels/19_frame_200.txt",
+      "video_id": "19",
+      "group_id": "19",
+      "frame": 200,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/19/images/19_frame_300.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/19/labels/19_frame_300.txt",
+      "video_id": "19",
+      "group_id": "19",
+      "frame": 300,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/19/images/19_frame_400.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/19/labels/19_frame_400.txt",
+      "video_id": "19",
+      "group_id": "19",
+      "frame": 400,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/19/images/19_frame_500.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/19/labels/19_frame_500.txt",
+      "video_id": "19",
+      "group_id": "19",
+      "frame": 500,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/19/images/19_frame_600.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/19/labels/19_frame_600.txt",
+      "video_id": "19",
+      "group_id": "19",
+      "frame": 600,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/19/images/19_frame_700.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/19/labels/19_frame_700.txt",
+      "video_id": "19",
+      "group_id": "19",
+      "frame": 700,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/19/images/19_frame_800.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/19/labels/19_frame_800.txt",
+      "video_id": "19",
+      "group_id": "19",
+      "frame": 800,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/19/images/19_frame_900.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/19/labels/19_frame_900.txt",
+      "video_id": "19",
+      "group_id": "19",
+      "frame": 900,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/19/images/19_frame_1000.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/19/labels/19_frame_1000.txt",
+      "video_id": "19",
+      "group_id": "19",
+      "frame": 1000,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/19/images/19_frame_1100.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/19/labels/19_frame_1100.txt",
+      "video_id": "19",
+      "group_id": "19",
+      "frame": 1100,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/19/images/19_frame_1200.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/19/labels/19_frame_1200.txt",
+      "video_id": "19",
+      "group_id": "19",
+      "frame": 1200,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/19/images/19_frame_1300.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/19/labels/19_frame_1300.txt",
+      "video_id": "19",
+      "group_id": "19",
+      "frame": 1300,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/19/images/19_frame_1400.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/19/labels/19_frame_1400.txt",
+      "video_id": "19",
+      "group_id": "19",
+      "frame": 1400,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/21/images/21_frame_0.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/21/labels/21_frame_0.txt",
+      "video_id": "21",
+      "group_id": "21",
+      "frame": 0,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/21/images/21_frame_100.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/21/labels/21_frame_100.txt",
+      "video_id": "21",
+      "group_id": "21",
+      "frame": 100,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/21/images/21_frame_200.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/21/labels/21_frame_200.txt",
+      "video_id": "21",
+      "group_id": "21",
+      "frame": 200,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/21/images/21_frame_300.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/21/labels/21_frame_300.txt",
+      "video_id": "21",
+      "group_id": "21",
+      "frame": 300,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/21/images/21_frame_400.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/21/labels/21_frame_400.txt",
+      "video_id": "21",
+      "group_id": "21",
+      "frame": 400,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/21/images/21_frame_500.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/21/labels/21_frame_500.txt",
+      "video_id": "21",
+      "group_id": "21",
+      "frame": 500,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/21/images/21_frame_600.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/21/labels/21_frame_600.txt",
+      "video_id": "21",
+      "group_id": "21",
+      "frame": 600,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/21/images/21_frame_700.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/21/labels/21_frame_700.txt",
+      "video_id": "21",
+      "group_id": "21",
+      "frame": 700,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/21/images/21_frame_800.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/21/labels/21_frame_800.txt",
+      "video_id": "21",
+      "group_id": "21",
+      "frame": 800,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/21/images/21_frame_900.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/21/labels/21_frame_900.txt",
+      "video_id": "21",
+      "group_id": "21",
+      "frame": 900,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/21/images/21_frame_1000.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/21/labels/21_frame_1000.txt",
+      "video_id": "21",
+      "group_id": "21",
+      "frame": 1000,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/21/images/21_frame_1100.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/21/labels/21_frame_1100.txt",
+      "video_id": "21",
+      "group_id": "21",
+      "frame": 1100,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/21/images/21_frame_1200.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/21/labels/21_frame_1200.txt",
+      "video_id": "21",
+      "group_id": "21",
+      "frame": 1200,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/21/images/21_frame_1300.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/21/labels/21_frame_1300.txt",
+      "video_id": "21",
+      "group_id": "21",
+      "frame": 1300,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/21/images/21_frame_1400.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/21/labels/21_frame_1400.txt",
+      "video_id": "21",
+      "group_id": "21",
+      "frame": 1400,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/22/images/22_frame_0.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/22/labels/22_frame_0.txt",
+      "video_id": "22",
+      "group_id": "22",
+      "frame": 0,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/22/images/22_frame_100.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/22/labels/22_frame_100.txt",
+      "video_id": "22",
+      "group_id": "22",
+      "frame": 100,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/22/images/22_frame_200.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/22/labels/22_frame_200.txt",
+      "video_id": "22",
+      "group_id": "22",
+      "frame": 200,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/22/images/22_frame_300.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/22/labels/22_frame_300.txt",
+      "video_id": "22",
+      "group_id": "22",
+      "frame": 300,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/22/images/22_frame_400.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/22/labels/22_frame_400.txt",
+      "video_id": "22",
+      "group_id": "22",
+      "frame": 400,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/22/images/22_frame_500.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/22/labels/22_frame_500.txt",
+      "video_id": "22",
+      "group_id": "22",
+      "frame": 500,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/22/images/22_frame_600.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/22/labels/22_frame_600.txt",
+      "video_id": "22",
+      "group_id": "22",
+      "frame": 600,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/22/images/22_frame_700.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/22/labels/22_frame_700.txt",
+      "video_id": "22",
+      "group_id": "22",
+      "frame": 700,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/22/images/22_frame_800.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/22/labels/22_frame_800.txt",
+      "video_id": "22",
+      "group_id": "22",
+      "frame": 800,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/22/images/22_frame_900.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/22/labels/22_frame_900.txt",
+      "video_id": "22",
+      "group_id": "22",
+      "frame": 900,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/22/images/22_frame_1000.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/22/labels/22_frame_1000.txt",
+      "video_id": "22",
+      "group_id": "22",
+      "frame": 1000,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/22/images/22_frame_1100.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/22/labels/22_frame_1100.txt",
+      "video_id": "22",
+      "group_id": "22",
+      "frame": 1100,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/22/images/22_frame_1200.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/22/labels/22_frame_1200.txt",
+      "video_id": "22",
+      "group_id": "22",
+      "frame": 1200,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/22/images/22_frame_1300.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/22/labels/22_frame_1300.txt",
+      "video_id": "22",
+      "group_id": "22",
+      "frame": 1300,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/22/images/22_frame_1400.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/22/labels/22_frame_1400.txt",
+      "video_id": "22",
+      "group_id": "22",
+      "frame": 1400,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/23/images/23_frame_0.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/23/labels/23_frame_0.txt",
+      "video_id": "23",
+      "group_id": "23",
+      "frame": 0,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/23/images/23_frame_100.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/23/labels/23_frame_100.txt",
+      "video_id": "23",
+      "group_id": "23",
+      "frame": 100,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/23/images/23_frame_200.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/23/labels/23_frame_200.txt",
+      "video_id": "23",
+      "group_id": "23",
+      "frame": 200,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/23/images/23_frame_300.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/23/labels/23_frame_300.txt",
+      "video_id": "23",
+      "group_id": "23",
+      "frame": 300,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/23/images/23_frame_400.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/23/labels/23_frame_400.txt",
+      "video_id": "23",
+      "group_id": "23",
+      "frame": 400,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/23/images/23_frame_500.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/23/labels/23_frame_500.txt",
+      "video_id": "23",
+      "group_id": "23",
+      "frame": 500,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/23/images/23_frame_600.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/23/labels/23_frame_600.txt",
+      "video_id": "23",
+      "group_id": "23",
+      "frame": 600,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/23/images/23_frame_700.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/23/labels/23_frame_700.txt",
+      "video_id": "23",
+      "group_id": "23",
+      "frame": 700,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/23/images/23_frame_800.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/23/labels/23_frame_800.txt",
+      "video_id": "23",
+      "group_id": "23",
+      "frame": 800,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/23/images/23_frame_1000.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/23/labels/23_frame_1000.txt",
+      "video_id": "23",
+      "group_id": "23",
+      "frame": 1000,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/23/images/23_frame_1200.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/23/labels/23_frame_1200.txt",
+      "video_id": "23",
+      "group_id": "23",
+      "frame": 1200,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/23/images/23_frame_1300.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/23/labels/23_frame_1300.txt",
+      "video_id": "23",
+      "group_id": "23",
+      "frame": 1300,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/23/images/23_frame_1400.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/23/labels/23_frame_1400.txt",
+      "video_id": "23",
+      "group_id": "23",
+      "frame": 1400,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/30/images/30_frame_0.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/30/labels/30_frame_0.txt",
+      "video_id": "30",
+      "group_id": "30",
+      "frame": 0,
+      "split": "validation"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/30/images/30_frame_100.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/30/labels/30_frame_100.txt",
+      "video_id": "30",
+      "group_id": "30",
+      "frame": 100,
+      "split": "validation"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/30/images/30_frame_200.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/30/labels/30_frame_200.txt",
+      "video_id": "30",
+      "group_id": "30",
+      "frame": 200,
+      "split": "validation"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/30/images/30_frame_300.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/30/labels/30_frame_300.txt",
+      "video_id": "30",
+      "group_id": "30",
+      "frame": 300,
+      "split": "validation"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/30/images/30_frame_400.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/30/labels/30_frame_400.txt",
+      "video_id": "30",
+      "group_id": "30",
+      "frame": 400,
+      "split": "validation"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/30/images/30_frame_500.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/30/labels/30_frame_500.txt",
+      "video_id": "30",
+      "group_id": "30",
+      "frame": 500,
+      "split": "validation"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/30/images/30_frame_600.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/30/labels/30_frame_600.txt",
+      "video_id": "30",
+      "group_id": "30",
+      "frame": 600,
+      "split": "validation"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/30/images/30_frame_700.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/30/labels/30_frame_700.txt",
+      "video_id": "30",
+      "group_id": "30",
+      "frame": 700,
+      "split": "validation"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/30/images/30_frame_800.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/30/labels/30_frame_800.txt",
+      "video_id": "30",
+      "group_id": "30",
+      "frame": 800,
+      "split": "validation"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/30/images/30_frame_900.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/30/labels/30_frame_900.txt",
+      "video_id": "30",
+      "group_id": "30",
+      "frame": 900,
+      "split": "validation"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/30/images/30_frame_1000.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/30/labels/30_frame_1000.txt",
+      "video_id": "30",
+      "group_id": "30",
+      "frame": 1000,
+      "split": "validation"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/30/images/30_frame_1100.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/30/labels/30_frame_1100.txt",
+      "video_id": "30",
+      "group_id": "30",
+      "frame": 1100,
+      "split": "validation"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/30/images/30_frame_1200.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/30/labels/30_frame_1200.txt",
+      "video_id": "30",
+      "group_id": "30",
+      "frame": 1200,
+      "split": "validation"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/30/images/30_frame_1300.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/30/labels/30_frame_1300.txt",
+      "video_id": "30",
+      "group_id": "30",
+      "frame": 1300,
+      "split": "validation"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/30/images/30_frame_1400.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/30/labels/30_frame_1400.txt",
+      "video_id": "30",
+      "group_id": "30",
+      "frame": 1400,
+      "split": "validation"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/35/images/35_frame_0.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/35/labels/35_frame_0.txt",
+      "video_id": "35",
+      "group_id": "35",
+      "frame": 0,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/35/images/35_frame_100.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/35/labels/35_frame_100.txt",
+      "video_id": "35",
+      "group_id": "35",
+      "frame": 100,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/35/images/35_frame_200.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/35/labels/35_frame_200.txt",
+      "video_id": "35",
+      "group_id": "35",
+      "frame": 200,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/35/images/35_frame_300.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/35/labels/35_frame_300.txt",
+      "video_id": "35",
+      "group_id": "35",
+      "frame": 300,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/35/images/35_frame_400.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/35/labels/35_frame_400.txt",
+      "video_id": "35",
+      "group_id": "35",
+      "frame": 400,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/35/images/35_frame_500.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/35/labels/35_frame_500.txt",
+      "video_id": "35",
+      "group_id": "35",
+      "frame": 500,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/35/images/35_frame_600.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/35/labels/35_frame_600.txt",
+      "video_id": "35",
+      "group_id": "35",
+      "frame": 600,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/35/images/35_frame_700.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/35/labels/35_frame_700.txt",
+      "video_id": "35",
+      "group_id": "35",
+      "frame": 700,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/35/images/35_frame_800.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/35/labels/35_frame_800.txt",
+      "video_id": "35",
+      "group_id": "35",
+      "frame": 800,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/35/images/35_frame_900.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/35/labels/35_frame_900.txt",
+      "video_id": "35",
+      "group_id": "35",
+      "frame": 900,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/35/images/35_frame_1000.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/35/labels/35_frame_1000.txt",
+      "video_id": "35",
+      "group_id": "35",
+      "frame": 1000,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/35/images/35_frame_1100.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/35/labels/35_frame_1100.txt",
+      "video_id": "35",
+      "group_id": "35",
+      "frame": 1100,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/35/images/35_frame_1200.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/35/labels/35_frame_1200.txt",
+      "video_id": "35",
+      "group_id": "35",
+      "frame": 1200,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/35/images/35_frame_1300.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/35/labels/35_frame_1300.txt",
+      "video_id": "35",
+      "group_id": "35",
+      "frame": 1300,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/35/images/35_frame_1400.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/35/labels/35_frame_1400.txt",
+      "video_id": "35",
+      "group_id": "35",
+      "frame": 1400,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/36/images/36_frame_0.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/36/labels/36_frame_0.txt",
+      "video_id": "36",
+      "group_id": "36",
+      "frame": 0,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/36/images/36_frame_100.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/36/labels/36_frame_100.txt",
+      "video_id": "36",
+      "group_id": "36",
+      "frame": 100,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/36/images/36_frame_200.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/36/labels/36_frame_200.txt",
+      "video_id": "36",
+      "group_id": "36",
+      "frame": 200,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/36/images/36_frame_300.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/36/labels/36_frame_300.txt",
+      "video_id": "36",
+      "group_id": "36",
+      "frame": 300,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/36/images/36_frame_400.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/36/labels/36_frame_400.txt",
+      "video_id": "36",
+      "group_id": "36",
+      "frame": 400,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/36/images/36_frame_500.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/36/labels/36_frame_500.txt",
+      "video_id": "36",
+      "group_id": "36",
+      "frame": 500,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/36/images/36_frame_600.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/36/labels/36_frame_600.txt",
+      "video_id": "36",
+      "group_id": "36",
+      "frame": 600,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/36/images/36_frame_700.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/36/labels/36_frame_700.txt",
+      "video_id": "36",
+      "group_id": "36",
+      "frame": 700,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/36/images/36_frame_800.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/36/labels/36_frame_800.txt",
+      "video_id": "36",
+      "group_id": "36",
+      "frame": 800,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/36/images/36_frame_900.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/36/labels/36_frame_900.txt",
+      "video_id": "36",
+      "group_id": "36",
+      "frame": 900,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/36/images/36_frame_1000.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/36/labels/36_frame_1000.txt",
+      "video_id": "36",
+      "group_id": "36",
+      "frame": 1000,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/36/images/36_frame_1100.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/36/labels/36_frame_1100.txt",
+      "video_id": "36",
+      "group_id": "36",
+      "frame": 1100,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/36/images/36_frame_1200.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/36/labels/36_frame_1200.txt",
+      "video_id": "36",
+      "group_id": "36",
+      "frame": 1200,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/36/images/36_frame_1300.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/36/labels/36_frame_1300.txt",
+      "video_id": "36",
+      "group_id": "36",
+      "frame": 1300,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/36/images/36_frame_1400.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/36/labels/36_frame_1400.txt",
+      "video_id": "36",
+      "group_id": "36",
+      "frame": 1400,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/47/images/47_frame_0.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/47/labels/47_frame_0.txt",
+      "video_id": "47",
+      "group_id": "47",
+      "frame": 0,
+      "split": "validation"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/47/images/47_frame_100.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/47/labels/47_frame_100.txt",
+      "video_id": "47",
+      "group_id": "47",
+      "frame": 100,
+      "split": "validation"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/47/images/47_frame_200.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/47/labels/47_frame_200.txt",
+      "video_id": "47",
+      "group_id": "47",
+      "frame": 200,
+      "split": "validation"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/47/images/47_frame_300.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/47/labels/47_frame_300.txt",
+      "video_id": "47",
+      "group_id": "47",
+      "frame": 300,
+      "split": "validation"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/47/images/47_frame_400.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/47/labels/47_frame_400.txt",
+      "video_id": "47",
+      "group_id": "47",
+      "frame": 400,
+      "split": "validation"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/47/images/47_frame_500.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/47/labels/47_frame_500.txt",
+      "video_id": "47",
+      "group_id": "47",
+      "frame": 500,
+      "split": "validation"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/47/images/47_frame_600.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/47/labels/47_frame_600.txt",
+      "video_id": "47",
+      "group_id": "47",
+      "frame": 600,
+      "split": "validation"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/47/images/47_frame_700.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/47/labels/47_frame_700.txt",
+      "video_id": "47",
+      "group_id": "47",
+      "frame": 700,
+      "split": "validation"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/47/images/47_frame_800.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/47/labels/47_frame_800.txt",
+      "video_id": "47",
+      "group_id": "47",
+      "frame": 800,
+      "split": "validation"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/47/images/47_frame_900.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/47/labels/47_frame_900.txt",
+      "video_id": "47",
+      "group_id": "47",
+      "frame": 900,
+      "split": "validation"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/47/images/47_frame_1000.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/47/labels/47_frame_1000.txt",
+      "video_id": "47",
+      "group_id": "47",
+      "frame": 1000,
+      "split": "validation"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/47/images/47_frame_1100.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/47/labels/47_frame_1100.txt",
+      "video_id": "47",
+      "group_id": "47",
+      "frame": 1100,
+      "split": "validation"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/47/images/47_frame_1200.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/47/labels/47_frame_1200.txt",
+      "video_id": "47",
+      "group_id": "47",
+      "frame": 1200,
+      "split": "validation"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/47/images/47_frame_1300.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/47/labels/47_frame_1300.txt",
+      "video_id": "47",
+      "group_id": "47",
+      "frame": 1300,
+      "split": "validation"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/47/images/47_frame_1400.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/47/labels/47_frame_1400.txt",
+      "video_id": "47",
+      "group_id": "47",
+      "frame": 1400,
+      "split": "validation"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/60/images/60_frame_0.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/60/labels/60_frame_0.txt",
+      "video_id": "60",
+      "group_id": "60",
+      "frame": 0,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/60/images/60_frame_100.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/60/labels/60_frame_100.txt",
+      "video_id": "60",
+      "group_id": "60",
+      "frame": 100,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/60/images/60_frame_200.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/60/labels/60_frame_200.txt",
+      "video_id": "60",
+      "group_id": "60",
+      "frame": 200,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/60/images/60_frame_300.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/60/labels/60_frame_300.txt",
+      "video_id": "60",
+      "group_id": "60",
+      "frame": 300,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/60/images/60_frame_400.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/60/labels/60_frame_400.txt",
+      "video_id": "60",
+      "group_id": "60",
+      "frame": 400,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/60/images/60_frame_500.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/60/labels/60_frame_500.txt",
+      "video_id": "60",
+      "group_id": "60",
+      "frame": 500,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/60/images/60_frame_600.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/60/labels/60_frame_600.txt",
+      "video_id": "60",
+      "group_id": "60",
+      "frame": 600,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/60/images/60_frame_700.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/60/labels/60_frame_700.txt",
+      "video_id": "60",
+      "group_id": "60",
+      "frame": 700,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/60/images/60_frame_800.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/60/labels/60_frame_800.txt",
+      "video_id": "60",
+      "group_id": "60",
+      "frame": 800,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/60/images/60_frame_900.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/60/labels/60_frame_900.txt",
+      "video_id": "60",
+      "group_id": "60",
+      "frame": 900,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/60/images/60_frame_1000.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/60/labels/60_frame_1000.txt",
+      "video_id": "60",
+      "group_id": "60",
+      "frame": 1000,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/60/images/60_frame_1100.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/60/labels/60_frame_1100.txt",
+      "video_id": "60",
+      "group_id": "60",
+      "frame": 1100,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/60/images/60_frame_1200.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/60/labels/60_frame_1200.txt",
+      "video_id": "60",
+      "group_id": "60",
+      "frame": 1200,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/60/images/60_frame_1300.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/60/labels/60_frame_1300.txt",
+      "video_id": "60",
+      "group_id": "60",
+      "frame": 1300,
+      "split": "train"
+    },
+    {
+      "image": "../../../bases_de_dados/visem_tracking/dataset/Train/60/images/60_frame_1400.jpg",
+      "annotation": "../../../bases_de_dados/visem_tracking/dataset/Train/60/labels/60_frame_1400.txt",
+      "video_id": "60",
+      "group_id": "60",
+      "frame": 1400,
+      "split": "train"
+    }
+  ]
+}

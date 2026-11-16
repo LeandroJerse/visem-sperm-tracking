@@ -1,0 +1,101 @@
+{
+  "status": "complete",
+  "checks": [
+    {
+      "key": "limiarizacao_classico/selection",
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\limiarizacao_pequenos\\selecao\\batch__20261020T131227059701Z",
+      "samples": 5850,
+      "conditions": 3,
+      "images": 192,
+      "videos": 12,
+      "encoded_frames": 17550,
+      "pages": 6,
+      "predictions": {
+        "predicoes_frozen.json": "8a8c121d103bd1b4d5759f06a2d4185a71980c3b7605b48bf49bd48994480f8b",
+        "predicoes_k1.json": "8a8c121d103bd1b4d5759f06a2d4185a71980c3b7605b48bf49bd48994480f8b",
+        "predicoes_r4c01.json": "404fbef24227de0c5560d757e8b849bc64d33c2c2b83a6de7effc6aba49144d0"
+      },
+      "pdf_sha256": "fd7e8ce1afee5f765101645e5a3df6545aaec6a46929501af442a098f17fe63f"
+    },
+    {
+      "key": "limiarizacao_hibrido/selection",
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\limiarizacao_hibrido_pequenos\\selecao\\batch__20261020T131213421165Z",
+      "samples": 5850,
+      "conditions": 3,
+      "images": 192,
+      "videos": 12,
+      "encoded_frames": 17550,
+      "pages": 6,
+      "predictions": {
+        "predicoes_frozen.json": "73d45397ef09b89aedfad53be74edc00082f64347ab7d304e5ff0346f7bfb181",
+        "predicoes_k1.json": "351c82ed90eeb379d2bdf16b1e7bad5b334f550af9ae2395a6706973ac22045c",
+        "predicoes_r4c05.json": "46e97cb3cb941e6e1f35efba8ef0e51b8a251863f0c795716ca5db149280b523"
+      },
+      "pdf_sha256": "304191f6eef096c10b92e6f0abab407ed00f4af20b7cce11ace94fa7095acb6a"
+    },
+    {
+      "key": "blobs_classico/selection",
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\blobs_pequenos\\selecao\\batch__20261020T132627173234Z",
+      "samples": 5850,
+      "conditions": 3,
+      "images": 192,
+      "videos": 12,
+      "encoded_frames": 17550,
+      "pages": 6,
+      "predictions": {
+        "predicoes_frozen.json": "70638f2be6711f316261711f3a636ef43fca6568dbc7f3ec1e802a732bcff54e",
+        "predicoes_k1.json": "aef5dac7aef39d29a6b98ed5011fd12b7e1d3b9b596ab6cc67a4d4bf754d6b3f",
+        "predicoes_r4c01.json": "70638f2be6711f316261711f3a636ef43fca6568dbc7f3ec1e802a732bcff54e"
+      },
+      "pdf_sha256": "788a79b3db69556d1f3ca3a10012ebd422f2382ef68888a65a8c960b689477d2"
+    },
+    {
+      "key": "blobs_hibrido/selection",
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\blobs_hibrido_pequenos\\selecao\\batch__20261020T131934299057Z",
+      "samples": 5850,
+      "conditions": 3,
+      "images": 192,
+      "videos": 12,
+      "encoded_frames": 17550,
+      "pages": 6,
+      "predictions": {
+        "predicoes_frozen.json": "37f3f1fbc93f4fa3a9d81c3c2911d946a3eec07c9aeb89dc9e3920428d421da3",
+        "predicoes_k1.json": "13f1c4b11ddb240a821cfc146e2db7476683fee55526f1c59963595d866b585d",
+        "predicoes_r4c06.json": "5857350ee4be500cb19b3bb7109b943f97b0f0f5a7a6a173bb346938bb0b674f"
+      },
+      "pdf_sha256": "478b55bf7a203ddf16fb2bf294a95cab5ecdd63ff50c4061337cafdda4c0614e"
+    },
+    {
+      "key": "watershed_classico/selection",
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\watershed_pequenos\\selecao\\batch__20261020T133156500727Z",
+      "samples": 5850,
+      "conditions": 3,
+      "images": 192,
+      "videos": 12,
+      "encoded_frames": 17550,
+      "pages": 6,
+      "predictions": {
+        "predicoes_frozen.json": "eba043da1b06941e311e0dacefefc0155f73f732a16a0467a46f4577ca91f5a7",
+        "predicoes_k1.json": "eba043da1b06941e311e0dacefefc0155f73f732a16a0467a46f4577ca91f5a7",
+        "predicoes_r4c01.json": "ea91fed3d76bfeea50d45a5dbe27d6d00b09fa1cb1e3b96e7aeb6fd8ead078f9"
+      },
+      "pdf_sha256": "fcd6b6bd3bdd450490be8cbf5be5e220cb49aeb455f0597d8332f5441a40cecf"
+    },
+    {
+      "key": "watershed_hibrido/selection",
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\watershed_hibrido_pequenos\\selecao\\batch__20261020T135142147174Z",
+      "samples": 5850,
+      "conditions": 3,
+      "images": 192,
+      "videos": 12,
+      "encoded_frames": 17550,
+      "pages": 6,
+      "predictions": {
+        "predicoes_frozen.json": "35416d226a53dcb6f83a91d169a6cd1daeb2dd1966df7e8168472edc71311105",
+        "predicoes_k1.json": "35416d226a53dcb6f83a91d169a6cd1daeb2dd1966df7e8168472edc71311105",
+        "predicoes_r4c01.json": "37913e0de59285877f40a7910bb76573d9168e138ef7b2dd9e15bb2704e08e79"
+      },
+      "pdf_sha256": "16fc12af30d5ee32a920bbc3df94981713981eb819b3c32d8d830939f4e36670"
+    }
+  ]
+}

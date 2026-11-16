@@ -1,0 +1,40 @@
+{
+  "status": "prepared_not_trained",
+  "dataset": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\datasets\\yolo_individuos\\cycle_20261026\\manifesto.json",
+  "dataset_sha256": "304f2606c85d72aa1318d05d2d0eeec27fb778a1b143ef00a0eeb4c6a09f3629",
+  "counts": {
+    "train": 1312,
+    "validation": 444
+  },
+  "excluded_missing_annotations": 17,
+  "tests": 10,
+  "gpu": "NVIDIA GeForce RTX 4070 Ti",
+  "gpu_synthetic_inference": true,
+  "experimental_training": false,
+  "code": {
+    "algoritmos\\modernos\\yolo\\detector.py": "2a65cbc88df92410092bfe72964ca3bae66fed0dd0a3d94410ba065c1ae4cef1",
+    "algoritmos\\modernos\\yolo\\README.md": "dfa14d0f6941cbfa7966b5d5c8a5c1b0d2091299dbdddf8729bdd72fdc96fef0",
+    "algoritmos\\modernos\\yolo\\requirements-runtime.txt": "9711122274631a38e3b22d820d91bd21e68a01c3210ceb7a5b4af9b4b4f75571",
+    "scripts\\modernos\\yolo\\avaliar.py": "2ebdbd839593cba112c5b36caa9fb57540626d3a02422461e401d2b853eb146c",
+    "scripts\\modernos\\yolo\\dataset.py": "1e11158309480f555540625e22ddfba2224a4f609f737be3384f3238eec3cb12",
+    "scripts\\modernos\\yolo\\relatorio.py": "7a2db22408ea183817dae492ab4bd00ca8bb47dac96fc997f8d548dcf67f3a5e",
+    "scripts\\modernos\\yolo\\treinar.ps1": "d196dbe4be3f85fd1ee5399a8e2333a7938b15d503ecb1f4c084a4c4b17b5a24",
+    "scripts\\modernos\\yolo\\treinar.py": "dc70260d340994da664100f34e613b7f52a12239555408d264e2f9b711149dd9"
+  },
+  "weights": {
+    "algoritmos\\modernos\\yolo\\pretreinados\\yolo11n.pt": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+    "algoritmos\\modernos\\yolo\\pretreinados\\yolo11s.pt": "85a76fe86dd8afe384648546b56a7a78580c7cb7b404fc595f97969322d502d5"
+  },
+  "versions": {
+    "ultralytics": "8.3.228",
+    "torch": "2.9.1+cu128",
+    "torchvision": "0.24.1+cu128"
+  },
+  "evidence": [
+    "tmp/test_yolo_final.log",
+    "tmp/gpu_smoke_yolo_20261026.log",
+    "tmp/preflight_yolo_20261026.log",
+    "tmp/loader_yolo_20261026.log",
+    "tmp/loader_val_yolo_20261026.log"
+  ]
+}

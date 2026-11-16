@@ -13,7 +13,7 @@ from time import perf_counter_ns
 RAIZ = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(RAIZ))
 
-from analise.avaliacao_individuos import CRITERIOS, agregar, avaliar
+from scripts.analise.avaliacao_individuos import CRITERIOS, agregar, avaliar
 from scripts.blobs.arquivos import gravar_json
 from scripts.blobs.executar_inspecao import (
     FONTES_CODIGO as FONTES_INSPECAO_BLOBS,
@@ -28,13 +28,13 @@ from scripts.limiarizacao.inspecionar_imagem import (
 PLANO = RAIZ / "scripts/watershed/inspecao/round0.json"
 SAIDA = RAIZ / "resultados/frame-to-frame/watershed/round0"
 FONTES = (
-    "algoritmos/__init__.py", "algoritmos/classicos/__init__.py", "analise/__init__.py",
+    "algoritmos/__init__.py", "algoritmos/classicos/__init__.py", "scripts/analise/__init__.py",
     "algoritmos/classicos/watershed.py", "algoritmos/classicos/limiarizacao.py",
     "algoritmos/classicos/comum.py", "algoritmos/classicos/classificacao.py",
     "algoritmos/classicos/requirements.txt", "algoritmos/classicos/requirements-watershed.txt",
-    "analise/avaliacao_deteccao.py", "analise/avaliacao_individuos.py",
+    "scripts/analise/avaliacao_deteccao.py", "scripts/analise/avaliacao_individuos.py",
     "analise/requirements.txt", "analise/requirements-relatorio.txt",
-    "analise/relatorio_inspecao_watershed.py", "analise/relatorio_inspecao_blobs.py",
+    "scripts/analise/relatorio_inspecao_watershed.py", "scripts/analise/relatorio_inspecao_blobs.py",
     "scripts/watershed/executar_inspecao.py", "scripts/blobs/executar_inspecao.py",
     "scripts/blobs/arquivos.py", "scripts/limiarizacao/inspecionar_imagem.py",
 )
@@ -214,7 +214,7 @@ def executar(caminho=PLANO):
         m.update(situacao="falhou", erro=f"{type(erro).__name__}: {erro}", fim_utc=agora().isoformat())
         gravar_json(pasta / "execucao.json", m)
         raise
-    from analise.relatorio_inspecao_watershed import gerar_relatorio
+    from scripts.analise.relatorio_inspecao_watershed import gerar_relatorio
     try:
         pdf = gerar_relatorio(pasta)
         print(f"PDF: {pdf}")
@@ -232,7 +232,7 @@ def main(argv=None):
     args = parser.parse_args(argv)
     try:
         if args.somente_relatorio:
-            from analise.relatorio_inspecao_watershed import gerar_relatorio
+            from scripts.analise.relatorio_inspecao_watershed import gerar_relatorio
             print(gerar_relatorio(args.somente_relatorio))
         elif args.conferir:
             import reportlab

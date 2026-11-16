@@ -3,7 +3,7 @@
 from pathlib import Path
 from time import perf_counter_ns
 
-from analise.avaliacao_individuos import avaliar
+from scripts.analise.avaliacao_individuos import avaliar
 from scripts.blobs.arquivos import gravar_json
 from scripts.blobs.executar_inspecao import colunas_metricas, objetos
 from scripts.limiarizacao.inspecionar_imagem import (

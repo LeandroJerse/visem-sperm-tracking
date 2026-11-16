@@ -1,0 +1,17 @@
+{
+  "status": "reviewed",
+  "pages": 2,
+  "visually_reviewed_pages": [
+    1,
+    2
+  ],
+  "renderer": "pypdfium2 scale=1.35",
+  "pdf_sha256": "d6edb9ec7a0026475782d64978115d617597d18704441c270b06858df584c138",
+  "builder": "scripts/analise/relatorio_correcao_blobs.py",
+  "builder_sha256": "a2e299791298fd1bdd1db253be3748fa8dc7f1d32ed82a0221c1827d27a967e3",
+  "checks": [
+    "no clipping or overlap",
+    "graph and table agree with saved metrics",
+    "coverage explicitly distinguished from final recall and F1"
+  ]
+}

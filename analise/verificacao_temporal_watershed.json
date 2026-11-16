@@ -1,0 +1,90 @@
+{
+  "status": "passed",
+  "scope": "synthetic k1 compatibility, not scientific F1 validation",
+  "checks": [
+    {
+      "variant": "classico",
+      "scene": 0,
+      "exact_equal": true,
+      "detections": 2
+    },
+    {
+      "variant": "classico",
+      "scene": 1,
+      "exact_equal": true,
+      "detections": 0
+    },
+    {
+      "variant": "classico",
+      "scene": 2,
+      "exact_equal": true,
+      "detections": 0
+    },
+    {
+      "variant": "classico",
+      "scene": 3,
+      "exact_equal": true,
+      "detections": 0
+    },
+    {
+      "variant": "classico",
+      "scene": 4,
+      "exact_equal": true,
+      "detections": 0
+    },
+    {
+      "variant": "classico",
+      "scene": 5,
+      "exact_equal": true,
+      "detections": 0
+    },
+    {
+      "variant": "classico",
+      "scene": 6,
+      "exact_equal": true,
+      "detections": 0
+    },
+    {
+      "variant": "hibrido",
+      "scene": 0,
+      "exact_equal": true,
+      "detections": 2
+    },
+    {
+      "variant": "hibrido",
+      "scene": 1,
+      "exact_equal": true,
+      "detections": 0
+    },
+    {
+      "variant": "hibrido",
+      "scene": 2,
+      "exact_equal": true,
+      "detections": 0
+    },
+    {
+      "variant": "hibrido",
+      "scene": 3,
+      "exact_equal": true,
+      "detections": 0
+    },
+    {
+      "variant": "hibrido",
+      "scene": 4,
+      "exact_equal": true,
+      "detections": 0
+    },
+    {
+      "variant": "hibrido",
+      "scene": 5,
+      "exact_equal": true,
+      "detections": 0
+    },
+    {
+      "variant": "hibrido",
+      "scene": 6,
+      "exact_equal": true,
+      "detections": 0
+    }
+  ]
+}

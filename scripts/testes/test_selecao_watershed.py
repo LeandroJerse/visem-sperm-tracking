@@ -13,9 +13,9 @@ from unittest.mock import patch
 import cv2
 
 from algoritmos.classicos.watershed import configuracao_de_dict as ler_original
-from analise.avaliacao_deteccao import Objeto
-from analise.avaliacao_individuos import avaliar, agregar
-from analise import relatorio_selecao_watershed as pdf
+from scripts.analise.avaliacao_deteccao import Objeto
+from scripts.analise.avaliacao_individuos import avaliar, agregar
+from scripts.analise import relatorio_selecao_watershed as pdf
 from scripts.blobs.arquivos import gravar_json
 from scripts.blobs.executar_inspecao import arquivar_codigo, carregar_json, colunas_metricas
 from scripts.limiarizacao.inspecionar_imagem import gravar_csv, ler_anotacoes

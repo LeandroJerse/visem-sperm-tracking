@@ -1,0 +1,22 @@
+{
+  "metodo": "otsu",
+  "polaridade": "claro",
+  "limiar_manual": null,
+  "abertura": {
+    "forma": "elipse",
+    "tamanho": 3,
+    "iteracoes": 0
+  },
+  "fechamento": {
+    "forma": "elipse",
+    "tamanho": 3,
+    "iteracoes": 0
+  },
+  "conectividade": 8,
+  "area_minima": 1,
+  "area_maxima": null,
+  "classificacao": {
+    "area_maxima_pequeno": 40,
+    "area_minima_aglomerado": 150
+  }
+}

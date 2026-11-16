@@ -1,0 +1,389 @@
+{
+  "blobs_hibrido/historical_panel": {
+    "status": "complete",
+    "conditions": [
+      {
+        "id": "k1",
+        "frames": 45
+      },
+      {
+        "id": "extreme_k3",
+        "frames": 45
+      },
+      {
+        "id": "aligned_mean_k4",
+        "frames": 45
+      }
+    ],
+    "pdf_sha256": "d0266aeebf70fe597d9c8bb61f98b6052ecf30d41b885c2f54dca83af8fdcb17",
+    "contacts": [
+      "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\blobs_hibrido_temporal\\historical_panel\\batch__20261018T180028571627Z\\relatorios\\contato_01.png"
+    ],
+    "visual_review": {
+      "status": "all_pages_visually_checked",
+      "pages": 5,
+      "page_image_sha256": {
+        "pagina_01.png": "0a435f1c6dc078e43e6527194bf04af35d10242e31952f1d606dc356ff395fc7",
+        "pagina_02.png": "558d2f7b92c311ad172c216e23a3f02fa57caf9d40deca631e699ca4c3b0128e",
+        "pagina_03.png": "fb06c8003486cde6b77e0567ad422d18f6fcf1836ba90ff0900ce602243e65bb",
+        "pagina_04.png": "aacb1f1dd6f204bb46f5406d69900225dc89405020dfa707fb0ed920ee20a51f",
+        "pagina_05.png": "72a676daf47212803747efc2f1b705eedb47353ba8e8c370ef9d52be168a84aa"
+      }
+    }
+  },
+  "watershed_classico/historical_panel": {
+    "status": "complete",
+    "conditions": [
+      {
+        "id": "k1",
+        "frames": 45
+      },
+      {
+        "id": "extreme_k7",
+        "frames": 45
+      },
+      {
+        "id": "nlm_k9",
+        "frames": 45
+      }
+    ],
+    "pdf_sha256": "3fec4426d333a2b189b7c1997f85c74769e4fee66a3b6debec840d87d78533e3",
+    "contacts": [
+      "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\watershed_temporal\\historical_panel\\batch__20261018T180112425969Z\\relatorios\\contato_01.png"
+    ],
+    "visual_review": {
+      "status": "all_pages_visually_checked",
+      "pages": 5,
+      "page_image_sha256": {
+        "pagina_01.png": "577c0375c919e7c97a7a5b25fb8415c133f1825a8d68f319cd25c5b941b5dae3",
+        "pagina_02.png": "f25bb2fd5d108ad5e5a5f952363e0aef271a5565052888fb02c39b8791656a48",
+        "pagina_03.png": "1ed7995f60734cf96ff0c472361d4a3a9c64215b965cd5ec52b3f5ee1d8b0532",
+        "pagina_04.png": "ae38bd7a4ac71a1f65a385f6457c1c5baa663909da07468571197ec0d934b793",
+        "pagina_05.png": "7888a252a60173b0d0d15c4fa5d2a6b187615e14822e7e30fa20a0b1bfd66dc3"
+      }
+    }
+  },
+  "limiarizacao_classico/historical_panel": {
+    "status": "complete",
+    "conditions": [
+      {
+        "id": "k1",
+        "frames": 45
+      },
+      {
+        "id": "nlm_k9",
+        "frames": 45
+      },
+      {
+        "id": "nlm_k7",
+        "frames": 45
+      }
+    ],
+    "pdf_sha256": "39e62109937bc7808fcb9b96ee600c9142e53d58303dfada6cf95a2b5755746b",
+    "contacts": [
+      "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\limiarizacao_temporal\\historical_panel\\batch__20261018T180028571547Z\\relatorios\\contato_01.png"
+    ],
+    "visual_review": {
+      "status": "all_pages_visually_checked",
+      "pages": 5,
+      "page_image_sha256": {
+        "pagina_01.png": "5759c13fa522ec9e17f8e6bf58df61d95dde7097bf128fd306ec765c8eef6c0a",
+        "pagina_02.png": "c184a0c5d6c82509b0ea32b22c419117aef3ccf96e3584c539512d8a4b28419f",
+        "pagina_03.png": "5574c896738bd6cdc08ccb03894e6bb843e58684f0db1657d5698bc75b05ce28",
+        "pagina_04.png": "37bec133bf5564934d59c93a89c2c51f1aa18b5fa4d0562767fb050a4c70b76e",
+        "pagina_05.png": "7491f1d91764a86bc282280a69ec11583c24e58b4c3563c4a029c7d060ca729a"
+      }
+    }
+  },
+  "blobs_classico/historical_panel": {
+    "status": "complete",
+    "conditions": [
+      {
+        "id": "k1",
+        "frames": 45
+      },
+      {
+        "id": "aligned_mean_k9",
+        "frames": 45
+      },
+      {
+        "id": "aligned_median_k9",
+        "frames": 45
+      }
+    ],
+    "pdf_sha256": "243725b68e2443de6097773684017f0dfb353d077c52fa32e6f650a6f3b9ebaa",
+    "contacts": [
+      "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\blobs_temporal\\historical_panel\\batch__20261018T180028571424Z\\relatorios\\contato_01.png"
+    ],
+    "visual_review": {
+      "status": "all_pages_visually_checked",
+      "pages": 5,
+      "page_image_sha256": {
+        "pagina_01.png": "b237574951d23fb1f223fd3254c245651fdda31b5b079c5144a193377e12edc2",
+        "pagina_02.png": "a3dfe6394071c898fb404f6c7c00b9f5d4e6f9af4483c40dd83966f4295bcd7b",
+        "pagina_03.png": "3b217689ff5a780c3fcd4d2ed44dd8f23878bdc20466cb8a1667888f676a5e63",
+        "pagina_04.png": "897862b690e74581fe64d53a0f89874cc67b365dcc5aa7da6b7969baacb6ae32",
+        "pagina_05.png": "1161128034d4f619bb3345ec92609a56256ee9be2378a3cbd31e8a85066d834f"
+      }
+    }
+  },
+  "limiarizacao_hibrido/historical_panel": {
+    "status": "complete",
+    "conditions": [
+      {
+        "id": "k1",
+        "frames": 45
+      },
+      {
+        "id": "aligned_median_k9",
+        "frames": 45
+      },
+      {
+        "id": "aligned_median_k7",
+        "frames": 45
+      }
+    ],
+    "pdf_sha256": "7ba026f3ca2627eb02e568e736f58697132fb4c2facd66ac81b516b65ae22d25",
+    "contacts": [
+      "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\limiarizacao_hibrido_temporal\\historical_panel\\batch__20261018T180028571722Z\\relatorios\\contato_01.png"
+    ],
+    "visual_review": {
+      "status": "all_pages_visually_checked",
+      "pages": 5,
+      "page_image_sha256": {
+        "pagina_01.png": "e781a2b0c0c9694999d4dff7f441d1a7c868038f0fa15bfbc69817a8b7fb9ac6",
+        "pagina_02.png": "2095ce5b9a9a219c0dfdbf0ca8631cbe54caec3d6ceb4a9f01995e6c2fdb4364",
+        "pagina_03.png": "1fbff28a6ec56f0d2c8600a17b34f9dca519d11e73f9bafc21f8e494ef371216",
+        "pagina_04.png": "afe2a9f2a4033b73e25b79ee61e9dd26bc206598dee10ab5dd04999d78f52225",
+        "pagina_05.png": "b6f111f80626f2765f4b8e5c410bd711bfb203f9b13a1cedf9b84d56aab418bd"
+      }
+    }
+  },
+  "watershed_hibrido/historical_panel": {
+    "status": "complete",
+    "conditions": [
+      {
+        "id": "k1",
+        "frames": 45
+      },
+      {
+        "id": "extreme_k7",
+        "frames": 45
+      },
+      {
+        "id": "nlm_k9",
+        "frames": 45
+      }
+    ],
+    "pdf_sha256": "dddcde43e7034d55a964dada98a2992d06bad2d437219b92bac5a7bd30ae6e0e",
+    "contacts": [
+      "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\watershed_hibrido_temporal\\historical_panel\\batch__20261018T180258696349Z\\relatorios\\contato_01.png"
+    ],
+    "visual_review": {
+      "status": "all_pages_visually_checked",
+      "pages": 5,
+      "page_image_sha256": {
+        "pagina_01.png": "57ab83ae8d5793b630ea9e4b69e0eda00bcd9e472019c5fb449ad2a2f91e6d69",
+        "pagina_02.png": "a2fe75294c5d6e4ae31ec15a925fb837c397edbf41c248e6c187af386bd60bc1",
+        "pagina_03.png": "bf437a051d1f9b65c77cced5fef1c83feb8767f137484c08017b6d886caca7e2",
+        "pagina_04.png": "87f2f9bfe03a75917eef3872b4878440378e5123ee2a903d6924af78845bc810",
+        "pagina_05.png": "c204f339639885bfbc3a007a2f77a5ced63e5fd8e6cd370be4b9d007ebd65cde"
+      }
+    }
+  },
+  "blobs_hibrido/selection_images": {
+    "status": "complete",
+    "conditions": [
+      {
+        "id": "k1",
+        "frames": 60
+      },
+      {
+        "id": "extreme_k3",
+        "frames": 60
+      },
+      {
+        "id": "aligned_mean_k4",
+        "frames": 60
+      }
+    ],
+    "pdf_sha256": "ed1e4841912261918a9f50160134376435a872d6f582554289409e51856bd8ed",
+    "contacts": [
+      "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\blobs_hibrido_temporal\\selection_images\\batch__20261018T180458926951Z\\relatorios\\contato_01.png"
+    ],
+    "visual_review": {
+      "status": "all_pages_visually_checked",
+      "pages": 5,
+      "page_image_sha256": {
+        "pagina_01.png": "6a1e1077aa33e682dc29c9182969115aa14e7b70f90c95272552ec06133f6962",
+        "pagina_02.png": "4840652e38ee0a4703457333a9fa082ccda37bdb0196ae6ad8059dee8b8dad92",
+        "pagina_03.png": "6bddb60f917368fed8f26cc625b9408588401798b5a6c74eac16bf89476ff768",
+        "pagina_04.png": "a46832f92acb98e09d6fefc9b3291f1d16d459d04ee350678869d3b3475a91e6",
+        "pagina_05.png": "56a20c4dad7df30c2176492e30f1acb5c88590a081d89e7721b184e0573145aa"
+      }
+    }
+  },
+  "watershed_classico/selection_images": {
+    "status": "complete",
+    "conditions": [
+      {
+        "id": "k1",
+        "frames": 60
+      },
+      {
+        "id": "extreme_k7",
+        "frames": 60
+      },
+      {
+        "id": "nlm_k9",
+        "frames": 60
+      }
+    ],
+    "pdf_sha256": "0a4436670210cb9a12c5db1c6b4d6d2555a2455a43d0fa708881c92315cc3a40",
+    "contacts": [
+      "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\watershed_temporal\\selection_images\\batch__20261018T180612187685Z\\relatorios\\contato_01.png"
+    ],
+    "visual_review": {
+      "status": "all_pages_visually_checked",
+      "pages": 5,
+      "page_image_sha256": {
+        "pagina_01.png": "e310fb113940e1204875f14aa9dbba95f38fd3a6c90e99586d8a8165d7ef921a",
+        "pagina_02.png": "2e7d73dc73d610c9503bff4fd5b0a551dbe1e640f9c2b5b8ccbe3d3648faa0e3",
+        "pagina_03.png": "4c182966bbd9d14a46ed40ea927ca2a8ab21e4200d0eebe367fc626ef853bb20",
+        "pagina_04.png": "63ee89cc9d0a28110db64896f471b82c547b0d33ecf916724d1120ce8965f4ea",
+        "pagina_05.png": "c7f07183f83c4b23acb90cc0af75fba6c85b7418ffb0a0965c338e502591b8ea"
+      }
+    }
+  },
+  "limiarizacao_classico/selection_images": {
+    "status": "complete",
+    "conditions": [
+      {
+        "id": "k1",
+        "frames": 60
+      },
+      {
+        "id": "nlm_k9",
+        "frames": 60
+      },
+      {
+        "id": "nlm_k7",
+        "frames": 60
+      }
+    ],
+    "pdf_sha256": "ba9133644e11c884f1b26b7de98e14184c387e636dcb47f18864ad2495faa839",
+    "contacts": [
+      "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\limiarizacao_temporal\\selection_images\\batch__20261018T180458926952Z\\relatorios\\contato_01.png"
+    ],
+    "visual_review": {
+      "status": "all_pages_visually_checked",
+      "pages": 5,
+      "page_image_sha256": {
+        "pagina_01.png": "e695c40ca5d22cd6ac173bb6f13428afbc5b080797c61e7758a9788b61988a7d",
+        "pagina_02.png": "fa4efdf29412ead3def4e831c443ff8a26bed6b15bbc6b2039d577552e7dca69",
+        "pagina_03.png": "5262fc33e078d2dd2afd6f23d18b5d0736f78ed3680bebe4233c891c4913dd3f",
+        "pagina_04.png": "982ad2eba9d28a1a284704aaec30c29649fe6c8de5f4eee390dc1257b1d5ec21",
+        "pagina_05.png": "08e3661961f6b997096f6ccbbe0f5a707530ab2affd1565d00112bd9d6b2999a"
+      }
+    }
+  },
+  "blobs_classico/selection_images": {
+    "status": "complete",
+    "conditions": [
+      {
+        "id": "k1",
+        "frames": 60
+      },
+      {
+        "id": "aligned_mean_k9",
+        "frames": 60
+      },
+      {
+        "id": "aligned_median_k9",
+        "frames": 60
+      }
+    ],
+    "pdf_sha256": "edcafa53f06ff5924367a416329d60b4b9bcefde867b74e25da23dabb499b3ce",
+    "contacts": [
+      "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\blobs_temporal\\selection_images\\batch__20261018T180458927025Z\\relatorios\\contato_01.png"
+    ],
+    "visual_review": {
+      "status": "all_pages_visually_checked",
+      "pages": 5,
+      "page_image_sha256": {
+        "pagina_01.png": "cb0fedb6c023b5febe5df55d1bc969d29822ac37324e9f196b370658f3273fe3",
+        "pagina_02.png": "b6ce52acb130b201cbbecf4d0102935f21f13c7ad7e97263bce8f2a6bf70a7ad",
+        "pagina_03.png": "4ecf8d12c986d2ab7ddc35e6f5eb7a0ba2af5b5a21663e1a5c2c3f7361e1eafd",
+        "pagina_04.png": "01d0a9b706c93c5754edc9eac8477033168e7f2b38d716e5473cc00fbe443581",
+        "pagina_05.png": "1a8a300df923c951424e1b9f954b54c1094d9808ab622037f3ee1c24f391335e"
+      }
+    }
+  },
+  "limiarizacao_hibrido/selection_images": {
+    "status": "complete",
+    "conditions": [
+      {
+        "id": "k1",
+        "frames": 60
+      },
+      {
+        "id": "aligned_median_k9",
+        "frames": 60
+      },
+      {
+        "id": "aligned_median_k7",
+        "frames": 60
+      }
+    ],
+    "pdf_sha256": "7c7fcb1c7a73ccf1fc9d2d0999aada09b3486fcd79e932375aa5f3284246ad36",
+    "contacts": [
+      "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\limiarizacao_hibrido_temporal\\selection_images\\batch__20261018T180458927021Z\\relatorios\\contato_01.png"
+    ],
+    "visual_review": {
+      "status": "all_pages_visually_checked",
+      "pages": 5,
+      "page_image_sha256": {
+        "pagina_01.png": "db4910111ff85df9750d4bbcf7181469efcec272efbc1e53600575189dae029c",
+        "pagina_02.png": "cafeb73c98765f45d42b226ffd0bff942fef224b3cdca3d7be66164f02234496",
+        "pagina_03.png": "526065d0f619f02634d57f0b15fed09a1958add68e3caa13cf28af967e96e9e3",
+        "pagina_04.png": "4e7a1d106ec7b9d7a5c4ebda40d4305dcba22dbf1870a46181ec4af42026c0dd",
+        "pagina_05.png": "4838811f3fc0a3bc8389e43837a5b4ce6ceecd91671f844c8d115a98c6fefc8f"
+      }
+    }
+  },
+  "watershed_hibrido/selection_images": {
+    "status": "complete",
+    "conditions": [
+      {
+        "id": "k1",
+        "frames": 60,
+        "predictions": 569
+      },
+      {
+        "id": "extreme_k7",
+        "frames": 60,
+        "predictions": 538
+      },
+      {
+        "id": "nlm_k9",
+        "frames": 60,
+        "predictions": 643
+      }
+    ],
+    "pdf_sha256": "8c03dcf007aaa301fcb70835794569d1cd024b75172e787c1354e15b027d2701",
+    "contacts": [
+      "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\watershed_hibrido_temporal\\selection_images\\batch__20261018T180859024940Z\\relatorios\\contato_01.png"
+    ],
+    "visual_review": {
+      "status": "all_pages_visually_checked",
+      "pages": 5,
+      "page_image_sha256": {
+        "pagina_01.png": "c30c92ef01bcb9a752e67947c4ff694b8c624684ad79b532928d4df6549b83f3",
+        "pagina_02.png": "66a3c5444859f6ca306088d6f9493d11e8cdf700b5de71f6e8e1297de596a1b9",
+        "pagina_03.png": "c50f4cf77a4b3694d7bebe88354b3acd7e326299f5984823f45b0af839e63224",
+        "pagina_04.png": "9f0ab82c4ef60789fd775da01ebdffa5caa9919c4fbf028ecc75d5dfb2d3d8d2",
+        "pagina_05.png": "e6e8445726062f607ab5df076ec73b8427dfb487cf58f36ee1bb252abde632a1"
+      }
+    }
+  }
+}

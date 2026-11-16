@@ -11,7 +11,7 @@ import tempfile
 import unittest
 from unittest.mock import patch
 
-from analise import relatorio_selecao_blobs as relatorio
+from scripts.analise import relatorio_selecao_blobs as relatorio
 from scripts.testes.test_relatorio_rodada_blobs import _metricas
 
 

@@ -1,0 +1,509 @@
+{
+  "status": "complete",
+  "checks": [
+    {
+      "track": "limiarizacao_classico/round0",
+      "samples": 133,
+      "conditions": 1,
+      "images": 133,
+      "pdf_pages": 5,
+      "source_data_verified": true,
+      "metrics_recomputed": true,
+      "case_audit_verified": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round0",
+      "samples": 133,
+      "conditions": 2,
+      "images": 266,
+      "pdf_pages": 5,
+      "source_data_verified": true,
+      "metrics_recomputed": true,
+      "case_audit_verified": true
+    },
+    {
+      "track": "blobs_classico/round0",
+      "samples": 133,
+      "conditions": 2,
+      "images": 266,
+      "pdf_pages": 5,
+      "source_data_verified": true,
+      "metrics_recomputed": true,
+      "case_audit_verified": true
+    },
+    {
+      "track": "blobs_hibrido/round0",
+      "samples": 133,
+      "conditions": 2,
+      "images": 266,
+      "pdf_pages": 5,
+      "source_data_verified": true,
+      "metrics_recomputed": true,
+      "case_audit_verified": true
+    },
+    {
+      "track": "watershed_classico/round0",
+      "samples": 133,
+      "conditions": 1,
+      "images": 133,
+      "pdf_pages": 5,
+      "source_data_verified": true,
+      "metrics_recomputed": true,
+      "case_audit_verified": true
+    },
+    {
+      "track": "watershed_hibrido/round0",
+      "samples": 133,
+      "conditions": 1,
+      "images": 133,
+      "pdf_pages": 5,
+      "source_data_verified": true,
+      "metrics_recomputed": true,
+      "case_audit_verified": true
+    }
+  ],
+  "results": [
+    {
+      "track": "limiarizacao_classico/round0",
+      "condition": "k1",
+      "f1": 0.05986730442832896,
+      "small_localized": 3,
+      "small_annotations": 93,
+      "stages": {
+        "native_output": {
+          "0": {
+            "annotations": 2872,
+            "covered": 191
+          },
+          "2": {
+            "annotations": 93,
+            "covered": 3
+          }
+        },
+        "individual_output": {
+          "0": {
+            "annotations": 2872,
+            "covered": 191
+          },
+          "2": {
+            "annotations": 93,
+            "covered": 3
+          }
+        }
+      },
+      "predictions_sha256": "88b696bd34e9011db302a6d9f8d7c76571d09af6dd5ea2871dac68bab2771c56"
+    },
+    {
+      "track": "limiarizacao_hibrido/round0",
+      "condition": "k1",
+      "f1": 0.4612605379365717,
+      "small_localized": 0,
+      "small_annotations": 93,
+      "stages": {
+        "proposals": {
+          "0": {
+            "annotations": 2872,
+            "covered": 1419
+          },
+          "2": {
+            "annotations": 93,
+            "covered": 33
+          }
+        },
+        "accepted": {
+          "0": {
+            "annotations": 2872,
+            "covered": 1154
+          },
+          "2": {
+            "annotations": 93,
+            "covered": 0
+          }
+        },
+        "classified_individuals": {
+          "0": {
+            "annotations": 2872,
+            "covered": 1154
+          },
+          "2": {
+            "annotations": 93,
+            "covered": 0
+          }
+        },
+        "individual_output": {
+          "0": {
+            "annotations": 2872,
+            "covered": 1154
+          },
+          "2": {
+            "annotations": 93,
+            "covered": 0
+          }
+        }
+      },
+      "predictions_sha256": "a0331e4337ab1185c6babb29d821750afe944d20cc17e3b86305f27193c2a67e"
+    },
+    {
+      "track": "limiarizacao_hibrido/round0",
+      "condition": "aligned_median_k7",
+      "f1": 0.46892545982575023,
+      "small_localized": 0,
+      "small_annotations": 93,
+      "stages": {
+        "proposals": {
+          "0": {
+            "annotations": 2872,
+            "covered": 1426
+          },
+          "2": {
+            "annotations": 93,
+            "covered": 33
+          }
+        },
+        "accepted": {
+          "0": {
+            "annotations": 2872,
+            "covered": 1216
+          },
+          "2": {
+            "annotations": 93,
+            "covered": 0
+          }
+        },
+        "classified_individuals": {
+          "0": {
+            "annotations": 2872,
+            "covered": 1216
+          },
+          "2": {
+            "annotations": 93,
+            "covered": 0
+          }
+        },
+        "individual_output": {
+          "0": {
+            "annotations": 2872,
+            "covered": 1216
+          },
+          "2": {
+            "annotations": 93,
+            "covered": 0
+          }
+        }
+      },
+      "predictions_sha256": "a4ca7dd054213337e92bc5d9e0b75c252766543372ece05da24d906671cefc49"
+    },
+    {
+      "track": "blobs_classico/round0",
+      "condition": "k1",
+      "f1": 0.44955806156659556,
+      "small_localized": 3,
+      "small_annotations": 93,
+      "stages": {
+        "native_output": {
+          "0": {
+            "annotations": 2872,
+            "covered": 1493
+          },
+          "2": {
+            "annotations": 93,
+            "covered": 3
+          }
+        },
+        "individual_output": {
+          "0": {
+            "annotations": 2872,
+            "covered": 1475
+          },
+          "2": {
+            "annotations": 93,
+            "covered": 3
+          }
+        }
+      },
+      "predictions_sha256": "c3a3d44614e79f6ceca7c0e472cbfe5e19ffa8bbf8e2bf9069ea3c068964daa7"
+    },
+    {
+      "track": "blobs_classico/round0",
+      "condition": "aligned_median_k9",
+      "f1": 0.46250190927142204,
+      "small_localized": 3,
+      "small_annotations": 93,
+      "stages": {
+        "native_output": {
+          "0": {
+            "annotations": 2872,
+            "covered": 1531
+          },
+          "2": {
+            "annotations": 93,
+            "covered": 3
+          }
+        },
+        "individual_output": {
+          "0": {
+            "annotations": 2872,
+            "covered": 1517
+          },
+          "2": {
+            "annotations": 93,
+            "covered": 3
+          }
+        }
+      },
+      "predictions_sha256": "d4c3a174d137ad80d5b72a3a59f4143f84a41043acd4d5011a1027699832c17f"
+    },
+    {
+      "track": "blobs_hibrido/round0",
+      "condition": "k1",
+      "f1": 0.720462103973394,
+      "small_localized": 0,
+      "small_annotations": 93,
+      "stages": {
+        "proposals": {
+          "0": {
+            "annotations": 2872,
+            "covered": 2253
+          },
+          "2": {
+            "annotations": 93,
+            "covered": 7
+          }
+        },
+        "accepted": {
+          "0": {
+            "annotations": 2872,
+            "covered": 2104
+          },
+          "2": {
+            "annotations": 93,
+            "covered": 1
+          }
+        },
+        "classified_individuals": {
+          "0": {
+            "annotations": 2872,
+            "covered": 2104
+          },
+          "2": {
+            "annotations": 93,
+            "covered": 1
+          }
+        },
+        "individual_output": {
+          "0": {
+            "annotations": 2872,
+            "covered": 2070
+          },
+          "2": {
+            "annotations": 93,
+            "covered": 0
+          }
+        }
+      },
+      "predictions_sha256": "3de74410e116dd4b6dd61f70e0a64eec7ad06d6f929464456875b5fdfd9f61fb"
+    },
+    {
+      "track": "blobs_hibrido/round0",
+      "condition": "extreme_k3",
+      "f1": 0.7050311290593976,
+      "small_localized": 0,
+      "small_annotations": 93,
+      "stages": {
+        "proposals": {
+          "0": {
+            "annotations": 2872,
+            "covered": 2250
+          },
+          "2": {
+            "annotations": 93,
+            "covered": 6
+          }
+        },
+        "accepted": {
+          "0": {
+            "annotations": 2872,
+            "covered": 2145
+          },
+          "2": {
+            "annotations": 93,
+            "covered": 0
+          }
+        },
+        "classified_individuals": {
+          "0": {
+            "annotations": 2872,
+            "covered": 2145
+          },
+          "2": {
+            "annotations": 93,
+            "covered": 0
+          }
+        },
+        "individual_output": {
+          "0": {
+            "annotations": 2872,
+            "covered": 2102
+          },
+          "2": {
+            "annotations": 93,
+            "covered": 0
+          }
+        }
+      },
+      "predictions_sha256": "6d509b598578fbf158206c4df710a76f6b43bc719abcf0dd51823b43f871b545"
+    },
+    {
+      "track": "watershed_classico/round0",
+      "condition": "k1",
+      "f1": 0.41082481646753993,
+      "small_localized": 9,
+      "small_annotations": 93,
+      "stages": {
+        "native_output": {
+          "0": {
+            "annotations": 2872,
+            "covered": 1434
+          },
+          "2": {
+            "annotations": 93,
+            "covered": 9
+          }
+        },
+        "individual_output": {
+          "0": {
+            "annotations": 2872,
+            "covered": 1423
+          },
+          "2": {
+            "annotations": 93,
+            "covered": 9
+          }
+        }
+      },
+      "predictions_sha256": "e0aa0fa5b7e5c847a6834e920c61a982d2f773d0e1a329fa9df32a5ccf5efb5b"
+    },
+    {
+      "track": "watershed_hibrido/round0",
+      "condition": "k1",
+      "f1": 0.5137147335423198,
+      "small_localized": 5,
+      "small_annotations": 93,
+      "stages": {
+        "proposals": {
+          "0": {
+            "annotations": 2872,
+            "covered": 1434
+          },
+          "2": {
+            "annotations": 93,
+            "covered": 9
+          }
+        },
+        "accepted": {
+          "0": {
+            "annotations": 2872,
+            "covered": 1311
+          },
+          "2": {
+            "annotations": 93,
+            "covered": 5
+          }
+        },
+        "classified_individuals": {
+          "0": {
+            "annotations": 2872,
+            "covered": 1311
+          },
+          "2": {
+            "annotations": 93,
+            "covered": 5
+          }
+        },
+        "individual_output": {
+          "0": {
+            "annotations": 2872,
+            "covered": 1311
+          },
+          "2": {
+            "annotations": 93,
+            "covered": 5
+          }
+        }
+      },
+      "predictions_sha256": "22248888fba29eabf623704d8d32c29b2ccb34c2dbe19207eed1801f8245361c"
+    }
+  ],
+  "fits": 0,
+  "metric": "grouped_individuals_0_2_iou_0.5",
+  "scope": "development_frozen_full_fit_diagnostic_NOT_OOF",
+  "bounded_equivalence": {
+    "cases": [
+      {
+        "track": "limiarizacao_classico",
+        "condition": "k1",
+        "sample": "15:0",
+        "exact": true
+      },
+      {
+        "track": "limiarizacao_hibrido",
+        "condition": "k1",
+        "sample": "15:0",
+        "exact": true
+      },
+      {
+        "track": "limiarizacao_hibrido",
+        "condition": "aligned_median_k7",
+        "sample": "15:0",
+        "exact": true
+      },
+      {
+        "track": "blobs_classico",
+        "condition": "k1",
+        "sample": "15:0",
+        "exact": true
+      },
+      {
+        "track": "blobs_classico",
+        "condition": "aligned_median_k9",
+        "sample": "15:0",
+        "exact": true
+      },
+      {
+        "track": "blobs_hibrido",
+        "condition": "k1",
+        "sample": "15:0",
+        "exact": true
+      },
+      {
+        "track": "blobs_hibrido",
+        "condition": "extreme_k3",
+        "sample": "15:0",
+        "exact": true
+      },
+      {
+        "track": "watershed_classico",
+        "condition": "k1",
+        "sample": "15:0",
+        "exact": true
+      },
+      {
+        "track": "watershed_hibrido",
+        "condition": "k1",
+        "sample": "15:0",
+        "exact": true
+      }
+    ],
+    "scope": "one_development_frame_per_condition_not_full_dataset"
+  },
+  "visual_review_pages": 30,
+  "tests_passed": 21,
+  "gallery_browser_interaction": "not_verified",
+  "review_resolved": [
+    "namespace paths",
+    "frozen bindings",
+    "aggregation and environment",
+    "per-GT stage coverage and matching",
+    "binary subtype classification not applicable"
+  ]
+}

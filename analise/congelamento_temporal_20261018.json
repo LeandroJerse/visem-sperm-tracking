@@ -1,0 +1,79 @@
+{
+  "status": "all_six_freezes_precede_all_six_final_plans",
+  "tracks": {
+    "limiarizacao_classico": {
+      "winner": "k1",
+      "freeze_file": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\limiarizacao_temporal\\selecao\\batch__20261018T181231693614Z\\congelamento.json",
+      "freeze_sha256": "abce781dc0a40a87b466938a32416581f62263ef011033300dd34045174b3276",
+      "selection_summary_sha256": "878182e375b4fd19718a617e71e1e0e11b60806e9220b1ed34b306db6a589cb9",
+      "freeze_mtime_ns": 1792364777564742300
+    },
+    "limiarizacao_hibrido": {
+      "winner": "aligned_median_k7",
+      "freeze_file": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\limiarizacao_hibrido_temporal\\selecao\\batch__20261018T181231693629Z\\congelamento.json",
+      "freeze_sha256": "4b2e019c6dff81ceb048f7bf0f3445bd90c2e4cdd0d57b0068f62ca5e3966d36",
+      "selection_summary_sha256": "0e9088bb5cc2f09bd98220c7f993f4260b3962d808ad09ace46b7797a49473f9",
+      "freeze_mtime_ns": 1792364777571734700
+    },
+    "blobs_classico": {
+      "winner": "aligned_median_k9",
+      "freeze_file": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\blobs_temporal\\selecao\\batch__20261018T181231693660Z\\congelamento.json",
+      "freeze_sha256": "3fd340261dac415c267ac48d9f04717de5622ebf5b37f2d0c279470489103718",
+      "selection_summary_sha256": "e1622c164af87130dc0cef84a91fbb765bce36b1f9009f0aee2f5acea86a4c19",
+      "freeze_mtime_ns": 1792364777576745100
+    },
+    "blobs_hibrido": {
+      "winner": "extreme_k3",
+      "freeze_file": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\blobs_hibrido_temporal\\selecao\\batch__20261018T181231693594Z\\congelamento.json",
+      "freeze_sha256": "04da4385b3d7cca202934ba247a55b2e13270e996c85f603849895e730d3a9f3",
+      "selection_summary_sha256": "7b0564103743e1e458fbae6b0b6a58b6b33b85a36948a0dcbd0215a5c46f6c25",
+      "freeze_mtime_ns": 1792364777581740900
+    },
+    "watershed_classico": {
+      "winner": "k1",
+      "freeze_file": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\watershed_temporal\\selecao\\batch__20261018T182642915894Z\\congelamento.json",
+      "freeze_sha256": "4371c3c61f4934ab77b7bf40a43986197d042e94f9b46df58794ddbf3177570c",
+      "selection_summary_sha256": "1a8ca390c77fa54e10a44e52766e763e34c42ef7ce4d050aa4276febfe2286e6",
+      "freeze_mtime_ns": 1792364777585734900
+    },
+    "watershed_hibrido": {
+      "winner": "k1",
+      "freeze_file": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\watershed_hibrido_temporal\\selecao\\batch__20261018T202346085008Z\\congelamento.json",
+      "freeze_sha256": "eb7b3a4e6b782561971f7a5fe067c4df264b289b48801057ff1a727e6e701f08",
+      "selection_summary_sha256": "6afc394b861bc228d6765b391d2129507aa1ad5fd0aa486c96b59ea859458f28",
+      "freeze_mtime_ns": 1792364777589728800
+    }
+  },
+  "final_plans_checked": {
+    "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\blobs_hibrido_temporal\\final\\batch__20261018T230718785544Z\\plano.json": {
+      "track": "blobs_hibrido",
+      "all_six_freezes_precede_plan": true,
+      "plan_sha256": "6a39c966895421ab76f25c95edbec6e38d3470c6ff40c1832600236e7beff907"
+    },
+    "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\blobs_temporal\\final\\batch__20261018T230718785425Z\\plano.json": {
+      "track": "blobs_classico",
+      "all_six_freezes_precede_plan": true,
+      "plan_sha256": "d1c47b5c7b244096c3f2a14c67ac7fc3e9c3d3af245655b778dcb8b0ccee0ff4"
+    },
+    "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\limiarizacao_hibrido_temporal\\final\\batch__20261018T230718785502Z\\plano.json": {
+      "track": "limiarizacao_hibrido",
+      "all_six_freezes_precede_plan": true,
+      "plan_sha256": "5449c03a2ba6fe94867d91383f94daed8e558d2005b66f3450ba1433ae33b54c"
+    },
+    "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\limiarizacao_temporal\\final\\batch__20261018T230718785447Z\\plano.json": {
+      "track": "limiarizacao_classico",
+      "all_six_freezes_precede_plan": true,
+      "plan_sha256": "f881b32e329117c65930b7b88e0ca61db13d9bd15ab2ecd9c69903eea492dee7"
+    },
+    "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\watershed_temporal\\final\\batch__20261018T232040710416Z\\plano.json": {
+      "track": "watershed_classico",
+      "all_six_freezes_precede_plan": true,
+      "plan_sha256": "0309d5579594349f5c7891da2147a9818d246a87489166be0710cb6d23d7e215"
+    },
+    "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\watershed_hibrido_temporal\\final\\batch__20261019T011037282640Z\\plano.json": {
+      "track": "watershed_hibrido",
+      "all_six_freezes_precede_plan": true,
+      "plan_sha256": "191e464b7117d2f46f6d3d633cbadeaf9299fc1a21d29562fab35388717a7d53"
+    }
+  }
+}

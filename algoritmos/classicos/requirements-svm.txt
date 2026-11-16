@@ -1,0 +1,7 @@
+# Tested environment for the optional threshold + SVM workflow.
+numpy==2.3.3
+opencv-python==4.13.0.92
+scipy==1.16.2
+scikit-learn==1.7.2
+joblib==1.5.2
+threadpoolctl==3.7.0

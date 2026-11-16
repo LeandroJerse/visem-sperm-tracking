@@ -8,7 +8,7 @@ from io import StringIO
 from pathlib import Path
 import sys
 
-from analise.avaliacao_individuos import CRITERIOS
+from scripts.analise.avaliacao_individuos import CRITERIOS
 from scripts.blobs import planejamento as p
 from scripts.blobs import planejamento_selecao as selecao
 from scripts.blobs.executar_inspecao import colunas_metricas

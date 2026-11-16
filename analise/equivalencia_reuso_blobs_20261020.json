@@ -1,0 +1,29 @@
+{
+  "status": "complete",
+  "samples": 60,
+  "proof": {
+    "aliases": {
+      "r4c01": "frozen"
+    },
+    "source_hashes": {
+      "algoritmos/classicos/__init__.py": "9561b25bdb68eebc8edee1d65cbfe4968cbb76f2b8286c7c97edbb821a784aff",
+      "algoritmos/classicos/blobs.py": "d7d46bf57b5c38128e40c367618342c51390dbed0406b98e9ad7004dfc4fd1b2",
+      "algoritmos/classicos/caixas_blobs.py": "977bae4dc5749a9bdc62ad82514c026eba79a3cf85b9c29b6c784d97f795c52d",
+      "algoritmos/classicos/classificacao.py": "58936e3a8ca055ca2ad1f4e842fac82a3e48f79fdf1450c7d28c59905370e860",
+      "algoritmos/classicos/comum.py": "40e3a57650590d3193fd1d5f1eee14ce5e5de24bd6330fdb30fe9503813621f5",
+      "algoritmos/classicos/limiarizacao.py": "8cabee194a621fa2df10e6805edbf3b9c416964540950f2de98fdb0a35e768b5",
+      "algoritmos/classicos/limiarizacao_hibrida.py": "9eb268a1f2d99e556854e7931f18c30588d519c50d2d83075d17a946e736f115",
+      "algoritmos/classicos/svm_limiarizacao.py": "8283fd4457f76efe62279efe057a4618bdd60caf5082acf7fb08ac9158e4835a",
+      "algoritmos/classicos/temporal.py": "ae688aa1eb3f7bec63f3a4b5e00e9c55199cb823a006fbc97d6486a710083010",
+      "algoritmos/classicos/variantes_blobs.py": "37ec555ed28df94bcd0ba1087f2faad8d51d8147b68f4a1b9c5dcc14915536b5",
+      "algoritmos/classicos/variantes_watershed.py": "cb21a96fa254d628b6ef72119f47abb6aaec00d00c0981db3950c39f08d2d700",
+      "algoritmos/classicos/watershed.py": "924f8282c0d0531b1551af360e96183e1b7fb1770c1c344b1b77b8c7ba70fca8",
+      "algoritmos/hibridos/comum.py": "5d5e75519ad49a7d94f34d8002eb071c628b9f9f57d255a1342b97aef58cb027",
+      "algoritmos/temporal/__init__.py": "e118a9f3c0fb5c7a336d66ff9b15cc9e9ca915410fb50ca8faa67894d767c1e0",
+      "algoritmos/temporal/agregacao.py": "c10b37566a2277bd59667ada1945642783481b9ca82ed02170612041d6f60340"
+    },
+    "reason": "Same native detector, effective temporal parameters, no proposal or box changes.",
+    "mode": "identical_condition_replay",
+    "new_inference": false
+  }
+}

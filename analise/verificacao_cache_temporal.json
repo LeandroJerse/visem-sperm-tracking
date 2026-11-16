@@ -1,0 +1,28 @@
+{
+  "checks": [
+    {
+      "track": "limiarizacao_classico",
+      "exact": true
+    },
+    {
+      "track": "limiarizacao_hibrido",
+      "exact": true
+    },
+    {
+      "track": "blobs_classico",
+      "exact": true
+    },
+    {
+      "track": "blobs_hibrido",
+      "exact": true
+    },
+    {
+      "track": "watershed_classico",
+      "exact": true
+    },
+    {
+      "track": "watershed_hibrido",
+      "exact": true
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "limiarizacao_classico/round0": {
+    "compared_to": "limiarizacao_classico/round1",
+    "cases": 9,
+    "exact_fields": [
+      "boxes",
+      "labels",
+      "scores",
+      "annotations"
+    ]
+  },
+  "limiarizacao_hibrido/round0": {
+    "compared_to": "limiarizacao_hibrido/round1",
+    "cases": 9,
+    "exact_fields": [
+      "boxes",
+      "labels",
+      "scores",
+      "annotations"
+    ]
+  },
+  "blobs_classico/round0": {
+    "compared_to": "blobs_classico/round1",
+    "cases": 9,
+    "exact_fields": [
+      "boxes",
+      "labels",
+      "scores",
+      "annotations"
+    ]
+  },
+  "blobs_hibrido/round0": {
+    "compared_to": "blobs_hibrido/round1",
+    "cases": 9,
+    "exact_fields": [
+      "boxes",
+      "labels",
+      "scores",
+      "annotations"
+    ]
+  },
+  "watershed_classico/round0": {
+    "compared_to": "watershed_classico/round1",
+    "cases": 9,
+    "exact_fields": [
+      "boxes",
+      "labels",
+      "scores",
+      "annotations"
+    ]
+  },
+  "watershed_hibrido/round0": {
+    "compared_to": "watershed_hibrido/round1",
+    "cases": 9,
+    "exact_fields": [
+      "boxes",
+      "labels",
+      "scores",
+      "annotations"
+    ]
+  },
+  "limiarizacao_classico/round2": {
+    "compared_to": "limiarizacao_classico/round1",
+    "cases": 133,
+    "exact_fields": [
+      "boxes",
+      "labels",
+      "scores",
+      "annotations"
+    ]
+  },
+  "limiarizacao_hibrido/round2": {
+    "compared_to": "limiarizacao_hibrido/round1",
+    "cases": 133,
+    "exact_fields": [
+      "boxes",
+      "labels",
+      "scores",
+      "annotations"
+    ]
+  },
+  "blobs_classico/round2": {
+    "compared_to": "blobs_classico/round1",
+    "cases": 133,
+    "exact_fields": [
+      "boxes",
+      "labels",
+      "scores",
+      "annotations"
+    ]
+  },
+  "blobs_hibrido/round2": {
+    "compared_to": "blobs_hibrido/round1",
+    "cases": 133,
+    "exact_fields": [
+      "boxes",
+      "labels",
+      "scores",
+      "annotations"
+    ]
+  },
+  "watershed_classico/round2": {
+    "compared_to": "watershed_classico/round1",
+    "cases": 133,
+    "exact_fields": [
+      "boxes",
+      "labels",
+      "scores",
+      "annotations"
+    ]
+  },
+  "watershed_hibrido/round2": {
+    "compared_to": "watershed_hibrido/round1",
+    "cases": 133,
+    "exact_fields": [
+      "boxes",
+      "labels",
+      "scores",
+      "annotations"
+    ]
+  },
+  "limiarizacao_classico/round3": {
+    "compared_to": "limiarizacao_classico/round1",
+    "cases": 133,
+    "exact_fields": [
+      "boxes",
+      "labels",
+      "scores",
+      "annotations"
+    ]
+  },
+  "limiarizacao_hibrido/round3": {
+    "compared_to": "limiarizacao_hibrido/round1",
+    "cases": 133,
+    "exact_fields": [
+      "boxes",
+      "labels",
+      "scores",
+      "annotations"
+    ]
+  },
+  "blobs_classico/round3": {
+    "compared_to": "blobs_classico/round1",
+    "cases": 133,
+    "exact_fields": [
+      "boxes",
+      "labels",
+      "scores",
+      "annotations"
+    ]
+  },
+  "blobs_hibrido/round3": {
+    "compared_to": "blobs_hibrido/round1",
+    "cases": 133,
+    "exact_fields": [
+      "boxes",
+      "labels",
+      "scores",
+      "annotations"
+    ]
+  },
+  "watershed_classico/round3": {
+    "compared_to": "watershed_classico/round1",
+    "cases": 133,
+    "exact_fields": [
+      "boxes",
+      "labels",
+      "scores",
+      "annotations"
+    ]
+  },
+  "watershed_hibrido/round3": {
+    "compared_to": "watershed_hibrido/round1",
+    "cases": 133,
+    "exact_fields": [
+      "boxes",
+      "labels",
+      "scores",
+      "annotations"
+    ]
+  }
+}

@@ -1,0 +1,254 @@
+{
+  "schema_version": 1,
+  "round": 0,
+  "family": "watershed",
+  "variant": "hibrido",
+  "reference": {
+    "id": "watershed/hybrid/20261018T132347371907Z/s000",
+    "family": "watershed",
+    "variant": "hibrido",
+    "loader": "algoritmos.hibridos.watershed",
+    "config": {
+      "family": "watershed",
+      "id": "control",
+      "classic": {
+        "id": "s063",
+        "bloco": "selecao",
+        "parametros": {
+          "watershed": {
+            "segmentacao": {
+              "metodo": "otsu",
+              "polaridade": "claro",
+              "limiar_manual": null,
+              "abertura": {
+                "forma": "elipse",
+                "tamanho": 3,
+                "iteracoes": 0
+              },
+              "fechamento": {
+                "forma": "retangulo",
+                "tamanho": 5,
+                "iteracoes": 1
+              },
+              "conectividade": 8,
+              "area_minima": 120,
+              "area_maxima": 5000,
+              "classificacao": {
+                "area_maxima_pequeno": 120,
+                "area_minima_aglomerado": 900
+              }
+            },
+            "fracao_semente": 0.75,
+            "politica_aglomerados": "separar"
+          },
+          "deslocamento_otsu": -10
+        },
+        "parametros_sha256": "459234c1d83ca96fe5a61b0edb02421329da0ec30b030400eada1f1900210a53",
+        "origens": [
+          {
+            "rodada": "round2",
+            "configuracao_id": "r2c19",
+            "pasta": "resultados/frame-to-frame/watershed/round2/batch__20260921T161513364669Z/r2c19__otsu-dm10-claro-s0.75-separar-amin120-fec5__cfg-459234c1d83c__20260921T161513364669Z",
+            "arquivo": "resultados/frame-to-frame/watershed/round2/batch__20260921T161513364669Z/r2c19__otsu-dm10-claro-s0.75-separar-amin120-fec5__cfg-459234c1d83c__20260921T161513364669Z/configuracao.json",
+            "sha256": "5951906118a75f5f0ee2ab60c8aa49a1c053b4d9007969e29a4be3de9a90fe28",
+            "copia": "round2/configuracoes/r2c19.json"
+          }
+        ]
+      }
+    },
+    "config_sha256": "94f18188f10dc58b00a681068d173889b12988433ae1aebec0b6ce6af841ab6e",
+    "model_path": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\classe0\\batch__20261018T132238524918Z\\s000",
+    "model_sha256": "5809bf64fb7c9823996a63442087f8c93724c28fba5b91f6ba4ab78ef6c9623f",
+    "metadata_sha256": "bacef8c733a2cd02d874b03b44373f86eb24cb331efcd854c481be325492f72c"
+  },
+  "conditions": [
+    {
+      "id": "k1",
+      "k": 1,
+      "method": "mean",
+      "family": "watershed",
+      "variant": "hibrido",
+      "reference_id": "watershed/hybrid/20261018T132347371907Z/s000",
+      "polarity": "bright"
+    }
+  ],
+  "criterion": "grouped_individuals_0_2_iou_0.50",
+  "evaluation_scope": "apparent_development",
+  "seed": 42,
+  "samples": [
+    {
+      "participant": "11",
+      "split": "train",
+      "video_path": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\bases_de_dados\\visem_tracking\\dataset\\Train\\11\\11.mp4",
+      "video_sha256": "cdc9212d853aff3f13dbfe16c3ffe593704e3f34de72c8ebd0b43222497677ce",
+      "width": 640,
+      "height": 480,
+      "fps": 49.0,
+      "frame_count": 1470,
+      "frame_index": 0,
+      "image_path": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\bases_de_dados\\visem_tracking\\dataset\\Train\\11\\images\\11_frame_0.jpg",
+      "annotation_path": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\bases_de_dados\\visem_tracking\\dataset\\Train\\11\\labels\\11_frame_0.txt",
+      "id": "11:0",
+      "exposure_history": "Dados previamente usados em experimentos do projeto. IDs de participante mapeados por videos.csv do VISEM; coincidem com IDs de video. Divisao aprovada: treino 11,15,19,21,22,23,35,36,60; validacao 12,30,47. Nao representa teste inedito. Extracao autorizada apenas no treino; treinamento ainda nao autorizado.",
+      "image_sha256": "2c0d7438a7cb7fae69b4800fa521538fc425a3d9f05c2b2a62fca1c2a722015e",
+      "annotation_sha256": "a3850201386afec0c7182f393066c4c8781cd22c5c3f0c643ec6c90ced74d1e6"
+    },
+    {
+      "participant": "15",
+      "split": "train",
+      "video_path": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\bases_de_dados\\visem_tracking\\dataset\\Train\\15\\15.mp4",
+      "video_sha256": "dae385120db011125c984ab12062bd5af6697f47c16cc256693ca43363eaff45",
+      "width": 640,
+      "height": 480,
+      "fps": 49.0,
+      "frame_count": 1470,
+      "frame_index": 0,
+      "image_path": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\bases_de_dados\\visem_tracking\\dataset\\Train\\15\\images\\15_frame_0.jpg",
+      "annotation_path": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\bases_de_dados\\visem_tracking\\dataset\\Train\\15\\labels\\15_frame_0.txt",
+      "id": "15:0",
+      "exposure_history": "Dados previamente usados em experimentos do projeto. IDs de participante mapeados por videos.csv do VISEM; coincidem com IDs de video. Divisao aprovada: treino 11,15,19,21,22,23,35,36,60; validacao 12,30,47. Nao representa teste inedito. Extracao autorizada apenas no treino; treinamento ainda nao autorizado.",
+      "image_sha256": "6e2e737d1d801908569cca4b004f48b48591935dc33e127a1647a3efc8ef8be6",
+      "annotation_sha256": "f095080520d7b7feeda76cc0c9883a02b62270452f7d52da631bc9b3fcb45d9d"
+    },
+    {
+      "participant": "19",
+      "split": "train",
+      "video_path": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\bases_de_dados\\visem_tracking\\dataset\\Train\\19\\19.mp4",
+      "video_sha256": "45cd94aa64034e8e6a8bcbcb1aa467218c1f6bc89ece8d4044b4487d3a98f3ea",
+      "width": 640,
+      "height": 480,
+      "fps": 49.0,
+      "frame_count": 1470,
+      "frame_index": 0,
+      "image_path": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\bases_de_dados\\visem_tracking\\dataset\\Train\\19\\images\\19_frame_0.jpg",
+      "annotation_path": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\bases_de_dados\\visem_tracking\\dataset\\Train\\19\\labels\\19_frame_0.txt",
+      "id": "19:0",
+      "exposure_history": "Dados previamente usados em experimentos do projeto. IDs de participante mapeados por videos.csv do VISEM; coincidem com IDs de video. Divisao aprovada: treino 11,15,19,21,22,23,35,36,60; validacao 12,30,47. Nao representa teste inedito. Extracao autorizada apenas no treino; treinamento ainda nao autorizado.",
+      "image_sha256": "90573fdad5d63349fc90d100ff77201eb1b36f3cd76cdc8fbc0d3a6b33a8cb6a",
+      "annotation_sha256": "fc8e45c667ae0ae930e0c9ab9c3926fbeec025a3e90a22b1220538b2340a963c"
+    },
+    {
+      "participant": "21",
+      "split": "train",
+      "video_path": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\bases_de_dados\\visem_tracking\\dataset\\Train\\21\\21.mp4",
+      "video_sha256": "9c282df790316e4f993794434d2c92bed34303a584ea376eb94052000a54afcf",
+      "width": 640,
+      "height": 480,
+      "fps": 49.0,
+      "frame_count": 1470,
+      "frame_index": 0,
+      "image_path": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\bases_de_dados\\visem_tracking\\dataset\\Train\\21\\images\\21_frame_0.jpg",
+      "annotation_path": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\bases_de_dados\\visem_tracking\\dataset\\Train\\21\\labels\\21_frame_0.txt",
+      "id": "21:0",
+      "exposure_history": "Dados previamente usados em experimentos do projeto. IDs de participante mapeados por videos.csv do VISEM; coincidem com IDs de video. Divisao aprovada: treino 11,15,19,21,22,23,35,36,60; validacao 12,30,47. Nao representa teste inedito. Extracao autorizada apenas no treino; treinamento ainda nao autorizado.",
+      "image_sha256": "dea8bf8f8412cfb64fd048c50898055dde391ccbdb37d7fadae2fa3f75a7d793",
+      "annotation_sha256": "546a02693db5fed609982eccc1cc8facb8bfe221d674e01ace4fc6b3bd9f4dc9"
+    },
+    {
+      "participant": "22",
+      "split": "train",
+      "video_path": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\bases_de_dados\\visem_tracking\\dataset\\Train\\22\\22.mp4",
+      "video_sha256": "0fe8ad1fa6f87e6144a650d66b1b324c6154c5c7343c8c8de65db8dc57a994f9",
+      "width": 640,
+      "height": 480,
+      "fps": 49.0,
+      "frame_count": 1470,
+      "frame_index": 0,
+      "image_path": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\bases_de_dados\\visem_tracking\\dataset\\Train\\22\\images\\22_frame_0.jpg",
+      "annotation_path": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\bases_de_dados\\visem_tracking\\dataset\\Train\\22\\labels\\22_frame_0.txt",
+      "id": "22:0",
+      "exposure_history": "Dados previamente usados em experimentos do projeto. IDs de participante mapeados por videos.csv do VISEM; coincidem com IDs de video. Divisao aprovada: treino 11,15,19,21,22,23,35,36,60; validacao 12,30,47. Nao representa teste inedito. Extracao autorizada apenas no treino; treinamento ainda nao autorizado.",
+      "image_sha256": "ffb301755627b8e5821c186ebefed6b66a953d8765b3e2ffe9deca503b1d9d56",
+      "annotation_sha256": "3cf65759b6ec83f5824a928e7b2a2e0672dd66c5137dbe979330c8d6d419ad1f"
+    },
+    {
+      "participant": "23",
+      "split": "train",
+      "video_path": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\bases_de_dados\\visem_tracking\\dataset\\Train\\23\\23.mp4",
+      "video_sha256": "e94de56e35ff8602910893328967a0af53fdc5a2bb984903b72325b61e34150e",
+      "width": 640,
+      "height": 480,
+      "fps": 49.0,
+      "frame_count": 1470,
+      "frame_index": 0,
+      "image_path": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\bases_de_dados\\visem_tracking\\dataset\\Train\\23\\images\\23_frame_0.jpg",
+      "annotation_path": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\bases_de_dados\\visem_tracking\\dataset\\Train\\23\\labels\\23_frame_0.txt",
+      "id": "23:0",
+      "exposure_history": "Dados previamente usados em experimentos do projeto. IDs de participante mapeados por videos.csv do VISEM; coincidem com IDs de video. Divisao aprovada: treino 11,15,19,21,22,23,35,36,60; validacao 12,30,47. Nao representa teste inedito. Extracao autorizada apenas no treino; treinamento ainda nao autorizado.",
+      "image_sha256": "2d657f99032045f0d694f97dbc3a93f4a4eb4428eee26fb1a3d713e6cbbe9a9d",
+      "annotation_sha256": "1cfeef0877908d8ac519ed754d74ebcf44cb68b34849b7e083f6cbb3954061b8"
+    },
+    {
+      "participant": "35",
+      "split": "train",
+      "video_path": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\bases_de_dados\\visem_tracking\\dataset\\Train\\35\\35.mp4",
+      "video_sha256": "ddefff029b480784cc73244ca5d823be85b07735f6a996c6b2fd11b207998de0",
+      "width": 640,
+      "height": 480,
+      "fps": 48.0,
+      "frame_count": 1440,
+      "frame_index": 0,
+      "image_path": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\bases_de_dados\\visem_tracking\\dataset\\Train\\35\\images\\35_frame_0.jpg",
+      "annotation_path": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\bases_de_dados\\visem_tracking\\dataset\\Train\\35\\labels\\35_frame_0.txt",
+      "id": "35:0",
+      "exposure_history": "Dados previamente usados em experimentos do projeto. IDs de participante mapeados por videos.csv do VISEM; coincidem com IDs de video. Divisao aprovada: treino 11,15,19,21,22,23,35,36,60; validacao 12,30,47. Nao representa teste inedito. Extracao autorizada apenas no treino; treinamento ainda nao autorizado.",
+      "image_sha256": "6c8957e2be81ef1e0911b9d6a630f04a72fd945926f647c443369ba59c2fa393",
+      "annotation_sha256": "1bc808006000366627c9f3d0e7b3f2623b935b99d42f737972d0354eaf167e4c"
+    },
+    {
+      "participant": "36",
+      "split": "train",
+      "video_path": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\bases_de_dados\\visem_tracking\\dataset\\Train\\36\\36.mp4",
+      "video_sha256": "24c820ecf253b29727d5d28155b66e354457a775fb8a52f9c0d46ef6e3176eac",
+      "width": 640,
+      "height": 480,
+      "fps": 49.0,
+      "frame_count": 1470,
+      "frame_index": 0,
+      "image_path": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\bases_de_dados\\visem_tracking\\dataset\\Train\\36\\images\\36_frame_0.jpg",
+      "annotation_path": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\bases_de_dados\\visem_tracking\\dataset\\Train\\36\\labels\\36_frame_0.txt",
+      "id": "36:0",
+      "exposure_history": "Dados previamente usados em experimentos do projeto. IDs de participante mapeados por videos.csv do VISEM; coincidem com IDs de video. Divisao aprovada: treino 11,15,19,21,22,23,35,36,60; validacao 12,30,47. Nao representa teste inedito. Extracao autorizada apenas no treino; treinamento ainda nao autorizado.",
+      "image_sha256": "36037c35831979d29d5f1361af0a140587bf0d8ac7b4235029aa7bf142056da8",
+      "annotation_sha256": "944d55e8e751f8635804ca599483657e7560befe612e7da9454b691e270bd291"
+    },
+    {
+      "participant": "60",
+      "split": "train",
+      "video_path": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\bases_de_dados\\visem_tracking\\dataset\\Train\\60\\60.mp4",
+      "video_sha256": "1e5d59b034518d14d508da39bcb13d1ae23dacab74fcfe439dd948eb106bf685",
+      "width": 640,
+      "height": 480,
+      "fps": 49.0,
+      "frame_count": 1470,
+      "frame_index": 0,
+      "image_path": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\bases_de_dados\\visem_tracking\\dataset\\Train\\60\\images\\60_frame_0.jpg",
+      "annotation_path": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\bases_de_dados\\visem_tracking\\dataset\\Train\\60\\labels\\60_frame_0.txt",
+      "id": "60:0",
+      "exposure_history": "Dados previamente usados em experimentos do projeto. IDs de participante mapeados por videos.csv do VISEM; coincidem com IDs de video. Divisao aprovada: treino 11,15,19,21,22,23,35,36,60; validacao 12,30,47. Nao representa teste inedito. Extracao autorizada apenas no treino; treinamento ainda nao autorizado.",
+      "image_sha256": "e51508b74cc8ff33a02a2360536e3d5657b5f62365c1f7558148a0f46c64fe89",
+      "annotation_sha256": "46ba0c542ab6902bcbec7bda7b2a8d7b853240f1555b4040ebcb9f1bf56ebb03"
+    }
+  ],
+  "sources": {
+    "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\analise\\referencias_temporais_20261018.json": "7cde506ee33634c326e734db6dc9865a72b981c3edd716b5691a71aa492f8a1e",
+    "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\bases_de_dados\\visem_tracking\\dataset\\Train\\11\\11.mp4": "cdc9212d853aff3f13dbfe16c3ffe593704e3f34de72c8ebd0b43222497677ce",
+    "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\bases_de_dados\\visem_tracking\\dataset\\Train\\11\\labels\\11_frame_0.txt": "a3850201386afec0c7182f393066c4c8781cd22c5c3f0c643ec6c90ced74d1e6",
+    "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\bases_de_dados\\visem_tracking\\dataset\\Train\\15\\15.mp4": "dae385120db011125c984ab12062bd5af6697f47c16cc256693ca43363eaff45",
+    "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\bases_de_dados\\visem_tracking\\dataset\\Train\\15\\labels\\15_frame_0.txt": "f095080520d7b7feeda76cc0c9883a02b62270452f7d52da631bc9b3fcb45d9d",
+    "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\bases_de_dados\\visem_tracking\\dataset\\Train\\19\\19.mp4": "45cd94aa64034e8e6a8bcbcb1aa467218c1f6bc89ece8d4044b4487d3a98f3ea",
+    "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\bases_de_dados\\visem_tracking\\dataset\\Train\\19\\labels\\19_frame_0.txt": "fc8e45c667ae0ae930e0c9ab9c3926fbeec025a3e90a22b1220538b2340a963c",
+    "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\bases_de_dados\\visem_tracking\\dataset\\Train\\21\\21.mp4": "9c282df790316e4f993794434d2c92bed34303a584ea376eb94052000a54afcf",
+    "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\bases_de_dados\\visem_tracking\\dataset\\Train\\21\\labels\\21_frame_0.txt": "546a02693db5fed609982eccc1cc8facb8bfe221d674e01ace4fc6b3bd9f4dc9",
+    "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\bases_de_dados\\visem_tracking\\dataset\\Train\\22\\22.mp4": "0fe8ad1fa6f87e6144a650d66b1b324c6154c5c7343c8c8de65db8dc57a994f9",
+    "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\bases_de_dados\\visem_tracking\\dataset\\Train\\22\\labels\\22_frame_0.txt": "3cf65759b6ec83f5824a928e7b2a2e0672dd66c5137dbe979330c8d6d419ad1f",
+    "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\bases_de_dados\\visem_tracking\\dataset\\Train\\23\\23.mp4": "e94de56e35ff8602910893328967a0af53fdc5a2bb984903b72325b61e34150e",
+    "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\bases_de_dados\\visem_tracking\\dataset\\Train\\23\\labels\\23_frame_0.txt": "1cfeef0877908d8ac519ed754d74ebcf44cb68b34849b7e083f6cbb3954061b8",
+    "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\bases_de_dados\\visem_tracking\\dataset\\Train\\35\\35.mp4": "ddefff029b480784cc73244ca5d823be85b07735f6a996c6b2fd11b207998de0",
+    "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\bases_de_dados\\visem_tracking\\dataset\\Train\\35\\labels\\35_frame_0.txt": "1bc808006000366627c9f3d0e7b3f2623b935b99d42f737972d0354eaf167e4c",
+    "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\bases_de_dados\\visem_tracking\\dataset\\Train\\36\\36.mp4": "24c820ecf253b29727d5d28155b66e354457a775fb8a52f9c0d46ef6e3176eac",
+    "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\bases_de_dados\\visem_tracking\\dataset\\Train\\36\\labels\\36_frame_0.txt": "944d55e8e751f8635804ca599483657e7560befe612e7da9454b691e270bd291",
+    "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\bases_de_dados\\visem_tracking\\dataset\\Train\\60\\60.mp4": "1e5d59b034518d14d508da39bcb13d1ae23dacab74fcfe439dd948eb106bf685",
+    "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\bases_de_dados\\visem_tracking\\dataset\\Train\\60\\labels\\60_frame_0.txt": "46ba0c542ab6902bcbec7bda7b2a8d7b853240f1555b4040ebcb9f1bf56ebb03"
+  }
+}

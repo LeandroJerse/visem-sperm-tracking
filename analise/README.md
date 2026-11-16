@@ -3,7 +3,22 @@
 O fluxo de execução, avaliação e revisão conjunta de cada rodada está no
 [protocolo de desenvolvimento por rodadas](protocolo_rodadas.md), com fluxograma.
 
-**Etapa atual: vídeos de seleção de watershed preparados para execução.**
+**Etapa atual: avaliação final de Watershed executada e analisada.**
+A [análise final](analise_videos_final_watershed.md) registra 29.550 avaliações
+e vinte MP4s conferidos, mantendo as cinco configurações. s098 tem o maior
+F1 final (0,587248), mas a liderança muda sem o vídeo 14. O
+[PDF de sete páginas](relatorios/watershed_videos_final_20261003/analise_videos_final_watershed.pdf)
+reúne resultados, sensibilidade e limitações. O
+[plano final](plano_videos_final_watershed.md) preserva a preparação.
+
+Seleção em vídeos concluída e analisada:
+Veja a [análise dos vídeos](analise_videos_selecao_watershed.md): 29.250
+avaliações conferidas, s063 líder com F1 0,338306 e sensibilidade à composição
+dos vídeos. O [PDF de sete páginas](relatorios/watershed_videos_selecao_20261003/analise_videos_selecao_watershed.pdf)
+preserva o padrão original e acrescenta a revisão. A preparação da avaliação
+final foi posteriormente autorizada e concluída; as configurações permanecem congeladas.
+
+Histórico da preparação desta etapa:
 A [análise](analise_selecao_watershed.md) e as
 [estatísticas](estatisticas_selecao_watershed.json) registram 6.840 avaliações
 íntegras, maior F1 de 0,342956 e limitações nas caixas e cobertura de pequenos.
@@ -428,7 +443,7 @@ independência do diagnóstico de localização. Os novos testes foram apenas
 conferidos estaticamente. Para executá-los junto com os testes do avaliador:
 
 ```powershell
-& "C:\Python313\python.exe" -m unittest analise.test_avaliacao_deteccao analise.test_agregacao_deteccao
+& "C:\Python313\python.exe" -m unittest scripts.analise.test_avaliacao_deteccao scripts.analise.test_agregacao_deteccao
 ```
 
 `test_avaliacao_deteccao.py` reúne testes sintéticos, sem usar imagens da base.
@@ -436,7 +451,7 @@ Eles foram escritos para conferir as regras de associação e métricas, mas nã
 foram executados nesta implementação. Para executá-los na raiz do projeto:
 
 ```powershell
-& "C:\Python313\python.exe" -m unittest analise.test_avaliacao_deteccao
+& "C:\Python313\python.exe" -m unittest scripts.analise.test_avaliacao_deteccao
 ```
 
 A execução sobre os resultados reais também cabe ao pesquisador. A existência

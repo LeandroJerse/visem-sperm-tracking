@@ -1,0 +1,64 @@
+{
+  "status": "six_reports_corrected_active_generator_promoted_after_executor_exit_0",
+  "fixed_generator": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\scripts\\historico\\relatorios_temporais\\488db775aae61f4f4dcafa6a3ca3791e998120e01621687a065312c61b564d60\\relatorio_temporal.py",
+  "fixed_sha256": "488db775aae61f4f4dcafa6a3ca3791e998120e01621687a065312c61b564d60",
+  "active_sha256": "488db775aae61f4f4dcafa6a3ca3791e998120e01621687a065312c61b564d60",
+  "batches": {
+    "limiarizacao_classico/round0": {
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\limiarizacao_temporal\\round0\\batch__20261018T154703522627Z",
+      "previous_pdf_sha256": "b5b386637e5de55865667544de63b90b9c7c0802efa80d33daa72a09bbaad395",
+      "previous_pages": 5,
+      "new_pages": 4,
+      "content_page_images_identical": true,
+      "inputs_unchanged": true,
+      "new_pdf_sha256": "fa2267ff7e069dd76ecabcbf421c6087942ff4e965ad53819e642be448aa5d74"
+    },
+    "limiarizacao_hibrido/round0": {
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\limiarizacao_hibrido_temporal\\round0\\batch__20261018T154740137641Z",
+      "previous_pdf_sha256": "d2ee6f8349d4393c79a04d61b614ba1e72c97d3c1c5e6e1b8dc51e22bbd0d484",
+      "previous_pages": 5,
+      "new_pages": 4,
+      "content_page_images_identical": true,
+      "inputs_unchanged": true,
+      "new_pdf_sha256": "a730c958992f025e8ad39ec9b9ba2d513e41e7bc2d3b445a917a21b199ce0ce5"
+    },
+    "blobs_classico/round0": {
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\blobs_temporal\\round0\\batch__20261018T154743333781Z",
+      "previous_pdf_sha256": "168448e25368b9c73cd8d310e11d333d00e68b2bbdebac7299b704318eb39f77",
+      "previous_pages": 5,
+      "new_pages": 4,
+      "content_page_images_identical": true,
+      "inputs_unchanged": true,
+      "new_pdf_sha256": "c7e2080721e1273da069e7fd3a70354d8b36b4d99dc8689261423424a759412e"
+    },
+    "blobs_hibrido/round0": {
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\blobs_hibrido_temporal\\round0\\batch__20261018T154745194007Z",
+      "previous_pdf_sha256": "2dd5e7bd64106cdc4baca93846be670412fd46792c340b9ae8f0231da786355b",
+      "previous_pages": 5,
+      "new_pages": 4,
+      "content_page_images_identical": true,
+      "inputs_unchanged": true,
+      "new_pdf_sha256": "342227aeb7e35dc432a1ad0f19dd8260debb4630e5236ac948f25298c915d3b5"
+    },
+    "watershed_classico/round0": {
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\watershed_temporal\\round0\\batch__20261018T154747462748Z",
+      "previous_pdf_sha256": "3ad8f491748028ef59fd5091970daa00657543ca61d36d63a61d05ccbcc839ea",
+      "previous_pages": 5,
+      "new_pages": 4,
+      "content_page_images_identical": true,
+      "inputs_unchanged": true,
+      "new_pdf_sha256": "4dac680ef2f917bd730d9ba975d8f2356deae86671f2fa53400ebe9d4d174593"
+    },
+    "watershed_hibrido/round0": {
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\watershed_hibrido_temporal\\round0\\batch__20261018T154749552071Z",
+      "previous_pdf_sha256": "4b52dd45a7985adb6a234f5d88fe4b7dcc4a5d26f3d4aa7ca99d404fef77c0f9",
+      "previous_pages": 5,
+      "new_pages": 4,
+      "content_page_images_identical": true,
+      "inputs_unchanged": true,
+      "new_pdf_sha256": "aa9c523f9abeafd8cce8a7022b428cd8d314e29a06f029d3a56408f1c456496b"
+    }
+  },
+  "previous_active_sha256": "94d002663ecdad69ba1f4b1666bb296b155b58f67e514d296ecd35170762895b",
+  "promoted_at_utc": "2026-10-19T04:23:45.762541+00:00"
+}

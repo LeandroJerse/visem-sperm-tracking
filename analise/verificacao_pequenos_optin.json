@@ -1,0 +1,32 @@
+[
+  {
+    "family": "limiarizacao",
+    "condition": "k1",
+    "sample": "11:0",
+    "raw_boxes_and_final_outputs_exact": true
+  },
+  {
+    "family": "limiarizacao",
+    "condition": "aligned_median_k7",
+    "sample": "11:0",
+    "raw_boxes_and_final_outputs_exact": true
+  },
+  {
+    "family": "blobs",
+    "condition": "k1",
+    "sample": "11:0",
+    "raw_boxes_and_final_outputs_exact": true
+  },
+  {
+    "family": "blobs",
+    "condition": "extreme_k3",
+    "sample": "11:0",
+    "raw_boxes_and_final_outputs_exact": true
+  },
+  {
+    "family": "watershed",
+    "condition": "k1",
+    "sample": "11:0",
+    "raw_boxes_and_final_outputs_exact": true
+  }
+]

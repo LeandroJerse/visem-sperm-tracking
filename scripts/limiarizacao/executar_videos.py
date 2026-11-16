@@ -19,8 +19,8 @@ from zipfile import ZipFile, ZIP_DEFLATED
 RAIZ = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(RAIZ))
 
-from analise.avaliacao_deteccao import Objeto
-from analise.avaliacao_individuos import CRITERIOS, avaliar, agregar
+from scripts.analise.avaliacao_deteccao import Objeto
+from scripts.analise.avaliacao_individuos import CRITERIOS, avaliar, agregar
 from scripts.limiarizacao.inspecionar_imagem import (
     CAMPOS_ANOTACAO, CAMPOS_DETECCAO, agora, desenhar_painel, gravar_csv,
     gravar_json, ler_anotacoes, ler_configuracao, nome_configuracao,
@@ -55,9 +55,9 @@ FONTES_CODIGO = (
     "scripts/limiarizacao/reavaliar_selecao.py", "scripts/avaliacao/avaliar_imagem.py",
     "algoritmos/__init__.py", "algoritmos/classicos/__init__.py",
     "algoritmos/classicos/limiarizacao.py", "algoritmos/classicos/classificacao.py",
-    "algoritmos/classicos/comum.py", "analise/__init__.py", "analise/avaliacao_deteccao.py",
-    "analise/avaliacao_individuos.py", "analise/relatorio_rodada.py",
-    "analise/relatorio_individuos.py", "analise/relatorio_videos.py",
+    "algoritmos/classicos/comum.py", "scripts/analise/__init__.py", "scripts/analise/avaliacao_deteccao.py",
+    "scripts/analise/avaliacao_individuos.py", "scripts/analise/relatorio_rodada.py",
+    "scripts/analise/relatorio_individuos.py", "scripts/analise/relatorio_videos.py",
 )
 
 
@@ -453,7 +453,7 @@ def executar_configuracao(item: dict, config, plano: dict, pasta: Path, anotacoe
 
 
 def gerar_relatorio(pasta: Path, etapa: str | None = None) -> Path:
-    from analise.relatorio_videos import gerar_relatorio as gerar
+    from scripts.analise.relatorio_videos import gerar_relatorio as gerar
     pasta = pasta.expanduser().resolve(strict=True)
     etapas = (etapa,) if etapa is not None else ("selecao", "final")
     if (not pasta.name.startswith("batch__")
@@ -479,7 +479,7 @@ def executar(caminho_plano: Path, etapa: str = "selecao") -> Path:
         import scipy
         from algoritmos.classicos.classificacao import ConfiguracaoArea
         from algoritmos.classicos.limiarizacao import ConfiguracaoLimiarizacao, ConfiguracaoMorfologia, detectar
-        from analise.relatorio_rodada import verificar_dependencias
+        from scripts.analise.relatorio_rodada import verificar_dependencias
     except ModuleNotFoundError as erro:
         raise ValueError("Instale as dependências no Python utilizado: python -m pip install -r algoritmos/classicos/requirements.txt -r analise/requirements.txt -r analise/requirements-relatorio.txt") from erro
     dependencias_pdf = verificar_dependencias()

@@ -1,0 +1,13 @@
+{
+  "status": "resumed_and_completed",
+  "at_utc": "2026-10-19T04:24:18.368343+00:00",
+  "executor_exit_code": 0,
+  "last_batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\watershed_hibrido_temporal\\final\\batch__20261019T011037282640Z",
+  "next_step": "Cycle closed; researcher assessment before a new experimental cycle.",
+  "summary_generator": "scripts/analise/consolidar_temporal.py",
+  "summary_not_generated": false,
+  "last_batch_counts_audit_exit_code": 0,
+  "last_batch_summary_byte_identical": true,
+  "active_executor": false,
+  "resumed_at_utc": "2026-10-19T13:32:59.397137+00:00"
+}

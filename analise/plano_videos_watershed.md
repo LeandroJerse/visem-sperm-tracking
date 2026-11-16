@@ -2,7 +2,12 @@
 
 Preparação aprovada em 21/09/2026, após a [seleção em imagens](analise_selecao_watershed.md).
 As cinco configurações aprovadas são **s063, s064, s061, s062 e s098**, nesta ordem.
-O plano está preparado; **o pesquisador executará os vídeos**.
+O plano foi executado em `batch__20260922T025735666411Z` e analisado em
+03/10/2026. A [análise dos vídeos](analise_videos_selecao_watershed.md)
+registra 29.250 avaliações conferidas e s063 líder com F1 0,338306.
+A [preparação da avaliação final](plano_videos_final_watershed.md) foi
+posteriormente autorizada e concluída em 03/10/2026. O texto abaixo
+preserva o planejamento e as instruções de reprodução desta etapa.
 
 ## O que esta etapa responde
 
@@ -160,4 +165,3 @@ neste plano, sem alterar aquela evidência.
 Após a execução, conferir integridade, F1, cobertura por classe, erros e
 comparativos visuais em conjunto. Só depois preparar os vídeos finais
 **14, 24, 38 e 82**, mantendo explícito o histórico de exposição aos dados.
-

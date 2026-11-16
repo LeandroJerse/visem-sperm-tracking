@@ -1,0 +1,737 @@
+{
+  "note": "Post-hoc diagnostic only. Non-exclusive best IoU, not detection F1. No annotation or metric changes. Area ratios include arbitrary first-box ties at zero IoU.",
+  "tracks": {
+    "limiarizacao_classico/round1": {
+      "k1": {
+        "0": {
+          "count": 2872,
+          "median_gt_wh": [
+            21.0,
+            20.0
+          ],
+          "best_iou_quantiles": [
+            0.0009407552083333334,
+            0.0021105416897123893,
+            0.3775796798500597
+          ],
+          "covered_at_05": 191,
+          "median_best_proposal_area_ratio": 473.3557876629462
+        },
+        "2": {
+          "count": 93,
+          "median_gt_wh": [
+            19.0,
+            17.0
+          ],
+          "best_iou_quantiles": [
+            0.0006770833333333331,
+            0.00140625,
+            0.002548828125000002
+          ],
+          "covered_at_05": 3,
+          "median_best_proposal_area_ratio": 711.1111111111111
+        }
+      },
+      "r1c01": {
+        "0": {
+          "count": 2872,
+          "median_gt_wh": [
+            21.0,
+            20.0
+          ],
+          "best_iou_quantiles": [
+            0.2129755191146349,
+            0.5171065493646139,
+            0.7518415827160149
+          ],
+          "covered_at_05": 1519,
+          "median_best_proposal_area_ratio": 0.993773446262134
+        },
+        "2": {
+          "count": 93,
+          "median_gt_wh": [
+            19.0,
+            17.0
+          ],
+          "best_iou_quantiles": [
+            0.0006875,
+            0.044205166411765084,
+            0.5135269288432697
+          ],
+          "covered_at_05": 10,
+          "median_best_proposal_area_ratio": 1.1578947368421053
+        }
+      },
+      "r1c02": {
+        "0": {
+          "count": 2872,
+          "median_gt_wh": [
+            21.0,
+            20.0
+          ],
+          "best_iou_quantiles": [
+            0.2129755191146349,
+            0.5171065493646139,
+            0.7518415827160149
+          ],
+          "covered_at_05": 1519,
+          "median_best_proposal_area_ratio": 0.997229916897507
+        },
+        "2": {
+          "count": 93,
+          "median_gt_wh": [
+            19.0,
+            17.0
+          ],
+          "best_iou_quantiles": [
+            0.0006875,
+            0.03692672544208371,
+            0.5135269288432697
+          ],
+          "covered_at_05": 10,
+          "median_best_proposal_area_ratio": 1.777777777777777
+        }
+      },
+      "r1c05": {
+        "0": {
+          "count": 2872,
+          "median_gt_wh": [
+            21.0,
+            20.0
+          ],
+          "best_iou_quantiles": [
+            0.1827289878795573,
+            0.4334545053976667,
+            0.6912225705329154
+          ],
+          "covered_at_05": 1085,
+          "median_best_proposal_area_ratio": 0.6912442396313364
+        },
+        "2": {
+          "count": 93,
+          "median_gt_wh": [
+            19.0,
+            17.0
+          ],
+          "best_iou_quantiles": [
+            0.0007291666666666667,
+            0.14042553191489363,
+            0.5891823345381645
+          ],
+          "covered_at_05": 14,
+          "median_best_proposal_area_ratio": 0.46007643584621427
+        }
+      },
+      "r1c06": {
+        "0": {
+          "count": 2872,
+          "median_gt_wh": [
+            21.0,
+            20.0
+          ],
+          "best_iou_quantiles": [
+            0.18758409477208124,
+            0.47865567178638974,
+            0.7153598432560019
+          ],
+          "covered_at_05": 1323,
+          "median_best_proposal_area_ratio": 1.0765277777777778
+        },
+        "2": {
+          "count": 93,
+          "median_gt_wh": [
+            19.0,
+            17.0
+          ],
+          "best_iou_quantiles": [
+            0.0007291666666666667,
+            0.18461538461538463,
+            0.5606692330811265
+          ],
+          "covered_at_05": 16,
+          "median_best_proposal_area_ratio": 0.907563025210084
+        }
+      }
+    },
+    "limiarizacao_hibrido/round1": {
+      "k1": {
+        "0": {
+          "count": 2872,
+          "median_gt_wh": [
+            21.0,
+            20.0
+          ],
+          "best_iou_quantiles": [
+            0.25,
+            0.49575997125404236,
+            0.7560966905948842
+          ],
+          "covered_at_05": 1419,
+          "median_best_proposal_area_ratio": 1.8613974193796512
+        },
+        "2": {
+          "count": 93,
+          "median_gt_wh": [
+            19.0,
+            17.0
+          ],
+          "best_iou_quantiles": [
+            0.0,
+            0.19676749842694977,
+            0.6655610812442234
+          ],
+          "covered_at_05": 33,
+          "median_best_proposal_area_ratio": 1.5037593984962405
+        }
+      },
+      "r1c01": {
+        "0": {
+          "count": 2872,
+          "median_gt_wh": [
+            21.0,
+            20.0
+          ],
+          "best_iou_quantiles": [
+            0.31374067196860994,
+            0.6305108579030018,
+            0.8024264402783641
+          ],
+          "covered_at_05": 2094,
+          "median_best_proposal_area_ratio": 1.2352941176470584
+        },
+        "2": {
+          "count": 93,
+          "median_gt_wh": [
+            19.0,
+            17.0
+          ],
+          "best_iou_quantiles": [
+            0.0,
+            0.27705627705627706,
+            0.6977992595639663
+          ],
+          "covered_at_05": 34,
+          "median_best_proposal_area_ratio": 1.4335839598997493
+        }
+      },
+      "r1c02": {
+        "0": {
+          "count": 2872,
+          "median_gt_wh": [
+            21.0,
+            20.0
+          ],
+          "best_iou_quantiles": [
+            0.31374067196860994,
+            0.6305108579030018,
+            0.8024264402783641
+          ],
+          "covered_at_05": 2094,
+          "median_best_proposal_area_ratio": 1.2352941176470589
+        },
+        "2": {
+          "count": 93,
+          "median_gt_wh": [
+            19.0,
+            17.0
+          ],
+          "best_iou_quantiles": [
+            0.0,
+            0.27705627705627706,
+            0.6977992595639663
+          ],
+          "covered_at_05": 34,
+          "median_best_proposal_area_ratio": 1.4335839598997493
+        }
+      },
+      "r1c05": {
+        "0": {
+          "count": 2872,
+          "median_gt_wh": [
+            21.0,
+            20.0
+          ],
+          "best_iou_quantiles": [
+            0.35909338359204057,
+            0.5945885197479547,
+            0.7808967818562131
+          ],
+          "covered_at_05": 1997,
+          "median_best_proposal_area_ratio": 1.25
+        },
+        "2": {
+          "count": 93,
+          "median_gt_wh": [
+            19.0,
+            17.0
+          ],
+          "best_iou_quantiles": [
+            0.0,
+            0.29836829836829837,
+            0.6961998527788001
+          ],
+          "covered_at_05": 36,
+          "median_best_proposal_area_ratio": 1.0648148148148149
+        }
+      },
+      "r1c06": {
+        "0": {
+          "count": 2872,
+          "median_gt_wh": [
+            21.0,
+            20.0
+          ],
+          "best_iou_quantiles": [
+            0.3007943387881468,
+            0.6027704658887056,
+            0.7880863092971903
+          ],
+          "covered_at_05": 1950,
+          "median_best_proposal_area_ratio": 1.3106908084419326
+        },
+        "2": {
+          "count": 93,
+          "median_gt_wh": [
+            19.0,
+            17.0
+          ],
+          "best_iou_quantiles": [
+            0.0,
+            0.4114285714285714,
+            0.7049353210049892
+          ],
+          "covered_at_05": 35,
+          "median_best_proposal_area_ratio": 1.1092436974789917
+        }
+      }
+    },
+    "blobs_classico/round1": {
+      "k1": {
+        "0": {
+          "count": 2872,
+          "median_gt_wh": [
+            21.0,
+            20.0
+          ],
+          "best_iou_quantiles": [
+            0.0,
+            0.5135037653587,
+            0.7977208583157782
+          ],
+          "covered_at_05": 1493,
+          "median_best_proposal_area_ratio": 1.5228047740835464
+        },
+        "2": {
+          "count": 93,
+          "median_gt_wh": [
+            19.0,
+            17.0
+          ],
+          "best_iou_quantiles": [
+            0.0,
+            0.0,
+            0.15129169030031164
+          ],
+          "covered_at_05": 3,
+          "median_best_proposal_area_ratio": 1.694235588972431
+        }
+      },
+      "r1c02": {
+        "0": {
+          "count": 2872,
+          "median_gt_wh": [
+            21.0,
+            20.0
+          ],
+          "best_iou_quantiles": [
+            0.10470085470085519,
+            0.5141234789155382,
+            0.7977208583157782
+          ],
+          "covered_at_05": 1497,
+          "median_best_proposal_area_ratio": 1.3725490196078431
+        },
+        "2": {
+          "count": 93,
+          "median_gt_wh": [
+            19.0,
+            17.0
+          ],
+          "best_iou_quantiles": [
+            0.05287994891443152,
+            0.096492307692308,
+            0.1774923870887001
+          ],
+          "covered_at_05": 3,
+          "median_best_proposal_area_ratio": 0.10377192982456133
+        }
+      },
+      "r1c05": {
+        "0": {
+          "count": 2872,
+          "median_gt_wh": [
+            21.0,
+            20.0
+          ],
+          "best_iou_quantiles": [
+            0.08693851297350375,
+            0.513871730726664,
+            0.7977208583157782
+          ],
+          "covered_at_05": 1495,
+          "median_best_proposal_area_ratio": 1.396759805850715
+        },
+        "2": {
+          "count": 93,
+          "median_gt_wh": [
+            19.0,
+            17.0
+          ],
+          "best_iou_quantiles": [
+            0.037089921496414276,
+            0.07239938461538448,
+            0.15129169030031164
+          ],
+          "covered_at_05": 3,
+          "median_best_proposal_area_ratio": 0.07388369220332063
+        }
+      },
+      "r1c06": {
+        "0": {
+          "count": 2872,
+          "median_gt_wh": [
+            21.0,
+            20.0
+          ],
+          "best_iou_quantiles": [
+            0.135704740781609,
+            0.5145110655132393,
+            0.7977208583157782
+          ],
+          "covered_at_05": 1502,
+          "median_best_proposal_area_ratio": 1.3508771929824561
+        },
+        "2": {
+          "count": 93,
+          "median_gt_wh": [
+            19.0,
+            17.0
+          ],
+          "best_iou_quantiles": [
+            0.0392500638569605,
+            0.07702456140350894,
+            0.15129169030031164
+          ],
+          "covered_at_05": 3,
+          "median_best_proposal_area_ratio": 0.07702456140350894
+        }
+      }
+    },
+    "blobs_hibrido/round1": {
+      "k1": {
+        "0": {
+          "count": 2872,
+          "median_gt_wh": [
+            21.0,
+            20.0
+          ],
+          "best_iou_quantiles": [
+            0.3877102237790906,
+            0.6558905507031805,
+            0.823019766258853
+          ],
+          "covered_at_05": 2253,
+          "median_best_proposal_area_ratio": 1.0339080459770114
+        },
+        "2": {
+          "count": 93,
+          "median_gt_wh": [
+            19.0,
+            17.0
+          ],
+          "best_iou_quantiles": [
+            0.0,
+            0.0,
+            0.4291054035610136
+          ],
+          "covered_at_05": 7,
+          "median_best_proposal_area_ratio": 1.106766388679748
+        }
+      },
+      "r1c02": {
+        "0": {
+          "count": 2872,
+          "median_gt_wh": [
+            21.0,
+            20.0
+          ],
+          "best_iou_quantiles": [
+            0.400130928853755,
+            0.6558905507031805,
+            0.823019766258853
+          ],
+          "covered_at_05": 2257,
+          "median_best_proposal_area_ratio": 1.0027777777777778
+        },
+        "2": {
+          "count": 93,
+          "median_gt_wh": [
+            19.0,
+            17.0
+          ],
+          "best_iou_quantiles": [
+            0.05384722836231456,
+            0.14481036238516715,
+            0.4291054035610136
+          ],
+          "covered_at_05": 7,
+          "median_best_proposal_area_ratio": 0.18484374999999906
+        }
+      },
+      "r1c05": {
+        "0": {
+          "count": 2872,
+          "median_gt_wh": [
+            21.0,
+            20.0
+          ],
+          "best_iou_quantiles": [
+            0.39,
+            0.6558905507031805,
+            0.823019766258853
+          ],
+          "covered_at_05": 2255,
+          "median_best_proposal_area_ratio": 1.0047846889952152
+        },
+        "2": {
+          "count": 93,
+          "median_gt_wh": [
+            19.0,
+            17.0
+          ],
+          "best_iou_quantiles": [
+            0.03769576132822486,
+            0.08900143230030792,
+            0.4291054035610136
+          ],
+          "covered_at_05": 7,
+          "median_best_proposal_area_ratio": 0.13176688000000034
+        }
+      },
+      "r1c06": {
+        "0": {
+          "count": 2872,
+          "median_gt_wh": [
+            21.0,
+            20.0
+          ],
+          "best_iou_quantiles": [
+            0.3935156903302336,
+            0.6560921639590034,
+            0.823019766258853
+          ],
+          "covered_at_05": 2261,
+          "median_best_proposal_area_ratio": 1.0027777777777778
+        },
+        "2": {
+          "count": 93,
+          "median_gt_wh": [
+            19.0,
+            17.0
+          ],
+          "best_iou_quantiles": [
+            0.0402229102167184,
+            0.11588380143237395,
+            0.4291054035610136
+          ],
+          "covered_at_05": 7,
+          "median_best_proposal_area_ratio": 0.1372000000000003
+        }
+      }
+    },
+    "watershed_classico/round1": {
+      "k1": {
+        "0": {
+          "count": 2872,
+          "median_gt_wh": [
+            21.0,
+            20.0
+          ],
+          "best_iou_quantiles": [
+            0.13160818656101675,
+            0.49955725839482545,
+            0.7613501360665329
+          ],
+          "covered_at_05": 1434,
+          "median_best_proposal_area_ratio": 1.534308881655429
+        },
+        "2": {
+          "count": 93,
+          "median_gt_wh": [
+            19.0,
+            17.0
+          ],
+          "best_iou_quantiles": [
+            0.0,
+            0.0,
+            0.4919942584922062
+          ],
+          "covered_at_05": 9,
+          "median_best_proposal_area_ratio": 1.1529411764705881
+        }
+      },
+      "r1c02": {
+        "0": {
+          "count": 2872,
+          "median_gt_wh": [
+            21.0,
+            20.0
+          ],
+          "best_iou_quantiles": [
+            0.34346590909090907,
+            0.5854305870539945,
+            0.7885655929233316
+          ],
+          "covered_at_05": 1895,
+          "median_best_proposal_area_ratio": 0.9575453009988109
+        },
+        "2": {
+          "count": 93,
+          "median_gt_wh": [
+            19.0,
+            17.0
+          ],
+          "best_iou_quantiles": [
+            0.0,
+            0.015037593984962405,
+            0.4919942584922062
+          ],
+          "covered_at_05": 9,
+          "median_best_proposal_area_ratio": 1.0000000000000002
+        }
+      },
+      "r1c03": {
+        "0": {
+          "count": 2872,
+          "median_gt_wh": [
+            21.0,
+            20.0
+          ],
+          "best_iou_quantiles": [
+            0.3552466752466751,
+            0.600573184340861,
+            0.7939849491879786
+          ],
+          "covered_at_05": 1999,
+          "median_best_proposal_area_ratio": 1.0
+        },
+        "2": {
+          "count": 93,
+          "median_gt_wh": [
+            19.0,
+            17.0
+          ],
+          "best_iou_quantiles": [
+            0.0,
+            0.015037593984962405,
+            0.5371640722301955
+          ],
+          "covered_at_05": 11,
+          "median_best_proposal_area_ratio": 1.0000000000000002
+        }
+      }
+    },
+    "watershed_hibrido/round1": {
+      "k1": {
+        "0": {
+          "count": 2872,
+          "median_gt_wh": [
+            21.0,
+            20.0
+          ],
+          "best_iou_quantiles": [
+            0.13160818656101675,
+            0.49955725839482545,
+            0.7613501360665329
+          ],
+          "covered_at_05": 1434,
+          "median_best_proposal_area_ratio": 1.534308881655429
+        },
+        "2": {
+          "count": 93,
+          "median_gt_wh": [
+            19.0,
+            17.0
+          ],
+          "best_iou_quantiles": [
+            0.0,
+            0.0,
+            0.4919942584922062
+          ],
+          "covered_at_05": 9,
+          "median_best_proposal_area_ratio": 1.1529411764705881
+        }
+      },
+      "r1c02": {
+        "0": {
+          "count": 2872,
+          "median_gt_wh": [
+            21.0,
+            20.0
+          ],
+          "best_iou_quantiles": [
+            0.34346590909090907,
+            0.5854305870539945,
+            0.7885655929233316
+          ],
+          "covered_at_05": 1895,
+          "median_best_proposal_area_ratio": 0.9575453009988109
+        },
+        "2": {
+          "count": 93,
+          "median_gt_wh": [
+            19.0,
+            17.0
+          ],
+          "best_iou_quantiles": [
+            0.0,
+            0.015037593984962405,
+            0.4919942584922062
+          ],
+          "covered_at_05": 9,
+          "median_best_proposal_area_ratio": 1.0000000000000002
+        }
+      },
+      "r1c03": {
+        "0": {
+          "count": 2872,
+          "median_gt_wh": [
+            21.0,
+            20.0
+          ],
+          "best_iou_quantiles": [
+            0.3552466752466751,
+            0.600573184340861,
+            0.7939849491879786
+          ],
+          "covered_at_05": 1999,
+          "median_best_proposal_area_ratio": 1.0
+        },
+        "2": {
+          "count": 93,
+          "median_gt_wh": [
+            19.0,
+            17.0
+          ],
+          "best_iou_quantiles": [
+            0.0,
+            0.015037593984962405,
+            0.5371640722301955
+          ],
+          "covered_at_05": 11,
+          "median_best_proposal_area_ratio": 1.0000000000000002
+        }
+      }
+    }
+  }
+}

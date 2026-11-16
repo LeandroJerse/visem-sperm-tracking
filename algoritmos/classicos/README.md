@@ -1,5 +1,10 @@
 # Detecção clássica
 
+A variante opcional de [limiarização + SVM](../../analise/limiarizacao_svm.md)
+oferece limiar local, inspeção de máscaras e classificação supervisionada.
+O detector histórico permanece como referência; a variante ainda não foi
+treinada nem avaliada na base real.
+
 O [protocolo de desenvolvimento por rodadas](../../analise/protocolo_rodadas.md)
 reúne o fluxograma e as regras de execução, avaliação e revisão dos batches.
 

@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "unit_tests": 21,
+  "legacy_prediction_comparisons": 135,
+  "checks": [
+    {
+      "family": "limiarizacao",
+      "frames": 178,
+      "conditions": 3,
+      "monotonic_coverage": true,
+      "protected_files_unchanged": 362,
+      "pdf_pages": 2
+    },
+    {
+      "family": "blobs",
+      "frames": 178,
+      "conditions": 3,
+      "monotonic_coverage": true,
+      "protected_files_unchanged": 362,
+      "pdf_pages": 2
+    },
+    {
+      "family": "watershed",
+      "frames": 178,
+      "conditions": 3,
+      "monotonic_coverage": true,
+      "protected_files_unchanged": 362,
+      "pdf_pages": 2
+    }
+  ]
+}

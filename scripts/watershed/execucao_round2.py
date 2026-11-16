@@ -15,10 +15,10 @@ PLANO = RAIZ / "scripts/watershed/rodadas/round2.json"
 SAIDA = RAIZ / "resultados/frame-to-frame/watershed/round2"
 FONTES = (*comum.FONTES, "algoritmos/classicos/variantes_watershed.py",
           "scripts/watershed/planejamento_round2.py", "scripts/watershed/execucao_round2.py",
-          "scripts/watershed/saidas_round2.py", "analise/relatorio_round2_watershed.py")
+          "scripts/watershed/saidas_round2.py", "scripts/analise/relatorio_round2_watershed.py")
 # Alterações de infraestrutura necessárias para aceitar a segunda rodada.
 # O detector, o escritor histórico e as métricas permanecem byte a byte iguais.
-FONTES_EVOLUIDAS = {"scripts/watershed/executar_rodada.py", "analise/relatorio_rodada_watershed.py"}
+FONTES_EVOLUIDAS = {"scripts/watershed/executar_rodada.py", "scripts/analise/relatorio_rodada_watershed.py"}
 
 
 def congelar_entradas(caminho=PLANO, *, validar=None, construir=None, conferir=None,
@@ -78,7 +78,7 @@ def nome_configuracao(item, config, instante):
 
 
 def processar(dados):
-    from analise.relatorio_round2_watershed import gerar_relatorio
+    from scripts.analise.relatorio_round2_watershed import gerar_relatorio
     return comum.processar(dados, saida=SAIDA, ler_config=configuracao_de_dict,
                           executar_quadro=executar_quadro, nome_config=nome_configuracao,
                           relatorio=gerar_relatorio, referencia="round1")
@@ -86,7 +86,7 @@ def processar(dados):
 
 def executar_argumentos(args):
     if args.somente_relatorio:
-        from analise.relatorio_round2_watershed import gerar_relatorio
+        from scripts.analise.relatorio_round2_watershed import gerar_relatorio
         print(gerar_relatorio(args.somente_relatorio))
     else:
         print("Conferindo plano, 178 imagens, controles e dependências do round2...", flush=True)

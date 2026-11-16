@@ -1,0 +1,305 @@
+{
+  "status": "complete",
+  "checks": [
+    {
+      "key": "blobs_classico/selection_images",
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\blobs_pequenos\\selecao_imagens\\batch__20261020T130053743083Z",
+      "samples": 60,
+      "conditions": 5,
+      "images": 300,
+      "videos": 0,
+      "encoded_frames": 0,
+      "pages": 6,
+      "predictions": {
+        "predicoes_frozen.json": "a1fc05606b97f4c6974e67639ea8c91cbf88b4cd5923a3add7d92beb022d2547",
+        "predicoes_k1.json": "5fb295a18bca4523f9dde40e5a1f9d85a9feddab36f96ede3b36795cd1ebe2ae",
+        "predicoes_r4c01.json": "a1fc05606b97f4c6974e67639ea8c91cbf88b4cd5923a3add7d92beb022d2547",
+        "predicoes_r4c03.json": "df30671cc467f125a1631bbc42a99056ad67e9037f275a20a2bd6fecdb2f454f",
+        "predicoes_r4c02.json": "bd7221c2a76e7212d098b5be2a371abc2b9b30eb02ecb6b51c627e00e4439967"
+      },
+      "pdf_sha256": "f21f34d62b38e7042d0a1b5a6d078a3b0846d0a11e0fce503447089885cea67f"
+    },
+    {
+      "key": "watershed_hibrido/selection_images",
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\watershed_hibrido_pequenos\\selecao_imagens\\batch__20261020T130055118977Z",
+      "samples": 60,
+      "conditions": 5,
+      "images": 300,
+      "videos": 0,
+      "encoded_frames": 0,
+      "pages": 6,
+      "predictions": {
+        "predicoes_frozen.json": "fc0534792477951735730cd5998d7241d4390b4f327950056ce71eb2dbac8304",
+        "predicoes_k1.json": "fc0534792477951735730cd5998d7241d4390b4f327950056ce71eb2dbac8304",
+        "predicoes_r4c03.json": "d3f6b1ecb6cc3ef4d45f03d199a42a03609dd1a26bb5b21edc5433c66538438b",
+        "predicoes_r4c02.json": "a9dfcece801d3c7b67c15d79bc254fb67b1248d5c0f8c9494132c74f710d9653",
+        "predicoes_r4c01.json": "45dc2b54aaa1dfbf260f717533d8e080510bfea64d8576accc390711cbc9331b"
+      },
+      "pdf_sha256": "8e2f7a7a013179683e0d4411ba0fede68238cbf37657f2874d903916c5973903"
+    },
+    {
+      "key": "watershed_classico/selection_images",
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\watershed_pequenos\\selecao_imagens\\batch__20261020T130054651734Z",
+      "samples": 60,
+      "conditions": 3,
+      "images": 180,
+      "videos": 0,
+      "encoded_frames": 0,
+      "pages": 6,
+      "predictions": {
+        "predicoes_frozen.json": "a9f199e8236d69187473ed8ea5b1d176d6d7cbc31a2aa4f988c773d2bceb0602",
+        "predicoes_k1.json": "a9f199e8236d69187473ed8ea5b1d176d6d7cbc31a2aa4f988c773d2bceb0602",
+        "predicoes_r4c01.json": "0f587316ae64cd45b5ed5c7f5bd9e0361389388dfcbe64fa66012eef878281dc"
+      },
+      "pdf_sha256": "f417450b9d0cd6d66447c51aec9bc977c6a2662ebaecf6cced1a399f55968e2b"
+    },
+    {
+      "key": "limiarizacao_classico/selection_images",
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\limiarizacao_pequenos\\selecao_imagens\\batch__20261020T130802722509Z",
+      "samples": 60,
+      "conditions": 3,
+      "images": 180,
+      "videos": 0,
+      "encoded_frames": 0,
+      "pages": 6,
+      "predictions": {
+        "predicoes_frozen.json": "b572da112cb88f377e9c7e017b3e4cc49610749691406452c8dec95ba9bc1d0e",
+        "predicoes_k1.json": "b572da112cb88f377e9c7e017b3e4cc49610749691406452c8dec95ba9bc1d0e",
+        "predicoes_r4c01.json": "3447154120eb6269f32d926543286de46fac14d6a5abc4960ead63c683828e21"
+      },
+      "pdf_sha256": "bfc04cf12650c34296699ad9db2c0ebd8de5fd7c6de12d524b9d1608dc2fe9c9"
+    },
+    {
+      "key": "blobs_hibrido/selection_images",
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\blobs_hibrido_pequenos\\selecao_imagens\\batch__20261020T130802530468Z",
+      "samples": 60,
+      "conditions": 5,
+      "images": 300,
+      "videos": 0,
+      "encoded_frames": 0,
+      "pages": 6,
+      "predictions": {
+        "predicoes_frozen.json": "36576013094da9cb508caa4e32a2c3be6fc15560f04f75fdb8e71471dfa86a7c",
+        "predicoes_k1.json": "e27b76ebae15b1372b22e7c05f12bebf56732dbb81ed35a5e2ced671ff6512e5",
+        "predicoes_r4c06.json": "20fe3a59935620cf1beeaa27cc2b0a9c4391a9a57aebbd0fb3098963d248dca1",
+        "predicoes_r4c07.json": "fb4089712815f0c4ae747138dd4cdff96ddb142c263267c53e64a4364aa9e097",
+        "predicoes_r4c01.json": "7e2610bc8db917de10277519799651eed26adaf1afb77d300c4a586e4c0d7592"
+      },
+      "pdf_sha256": "c133ee62c691e22ba89b84f6c5033f7e80465cdcc274bdf41159bafde9c06252"
+    },
+    {
+      "key": "limiarizacao_hibrido/selection_images",
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\limiarizacao_hibrido_pequenos\\selecao_imagens\\batch__20261020T130802616368Z",
+      "samples": 60,
+      "conditions": 5,
+      "images": 300,
+      "videos": 0,
+      "encoded_frames": 0,
+      "pages": 6,
+      "predictions": {
+        "predicoes_frozen.json": "33653ae0e7094c71eab8cd326a3dad806f2b43a1efe48abfa863f2ebc04d8fa1",
+        "predicoes_k1.json": "0e23f3146b68cff15d1b3a12c2550201704c352e0845911d1e05937a053c675c",
+        "predicoes_r4c04.json": "e7b0b50d654b2ee890ea1ebf31f415703ce360bb3f15eb580857101442ec3658",
+        "predicoes_r4c06.json": "b5e76e7218ed2a13b378b9f32109af19ac00a8dd0efa0371b94b55b423aab3f3",
+        "predicoes_r4c05.json": "0002ff1c85670f254a8e1d947e664720060888af27bdb26e04cc8e000df6054e"
+      },
+      "pdf_sha256": "def876f753d0861b5ae53adbe8b981d814f2f5b369822b752621198b84de740b"
+    },
+    {
+      "key": "limiarizacao_classico/selection",
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\limiarizacao_pequenos\\selecao\\batch__20261020T131227059701Z",
+      "samples": 5850,
+      "conditions": 3,
+      "images": 192,
+      "videos": 12,
+      "encoded_frames": 17550,
+      "pages": 6,
+      "predictions": {
+        "predicoes_frozen.json": "8a8c121d103bd1b4d5759f06a2d4185a71980c3b7605b48bf49bd48994480f8b",
+        "predicoes_k1.json": "8a8c121d103bd1b4d5759f06a2d4185a71980c3b7605b48bf49bd48994480f8b",
+        "predicoes_r4c01.json": "404fbef24227de0c5560d757e8b849bc64d33c2c2b83a6de7effc6aba49144d0"
+      },
+      "pdf_sha256": "fd7e8ce1afee5f765101645e5a3df6545aaec6a46929501af442a098f17fe63f"
+    },
+    {
+      "key": "limiarizacao_hibrido/selection",
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\limiarizacao_hibrido_pequenos\\selecao\\batch__20261020T131213421165Z",
+      "samples": 5850,
+      "conditions": 3,
+      "images": 192,
+      "videos": 12,
+      "encoded_frames": 17550,
+      "pages": 6,
+      "predictions": {
+        "predicoes_frozen.json": "73d45397ef09b89aedfad53be74edc00082f64347ab7d304e5ff0346f7bfb181",
+        "predicoes_k1.json": "351c82ed90eeb379d2bdf16b1e7bad5b334f550af9ae2395a6706973ac22045c",
+        "predicoes_r4c05.json": "46e97cb3cb941e6e1f35efba8ef0e51b8a251863f0c795716ca5db149280b523"
+      },
+      "pdf_sha256": "304191f6eef096c10b92e6f0abab407ed00f4af20b7cce11ace94fa7095acb6a"
+    },
+    {
+      "key": "watershed_classico/selection",
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\watershed_pequenos\\selecao\\batch__20261020T133156500727Z",
+      "samples": 5850,
+      "conditions": 3,
+      "images": 192,
+      "videos": 12,
+      "encoded_frames": 17550,
+      "pages": 6,
+      "predictions": {
+        "predicoes_frozen.json": "eba043da1b06941e311e0dacefefc0155f73f732a16a0467a46f4577ca91f5a7",
+        "predicoes_k1.json": "eba043da1b06941e311e0dacefefc0155f73f732a16a0467a46f4577ca91f5a7",
+        "predicoes_r4c01.json": "ea91fed3d76bfeea50d45a5dbe27d6d00b09fa1cb1e3b96e7aeb6fd8ead078f9"
+      },
+      "pdf_sha256": "fcd6b6bd3bdd450490be8cbf5be5e220cb49aeb455f0597d8332f5441a40cecf"
+    },
+    {
+      "key": "blobs_hibrido/selection",
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\blobs_hibrido_pequenos\\selecao\\batch__20261020T131934299057Z",
+      "samples": 5850,
+      "conditions": 3,
+      "images": 192,
+      "videos": 12,
+      "encoded_frames": 17550,
+      "pages": 6,
+      "predictions": {
+        "predicoes_frozen.json": "37f3f1fbc93f4fa3a9d81c3c2911d946a3eec07c9aeb89dc9e3920428d421da3",
+        "predicoes_k1.json": "13f1c4b11ddb240a821cfc146e2db7476683fee55526f1c59963595d866b585d",
+        "predicoes_r4c06.json": "5857350ee4be500cb19b3bb7109b943f97b0f0f5a7a6a173bb346938bb0b674f"
+      },
+      "pdf_sha256": "478b55bf7a203ddf16fb2bf294a95cab5ecdd63ff50c4061337cafdda4c0614e"
+    },
+    {
+      "key": "watershed_hibrido/selection",
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\watershed_hibrido_pequenos\\selecao\\batch__20261020T135142147174Z",
+      "samples": 5850,
+      "conditions": 3,
+      "images": 192,
+      "videos": 12,
+      "encoded_frames": 17550,
+      "pages": 6,
+      "predictions": {
+        "predicoes_frozen.json": "35416d226a53dcb6f83a91d169a6cd1daeb2dd1966df7e8168472edc71311105",
+        "predicoes_k1.json": "35416d226a53dcb6f83a91d169a6cd1daeb2dd1966df7e8168472edc71311105",
+        "predicoes_r4c01.json": "37913e0de59285877f40a7910bb76573d9168e138ef7b2dd9e15bb2704e08e79"
+      },
+      "pdf_sha256": "16fc12af30d5ee32a920bbc3df94981713981eb819b3c32d8d830939f4e36670"
+    },
+    {
+      "key": "blobs_classico/selection",
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\blobs_pequenos\\selecao\\batch__20261020T131222379888Z",
+      "samples": 5850,
+      "conditions": 3,
+      "images": 192,
+      "videos": 12,
+      "encoded_frames": 17550,
+      "pages": 6,
+      "predictions": {
+        "predicoes_frozen.json": "4646ea552b25fbd1dda0cd5fb1ea1d2cce4ca8dccab79a37b58f1d69cbba7940",
+        "predicoes_k1.json": "2dca0686eda5b150bb605f64d851b05b17319904fa76db778552a6b85c35a4f1",
+        "predicoes_r4c01.json": "4646ea552b25fbd1dda0cd5fb1ea1d2cce4ca8dccab79a37b58f1d69cbba7940"
+      },
+      "pdf_sha256": "aec63351b17d49c3a3b427d711dcfd730b3ef687e7576151a0294546be70af84"
+    },
+    {
+      "key": "limiarizacao_classico/final",
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\limiarizacao_pequenos\\final\\batch__20261020T165715331854Z",
+      "samples": 5910,
+      "conditions": 3,
+      "images": 192,
+      "videos": 12,
+      "encoded_frames": 17730,
+      "pages": 6,
+      "predictions": {
+        "predicoes_frozen.json": "39826985cabe3a5b95a0c15a7436835f0315f837581c3d651a0e41d916bb9e28",
+        "predicoes_k1.json": "39826985cabe3a5b95a0c15a7436835f0315f837581c3d651a0e41d916bb9e28",
+        "predicoes_r4c01.json": "b1e361a4eab24a1a66b46576dc14437b78ca3b18daf8c0f5dc582190871f7f15"
+      },
+      "pdf_sha256": "86f2b8bf0ba96b8fcf26c8f5db7e3f20c90c2766dd55b127ee8ca31ffd78935d"
+    },
+    {
+      "key": "limiarizacao_hibrido/final",
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\limiarizacao_hibrido_pequenos\\final\\batch__20261020T165653785564Z",
+      "samples": 5910,
+      "conditions": 3,
+      "images": 192,
+      "videos": 12,
+      "encoded_frames": 17730,
+      "pages": 6,
+      "predictions": {
+        "predicoes_frozen.json": "5a232f8d8278f1bba2d82f35beb31e3e97e9c7102a81eb9ad334fbd1478c6324",
+        "predicoes_k1.json": "46b6d9c6c387dd365ffe997880c320400fbfc50c49d975a75a4579399558f1dd",
+        "predicoes_r4c05.json": "3b4eeec7e53e5be1210035519cf7b8c8604526cdba1b8f9d22abedde7645f145"
+      },
+      "pdf_sha256": "b1cf6ba0ac7fe9a1137eb37d04a99f8ce80bcbdd890431baf7ab6ad416342612"
+    },
+    {
+      "key": "watershed_classico/final",
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\watershed_pequenos\\final\\batch__20261020T171643151264Z",
+      "samples": 5910,
+      "conditions": 3,
+      "images": 192,
+      "videos": 12,
+      "encoded_frames": 17730,
+      "pages": 6,
+      "predictions": {
+        "predicoes_frozen.json": "edd825df0f2075ee17eec9cf0fd01766c9d5d9e65776bc1c41d8de01f53a585d",
+        "predicoes_k1.json": "edd825df0f2075ee17eec9cf0fd01766c9d5d9e65776bc1c41d8de01f53a585d",
+        "predicoes_r4c01.json": "1104678c9e6c7ffd18a833457b149b3d949877aec29d09784fe98a51a77daf2e"
+      },
+      "pdf_sha256": "e7abcd64c4fce346bd93975c99b9b761a7c0e34b899ed554ed7ffd8e5e43b7f4"
+    },
+    {
+      "key": "blobs_hibrido/final",
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\blobs_hibrido_pequenos\\final\\batch__20261020T170527647696Z",
+      "samples": 5910,
+      "conditions": 3,
+      "images": 192,
+      "videos": 12,
+      "encoded_frames": 17730,
+      "pages": 6,
+      "predictions": {
+        "predicoes_frozen.json": "4fc0c61c9508b72960c4df7c165de04a57c7f2cc306c8a4c1d82e051f52c8b55",
+        "predicoes_k1.json": "0aacacb206955af6ff6508a6de6e04e03efe20d23785e2f4a087502b4279b3de",
+        "predicoes_r4c06.json": "46ed18eb2e08c912cf9f9e7496d5b336d66c18ffe09e2e7aab4ea4201bf1df8a"
+      },
+      "pdf_sha256": "e57137073b453309a5ba8183ecb7521ea45c3fd7994c1f7f6b037b0dc17916fb"
+    },
+    {
+      "key": "watershed_hibrido/final",
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\watershed_hibrido_pequenos\\final\\batch__20261020T173326873341Z",
+      "samples": 5910,
+      "conditions": 3,
+      "images": 192,
+      "videos": 12,
+      "encoded_frames": 17730,
+      "pages": 6,
+      "predictions": {
+        "predicoes_frozen.json": "8cf14735d4e955823bb0f02928ce73237dcd35384c3c5bf5f3684d4afbb57bc6",
+        "predicoes_k1.json": "8cf14735d4e955823bb0f02928ce73237dcd35384c3c5bf5f3684d4afbb57bc6",
+        "predicoes_r4c01.json": "59e18c1373ead7fcdb368772df3d1725e6f0eae7bd4140f06cbb2d69e465456a"
+      },
+      "pdf_sha256": "e4c03096828f3517e7c082a190db605999877bb71ff5953ab2e9b7965e927130"
+    },
+    {
+      "key": "blobs_classico/final",
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\blobs_pequenos\\final\\batch__20261026T183500052565Z",
+      "samples": 5910,
+      "conditions": 3,
+      "images": 192,
+      "videos": 12,
+      "encoded_frames": 17730,
+      "pages": 6,
+      "predictions": {
+        "predicoes_frozen.json": "947c460353f5e0ca8642f328eb263702776b7446114daec022bd9d4cb1b17453",
+        "predicoes_k1.json": "a955aa487f58e315652ac3b1093d8265c634d93707a0df78f6c2127f6b792e90",
+        "predicoes_r4c01.json": "947c460353f5e0ca8642f328eb263702776b7446114daec022bd9d4cb1b17453"
+      },
+      "pdf_sha256": "97302eee687a112461285d5e7457b7a2d60fadea6507d00bbc0467ab1cd5b817"
+    }
+  ],
+  "images": 3864,
+  "videos": 144,
+  "pages": 108,
+  "encoded_frames": 211680
+}

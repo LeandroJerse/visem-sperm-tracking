@@ -92,7 +92,7 @@ class RodadaBlobsTest(unittest.TestCase):
         with patch.object(executor, "congelar_entradas", return_value=dados), \
              patch("algoritmos.classicos.blobs.detectar", **(
                  {"side_effect": efeito} if efeito else {"return_value": self.resultado()})) as detector, \
-             patch("analise.relatorio_rodada_blobs.gerar_relatorio", side_effect=RuntimeError("PDF sintético indisponível")), \
+             patch("scripts.analise.relatorio_rodada_blobs.gerar_relatorio", side_effect=RuntimeError("PDF sintético indisponível")), \
              redirect_stdout(StringIO()):
             pasta = executor.executar(self.caminho_plano)
         self.assertEqual(detector.call_count, 6)
@@ -201,7 +201,7 @@ class RodadaBlobsTest(unittest.TestCase):
         pdf = pasta / "relatorios/sintetico/relatorio.pdf"
         pdf.parent.mkdir(parents=True)
         pdf.write_bytes(b"%PDF-sintetico\n")
-        with patch("analise.relatorio_rodada_blobs.gerar_relatorio", return_value=pdf), redirect_stdout(StringIO()):
+        with patch("scripts.analise.relatorio_rodada_blobs.gerar_relatorio", return_value=pdf), redirect_stdout(StringIO()):
             self.assertEqual(executor.main(["--somente-relatorio", str(pasta)]), 0)
         registro = executor.carregar_json((pasta / "relatorio.json").read_bytes())
         self.assertEqual(registro["situacao"], "concluido")

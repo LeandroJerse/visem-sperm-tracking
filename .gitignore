@@ -11,6 +11,9 @@
 # Ambientes, caches e configurações privadas locais.
 .venv/
 .venv-ml/
+.venv-yolo/
+/algoritmos/modernos/yolo/pretreinados/
+/algoritmos/modernos/yolo/modelos/
 venv/
 __pycache__/
 *.pyc

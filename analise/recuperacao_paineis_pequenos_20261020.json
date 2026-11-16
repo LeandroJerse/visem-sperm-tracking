@@ -1,0 +1,58 @@
+{
+  "status": "complete",
+  "checks": [
+    {
+      "key": "blobs_classico/selection_images",
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\blobs_pequenos\\selecao_imagens\\batch__20261020T130053743083Z",
+      "samples": 60,
+      "conditions": 5,
+      "images": 300,
+      "videos": 0,
+      "encoded_frames": 0,
+      "pages": 6,
+      "predictions": {
+        "predicoes_frozen.json": "a1fc05606b97f4c6974e67639ea8c91cbf88b4cd5923a3add7d92beb022d2547",
+        "predicoes_k1.json": "5fb295a18bca4523f9dde40e5a1f9d85a9feddab36f96ede3b36795cd1ebe2ae",
+        "predicoes_r4c01.json": "a1fc05606b97f4c6974e67639ea8c91cbf88b4cd5923a3add7d92beb022d2547",
+        "predicoes_r4c03.json": "df30671cc467f125a1631bbc42a99056ad67e9037f275a20a2bd6fecdb2f454f",
+        "predicoes_r4c02.json": "bd7221c2a76e7212d098b5be2a371abc2b9b30eb02ecb6b51c627e00e4439967"
+      },
+      "pdf_sha256": "1e302b44e833e398c7a18e2ab596c7beff88d07696ce9b2f6ba6365eaa47a709"
+    },
+    {
+      "key": "watershed_hibrido/selection_images",
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\watershed_hibrido_pequenos\\selecao_imagens\\batch__20261020T130055118977Z",
+      "samples": 60,
+      "conditions": 5,
+      "images": 300,
+      "videos": 0,
+      "encoded_frames": 0,
+      "pages": 6,
+      "predictions": {
+        "predicoes_frozen.json": "fc0534792477951735730cd5998d7241d4390b4f327950056ce71eb2dbac8304",
+        "predicoes_k1.json": "fc0534792477951735730cd5998d7241d4390b4f327950056ce71eb2dbac8304",
+        "predicoes_r4c03.json": "d3f6b1ecb6cc3ef4d45f03d199a42a03609dd1a26bb5b21edc5433c66538438b",
+        "predicoes_r4c02.json": "a9dfcece801d3c7b67c15d79bc254fb67b1248d5c0f8c9494132c74f710d9653",
+        "predicoes_r4c01.json": "45dc2b54aaa1dfbf260f717533d8e080510bfea64d8576accc390711cbc9331b"
+      },
+      "pdf_sha256": "ab62915d3a93b3892bca5415ec47f16089eb951ce207509c0c1a3bd6d47a46a1"
+    },
+    {
+      "key": "watershed_classico/selection_images",
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\watershed_pequenos\\selecao_imagens\\batch__20261020T130054651734Z",
+      "samples": 60,
+      "conditions": 3,
+      "images": 180,
+      "videos": 0,
+      "encoded_frames": 0,
+      "pages": 6,
+      "predictions": {
+        "predicoes_frozen.json": "a9f199e8236d69187473ed8ea5b1d176d6d7cbc31a2aa4f988c773d2bceb0602",
+        "predicoes_k1.json": "a9f199e8236d69187473ed8ea5b1d176d6d7cbc31a2aa4f988c773d2bceb0602",
+        "predicoes_r4c01.json": "0f587316ae64cd45b5ed5c7f5bd9e0361389388dfcbe64fa66012eef878281dc"
+      },
+      "pdf_sha256": "49d1e52e371bd184954f6e868d54fbde32ea885f75ebede829c94d3f9a74f25a"
+    }
+  ],
+  "method": "sequential archive preparation; retain completed panels"
+}

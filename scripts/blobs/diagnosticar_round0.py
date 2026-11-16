@@ -20,7 +20,7 @@ from zipfile import ZIP_DEFLATED, ZipFile
 RAIZ = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(RAIZ))
 SAIDA = RAIZ / "resultados/frame-to-frame/blobs/round0"
-FONTES_CODIGO = ("scripts/blobs/diagnosticar_round0.py", "analise/diagnostico_blobs.py")
+FONTES_CODIGO = ("scripts/blobs/diagnosticar_round0.py", "scripts/analise/diagnostico_blobs.py")
 CAIXA = ("caixa_x_px", "caixa_y_px", "caixa_largura_px", "caixa_altura_px")
 MEDIDAS = ("centro_blob_x_px", "centro_blob_y_px", "diametro_blob_px", "area_estimada_blob_px2")
 IDENTIDADE = ("configuracao_id", "video_id", "quadro")
@@ -285,7 +285,7 @@ def achatar(dados, prefixo=""):
 
 def executar(origem):
     dados = congelar(origem)
-    from analise.diagnostico_blobs import diagnosticar_quadro
+    from scripts.analise.diagnostico_blobs import diagnosticar_quadro
     agora = datetime.now(timezone.utc)
     destino = SAIDA.resolve() / f"diagnostico__{agora.strftime('%Y%m%dT%H%M%S%fZ')}"
     manifesto = {"versao": 1, "tipo": "diagnostico_geometrico_blobs_round0", "situacao": "em_andamento",

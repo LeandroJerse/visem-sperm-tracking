@@ -1,0 +1,392 @@
+{
+  "limiarizacao_classico/round0": {
+    "cards": 9,
+    "missing": 0,
+    "dimensions_checked": true,
+    "interactive_browser_verified": false
+  },
+  "limiarizacao_hibrido/round0": {
+    "cards": 9,
+    "missing": 0,
+    "dimensions_checked": true,
+    "interactive_browser_verified": false
+  },
+  "blobs_classico/round0": {
+    "cards": 9,
+    "missing": 0,
+    "dimensions_checked": true,
+    "interactive_browser_verified": false
+  },
+  "blobs_hibrido/round0": {
+    "cards": 9,
+    "missing": 0,
+    "dimensions_checked": true,
+    "interactive_browser_verified": false
+  },
+  "watershed_classico/round0": {
+    "cards": 9,
+    "missing": 0,
+    "dimensions_checked": true,
+    "interactive_browser_verified": false
+  },
+  "watershed_hibrido/round0": {
+    "cards": 9,
+    "missing": 0,
+    "dimensions_checked": true,
+    "interactive_browser_verified": false
+  },
+  "limiarizacao_classico/round1": {
+    "cards": 2128,
+    "missing": 0,
+    "dimensions_checked": true,
+    "interactive_browser_verified": false
+  },
+  "limiarizacao_hibrido/round1": {
+    "cards": 2128,
+    "missing": 0,
+    "dimensions_checked": true,
+    "interactive_browser_verified": false
+  },
+  "blobs_classico/round1": {
+    "cards": 2128,
+    "missing": 0,
+    "dimensions_checked": true,
+    "interactive_browser_verified": false
+  },
+  "blobs_hibrido/round1": {
+    "cards": 2128,
+    "missing": 0,
+    "dimensions_checked": true,
+    "interactive_browser_verified": false
+  },
+  "watershed_classico/round1": {
+    "cards": 2128,
+    "missing": 0,
+    "dimensions_checked": true,
+    "interactive_browser_verified": false
+  },
+  "watershed_hibrido/round1": {
+    "cards": 2128,
+    "missing": 0,
+    "dimensions_checked": true,
+    "interactive_browser_verified": false
+  },
+  "limiarizacao_classico/round2": {
+    "cards": 1596,
+    "missing": 0,
+    "dimensions_checked": true,
+    "interactive_browser_verified": false
+  },
+  "limiarizacao_hibrido/round2": {
+    "cards": 1596,
+    "missing": 0,
+    "dimensions_checked": true,
+    "interactive_browser_verified": false
+  },
+  "blobs_classico/round2": {
+    "cards": 1596,
+    "missing": 0,
+    "dimensions_checked": true,
+    "interactive_browser_verified": false
+  },
+  "blobs_hibrido/round2": {
+    "cards": 1596,
+    "missing": 0,
+    "dimensions_checked": true,
+    "interactive_browser_verified": false
+  },
+  "watershed_classico/round2": {
+    "cards": 1596,
+    "missing": 0,
+    "dimensions_checked": true,
+    "interactive_browser_verified": false
+  },
+  "watershed_hibrido/round2": {
+    "cards": 1596,
+    "missing": 0,
+    "dimensions_checked": true,
+    "interactive_browser_verified": false
+  },
+  "limiarizacao_classico/round3": {
+    "cards": 931,
+    "missing": 0,
+    "dimensions_checked": true,
+    "interactive_browser_verified": false
+  },
+  "limiarizacao_hibrido/round3": {
+    "cards": 931,
+    "missing": 0,
+    "dimensions_checked": true,
+    "interactive_browser_verified": false
+  },
+  "blobs_classico/round3": {
+    "cards": 931,
+    "missing": 0,
+    "dimensions_checked": true,
+    "interactive_browser_verified": false
+  },
+  "blobs_hibrido/round3": {
+    "cards": 931,
+    "missing": 0,
+    "dimensions_checked": true,
+    "interactive_browser_verified": false
+  },
+  "watershed_classico/round3": {
+    "cards": 931,
+    "missing": 0,
+    "dimensions_checked": true,
+    "interactive_browser_verified": false
+  },
+  "watershed_hibrido/round3": {
+    "cards": 931,
+    "missing": 0,
+    "dimensions_checked": true,
+    "interactive_browser_verified": false
+  },
+  "limiarizacao_classico/round4": {
+    "cards": 399,
+    "missing": 0,
+    "dimensions_checked": true,
+    "interactive_browser_verified": false
+  },
+  "limiarizacao_hibrido/round4": {
+    "cards": 399,
+    "missing": 0,
+    "dimensions_checked": true,
+    "interactive_browser_verified": false
+  },
+  "blobs_classico/round4": {
+    "cards": 399,
+    "missing": 0,
+    "dimensions_checked": true,
+    "interactive_browser_verified": false
+  },
+  "blobs_hibrido/round4": {
+    "cards": 399,
+    "missing": 0,
+    "dimensions_checked": true,
+    "interactive_browser_verified": false
+  },
+  "watershed_classico/round4": {
+    "cards": 399,
+    "missing": 0,
+    "dimensions_checked": true,
+    "interactive_browser_verified": false
+  },
+  "watershed_hibrido/round4": {
+    "cards": 399,
+    "missing": 0,
+    "dimensions_checked": true,
+    "interactive_browser_verified": false
+  },
+  "limiarizacao_classico/round5": {
+    "cards": 266,
+    "missing": 0,
+    "dimensions_checked": true,
+    "interactive_browser_verified": false
+  },
+  "limiarizacao_hibrido/round5": {
+    "cards": 266,
+    "missing": 0,
+    "dimensions_checked": true,
+    "interactive_browser_verified": false
+  },
+  "blobs_classico/round5": {
+    "cards": 266,
+    "missing": 0,
+    "dimensions_checked": true,
+    "interactive_browser_verified": false
+  },
+  "blobs_hibrido/round5": {
+    "cards": 266,
+    "missing": 0,
+    "dimensions_checked": true,
+    "interactive_browser_verified": false
+  },
+  "watershed_classico/round5": {
+    "cards": 266,
+    "missing": 0,
+    "dimensions_checked": true,
+    "interactive_browser_verified": false
+  },
+  "watershed_hibrido/round5": {
+    "cards": 266,
+    "missing": 0,
+    "dimensions_checked": true,
+    "interactive_browser_verified": false
+  },
+  "blobs_hibrido/historical_panel": {
+    "cards": 135,
+    "missing": 0,
+    "dimensions_checked": true,
+    "interactive_browser_verified": false
+  },
+  "watershed_classico/historical_panel": {
+    "cards": 135,
+    "missing": 0,
+    "dimensions_checked": true,
+    "interactive_browser_verified": false
+  },
+  "limiarizacao_classico/historical_panel": {
+    "cards": 135,
+    "missing": 0,
+    "dimensions_checked": true,
+    "interactive_browser_verified": false
+  },
+  "blobs_classico/historical_panel": {
+    "cards": 135,
+    "missing": 0,
+    "dimensions_checked": true,
+    "interactive_browser_verified": false
+  },
+  "limiarizacao_hibrido/historical_panel": {
+    "cards": 135,
+    "missing": 0,
+    "dimensions_checked": true,
+    "interactive_browser_verified": false
+  },
+  "watershed_hibrido/historical_panel": {
+    "cards": 135,
+    "missing": 0,
+    "dimensions_checked": true,
+    "interactive_browser_verified": false
+  },
+  "blobs_hibrido/selection_images": {
+    "cards": 180,
+    "missing": 0,
+    "dimensions_checked": true,
+    "interactive_browser_verified": false
+  },
+  "watershed_classico/selection_images": {
+    "cards": 180,
+    "missing": 0,
+    "dimensions_checked": true,
+    "interactive_browser_verified": false
+  },
+  "limiarizacao_classico/selection_images": {
+    "cards": 180,
+    "missing": 0,
+    "dimensions_checked": true,
+    "interactive_browser_verified": false
+  },
+  "blobs_classico/selection_images": {
+    "cards": 180,
+    "missing": 0,
+    "dimensions_checked": true,
+    "interactive_browser_verified": false
+  },
+  "limiarizacao_hibrido/selection_images": {
+    "cards": 180,
+    "missing": 0,
+    "dimensions_checked": true,
+    "interactive_browser_verified": false
+  },
+  "watershed_hibrido/selection_images": {
+    "cards": 180,
+    "missing": 0,
+    "dimensions_checked": true,
+    "interactive_browser_verified": false
+  },
+  "blobs_hibrido/selection": {
+    "cards": 128,
+    "missing": 0,
+    "dimensions_checked": true,
+    "png_integrity_checked": true,
+    "saved_prediction_membership_checked": true,
+    "interactive_browser_verified": false
+  },
+  "limiarizacao_classico/selection": {
+    "cards": 128,
+    "missing": 0,
+    "dimensions_checked": true,
+    "png_integrity_checked": true,
+    "saved_prediction_membership_checked": true,
+    "interactive_browser_verified": false
+  },
+  "limiarizacao_hibrido/selection": {
+    "cards": 128,
+    "missing": 0,
+    "dimensions_checked": true,
+    "png_integrity_checked": true,
+    "saved_prediction_membership_checked": true,
+    "interactive_browser_verified": false
+  },
+  "watershed_classico/selection": {
+    "cards": 128,
+    "missing": 0,
+    "dimensions_checked": true,
+    "png_integrity_checked": true,
+    "saved_prediction_membership_checked": true,
+    "interactive_browser_verified": false
+  },
+  "blobs_classico/selection": {
+    "cards": 128,
+    "missing": 0,
+    "dimensions_checked": true,
+    "png_integrity_checked": true,
+    "saved_prediction_membership_checked": true,
+    "interactive_browser_verified": false
+  },
+  "watershed_hibrido/selection": {
+    "cards": 128,
+    "missing": 0,
+    "dimensions_checked": true,
+    "png_integrity_checked": true,
+    "saved_prediction_membership_checked": true,
+    "interactive_browser_verified": false
+  },
+  "blobs_hibrido/final": {
+    "cards": 128,
+    "missing": 0,
+    "dimensions_checked": true,
+    "png_integrity_verified": true,
+    "embedded_manifest_matches": true,
+    "saved_predictions_membership_verified": true,
+    "interactive_browser_verified": false
+  },
+  "limiarizacao_classico/final": {
+    "cards": 128,
+    "missing": 0,
+    "dimensions_checked": true,
+    "png_integrity_verified": true,
+    "embedded_manifest_matches": true,
+    "saved_predictions_membership_verified": true,
+    "interactive_browser_verified": false
+  },
+  "limiarizacao_hibrido/final": {
+    "cards": 128,
+    "missing": 0,
+    "dimensions_checked": true,
+    "png_integrity_verified": true,
+    "embedded_manifest_matches": true,
+    "saved_predictions_membership_verified": true,
+    "interactive_browser_verified": false
+  },
+  "watershed_classico/final": {
+    "cards": 128,
+    "missing": 0,
+    "dimensions_checked": true,
+    "png_integrity_verified": true,
+    "embedded_manifest_matches": true,
+    "saved_predictions_membership_verified": true,
+    "interactive_browser_verified": false
+  },
+  "blobs_classico/final": {
+    "cards": 128,
+    "missing": 0,
+    "dimensions_checked": true,
+    "png_integrity_verified": true,
+    "embedded_manifest_matches": true,
+    "saved_predictions_membership_verified": true,
+    "interactive_browser_verified": false
+  },
+  "watershed_hibrido/final": {
+    "cards": 128,
+    "missing": 0,
+    "dimensions_checked": true,
+    "png_integrity_verified": true,
+    "embedded_manifest_matches": true,
+    "saved_predictions_membership_verified": true,
+    "interactive_browser_verified": false
+  }
+}

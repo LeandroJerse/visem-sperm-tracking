@@ -18,7 +18,7 @@ from scripts.watershed.saidas_selecao import executar_quadro
 SAIDA = RAIZ / "resultados/frame-to-frame/watershed/selecao"
 FONTES = (*FONTES_ANTERIORES, "scripts/watershed/planejamento_selecao.py",
           "scripts/watershed/executar_selecao.py", "scripts/watershed/saidas_selecao.py",
-          "analise/relatorio_selecao_watershed.py")
+          "scripts/analise/relatorio_selecao_watershed.py")
 
 
 def congelar_entradas():
@@ -35,7 +35,7 @@ def nome_configuracao(item, config, instante):
 
 
 def processar(dados):
-    from analise.relatorio_selecao_watershed import gerar_relatorio
+    from scripts.analise.relatorio_selecao_watershed import gerar_relatorio
     return comum.processar(dados, saida=SAIDA, ler_config=ler_configuracao, executar_quadro=executar_quadro,
                           nome_config=nome_configuracao, relatorio=gerar_relatorio)
 
@@ -48,7 +48,7 @@ def main(argv=None):
     args=parser.parse_args(argv)
     try:
         if args.somente_relatorio:
-            from analise.relatorio_selecao_watershed import gerar_relatorio
+            from scripts.analise.relatorio_selecao_watershed import gerar_relatorio
             print(f"PDF: {gerar_relatorio(args.somente_relatorio)}")
             return 0
         print("Conferindo catálogo, origens, código, dependências e 60 imagens...",flush=True)

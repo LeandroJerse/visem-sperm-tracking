@@ -19,8 +19,8 @@ from zipfile import ZIP_DEFLATED, ZipFile
 RAIZ = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(RAIZ))
 
-from analise import avaliacao_individuos as avaliador
-from analise.relatorio_rodada import _carregar, _inteiro, _json
+from scripts.analise import avaliacao_individuos as avaliador
+from scripts.analise.relatorio_rodada import _carregar, _inteiro, _json
 from scripts.avaliacao.avaliar_imagem import (
     CAMPOS_ORIGEM, agora, gravar_csv, gravar_json, ler_objetos, sha256,
 )
@@ -55,11 +55,11 @@ CAMPOS_PENDENTES = [*CAMPOS_ORIGEM, "tipo", "indice", "classe", "grupo"]
 FONTES_CODIGO = (
     "scripts/limiarizacao/reavaliar_selecao.py",
     "scripts/avaliacao/avaliar_imagem.py",
-    "analise/__init__.py",
-    "analise/avaliacao_deteccao.py",
-    "analise/avaliacao_individuos.py",
-    "analise/relatorio_rodada.py",
-    "analise/relatorio_individuos.py",
+    "scripts/analise/__init__.py",
+    "scripts/analise/avaliacao_deteccao.py",
+    "scripts/analise/avaliacao_individuos.py",
+    "scripts/analise/relatorio_rodada.py",
+    "scripts/analise/relatorio_individuos.py",
 )
 REGRAS_RANKING = {
     "principal": "F1 de indivíduos (classes 0 e 2 agrupadas), por contagens agregadas.",
@@ -335,7 +335,7 @@ def _versoes() -> dict:
 
 
 def gerar_relatorio(pasta: Path) -> Path:
-    from analise.relatorio_individuos import gerar_relatorio as gerar
+    from scripts.analise.relatorio_individuos import gerar_relatorio as gerar
     pasta = pasta.expanduser().resolve(strict=True)
     if (not pasta.is_relative_to((RAIZ / PASTA_SELECAO).resolve())
             or pasta.parent.name != "reavaliacoes_individuos" or not pasta.is_dir()):

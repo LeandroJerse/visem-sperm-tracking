@@ -8,7 +8,7 @@ import tempfile
 import unittest
 from unittest.mock import patch
 
-from analise import relatorio_videos_blobs as relatorio
+from scripts.analise import relatorio_videos_blobs as relatorio
 from scripts.testes.test_relatorio_rodada_blobs import _metricas
 from scripts.testes.test_relatorio_selecao_blobs import bytes_json, bytes_csv, somar_metricas
 

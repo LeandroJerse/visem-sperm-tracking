@@ -1,0 +1,421 @@
+{
+  "limiarizacao_classico/round5": {
+    "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\limiarizacao_pequenos\\round5\\batch__20261019T155356751628Z",
+    "results": {
+      "k1": {
+        "metrics": {
+          "tp": 194,
+          "fp": 3322,
+          "fn": 2771,
+          "precisao": 0.055176336746302616,
+          "recall": 0.06543001686340641,
+          "f1": 0.05986730442832896,
+          "situacao_f1": "definido"
+        },
+        "small": {
+          "anotacoes": 93,
+          "localizadas": 3,
+          "perdidas": 90,
+          "recall": 0.03225806451612903
+        },
+        "small_by_participant": {
+          "11": 0,
+          "15": 3,
+          "19": 0,
+          "21": 0,
+          "22": 0,
+          "23": 0,
+          "35": 0,
+          "36": 0,
+          "60": 0
+        }
+      },
+      "nested_selection": {
+        "metrics": {
+          "tp": 1507,
+          "fp": 9731,
+          "fn": 1458,
+          "precisao": 0.13409859405588184,
+          "recall": 0.5082630691399663,
+          "f1": 0.2122086883052876,
+          "situacao_f1": "definido"
+        },
+        "small": {
+          "anotacoes": 93,
+          "localizadas": 10,
+          "perdidas": 83,
+          "recall": 0.10752688172043011
+        },
+        "small_by_participant": {
+          "11": 0,
+          "15": 3,
+          "19": 0,
+          "21": 0,
+          "22": 0,
+          "23": 0,
+          "35": 7,
+          "36": 0,
+          "60": 0
+        }
+      }
+    },
+    "delta_ci95": [
+      0.032543584844224135,
+      0.26568660421374274
+    ],
+    "choices": {
+      "r4c01": 9
+    },
+    "fits": 0
+  },
+  "limiarizacao_hibrido/round5": {
+    "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\limiarizacao_hibrido_pequenos\\round5\\batch__20261019T155429410114Z",
+    "results": {
+      "k1": {
+        "metrics": {
+          "tp": 1183,
+          "fp": 1742,
+          "fn": 1782,
+          "precisao": 0.40444444444444444,
+          "recall": 0.39898819561551435,
+          "f1": 0.40169779286926993,
+          "situacao_f1": "definido"
+        },
+        "small": {
+          "anotacoes": 93,
+          "localizadas": 15,
+          "perdidas": 78,
+          "recall": 0.16129032258064516
+        },
+        "small_by_participant": {
+          "11": 0,
+          "15": 0,
+          "19": 0,
+          "21": 0,
+          "22": 0,
+          "23": 0,
+          "35": 15,
+          "36": 0,
+          "60": 0
+        }
+      },
+      "nested_selection": {
+        "metrics": {
+          "tp": 1660,
+          "fp": 2303,
+          "fn": 1305,
+          "precisao": 0.4188745899571032,
+          "recall": 0.5598650927487352,
+          "f1": 0.4792147806004619,
+          "situacao_f1": "definido"
+        },
+        "small": {
+          "anotacoes": 93,
+          "localizadas": 16,
+          "perdidas": 77,
+          "recall": 0.17204301075268819
+        },
+        "small_by_participant": {
+          "11": 0,
+          "15": 0,
+          "19": 0,
+          "21": 0,
+          "22": 0,
+          "23": 0,
+          "35": 16,
+          "36": 0,
+          "60": 0
+        }
+      }
+    },
+    "delta_ci95": [
+      -0.00799623290156859,
+      0.19896769660615649
+    ],
+    "choices": {
+      "r4c04": 8,
+      "r4c05": 1
+    },
+    "fits": 450
+  },
+  "blobs_classico/round5": {
+    "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\blobs_pequenos\\round5\\batch__20261019T160032346614Z",
+    "results": {
+      "k1": {
+        "metrics": {
+          "tp": 1475,
+          "fp": 2122,
+          "fn": 1490,
+          "precisao": 0.4100639421740339,
+          "recall": 0.4974704890387858,
+          "f1": 0.44955806156659556,
+          "situacao_f1": "definido"
+        },
+        "small": {
+          "anotacoes": 93,
+          "localizadas": 3,
+          "perdidas": 90,
+          "recall": 0.03225806451612903
+        },
+        "small_by_participant": {
+          "11": 0,
+          "15": 0,
+          "19": 0,
+          "21": 0,
+          "22": 0,
+          "23": 0,
+          "35": 3,
+          "36": 0,
+          "60": 0
+        }
+      },
+      "nested_selection": {
+        "metrics": {
+          "tp": 1514,
+          "fp": 2068,
+          "fn": 1451,
+          "precisao": 0.42266890005583474,
+          "recall": 0.5106239460370995,
+          "f1": 0.46250190927142204,
+          "situacao_f1": "definido"
+        },
+        "small": {
+          "anotacoes": 93,
+          "localizadas": 3,
+          "perdidas": 90,
+          "recall": 0.03225806451612903
+        },
+        "small_by_participant": {
+          "11": 0,
+          "15": 0,
+          "19": 0,
+          "21": 0,
+          "22": 0,
+          "23": 0,
+          "35": 3,
+          "36": 0,
+          "60": 0
+        }
+      }
+    },
+    "delta_ci95": [
+      0.00657348687018882,
+      0.019284019651251132
+    ],
+    "choices": {
+      "r4c01": 9
+    },
+    "fits": 0
+  },
+  "blobs_hibrido/round5": {
+    "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\blobs_hibrido_pequenos\\round5\\batch__20261019T160316698049Z",
+    "results": {
+      "k1": {
+        "metrics": {
+          "tp": 1949,
+          "fp": 1159,
+          "fn": 1016,
+          "precisao": 0.6270913770913771,
+          "recall": 0.657335581787521,
+          "f1": 0.6418574016137,
+          "situacao_f1": "definido"
+        },
+        "small": {
+          "anotacoes": 93,
+          "localizadas": 1,
+          "perdidas": 92,
+          "recall": 0.010752688172043012
+        },
+        "small_by_participant": {
+          "11": 0,
+          "15": 0,
+          "19": 0,
+          "21": 0,
+          "22": 0,
+          "23": 0,
+          "35": 1,
+          "36": 0,
+          "60": 0
+        }
+      },
+      "nested_selection": {
+        "metrics": {
+          "tp": 1919,
+          "fp": 1206,
+          "fn": 1046,
+          "precisao": 0.61408,
+          "recall": 0.6472175379426645,
+          "f1": 0.6302134646962233,
+          "situacao_f1": "definido"
+        },
+        "small": {
+          "anotacoes": 93,
+          "localizadas": 1,
+          "perdidas": 92,
+          "recall": 0.010752688172043012
+        },
+        "small_by_participant": {
+          "11": 0,
+          "15": 0,
+          "19": 0,
+          "21": 0,
+          "22": 0,
+          "23": 0,
+          "35": 1,
+          "36": 0,
+          "60": 0
+        }
+      }
+    },
+    "delta_ci95": [
+      -0.0279706435188355,
+      -0.0011151458650342963
+    ],
+    "choices": {
+      "r4c07": 1,
+      "r4c06": 3,
+      "k1": 4,
+      "r4c01": 1
+    },
+    "fits": 446
+  },
+  "watershed_classico/round5": {
+    "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\watershed_pequenos\\round5\\batch__20261019T161611568688Z",
+    "results": {
+      "k1": {
+        "metrics": {
+          "tp": 1427,
+          "fp": 2555,
+          "fn": 1538,
+          "precisao": 0.3583626318432948,
+          "recall": 0.48128161888701515,
+          "f1": 0.41082481646753993,
+          "situacao_f1": "definido"
+        },
+        "small": {
+          "anotacoes": 93,
+          "localizadas": 9,
+          "perdidas": 84,
+          "recall": 0.0967741935483871
+        },
+        "small_by_participant": {
+          "11": 0,
+          "15": 0,
+          "19": 0,
+          "21": 3,
+          "22": 0,
+          "23": 0,
+          "35": 6,
+          "36": 0,
+          "60": 0
+        }
+      },
+      "nested_selection": {
+        "metrics": {
+          "tp": 1427,
+          "fp": 2555,
+          "fn": 1538,
+          "precisao": 0.3583626318432948,
+          "recall": 0.48128161888701515,
+          "f1": 0.41082481646753993,
+          "situacao_f1": "definido"
+        },
+        "small": {
+          "anotacoes": 93,
+          "localizadas": 9,
+          "perdidas": 84,
+          "recall": 0.0967741935483871
+        },
+        "small_by_participant": {
+          "11": 0,
+          "15": 0,
+          "19": 0,
+          "21": 3,
+          "22": 0,
+          "23": 0,
+          "35": 6,
+          "36": 0,
+          "60": 0
+        }
+      }
+    },
+    "delta_ci95": [
+      0.0,
+      0.0
+    ],
+    "choices": {
+      "k1": 9
+    },
+    "fits": 0
+  },
+  "watershed_hibrido/round5": {
+    "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\watershed_hibrido_pequenos\\round5\\batch__20261019T161653810037Z",
+    "results": {
+      "k1": {
+        "metrics": {
+          "tp": 1312,
+          "fp": 1009,
+          "fn": 1653,
+          "precisao": 0.5652735889702715,
+          "recall": 0.44249578414839796,
+          "f1": 0.4964055996973137,
+          "situacao_f1": "definido"
+        },
+        "small": {
+          "anotacoes": 93,
+          "localizadas": 6,
+          "perdidas": 87,
+          "recall": 0.06451612903225806
+        },
+        "small_by_participant": {
+          "11": 0,
+          "15": 0,
+          "19": 0,
+          "21": 0,
+          "22": 0,
+          "23": 0,
+          "35": 6,
+          "36": 0,
+          "60": 0
+        }
+      },
+      "nested_selection": {
+        "metrics": {
+          "tp": 1557,
+          "fp": 1376,
+          "fn": 1408,
+          "precisao": 0.530855779065803,
+          "recall": 0.5251264755480607,
+          "f1": 0.5279755849440488,
+          "situacao_f1": "definido"
+        },
+        "small": {
+          "anotacoes": 93,
+          "localizadas": 1,
+          "perdidas": 92,
+          "recall": 0.010752688172043012
+        },
+        "small_by_participant": {
+          "11": 0,
+          "15": 0,
+          "19": 0,
+          "21": 0,
+          "22": 0,
+          "23": 0,
+          "35": 1,
+          "36": 0,
+          "60": 0
+        }
+      }
+    },
+    "delta_ci95": [
+      -0.010938766895609894,
+      0.08161521068520511
+    ],
+    "choices": {
+      "r4c02": 5,
+      "r4c03": 4
+    },
+    "fits": 450
+  }
+}

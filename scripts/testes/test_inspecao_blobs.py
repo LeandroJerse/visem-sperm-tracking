@@ -16,7 +16,7 @@ import numpy as np
 
 from algoritmos.classicos.comum import Caixa, ClasseObjeto, Deteccao, MedidasBlob, ResultadoDeteccao
 from scripts.blobs import executar_inspecao as executor
-from analise import relatorio_inspecao_blobs as relatorio
+from scripts.analise import relatorio_inspecao_blobs as relatorio
 
 
 def bytes_json(dados):

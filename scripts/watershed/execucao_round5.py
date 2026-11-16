@@ -10,7 +10,7 @@ RAIZ = comum.RAIZ
 PLANO = RAIZ / "scripts/watershed/rodadas/round5.json"
 SAIDA = RAIZ / "resultados/frame-to-frame/watershed/round5"
 FONTES = (*anterior.FONTES, "scripts/watershed/planejamento_round5.py",
-          "scripts/watershed/execucao_round5.py", "analise/relatorio_round5_watershed.py")
+          "scripts/watershed/execucao_round5.py", "scripts/analise/relatorio_round5_watershed.py")
 # Apenas o comando e o relatório comuns mudam em relação ao código do round4.
 FONTES_EVOLUIDAS = base.FONTES_EVOLUIDAS
 
@@ -22,7 +22,7 @@ def congelar_entradas(caminho=PLANO):
 
 
 def processar(dados):
-    from analise.relatorio_round5_watershed import gerar_relatorio
+    from scripts.analise.relatorio_round5_watershed import gerar_relatorio
     return comum.processar(dados, saida=SAIDA, ler_config=configuracao_de_dict,
                           executar_quadro=base.executar_quadro, nome_config=base.nome_configuracao,
                           relatorio=gerar_relatorio, referencia="round4")
@@ -30,7 +30,7 @@ def processar(dados):
 
 def executar_argumentos(args):
     if args.somente_relatorio:
-        from analise.relatorio_round5_watershed import gerar_relatorio
+        from scripts.analise.relatorio_round5_watershed import gerar_relatorio
         print(gerar_relatorio(args.somente_relatorio))
     else:
         print("Conferindo plano, 178 imagens, controles e dependências do round5...", flush=True)

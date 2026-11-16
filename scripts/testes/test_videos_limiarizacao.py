@@ -492,7 +492,7 @@ class RelatorioEtapasTest(unittest.TestCase):
             self.batch[etapa] = pasta / "batch__sintetico"
             self.batch[etapa].mkdir(parents=True)
             (self.batch[etapa] / "execucao.json").write_bytes(b'{"preservar":true}')
-        self.gerador = self.contextos.enter_context(patch("analise.relatorio_videos.gerar_relatorio"))
+        self.gerador = self.contextos.enter_context(patch("scripts.analise.relatorio_videos.gerar_relatorio"))
 
     def test_inferencia_pela_pasta_funciona_nas_duas_etapas(self):
         for etapa, pasta in self.batch.items():

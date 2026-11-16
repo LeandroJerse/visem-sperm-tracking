@@ -1,0 +1,44 @@
+{
+  "status": "completed_verified",
+  "models_unchanged": 5,
+  "frozen_source_files_unchanged": 34,
+  "stages": {
+    "selecao": {
+      "status": "completed",
+      "videos": 20,
+      "evaluations": 29250
+    },
+    "final": {
+      "status": "completed",
+      "videos": 20,
+      "evaluations": 29550
+    }
+  },
+  "pdfs": [
+    {
+      "path": "resultados\\frame-to-frame\\limiarizacao_hibrido\\selecao\\batch__20261005T203812339611Z\\relatorio.pdf",
+      "pages": 5,
+      "sha256": "c2f42d865ab3d8e3fbe8648c71299b866bf85267905ade3a6e01c2fda185b3ec",
+      "all_pages_visually_reviewed": true
+    },
+    {
+      "path": "resultados\\videos\\limiarizacao_hibrido\\selecao\\batch__20261005T204316319914Z\\relatorio.pdf",
+      "pages": 3,
+      "sha256": "25ed2d72ee328afc61caaaef06c0bcdbf8325a013995e288a45dbd62eda0489a",
+      "all_pages_visually_reviewed": true
+    },
+    {
+      "path": "resultados\\videos\\limiarizacao_hibrido\\final\\batch__20261005T210821249542Z\\relatorio.pdf",
+      "pages": 3,
+      "sha256": "606906039cf0d447795c2bf0c532eab0f80718a7b0419d6e4a2c05831e0be4bb",
+      "all_pages_visually_reviewed": true
+    }
+  ],
+  "mp4_files": 40,
+  "mp4_total_mib": 341.03,
+  "test_count_passed": 60,
+  "evaluations_audited": 60960,
+  "primary_before_final": "s017",
+  "best_final_descriptive_only": "s004",
+  "gallery": "resultados/videos/limiarizacao_hibrido/assistir.html"
+}

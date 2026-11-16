@@ -1,0 +1,63 @@
+{
+  "status": "data_and_static_checks_passed",
+  "browser_visual_review": "blocked_local_file_protocol",
+  "html_links": 23,
+  "ids": 41,
+  "yolo": [
+    {
+      "phase": "selection_images",
+      "counts": {
+        "por_quadro": 60,
+        "pares_tp": 836,
+        "erros_fp_fn": 891,
+        "deteccoes": 1303
+      },
+      "metric": {
+        "tp": 836,
+        "fp": 467,
+        "fn": 424,
+        "precisao": 0.6415963161933999,
+        "recall": 0.6634920634920635,
+        "f1": 0.6523605150214592,
+        "situacao_f1": "definido"
+      }
+    },
+    {
+      "phase": "selection",
+      "counts": {
+        "por_quadro": 5850,
+        "pares_tp": 80469,
+        "erros_fp_fn": 90830,
+        "deteccoes": 128509
+      },
+      "metric": {
+        "tp": 80469,
+        "fp": 48040,
+        "fn": 42790,
+        "precisao": 0.6261740422849762,
+        "recall": 0.6528448226904323,
+        "f1": 0.6392313558514188,
+        "situacao_f1": "definido"
+      }
+    },
+    {
+      "phase": "final",
+      "counts": {
+        "por_quadro": 5910,
+        "pares_tp": 130739,
+        "erros_fp_fn": 60558,
+        "deteccoes": 162584
+      },
+      "metric": {
+        "tp": 130739,
+        "fp": 31845,
+        "fn": 28713,
+        "precisao": 0.8041320179107415,
+        "recall": 0.819926999974914,
+        "f1": 0.8119527009402675,
+        "situacao_f1": "definido"
+      }
+    }
+  ],
+  "claude_review": "received_and_critically_assessed"
+}

@@ -14,12 +14,21 @@ registra a conferência e as limitações. A [seleção foi concluída e conferi
 **114 configurações distintas × 60 imagens = 6.840 avaliações**, com ranking
 e PDF. A líder s063 teve F1 **0,342956**. Foram aprovadas **s063, s064,
 s061, s062 e s098** para os vídeos completos de seleção. O
-[plano de vídeos](analise/plano_videos_watershed.md) está preparado para execução.
-O [guia de watershed](scripts/watershed/README.md)
-traz os comandos e as saídas; o [plano técnico](analise/plano_watershed.md) explica caixas, sementes
-e as duas políticas de aglomerados. Os experimentos começam em imagens fixas
-e avançam para vídeos completos. Métodos híbridos com k-NN são uma etapa posterior.
-A comparação com detectores modernos, como YOLO, também faz parte do planejamento.
+[plano de vídeos](analise/plano_videos_watershed.md) foi executado:
+**29.250 avaliações concluídas e conferidas**, com s063 líder (F1 **0,338306**).
+A [análise dos vídeos](analise/analise_videos_selecao_watershed.md) e o
+[PDF de sete páginas](analise/relatorios/watershed_videos_selecao_20261003/analise_videos_selecao_watershed.pdf)
+registram a revisão. A [avaliação final foi executada e analisada](analise/analise_videos_final_watershed.md)
+nos vídeos 14, 24, 38 e 82, mantendo as cinco configurações congeladas:
+**29.550 avaliações e vinte MP4s conferidos**. s098 tem o maior F1 final
+(**0,587248**); s063 lidera ao retirar o vídeo 14. A análise é descritiva.
+O guia de watershed traz os comandos e as saídas; o plano técnico explica caixas, sementes
+e as duas políticas de aglomerados.
+
+Os ciclos posteriores do projeto foram todos concluídos e auditados:
+- **Ciclo Temporal (18/10/2026)**: 36 rounds (0–5) nas 6 trilhas independentes (clássicos e híbridos de limiarização, blobs e watershed), com seleção e vídeos finais congelados sob o protocolo de indivíduos 0/2 agrupados. Veja a [síntese do ciclo temporal](analise/conclusao_ciclo_temporal_20261018.md) e o [painel temporal](resultados/ciclo_temporal_20261018.html).
+- **Ciclo de Pequenos (20/10/2026)**: 30 lotes concluídos nas 6 trilhas independentes, seleção e vídeos finais auditados. Veja a [análise dos painéis de pequenos](analise/analise_paineis_pequenos_20261020.md).
+- **Detectores Modernos — YOLO11s (26/10/2026)**: Treinamento específico concluído (1 classe indivíduo 0+2), seleção de confiança (conf=0,20) em 60 imagens, vídeos de seleção (13, 29, 52, 54) e vídeos finais (14, 24, 38, 82) auditados com relatórios e galeria. Veja a [conclusão do YOLO](analise/conclusao_yolo_20261026.md) e o [painel YOLO](resultados/modernos/yolo/index.html).
 
 As saídas incluem caixas, classes, medidas e tempos dos quadros. Na limiarização,
 as medidas vêm dos pixels segmentados; em blobs, centro, diâmetro e área são
@@ -32,19 +41,39 @@ nem calcula trajetórias ou velocidades.
 
 | Pasta | Conteúdo |
 |---|---|
-| `algoritmos/classicos/` | Detectores, estruturas de dados e classificação por área |
-| `scripts/blobs/` | Inspeção, diagnóstico, rodadas, seleção e vídeos de blobs |
-| `scripts/watershed/` | Inspeção, cinco rodadas, seleção em imagens e vídeos de seleção |
-| `scripts/limiarizacao/` | Execução individual, rodadas, seleção e vídeos |
-| `scripts/limiarizacao/rodadas/` | Planos de parâmetros de `round1` a `round5` |
-| `scripts/limiarizacao/selecao/` | Plano de comparação das configurações em imagens |
-| `scripts/limiarizacao/videos/` | Planos dos vídeos de seleção e avaliação final |
-| `scripts/avaliacao/` | Avaliação de imagem individual e geração de relatórios |
-| `analise/` | Métricas, relatórios, protocolo e análises das rodadas |
-| `bases_de_dados/` | Vídeos, imagens e anotações originais, mantidos localmente |
-| `resultados/` | Mídias, tabelas, configurações e registros das execuções |
+| `algoritmos/classicos/` | Detectores clássicos (limiarização, blobs, watershed) e classificação por área |
+| `algoritmos/hibridos/` | Detectores híbridos com suporte a SVM e extração de atributos |
+| `algoritmos/temporal/` | Operadores e filtros temporais (janelas móveis, agregação k=1..9) |
+| `algoritmos/modernos/yolo/` | Wrapper e inferência do detector YOLO (YOLO11s treinado e pesos congelados) |
+| `scripts/blobs/`, `watershed/`, `limiarizacao/` | Executores, rodadas e planos das famílias clássicas |
+| `scripts/temporais/` | Executores, inventário, conferência e painéis do ciclo temporal |
+| `scripts/modernos/yolo/` | Preparação de dataset, treino, avaliação em imagens/vídeos e relatórios YOLO |
+| `scripts/analise/` | Motores de correspondência (IoU >= 0.50), métricas de indivíduos, auditores e fechamentos |
+| `scripts/testes/` | Suíte de testes automatizados de regressão e integridade |
+| `analise/` | Documentos metodológicos, planos, auditorias JSON e relatórios de pesquisa |
+| `bases_de_dados/` | Vídeos, imagens e anotações originais (VISEM-Tracking), estritamente preservados |
+| `resultados/` | Mídias comparativas, tabelas, congelamentos e registros de auditoria por batch |
 
-## Próxima execução: watershed nos vídeos de seleção
+## Reprodução: avaliação final de watershed
+
+No PowerShell, na raiz do projeto, usando o ambiente isolado preparado:
+
+```powershell
+& ".\.venv\Scripts\python.exe" ".\scripts\watershed\executar_videos.py" --etapa final
+```
+
+A execução já foi concluída; não é necessário repeti-la. O comando acima
+cria outro batch, vinte vídeos comparativos e PDF de quatro páginas.
+Veja o [plano final](analise/plano_videos_final_watershed.md) para ambiente e
+regras, e a [análise final](analise/analise_videos_final_watershed.md) para as
+conclusões. A comparação consolidada com limiarização e blobs é a próxima
+etapa proposta e depende de autorização.
+
+## Watershed: reprodução dos vídeos de seleção
+
+Não é necessário repetir esta etapa. O batch `batch__20260922T025735666411Z`
+foi analisado em 03/10/2026. A avaliação final já está preparada acima.
+O comando abaixo fica como referência de reprodução:
 
 Na raiz do projeto, execute:
 
@@ -52,12 +81,13 @@ Na raiz do projeto, execute:
 & "C:\Python313\python.exe" ".\scripts\watershed\executar_videos.py" --etapa selecao
 ```
 
-As cinco configurações aprovadas serão aplicadas aos vídeos completos **13,
+As cinco configurações aprovadas foram aplicadas aos vídeos completos **13,
 29, 52 e 54**: **29.250 avaliações e 20 vídeos comparativos**, com anotações
 à esquerda e detecções à direita. O PDF de quatro páginas será automático.
 As saídas ficam em `resultados/videos/watershed/selecao/batch__<UTC>/`.
-Use `--conferir` para verificar apenas arquivos e metadados. Após a execução,
-revisaremos os resultados antes de preparar os vídeos finais 14, 24, 38 e 82.
+Use `--conferir` para verificar apenas arquivos e metadados. A revisão
+recomenda manter as cinco para os vídeos finais 14, 24, 38 e 82;
+a preparação dessa próxima etapa foi autorizada e concluída.
 Consulte o [plano e organização das saídas](analise/plano_videos_watershed.md).
 
 ## Reproduzir a seleção de watershed em imagens

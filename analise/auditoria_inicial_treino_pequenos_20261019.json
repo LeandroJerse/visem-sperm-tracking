@@ -1,0 +1,40 @@
+{
+  "track": "limiarizacao_hibrido/round3",
+  "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\limiarizacao_hibrido_pequenos\\round3\\batch__20261019T152749493306Z",
+  "images": 532,
+  "pages": 6,
+  "fits": 112,
+  "models": 4,
+  "results": [
+    {
+      "id": "k1",
+      "f1": 0.4226319595083153,
+      "small": 11,
+      "small_gt": 93,
+      "predictions_sha256": "1ccf5609a21ff803711f734d6484658b1c4a26e3ced7da1b808aa08735fc489c"
+    },
+    {
+      "id": "r2c03",
+      "f1": 0.5026470588235294,
+      "small": 14,
+      "small_gt": 93,
+      "predictions_sha256": "de2ab57a511fc617b990e9739f597639b80aaaf6c1dd584af76597aa7ed1f55f"
+    },
+    {
+      "id": "r2c04",
+      "f1": 0.47118594861373203,
+      "small": 4,
+      "small_gt": 93,
+      "predictions_sha256": "b47c951277ab623fc4349b924ee1974b4b73fad90b9d95d098fa9ef013947c05"
+    },
+    {
+      "id": "r2c01",
+      "f1": 0.4940851129205715,
+      "small": 14,
+      "small_gt": 93,
+      "predictions_sha256": "b238349c2769ea38b4119dc2268dc53febbc7e8305e644ffd1e801018d95c65a"
+    }
+  ],
+  "invalid": {},
+  "metrics_verified": true
+}

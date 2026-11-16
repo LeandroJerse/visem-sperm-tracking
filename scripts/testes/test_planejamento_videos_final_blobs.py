@@ -8,7 +8,7 @@ from tempfile import TemporaryDirectory
 import unittest
 from unittest.mock import patch
 
-from analise.avaliacao_individuos import CRITERIOS, agregar, avaliar
+from scripts.analise.avaliacao_individuos import CRITERIOS, agregar, avaliar
 from scripts.blobs import planejamento as p
 from scripts.blobs import planejamento_videos as anterior
 from scripts.blobs import planejamento_videos_final as final

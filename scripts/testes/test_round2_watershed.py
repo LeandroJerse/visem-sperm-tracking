@@ -14,7 +14,7 @@ import numpy as np
 
 from algoritmos.classicos import variantes_watershed as variante
 from algoritmos.classicos.watershed import inspecionar as original
-from analise import relatorio_round2_watershed as pdf
+from scripts.analise import relatorio_round2_watershed as pdf
 from scripts.blobs.executar_inspecao import carregar_json, hash_configuracao
 from scripts.limiarizacao.inspecionar_imagem import ler_anotacoes
 from scripts.watershed import execucao_round2 as runner

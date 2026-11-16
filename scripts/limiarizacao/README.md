@@ -1,5 +1,9 @@
 # Limiarização: execução e detalhes das saídas
 
+Para a variante nova com limiar adaptativo e classificação SVM, consulte
+[Limiarização + SVM](../../analise/limiarizacao_svm.md). Ela possui comandos
+próprios e mantém as execuções históricas descritas abaixo inalteradas.
+
 Para escolher o comando, consulte o [guia de scripts](../README.md).
 Todos os comandos abaixo são executados na raiz do projeto.
 
@@ -140,7 +144,7 @@ os resultados permanecem preservados. Para executar os testes de código,
 incluindo as verificações acrescentadas para a etapa final:
 
 ```powershell
-& "C:\Python313\python.exe" -m unittest scripts.testes.test_videos_limiarizacao analise.test_relatorio_videos
+& "C:\Python313\python.exe" -m unittest scripts.testes.test_videos_limiarizacao scripts.analise.test_relatorio_videos
 ```
 
 ## Reavaliação de indivíduos — concluída
@@ -200,7 +204,7 @@ O pesquisador executou a reavaliação e gerou seu PDF; os resultados foram
 conferidos. Os testes de código permanecem disponíveis:
 
 ```powershell
-& "C:\Python313\python.exe" -m unittest analise.test_avaliacao_individuos analise.test_relatorio_individuos scripts.testes.test_reavaliar_selecao
+& "C:\Python313\python.exe" -m unittest scripts.analise.test_avaliacao_individuos scripts.analise.test_relatorio_individuos scripts.testes.test_reavaliar_selecao
 ```
 
 ## Seleção original — concluída
@@ -538,7 +542,7 @@ O código foi conferido estaticamente. A execução do batch e dos testes cabe
 ao pesquisador. Testes sintéticos de agregação e integridade do plano:
 
 ```powershell
-& "C:\Python313\python.exe" -m unittest analise.test_avaliacao_deteccao analise.test_agregacao_deteccao scripts.testes.test_plano_limiarizacao scripts.testes.test_selecao_limiarizacao
+& "C:\Python313\python.exe" -m unittest scripts.analise.test_avaliacao_deteccao scripts.analise.test_agregacao_deteccao scripts.testes.test_plano_limiarizacao scripts.testes.test_selecao_limiarizacao
 ```
 
 ## Execução individual em imagem
@@ -699,3 +703,50 @@ Os horários registrados não constituem uma medição de desempenho do detector
 
 Os arquivos originais são somente lidos. As anotações não são passadas ao
 detector; servem à comparação visual e à exportação da referência.
+# Organização dos experimentos híbridos
+
+## PDF automático e geração avulsa
+
+A partir de `run_round5.py`, a divisão interna é explícita por participante
+(`explicit_participants_v1`), registrada no plano de cada rodada. O módulo
+`algoritmos/hibridos/svm_fixed_folds.py` valida a cobertura antes do treino.
+Os caches antigos continuam verificáveis; não foram reescritos. O controle
+da rodada anterior é reavaliado com os mesmos folds das novas candidatas.
+
+Os executores `scripts/limiarizacao/svm/run_round*.py` agora chamam
+`scripts.analise.relatorio_limiarizacao_svm.generate_report` ao concluir a rodada,
+inclusive quando há configurações com treinamento bloqueado. Manter essa
+chamada nos executores das próximas rodadas. Saídas: `roundN/relatorio.pdf`
+e `roundN/relatorio_pdf.json`, com hashes das fontes e do PDF. A falha na
+geração do PDF propaga erro; as saídas experimentais já gravadas permanecem.
+
+Para gerar somente o documento de uma rodada concluída, sem repetir
+segmentação ou treinamento:
+
+```powershell
+.\.venv\Scripts\python.exe -m scripts.analise.relatorio_limiarizacao_svm --round-directory resultados/frame-to-frame/limiarizacao_svm/roundN
+```
+
+O gerador requer ReportLab (`analise/requirements-relatorio.txt`) e recusa
+sobrescrever PDFs existentes. Usa os relatórios primários de cada configuração,
+não recalcula métricas. Os PDFs de round0 a round4 foram gerados avulsamente
+com os dados salvos, conforme solicitado. Não houve repetição de experimentos.
+
+Os executores e o manifesto compartilhado estão em `scripts/limiarizacao/svm/`.
+O CLI de extração, treinamento e comparação continua em `hibrido.py`.
+Resultados em `resultados/frame-to-frame/limiarizacao_svm/`, exclusivamente
+com nomes de rodada `round0`, `round1`, `round2`, `round3`, etc.; sem datas.
+`index.html` nessa raiz apresenta a navegação entre rodadas.
+
+No `round0`, a pasta `inspecao/` contém as avaliações dos seis quadros;
+extrações, treinamento e validação do piloto ficam junto dela. Nas demais
+rodadas, cada configuração contém `extraction/`, `training/` e, se o treino
+for viável, `validation/`. Treino recusado não produz modelo fictício.
+
+`organizacao.json` registra a migração dos nomes anteriores. Argumentos de
+execuções antigas permanecem como foram executados; não são caminhos atuais.
+Os scripts anteriores à atualização de caminhos foram preservados em
+`round0/procedencia_scripts/`. O manifesto foi deslocado sem alterar seu
+conteúdo ou a divisão dos participantes. Use os scripts na pasta `svm/` para
+os caminhos atuais; rodadas existentes nunca são sobrescritas.
+

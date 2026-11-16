@@ -1,0 +1,1193 @@
+{
+  "audit_sha256": "3b3257e46f37e9b74bc013888cb8165d6a5991f411a6ced369988f78be03f717",
+  "rows": [
+    {
+      "track": "limiarizacao_classico",
+      "phase": "selection",
+      "condition": "frozen",
+      "metric": {
+        "tp": 33832,
+        "fp": 105958,
+        "fn": 89427,
+        "precisao": 0.2420201731168181,
+        "recall": 0.2744789427141223,
+        "f1": 0.2572296416257047,
+        "situacao_f1": "definido"
+      },
+      "small": {
+        "anotacoes": 5973,
+        "localizadas": 265,
+        "perdidas": 5708,
+        "recall": 0.04436631508454713
+      },
+      "bootstrap": {
+        "interval_95": [
+          0.0,
+          0.0
+        ],
+        "participants": 4,
+        "replicates": 2000,
+        "seed": 42,
+        "valid_replicates": 2000,
+        "exploratory": true
+      },
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\limiarizacao_pequenos\\selecao\\batch__20261020T131227059701Z",
+      "selected_before_final": true
+    },
+    {
+      "track": "limiarizacao_classico",
+      "phase": "selection",
+      "condition": "k1",
+      "metric": {
+        "tp": 33832,
+        "fp": 105958,
+        "fn": 89427,
+        "precisao": 0.2420201731168181,
+        "recall": 0.2744789427141223,
+        "f1": 0.2572296416257047,
+        "situacao_f1": "definido"
+      },
+      "small": {
+        "anotacoes": 5973,
+        "localizadas": 265,
+        "perdidas": 5708,
+        "recall": 0.04436631508454713
+      },
+      "bootstrap": {
+        "interval_95": [
+          0.0,
+          0.0
+        ],
+        "participants": 4,
+        "replicates": 2000,
+        "seed": 42,
+        "valid_replicates": 2000,
+        "exploratory": true
+      },
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\limiarizacao_pequenos\\selecao\\batch__20261020T131227059701Z",
+      "selected_before_final": false
+    },
+    {
+      "track": "limiarizacao_classico",
+      "phase": "selection",
+      "condition": "r4c01",
+      "metric": {
+        "tp": 46517,
+        "fp": 272540,
+        "fn": 76742,
+        "precisao": 0.14579526542279278,
+        "recall": 0.3773923202362505,
+        "f1": 0.21033378851318968,
+        "situacao_f1": "definido"
+      },
+      "small": {
+        "anotacoes": 5973,
+        "localizadas": 265,
+        "perdidas": 5708,
+        "recall": 0.04436631508454713
+      },
+      "bootstrap": {
+        "interval_95": [
+          -0.08566067670484903,
+          0.28545824638664496
+        ],
+        "participants": 4,
+        "replicates": 2000,
+        "seed": 42,
+        "valid_replicates": 2000,
+        "exploratory": true
+      },
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\limiarizacao_pequenos\\selecao\\batch__20261020T131227059701Z",
+      "selected_before_final": false
+    },
+    {
+      "track": "limiarizacao_classico",
+      "phase": "final",
+      "condition": "frozen",
+      "metric": {
+        "tp": 3360,
+        "fp": 181380,
+        "fn": 156092,
+        "precisao": 0.01818772328678142,
+        "recall": 0.021072172189749893,
+        "f1": 0.019523986612123467,
+        "situacao_f1": "definido"
+      },
+      "small": {
+        "anotacoes": 2936,
+        "localizadas": 0,
+        "perdidas": 2936,
+        "recall": 0.0
+      },
+      "bootstrap": {
+        "interval_95": [
+          0.0,
+          0.0
+        ],
+        "participants": 4,
+        "replicates": 2000,
+        "seed": 42,
+        "valid_replicates": 2000,
+        "exploratory": true
+      },
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\limiarizacao_pequenos\\final\\batch__20261020T165715331854Z",
+      "selected_before_final": true
+    },
+    {
+      "track": "limiarizacao_classico",
+      "phase": "final",
+      "condition": "k1",
+      "metric": {
+        "tp": 3360,
+        "fp": 181380,
+        "fn": 156092,
+        "precisao": 0.01818772328678142,
+        "recall": 0.021072172189749893,
+        "f1": 0.019523986612123467,
+        "situacao_f1": "definido"
+      },
+      "small": {
+        "anotacoes": 2936,
+        "localizadas": 0,
+        "perdidas": 2936,
+        "recall": 0.0
+      },
+      "bootstrap": {
+        "interval_95": [
+          0.0,
+          0.0
+        ],
+        "participants": 4,
+        "replicates": 2000,
+        "seed": 42,
+        "valid_replicates": 2000,
+        "exploratory": true
+      },
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\limiarizacao_pequenos\\final\\batch__20261020T165715331854Z",
+      "selected_before_final": false
+    },
+    {
+      "track": "limiarizacao_classico",
+      "phase": "final",
+      "condition": "r4c01",
+      "metric": {
+        "tp": 90868,
+        "fp": 320409,
+        "fn": 68584,
+        "precisao": 0.22094111754365062,
+        "recall": 0.5698768281363671,
+        "f1": 0.31842783527733826,
+        "situacao_f1": "definido"
+      },
+      "small": {
+        "anotacoes": 2936,
+        "localizadas": 1,
+        "perdidas": 2935,
+        "recall": 0.0003405994550408719
+      },
+      "bootstrap": {
+        "interval_95": [
+          0.21279784232365925,
+          0.5031559015358721
+        ],
+        "participants": 4,
+        "replicates": 2000,
+        "seed": 42,
+        "valid_replicates": 2000,
+        "exploratory": true
+      },
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\limiarizacao_pequenos\\final\\batch__20261020T165715331854Z",
+      "selected_before_final": false
+    },
+    {
+      "track": "limiarizacao_hibrido",
+      "phase": "selection",
+      "condition": "frozen",
+      "metric": {
+        "tp": 66643,
+        "fp": 21523,
+        "fn": 56616,
+        "precisao": 0.7558809518408457,
+        "recall": 0.5406745146399046,
+        "f1": 0.6304174056994206,
+        "situacao_f1": "definido"
+      },
+      "small": {
+        "anotacoes": 5973,
+        "localizadas": 105,
+        "perdidas": 5868,
+        "recall": 0.01757910597689603
+      },
+      "bootstrap": {
+        "interval_95": [
+          0.0,
+          0.0
+        ],
+        "participants": 4,
+        "replicates": 2000,
+        "seed": 42,
+        "valid_replicates": 2000,
+        "exploratory": true
+      },
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\limiarizacao_hibrido_pequenos\\selecao\\batch__20261020T131213421165Z",
+      "selected_before_final": true
+    },
+    {
+      "track": "limiarizacao_hibrido",
+      "phase": "selection",
+      "condition": "k1",
+      "metric": {
+        "tp": 59680,
+        "fp": 17610,
+        "fn": 63579,
+        "precisao": 0.7721568120067279,
+        "recall": 0.48418371072294925,
+        "f1": 0.595166268592713,
+        "situacao_f1": "definido"
+      },
+      "small": {
+        "anotacoes": 5973,
+        "localizadas": 107,
+        "perdidas": 5866,
+        "recall": 0.01791394609074167
+      },
+      "bootstrap": {
+        "interval_95": [
+          -0.057277999842869964,
+          0.004446977851840561
+        ],
+        "participants": 4,
+        "replicates": 2000,
+        "seed": 42,
+        "valid_replicates": 2000,
+        "exploratory": true
+      },
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\limiarizacao_hibrido_pequenos\\selecao\\batch__20261020T131213421165Z",
+      "selected_before_final": false
+    },
+    {
+      "track": "limiarizacao_hibrido",
+      "phase": "selection",
+      "condition": "r4c05",
+      "metric": {
+        "tp": 64444,
+        "fp": 62278,
+        "fn": 58815,
+        "precisao": 0.5085462666308929,
+        "recall": 0.5228340324033134,
+        "f1": 0.5155911849300547,
+        "situacao_f1": "definido"
+      },
+      "small": {
+        "anotacoes": 5973,
+        "localizadas": 8,
+        "perdidas": 5965,
+        "recall": 0.0013393604553825547
+      },
+      "bootstrap": {
+        "interval_95": [
+          -0.1554201044276356,
+          -0.012713961563342036
+        ],
+        "participants": 4,
+        "replicates": 2000,
+        "seed": 42,
+        "valid_replicates": 2000,
+        "exploratory": true
+      },
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\limiarizacao_hibrido_pequenos\\selecao\\batch__20261020T131213421165Z",
+      "selected_before_final": false
+    },
+    {
+      "track": "limiarizacao_hibrido",
+      "phase": "final",
+      "condition": "frozen",
+      "metric": {
+        "tp": 59031,
+        "fp": 42087,
+        "fn": 100421,
+        "precisao": 0.5837833026760814,
+        "recall": 0.37021172515866846,
+        "f1": 0.4530912998426527,
+        "situacao_f1": "definido"
+      },
+      "small": {
+        "anotacoes": 2936,
+        "localizadas": 3,
+        "perdidas": 2933,
+        "recall": 0.0010217983651226157
+      },
+      "bootstrap": {
+        "interval_95": [
+          0.0,
+          0.0
+        ],
+        "participants": 4,
+        "replicates": 2000,
+        "seed": 42,
+        "valid_replicates": 2000,
+        "exploratory": true
+      },
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\limiarizacao_hibrido_pequenos\\final\\batch__20261020T165653785564Z",
+      "selected_before_final": true
+    },
+    {
+      "track": "limiarizacao_hibrido",
+      "phase": "final",
+      "condition": "k1",
+      "metric": {
+        "tp": 53370,
+        "fp": 36600,
+        "fn": 106082,
+        "precisao": 0.5931977325775258,
+        "recall": 0.3347088779068309,
+        "f1": 0.42794941905685946,
+        "situacao_f1": "definido"
+      },
+      "small": {
+        "anotacoes": 2936,
+        "localizadas": 3,
+        "perdidas": 2933,
+        "recall": 0.0010217983651226157
+      },
+      "bootstrap": {
+        "interval_95": [
+          -0.03649206963010848,
+          -0.015201958129840154
+        ],
+        "participants": 4,
+        "replicates": 2000,
+        "seed": 42,
+        "valid_replicates": 2000,
+        "exploratory": true
+      },
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\limiarizacao_hibrido_pequenos\\final\\batch__20261020T165653785564Z",
+      "selected_before_final": false
+    },
+    {
+      "track": "limiarizacao_hibrido",
+      "phase": "final",
+      "condition": "r4c05",
+      "metric": {
+        "tp": 100463,
+        "fp": 83414,
+        "fn": 58989,
+        "precisao": 0.5463597948628703,
+        "recall": 0.6300516769937035,
+        "f1": 0.5852287456055271,
+        "situacao_f1": "definido"
+      },
+      "small": {
+        "anotacoes": 2936,
+        "localizadas": 4,
+        "perdidas": 2932,
+        "recall": 0.0013623978201634877
+      },
+      "bootstrap": {
+        "interval_95": [
+          0.11443792509117706,
+          0.15728944798089517
+        ],
+        "participants": 4,
+        "replicates": 2000,
+        "seed": 42,
+        "valid_replicates": 2000,
+        "exploratory": true
+      },
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\limiarizacao_hibrido_pequenos\\final\\batch__20261020T165653785564Z",
+      "selected_before_final": false
+    },
+    {
+      "track": "blobs_classico",
+      "phase": "selection",
+      "condition": "frozen",
+      "metric": {
+        "tp": 88971,
+        "fp": 53591,
+        "fn": 34288,
+        "precisao": 0.6240863624247696,
+        "recall": 0.7218215302736514,
+        "f1": 0.6694053517216473,
+        "situacao_f1": "definido"
+      },
+      "small": {
+        "anotacoes": 5973,
+        "localizadas": 571,
+        "perdidas": 5402,
+        "recall": 0.09559685250292985
+      },
+      "bootstrap": {
+        "interval_95": [
+          0.0,
+          0.0
+        ],
+        "participants": 4,
+        "replicates": 2000,
+        "seed": 42,
+        "valid_replicates": 2000,
+        "exploratory": true
+      },
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\blobs_pequenos\\selecao\\batch__20261020T131222379888Z",
+      "selected_before_final": true
+    },
+    {
+      "track": "blobs_classico",
+      "phase": "selection",
+      "condition": "k1",
+      "metric": {
+        "tp": 88583,
+        "fp": 53098,
+        "fn": 34676,
+        "precisao": 0.6252285062923045,
+        "recall": 0.7186736871141255,
+        "f1": 0.6687023477013664,
+        "situacao_f1": "definido"
+      },
+      "small": {
+        "anotacoes": 5973,
+        "localizadas": 574,
+        "perdidas": 5399,
+        "recall": 0.0960991126736983
+      },
+      "bootstrap": {
+        "interval_95": [
+          -0.004374332542251502,
+          0.004677276721973267
+        ],
+        "participants": 4,
+        "replicates": 2000,
+        "seed": 42,
+        "valid_replicates": 2000,
+        "exploratory": true
+      },
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\blobs_pequenos\\selecao\\batch__20261020T131222379888Z",
+      "selected_before_final": false
+    },
+    {
+      "track": "blobs_classico",
+      "phase": "selection",
+      "condition": "r4c01",
+      "metric": {
+        "tp": 88971,
+        "fp": 53591,
+        "fn": 34288,
+        "precisao": 0.6240863624247696,
+        "recall": 0.7218215302736514,
+        "f1": 0.6694053517216473,
+        "situacao_f1": "definido"
+      },
+      "small": {
+        "anotacoes": 5973,
+        "localizadas": 571,
+        "perdidas": 5402,
+        "recall": 0.09559685250292985
+      },
+      "bootstrap": {
+        "interval_95": [
+          0.0,
+          0.0
+        ],
+        "participants": 4,
+        "replicates": 2000,
+        "seed": 42,
+        "valid_replicates": 2000,
+        "exploratory": true
+      },
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\blobs_pequenos\\selecao\\batch__20261020T131222379888Z",
+      "selected_before_final": false
+    },
+    {
+      "track": "blobs_classico",
+      "phase": "final",
+      "condition": "frozen",
+      "metric": {
+        "tp": 77829,
+        "fp": 76173,
+        "fn": 81623,
+        "precisao": 0.5053765535512525,
+        "recall": 0.48810300278453705,
+        "f1": 0.4965896112348223,
+        "situacao_f1": "definido"
+      },
+      "small": {
+        "anotacoes": 2936,
+        "localizadas": 27,
+        "perdidas": 2909,
+        "recall": 0.009196185286103543
+      },
+      "bootstrap": {
+        "interval_95": [
+          0.0,
+          0.0
+        ],
+        "participants": 4,
+        "replicates": 2000,
+        "seed": 42,
+        "valid_replicates": 2000,
+        "exploratory": true
+      },
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\blobs_pequenos\\final\\batch__20261026T183500052565Z",
+      "selected_before_final": true
+    },
+    {
+      "track": "blobs_classico",
+      "phase": "final",
+      "condition": "k1",
+      "metric": {
+        "tp": 76736,
+        "fp": 77087,
+        "fn": 82716,
+        "precisao": 0.49885907829128284,
+        "recall": 0.4812482753430499,
+        "f1": 0.4898954592610326,
+        "situacao_f1": "definido"
+      },
+      "small": {
+        "anotacoes": 2936,
+        "localizadas": 30,
+        "perdidas": 2906,
+        "recall": 0.010217983651226158
+      },
+      "bootstrap": {
+        "interval_95": [
+          -0.015009944765010386,
+          -0.004695525567016079
+        ],
+        "participants": 4,
+        "replicates": 2000,
+        "seed": 42,
+        "valid_replicates": 2000,
+        "exploratory": true
+      },
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\blobs_pequenos\\final\\batch__20261026T183500052565Z",
+      "selected_before_final": false
+    },
+    {
+      "track": "blobs_classico",
+      "phase": "final",
+      "condition": "r4c01",
+      "metric": {
+        "tp": 77829,
+        "fp": 76173,
+        "fn": 81623,
+        "precisao": 0.5053765535512525,
+        "recall": 0.48810300278453705,
+        "f1": 0.4965896112348223,
+        "situacao_f1": "definido"
+      },
+      "small": {
+        "anotacoes": 2936,
+        "localizadas": 27,
+        "perdidas": 2909,
+        "recall": 0.009196185286103543
+      },
+      "bootstrap": {
+        "interval_95": [
+          0.0,
+          0.0
+        ],
+        "participants": 4,
+        "replicates": 2000,
+        "seed": 42,
+        "valid_replicates": 2000,
+        "exploratory": true
+      },
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\blobs_pequenos\\final\\batch__20261026T183500052565Z",
+      "selected_before_final": false
+    },
+    {
+      "track": "blobs_hibrido",
+      "phase": "selection",
+      "condition": "frozen",
+      "metric": {
+        "tp": 65065,
+        "fp": 53022,
+        "fn": 58194,
+        "precisao": 0.5509920651722883,
+        "recall": 0.5278722040581215,
+        "f1": 0.5391844074482278,
+        "situacao_f1": "definido"
+      },
+      "small": {
+        "anotacoes": 5973,
+        "localizadas": 417,
+        "perdidas": 5556,
+        "recall": 0.06981416373681568
+      },
+      "bootstrap": {
+        "interval_95": [
+          0.0,
+          0.0
+        ],
+        "participants": 4,
+        "replicates": 2000,
+        "seed": 42,
+        "valid_replicates": 2000,
+        "exploratory": true
+      },
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\blobs_hibrido_pequenos\\selecao\\batch__20261020T131934299057Z",
+      "selected_before_final": true
+    },
+    {
+      "track": "blobs_hibrido",
+      "phase": "selection",
+      "condition": "k1",
+      "metric": {
+        "tp": 59785,
+        "fp": 49469,
+        "fn": 63474,
+        "precisao": 0.5472110860929577,
+        "recall": 0.48503557549550136,
+        "f1": 0.5142508160834018,
+        "situacao_f1": "definido"
+      },
+      "small": {
+        "anotacoes": 5973,
+        "localizadas": 334,
+        "perdidas": 5639,
+        "recall": 0.055918299012221666
+      },
+      "bootstrap": {
+        "interval_95": [
+          -0.03824259256141049,
+          0.011211948562716123
+        ],
+        "participants": 4,
+        "replicates": 2000,
+        "seed": 42,
+        "valid_replicates": 2000,
+        "exploratory": true
+      },
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\blobs_hibrido_pequenos\\selecao\\batch__20261020T131934299057Z",
+      "selected_before_final": false
+    },
+    {
+      "track": "blobs_hibrido",
+      "phase": "selection",
+      "condition": "r4c06",
+      "metric": {
+        "tp": 64314,
+        "fp": 53764,
+        "fn": 58945,
+        "precisao": 0.5446738596520944,
+        "recall": 0.5217793426849155,
+        "f1": 0.5329808525008598,
+        "situacao_f1": "definido"
+      },
+      "small": {
+        "anotacoes": 5973,
+        "localizadas": 431,
+        "perdidas": 5542,
+        "recall": 0.07215804453373514
+      },
+      "bootstrap": {
+        "interval_95": [
+          -0.01251634071561214,
+          -0.002273584627240921
+        ],
+        "participants": 4,
+        "replicates": 2000,
+        "seed": 42,
+        "valid_replicates": 2000,
+        "exploratory": true
+      },
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\blobs_hibrido_pequenos\\selecao\\batch__20261020T131934299057Z",
+      "selected_before_final": false
+    },
+    {
+      "track": "blobs_hibrido",
+      "phase": "final",
+      "condition": "frozen",
+      "metric": {
+        "tp": 120460,
+        "fp": 28163,
+        "fn": 38992,
+        "precisao": 0.8105071220470587,
+        "recall": 0.7554624589218072,
+        "f1": 0.7820173659011604,
+        "situacao_f1": "definido"
+      },
+      "small": {
+        "anotacoes": 2936,
+        "localizadas": 2,
+        "perdidas": 2934,
+        "recall": 0.0006811989100817438
+      },
+      "bootstrap": {
+        "interval_95": [
+          0.0,
+          0.0
+        ],
+        "participants": 4,
+        "replicates": 2000,
+        "seed": 42,
+        "valid_replicates": 2000,
+        "exploratory": true
+      },
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\blobs_hibrido_pequenos\\final\\batch__20261020T170527647696Z",
+      "selected_before_final": true
+    },
+    {
+      "track": "blobs_hibrido",
+      "phase": "final",
+      "condition": "k1",
+      "metric": {
+        "tp": 115550,
+        "fp": 26584,
+        "fn": 43902,
+        "precisao": 0.8129652299942308,
+        "recall": 0.7246694930135715,
+        "f1": 0.7662822544813088,
+        "situacao_f1": "definido"
+      },
+      "small": {
+        "anotacoes": 2936,
+        "localizadas": 0,
+        "perdidas": 2936,
+        "recall": 0.0
+      },
+      "bootstrap": {
+        "interval_95": [
+          -0.018318619836235728,
+          -0.00692891311596977
+        ],
+        "participants": 4,
+        "replicates": 2000,
+        "seed": 42,
+        "valid_replicates": 2000,
+        "exploratory": true
+      },
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\blobs_hibrido_pequenos\\final\\batch__20261020T170527647696Z",
+      "selected_before_final": false
+    },
+    {
+      "track": "blobs_hibrido",
+      "phase": "final",
+      "condition": "r4c06",
+      "metric": {
+        "tp": 116551,
+        "fp": 29608,
+        "fn": 42901,
+        "precisao": 0.7974260907641678,
+        "recall": 0.7309472443117678,
+        "f1": 0.76274086992942,
+        "situacao_f1": "definido"
+      },
+      "small": {
+        "anotacoes": 2936,
+        "localizadas": 4,
+        "perdidas": 2932,
+        "recall": 0.0013623978201634877
+      },
+      "bootstrap": {
+        "interval_95": [
+          -0.025283244904486524,
+          -0.008277792866848044
+        ],
+        "participants": 4,
+        "replicates": 2000,
+        "seed": 42,
+        "valid_replicates": 2000,
+        "exploratory": true
+      },
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\blobs_hibrido_pequenos\\final\\batch__20261020T170527647696Z",
+      "selected_before_final": false
+    },
+    {
+      "track": "watershed_classico",
+      "phase": "selection",
+      "condition": "frozen",
+      "metric": {
+        "tp": 38232,
+        "fp": 64529,
+        "fn": 85027,
+        "precisao": 0.3720477613102247,
+        "recall": 0.31017613318297244,
+        "f1": 0.3383063445712769,
+        "situacao_f1": "definido"
+      },
+      "small": {
+        "anotacoes": 5973,
+        "localizadas": 133,
+        "perdidas": 5840,
+        "recall": 0.022266867570734972
+      },
+      "bootstrap": {
+        "interval_95": [
+          0.0,
+          0.0
+        ],
+        "participants": 4,
+        "replicates": 2000,
+        "seed": 42,
+        "valid_replicates": 2000,
+        "exploratory": true
+      },
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\watershed_pequenos\\selecao\\batch__20261020T133156500727Z",
+      "selected_before_final": true
+    },
+    {
+      "track": "watershed_classico",
+      "phase": "selection",
+      "condition": "k1",
+      "metric": {
+        "tp": 38232,
+        "fp": 64529,
+        "fn": 85027,
+        "precisao": 0.3720477613102247,
+        "recall": 0.31017613318297244,
+        "f1": 0.3383063445712769,
+        "situacao_f1": "definido"
+      },
+      "small": {
+        "anotacoes": 5973,
+        "localizadas": 133,
+        "perdidas": 5840,
+        "recall": 0.022266867570734972
+      },
+      "bootstrap": {
+        "interval_95": [
+          0.0,
+          0.0
+        ],
+        "participants": 4,
+        "replicates": 2000,
+        "seed": 42,
+        "valid_replicates": 2000,
+        "exploratory": true
+      },
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\watershed_pequenos\\selecao\\batch__20261020T133156500727Z",
+      "selected_before_final": false
+    },
+    {
+      "track": "watershed_classico",
+      "phase": "selection",
+      "condition": "r4c01",
+      "metric": {
+        "tp": 41381,
+        "fp": 370015,
+        "fn": 81878,
+        "precisao": 0.10058678256473082,
+        "recall": 0.3357239633617018,
+        "f1": 0.15479514827318552,
+        "situacao_f1": "definido"
+      },
+      "small": {
+        "anotacoes": 5973,
+        "localizadas": 344,
+        "perdidas": 5629,
+        "recall": 0.05759249958144986
+      },
+      "bootstrap": {
+        "interval_95": [
+          -0.2809880142376632,
+          -0.09411481281083994
+        ],
+        "participants": 4,
+        "replicates": 2000,
+        "seed": 42,
+        "valid_replicates": 2000,
+        "exploratory": true
+      },
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\watershed_pequenos\\selecao\\batch__20261020T133156500727Z",
+      "selected_before_final": false
+    },
+    {
+      "track": "watershed_classico",
+      "phase": "final",
+      "condition": "frozen",
+      "metric": {
+        "tp": 92520,
+        "fp": 68505,
+        "fn": 66932,
+        "precisao": 0.5745691662785282,
+        "recall": 0.5802373127963274,
+        "f1": 0.5773893290314126,
+        "situacao_f1": "definido"
+      },
+      "small": {
+        "anotacoes": 2936,
+        "localizadas": 445,
+        "perdidas": 2491,
+        "recall": 0.15156675749318801
+      },
+      "bootstrap": {
+        "interval_95": [
+          0.0,
+          0.0
+        ],
+        "participants": 4,
+        "replicates": 2000,
+        "seed": 42,
+        "valid_replicates": 2000,
+        "exploratory": true
+      },
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\watershed_pequenos\\final\\batch__20261020T171643151264Z",
+      "selected_before_final": true
+    },
+    {
+      "track": "watershed_classico",
+      "phase": "final",
+      "condition": "k1",
+      "metric": {
+        "tp": 92520,
+        "fp": 68505,
+        "fn": 66932,
+        "precisao": 0.5745691662785282,
+        "recall": 0.5802373127963274,
+        "f1": 0.5773893290314126,
+        "situacao_f1": "definido"
+      },
+      "small": {
+        "anotacoes": 2936,
+        "localizadas": 445,
+        "perdidas": 2491,
+        "recall": 0.15156675749318801
+      },
+      "bootstrap": {
+        "interval_95": [
+          0.0,
+          0.0
+        ],
+        "participants": 4,
+        "replicates": 2000,
+        "seed": 42,
+        "valid_replicates": 2000,
+        "exploratory": true
+      },
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\watershed_pequenos\\final\\batch__20261020T171643151264Z",
+      "selected_before_final": false
+    },
+    {
+      "track": "watershed_classico",
+      "phase": "final",
+      "condition": "r4c01",
+      "metric": {
+        "tp": 114579,
+        "fp": 365443,
+        "fn": 44873,
+        "precisao": 0.23869530979830092,
+        "recall": 0.7185798861099265,
+        "f1": 0.35835389710918664,
+        "situacao_f1": "definido"
+      },
+      "small": {
+        "anotacoes": 2936,
+        "localizadas": 445,
+        "perdidas": 2491,
+        "recall": 0.15156675749318801
+      },
+      "bootstrap": {
+        "interval_95": [
+          -0.2611347478232337,
+          -0.1901267829743905
+        ],
+        "participants": 4,
+        "replicates": 2000,
+        "seed": 42,
+        "valid_replicates": 2000,
+        "exploratory": true
+      },
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\watershed_pequenos\\final\\batch__20261020T171643151264Z",
+      "selected_before_final": false
+    },
+    {
+      "track": "watershed_hibrido",
+      "phase": "selection",
+      "condition": "frozen",
+      "metric": {
+        "tp": 30614,
+        "fp": 25645,
+        "fn": 92645,
+        "precisao": 0.5441618229972094,
+        "recall": 0.2483713156848587,
+        "f1": 0.34106886217538074,
+        "situacao_f1": "definido"
+      },
+      "small": {
+        "anotacoes": 5973,
+        "localizadas": 44,
+        "perdidas": 5929,
+        "recall": 0.007366482504604052
+      },
+      "bootstrap": {
+        "interval_95": [
+          0.0,
+          0.0
+        ],
+        "participants": 4,
+        "replicates": 2000,
+        "seed": 42,
+        "valid_replicates": 2000,
+        "exploratory": true
+      },
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\watershed_hibrido_pequenos\\selecao\\batch__20261020T135142147174Z",
+      "selected_before_final": false
+    },
+    {
+      "track": "watershed_hibrido",
+      "phase": "selection",
+      "condition": "k1",
+      "metric": {
+        "tp": 30614,
+        "fp": 25645,
+        "fn": 92645,
+        "precisao": 0.5441618229972094,
+        "recall": 0.2483713156848587,
+        "f1": 0.34106886217538074,
+        "situacao_f1": "definido"
+      },
+      "small": {
+        "anotacoes": 5973,
+        "localizadas": 44,
+        "perdidas": 5929,
+        "recall": 0.007366482504604052
+      },
+      "bootstrap": {
+        "interval_95": [
+          0.0,
+          0.0
+        ],
+        "participants": 4,
+        "replicates": 2000,
+        "seed": 42,
+        "valid_replicates": 2000,
+        "exploratory": true
+      },
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\watershed_hibrido_pequenos\\selecao\\batch__20261020T135142147174Z",
+      "selected_before_final": false
+    },
+    {
+      "track": "watershed_hibrido",
+      "phase": "selection",
+      "condition": "r4c01",
+      "metric": {
+        "tp": 31063,
+        "fp": 26733,
+        "fn": 92196,
+        "precisao": 0.5374593397466952,
+        "recall": 0.25201405171224817,
+        "f1": 0.34313330203529313,
+        "situacao_f1": "definido"
+      },
+      "small": {
+        "anotacoes": 5973,
+        "localizadas": 42,
+        "perdidas": 5931,
+        "recall": 0.007031642390758413
+      },
+      "bootstrap": {
+        "interval_95": [
+          -0.002697705643100956,
+          0.007557416425813174
+        ],
+        "participants": 4,
+        "replicates": 2000,
+        "seed": 42,
+        "valid_replicates": 2000,
+        "exploratory": true
+      },
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\watershed_hibrido_pequenos\\selecao\\batch__20261020T135142147174Z",
+      "selected_before_final": true
+    },
+    {
+      "track": "watershed_hibrido",
+      "phase": "final",
+      "condition": "frozen",
+      "metric": {
+        "tp": 81600,
+        "fp": 27394,
+        "fn": 77852,
+        "precisao": 0.7486650641319705,
+        "recall": 0.5117527531796403,
+        "f1": 0.6079434970161597,
+        "situacao_f1": "definido"
+      },
+      "small": {
+        "anotacoes": 2936,
+        "localizadas": 1,
+        "perdidas": 2935,
+        "recall": 0.0003405994550408719
+      },
+      "bootstrap": {
+        "interval_95": [
+          0.0,
+          0.0
+        ],
+        "participants": 4,
+        "replicates": 2000,
+        "seed": 42,
+        "valid_replicates": 2000,
+        "exploratory": true
+      },
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\watershed_hibrido_pequenos\\final\\batch__20261020T173326873341Z",
+      "selected_before_final": false
+    },
+    {
+      "track": "watershed_hibrido",
+      "phase": "final",
+      "condition": "k1",
+      "metric": {
+        "tp": 81600,
+        "fp": 27394,
+        "fn": 77852,
+        "precisao": 0.7486650641319705,
+        "recall": 0.5117527531796403,
+        "f1": 0.6079434970161597,
+        "situacao_f1": "definido"
+      },
+      "small": {
+        "anotacoes": 2936,
+        "localizadas": 1,
+        "perdidas": 2935,
+        "recall": 0.0003405994550408719
+      },
+      "bootstrap": {
+        "interval_95": [
+          0.0,
+          0.0
+        ],
+        "participants": 4,
+        "replicates": 2000,
+        "seed": 42,
+        "valid_replicates": 2000,
+        "exploratory": true
+      },
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\watershed_hibrido_pequenos\\final\\batch__20261020T173326873341Z",
+      "selected_before_final": false
+    },
+    {
+      "track": "watershed_hibrido",
+      "phase": "final",
+      "condition": "r4c01",
+      "metric": {
+        "tp": 81753,
+        "fp": 27824,
+        "fn": 77699,
+        "precisao": 0.7460781003312739,
+        "recall": 0.5127122895918521,
+        "f1": 0.6077634753130703,
+        "situacao_f1": "definido"
+      },
+      "small": {
+        "anotacoes": 2936,
+        "localizadas": 0,
+        "perdidas": 2936,
+        "recall": 0.0
+      },
+      "bootstrap": {
+        "interval_95": [
+          -0.001319779190873338,
+          0.00037484101660578695
+        ],
+        "participants": 4,
+        "replicates": 2000,
+        "seed": 42,
+        "valid_replicates": 2000,
+        "exploratory": true
+      },
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\watershed_hibrido_pequenos\\final\\batch__20261020T173326873341Z",
+      "selected_before_final": true
+    }
+  ]
+}

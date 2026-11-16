@@ -1,0 +1,986 @@
+{
+  "limiarizacao_classico/round0": {
+    "pdf_hash_verified": true,
+    "archived_generator_verified": true,
+    "inputs_verified": [
+      "plano.json",
+      "resumo.json"
+    ],
+    "rendered_pages": 4,
+    "current_page_sha256": {
+      "pagina_01.png": "7a50ca3e2174644dcce7af8edbac0a0b3662c74c1803bb048bf460ad24ab7e68",
+      "pagina_02.png": "9e5adeab7f5c110c389a8c53605673091e9bc85d24ec93acbaa253e973f7b97d",
+      "pagina_03.png": "da1210f8fabbbd7a3dba5d6e19c87e519a79a6bc88804b2c2504502b187e9236",
+      "pagina_04.png": "37dbf953be057e5c3d4c3b7846712501db3b7c2085c8591e94c60a429648ee7b"
+    }
+  },
+  "limiarizacao_hibrido/round0": {
+    "pdf_hash_verified": true,
+    "archived_generator_verified": true,
+    "inputs_verified": [
+      "plano.json",
+      "resumo.json"
+    ],
+    "rendered_pages": 4,
+    "current_page_sha256": {
+      "pagina_01.png": "7fe34ddf52d7868dc25df79aaff66252e69f848f39f5fdb421e27da7d4ea0e12",
+      "pagina_02.png": "2d7914801a8a6b0f67a2a4983bcf1abb99f55ac47fbafca0e1f3312679d38308",
+      "pagina_03.png": "5c3965545dcdd19d7793a756d12d5fe07709a37e6ba56cef44986fdd7ba4d083",
+      "pagina_04.png": "29877a8658f94d8e73708420efbdc5be2f85547a6bb5ff3b684e1e8de884752f"
+    }
+  },
+  "blobs_classico/round0": {
+    "pdf_hash_verified": true,
+    "archived_generator_verified": true,
+    "inputs_verified": [
+      "plano.json",
+      "resumo.json"
+    ],
+    "rendered_pages": 4,
+    "current_page_sha256": {
+      "pagina_01.png": "b2e57ddfe5e10ad49d8053dfc65739b633e1d973a0f3852a4f8c1dbd68e33667",
+      "pagina_02.png": "88ceeaa111c21ad563f7c079e2c596a7f625f3f81c461ce7758872ddfcfc5fe9",
+      "pagina_03.png": "6d2b39fc39296c0b2826e75b19296b6e860da484254d5f6556e20d6dec4eff7b",
+      "pagina_04.png": "f5de8a0223257fa2f0a667992b1003ec782b2c964373c494e97522be24b5c1f2"
+    }
+  },
+  "blobs_hibrido/round0": {
+    "pdf_hash_verified": true,
+    "archived_generator_verified": true,
+    "inputs_verified": [
+      "plano.json",
+      "resumo.json"
+    ],
+    "rendered_pages": 4,
+    "current_page_sha256": {
+      "pagina_01.png": "bc7c32cfee4cd8412bcb94d115cc58e0a17ee73b81bc6d9df328fc535c86d3b1",
+      "pagina_02.png": "d1ad81ffee7fbd8388609df301a7a6503891e8f8084a2a9c5c3bb27f1e963b8a",
+      "pagina_03.png": "6820be4afb4cbbd372dae40aca3213a198405fc9e185349747855d682fd9aa92",
+      "pagina_04.png": "23e81aac52902d53b9c75ed1ca7ea472bf3d4f8e770daf95f210e4ac1221e8ca"
+    }
+  },
+  "watershed_classico/round0": {
+    "pdf_hash_verified": true,
+    "archived_generator_verified": true,
+    "inputs_verified": [
+      "plano.json",
+      "resumo.json"
+    ],
+    "rendered_pages": 4,
+    "current_page_sha256": {
+      "pagina_01.png": "4cd115489e27ef286a97ea5cafd45223b9fe8e559f22eff2e5fca560e6d74093",
+      "pagina_02.png": "90854ed4712853087f58dcce1b9c7ff1e599105e79b59e41e995a671d5cbda5b",
+      "pagina_03.png": "2b873689683d2a92cd74198b507a105976747afec560eb8bb93611864ae076d9",
+      "pagina_04.png": "98c538251a6ef7e6fdf186639e9244fdc0cc1e731ee2c2f496e26be33558c32b"
+    }
+  },
+  "watershed_hibrido/round0": {
+    "pdf_hash_verified": true,
+    "archived_generator_verified": true,
+    "inputs_verified": [
+      "plano.json",
+      "resumo.json"
+    ],
+    "rendered_pages": 4,
+    "current_page_sha256": {
+      "pagina_01.png": "a2344aa48aba0ad8f3b5b7dd31aa215f0202a9f81014c4ae2a4d473b9b82b9ec",
+      "pagina_02.png": "e4eb77f78e42f287a0993fa1cb28698eafddc0d17977c2aa52792016455b5c6b",
+      "pagina_03.png": "a2b7c72cfdc5ca728fcbd5bd1bed8fd90861ea12366d8f4974bf48d58976701e",
+      "pagina_04.png": "b5a4d851a564c61e12376676859fecd0c94091cf3e033cfa5acc17e52ad97ca2"
+    }
+  },
+  "limiarizacao_classico/round1": {
+    "pdf_hash_verified": true,
+    "archived_generator_verified": true,
+    "inputs_verified": [
+      "plano.json",
+      "resumo.json"
+    ],
+    "rendered_pages": 6,
+    "current_page_sha256": {
+      "pagina_01.png": "9b9f5fe8560fcd107a7a4e46c72c935397938f5457f7aa873b373fdf9595ccd3",
+      "pagina_02.png": "857297ea70a541bbc5f25ffbb750376b07bced8cf9d80e7abd2b3cc26f0729ed",
+      "pagina_03.png": "6f5e7d30cc168ea4bb236fb3ab18c53831231970a75e96176722b15c263bb6e8",
+      "pagina_04.png": "c3b639fe9cc894cb64f528b50fc9ac20f6f61b966b5ade269f2e2935301d152a",
+      "pagina_05.png": "e8c937f806aeaccb59fc7d4d2501513721e9afd620ef53370332ed1211070bd5",
+      "pagina_06.png": "69930801f39b5bc84a88d71db5c96750235f0a8431aaf0c791804c2df0d9c6c2"
+    }
+  },
+  "limiarizacao_hibrido/round1": {
+    "pdf_hash_verified": true,
+    "archived_generator_verified": true,
+    "inputs_verified": [
+      "plano.json",
+      "resumo.json"
+    ],
+    "rendered_pages": 6,
+    "current_page_sha256": {
+      "pagina_01.png": "a032479f29cd1c8e198d64d082dece054cf277f43a0c65e19f3e6e86a6816be2",
+      "pagina_02.png": "c36055079f1183fdc1f31cb85d6faf79147ee64fce8c00799fca65ddbd8b9773",
+      "pagina_03.png": "f770fd1523688c9096af4ed98c54a9a3c66bb065c44338cbab91fcd34e07d805",
+      "pagina_04.png": "e0cd39b5a4394f5c58d1135e07d97630292218670634341a65639617779b6199",
+      "pagina_05.png": "9eb06fcb280cf6409266adb134099abf511ad58a03c07f4cc6ef3f111cba05b4",
+      "pagina_06.png": "efb687c9434dd1df60ad58f70b85ac51cc3db0b27a49bc9e34a7a44ec02fcfde"
+    }
+  },
+  "blobs_classico/round1": {
+    "pdf_hash_verified": true,
+    "archived_generator_verified": true,
+    "inputs_verified": [
+      "plano.json",
+      "resumo.json"
+    ],
+    "rendered_pages": 6,
+    "current_page_sha256": {
+      "pagina_01.png": "1a75b800ba22f5d221ebca648f5504f7907e140c6c22bc1c9057da4875b28fc4",
+      "pagina_02.png": "a2491b229f8d82a93132f8852c7880b1375f56cce72862528f8bb6f279e8b8f3",
+      "pagina_03.png": "9b626a6922c0deb338c34eadd910707b83f7b9e1df88f686bf076f821aaec3e4",
+      "pagina_04.png": "b2772e4f0a4be491545151437a0ca623d8794c27ee77410c94bdf14f2c82d55a",
+      "pagina_05.png": "30e2cd05b1e7b4885b944cca3b19225be2e6f8bb0fe47e2abcb884aad136ab38",
+      "pagina_06.png": "95ad9f2bc0373d6f50d244dcf3bcadddec463a0ff24344fc6b522aa24dfe5672"
+    }
+  },
+  "blobs_hibrido/round1": {
+    "pdf_hash_verified": true,
+    "archived_generator_verified": true,
+    "inputs_verified": [
+      "plano.json",
+      "resumo.json"
+    ],
+    "rendered_pages": 6,
+    "current_page_sha256": {
+      "pagina_01.png": "37248f768065c7caed8827d7229b43f42ce399a368afa9a53227708867391d65",
+      "pagina_02.png": "66f4a8d3b2eea5ad63122d726122fe7e15bf4afeb62229a09c6768b1cc156726",
+      "pagina_03.png": "52776ac91080e742f86b369b41e044563e713e96948cb8491db68c7c24ffbc50",
+      "pagina_04.png": "8818ff2cff477eed11fba9f09242af30ec0f24eb602e6ab4eaf87675f90635fe",
+      "pagina_05.png": "9f62ca001e9128bafa067801fbfb7027ddcfbf4ccc54b28e65a97581e3b4ffbc",
+      "pagina_06.png": "2b9811c8d253852162c43701a9f97d2b886b9f53c55f8f52acc0b361d44e8b9e"
+    }
+  },
+  "watershed_classico/round1": {
+    "pdf_hash_verified": true,
+    "archived_generator_verified": true,
+    "inputs_verified": [
+      "plano.json",
+      "resumo.json"
+    ],
+    "rendered_pages": 6,
+    "current_page_sha256": {
+      "pagina_01.png": "532107171e3a5a422d1d38b4239cb0d1e10ac317b6ede393fae0700942d08f56",
+      "pagina_02.png": "69098cc0ebef585e19ed6cf3505111e49a05f3c38771bbcd738b909036fc535a",
+      "pagina_03.png": "8b0204e7bf0c7b3ce43ddaa8032a476db7a949a4d5a2df6e22f9a418eda421e5",
+      "pagina_04.png": "fd3c8768486302122a0f2da7f2478b0614ee5b6b177aca18ccc23cf69be2d459",
+      "pagina_05.png": "11de4495abbf79f2027abddd0f84434b783871e64a6a66d5edd083f5b205e0a2",
+      "pagina_06.png": "3544538efc4982cfb6fd3ce7239d0f9a3fe1dd73a78b288402a963fee53ed789"
+    }
+  },
+  "watershed_hibrido/round1": {
+    "pdf_hash_verified": true,
+    "archived_generator_verified": true,
+    "inputs_verified": [
+      "plano.json",
+      "resumo.json"
+    ],
+    "rendered_pages": 6,
+    "current_page_sha256": {
+      "pagina_01.png": "3ecfd6ff83202059d927e03b98714737230f722bd24459a2a85faf47ff0ea0a9",
+      "pagina_02.png": "2f2b8200b514a6298a77c53401e380548445b30b306306d2c3de889ded2430c8",
+      "pagina_03.png": "2e71d0af71e97b88951018647cfc84361fb34f7a93d15e2c89cbe936794e8491",
+      "pagina_04.png": "5c7af0cc759ae48ec83446d4182c593331f385891933ae42a8213b9a0d3fc6b3",
+      "pagina_05.png": "c774595c50d69a08e32afd4cb855f42bf8fcf18db6e096c68ada0434a0367143",
+      "pagina_06.png": "96a3be01fc477f153019693ceadc73990b48e251eb8ce2b4aa84b4bedb618f4d"
+    }
+  },
+  "limiarizacao_classico/round2": {
+    "pdf_hash_verified": true,
+    "archived_generator_verified": true,
+    "inputs_verified": [
+      "plano.json",
+      "resumo.json"
+    ],
+    "rendered_pages": 6,
+    "current_page_sha256": {
+      "pagina_01.png": "a5f3d0702610fab4b598f94c501d3470b1d57b2437a4baa8599f1958f080b7fa",
+      "pagina_02.png": "610a0d960ebe9802908fcc49de31c8770ae8863c3e00a5403afd02925e182718",
+      "pagina_03.png": "7e412a84cc6e3c284a0cd8fcced268e602a7d9fda69f8e1549e019ad10ac66f1",
+      "pagina_04.png": "5f06f79b76fdf37e6c096083d2e7f918da5b377251bc28089b68808f1d7383f6",
+      "pagina_05.png": "75cb1d3a90ffe6f0633afe714db37148810e7069d6418fc4c7af5b5fdff625f1",
+      "pagina_06.png": "7c5b18a408e52cd9ffa5d9718dbbd79d9c53a6ea7e3ad5449588487511b609c9"
+    }
+  },
+  "limiarizacao_hibrido/round2": {
+    "pdf_hash_verified": true,
+    "archived_generator_verified": true,
+    "inputs_verified": [
+      "plano.json",
+      "resumo.json"
+    ],
+    "rendered_pages": 6,
+    "current_page_sha256": {
+      "pagina_01.png": "4c3c10a1ab09cbdc9fafc3bf6640648432b6ced41196615fb8013e3f8c3695ca",
+      "pagina_02.png": "8d4a2a4968384f24cbc9e2a0c477c00a7bf74d6ea9ceacc63dc9e4401cfa0a18",
+      "pagina_03.png": "1e3afece8b53af371fcc63f7337d2b936b80f6eb622cbad11e00b20b56ba26c4",
+      "pagina_04.png": "ab4e9b989b6f352706de5b4becbbe33e310bf008c47ab832fa5339800e6a12db",
+      "pagina_05.png": "1a521bc04856d304671de227600947b9f4b3d1b50b93f96216ae7d6756b3ccd7",
+      "pagina_06.png": "2bef09a2b80a40e2a28eaf201f831e006129ff236c6badfa7d98179b932ca320"
+    }
+  },
+  "blobs_classico/round2": {
+    "pdf_hash_verified": true,
+    "archived_generator_verified": true,
+    "inputs_verified": [
+      "plano.json",
+      "resumo.json"
+    ],
+    "rendered_pages": 6,
+    "current_page_sha256": {
+      "pagina_01.png": "bc4a9df5bcc8a40ee26a76e0dcef6a029ad02915e7974f5db519995dab34e31a",
+      "pagina_02.png": "427cb1a54869596082536552e79db6d2d6bc285a22862fd965a510f40d731437",
+      "pagina_03.png": "00d741d36fed2073800a09641dfc48bbe6841de6f7ea040cc583d4ddd4e077c2",
+      "pagina_04.png": "2d95093a2f7dff05348d4411568c553ebf773457dcd9412844425970f4d2a48c",
+      "pagina_05.png": "9deea20032a7fefd3dc07e2a0f6e7112733141cdc10db56cb3a4adcd293d3f2f",
+      "pagina_06.png": "40395f518917960856c91de5bffea80bc38a0ffc4a643b4e126a64af977b05d4"
+    }
+  },
+  "blobs_hibrido/round2": {
+    "pdf_hash_verified": true,
+    "archived_generator_verified": true,
+    "inputs_verified": [
+      "plano.json",
+      "resumo.json"
+    ],
+    "rendered_pages": 6,
+    "current_page_sha256": {
+      "pagina_01.png": "b33cf26c6825f0130ef6c55faebd7ca0d9563a1765c2f3cc1879ce18ee059f5d",
+      "pagina_02.png": "9c8ebf644efe5652ef2fa64b1de50a791edeb507267b30c4da9b086d5609de8f",
+      "pagina_03.png": "8e161618061240101b4fe466555f7e0afb10bec892a181136f2dcfac34622d13",
+      "pagina_04.png": "c433c578ec4b58e0f95270b2df85914b7427160ee7bb8ce98bdfad79528ad8bd",
+      "pagina_05.png": "9f62ca001e9128bafa067801fbfb7027ddcfbf4ccc54b28e65a97581e3b4ffbc",
+      "pagina_06.png": "2b9811c8d253852162c43701a9f97d2b886b9f53c55f8f52acc0b361d44e8b9e"
+    }
+  },
+  "watershed_classico/round2": {
+    "pdf_hash_verified": true,
+    "archived_generator_verified": true,
+    "inputs_verified": [
+      "plano.json",
+      "resumo.json"
+    ],
+    "rendered_pages": 6,
+    "current_page_sha256": {
+      "pagina_01.png": "60483ff22126e848c18edf0808c4105a6195a7cc6b3b6e00aaca508983ed279c",
+      "pagina_02.png": "efdaa556d1d8347591d19a0b00b6c5a22527e294b5f74e94e293a3304ab8daf2",
+      "pagina_03.png": "e4400520315c470690a605d8257364c05e5d1879040611373b2a6a2e5e4e06ac",
+      "pagina_04.png": "7915ed633d01cc60412a1585508d3fa60d4a2a91505d8f69b2b3f72d13ed6d3a",
+      "pagina_05.png": "11de4495abbf79f2027abddd0f84434b783871e64a6a66d5edd083f5b205e0a2",
+      "pagina_06.png": "3544538efc4982cfb6fd3ce7239d0f9a3fe1dd73a78b288402a963fee53ed789"
+    }
+  },
+  "watershed_hibrido/round2": {
+    "pdf_hash_verified": true,
+    "archived_generator_verified": true,
+    "inputs_verified": [
+      "plano.json",
+      "resumo.json"
+    ],
+    "rendered_pages": 6,
+    "current_page_sha256": {
+      "pagina_01.png": "b26a8a1beaf818acea41472565430f2bf421dfc6ce3390e76d6d3b48b4245c83",
+      "pagina_02.png": "8079df25bd1296c31edeca58805fca98d9a9012a68567c29624e46a4f34c2a0a",
+      "pagina_03.png": "a2f4215b1c7c85ee24ab681906bef63f5e073f2d3825b3f544f36e48168a7ffc",
+      "pagina_04.png": "fe0d027ea1bcaa756978cbc6f9b80743176b8a2685d81f262c684af822c01a7b",
+      "pagina_05.png": "c774595c50d69a08e32afd4cb855f42bf8fcf18db6e096c68ada0434a0367143",
+      "pagina_06.png": "96a3be01fc477f153019693ceadc73990b48e251eb8ce2b4aa84b4bedb618f4d"
+    }
+  },
+  "limiarizacao_classico/round3": {
+    "pdf_hash_verified": true,
+    "archived_generator_verified": true,
+    "inputs_verified": [
+      "plano.json",
+      "resumo.json"
+    ],
+    "rendered_pages": 5,
+    "current_page_sha256": {
+      "pagina_01.png": "00ad4311396eb28549d782c35aad3efdddd9a625a9485015d9f1ea20deb7b9d5",
+      "pagina_02.png": "327715b4afa2a428aeede591079e059da743083afdfb00449c914262161644ae",
+      "pagina_03.png": "ec90bf4bb899928f28dfbcbfe1b545154ce3fac766adf586a1377ef9b0a76bbc",
+      "pagina_04.png": "98c32de3d0804522fcef436ff0f250826da1b9e6a68729c17ce9de4fd4ef9b86",
+      "pagina_05.png": "2aedb68e14050b90c646c47d7a72f079196c65517ef3506ad20b73acb6ac16eb"
+    }
+  },
+  "limiarizacao_hibrido/round3": {
+    "pdf_hash_verified": true,
+    "archived_generator_verified": true,
+    "inputs_verified": [
+      "plano.json",
+      "resumo.json"
+    ],
+    "rendered_pages": 5,
+    "current_page_sha256": {
+      "pagina_01.png": "9d126ab1afcf3e7d46075694ec5702d1411cd351fae2db933bac45bd6b63d814",
+      "pagina_02.png": "e04af99307c4100385715dceb6567a55e4aad256e9dccf5d73021c74c7c4d075",
+      "pagina_03.png": "cf368362348a83c11e18513dbd205622f8161533198fd1dec013bb060a4bfa22",
+      "pagina_04.png": "1a521bc04856d304671de227600947b9f4b3d1b50b93f96216ae7d6756b3ccd7",
+      "pagina_05.png": "2bef09a2b80a40e2a28eaf201f831e006129ff236c6badfa7d98179b932ca320"
+    }
+  },
+  "blobs_classico/round3": {
+    "pdf_hash_verified": true,
+    "archived_generator_verified": true,
+    "inputs_verified": [
+      "plano.json",
+      "resumo.json"
+    ],
+    "rendered_pages": 5,
+    "current_page_sha256": {
+      "pagina_01.png": "2bde55f2302cad9463974623ab636877a02edc675e45f08112172e7a3c7f24d1",
+      "pagina_02.png": "25119ada443622aaaba85c1050d346d01aacdb09c71e87a2d6bbdb1997e43f94",
+      "pagina_03.png": "5181de8e376ffc763297a11cd8df63dd42b43f7ac4c91e79eb28d1a1624d1577",
+      "pagina_04.png": "9deea20032a7fefd3dc07e2a0f6e7112733141cdc10db56cb3a4adcd293d3f2f",
+      "pagina_05.png": "40395f518917960856c91de5bffea80bc38a0ffc4a643b4e126a64af977b05d4"
+    }
+  },
+  "blobs_hibrido/round3": {
+    "pdf_hash_verified": true,
+    "archived_generator_verified": true,
+    "inputs_verified": [
+      "plano.json",
+      "resumo.json"
+    ],
+    "rendered_pages": 5,
+    "current_page_sha256": {
+      "pagina_01.png": "66028c79e1768ec9bda715505e2696a12b63902830ece1c0c167e7e0578ae747",
+      "pagina_02.png": "8f3a4343d63865ace637f75aec84e8afc1a0bcd3fde4d7e8ecbf1e46b6a71190",
+      "pagina_03.png": "53d6f71c37c5a949284edbbdc2d1883b22ac446d5fddbf95e27b7a72d92000e4",
+      "pagina_04.png": "9f62ca001e9128bafa067801fbfb7027ddcfbf4ccc54b28e65a97581e3b4ffbc",
+      "pagina_05.png": "2b9811c8d253852162c43701a9f97d2b886b9f53c55f8f52acc0b361d44e8b9e"
+    }
+  },
+  "watershed_classico/round3": {
+    "pdf_hash_verified": true,
+    "archived_generator_verified": true,
+    "inputs_verified": [
+      "plano.json",
+      "resumo.json"
+    ],
+    "rendered_pages": 5,
+    "current_page_sha256": {
+      "pagina_01.png": "b5d94cfe45598a60207b55990f5045d02815cd342bdbdba3d2c0fc0220584b9c",
+      "pagina_02.png": "75d02804ccb28958222c22538105f6620b3188b065d8365d5d7266dbc6eee9eb",
+      "pagina_03.png": "b315187511c4cc2108532f69aeed8048297f27ef59aa4387763218ff8a861a6d",
+      "pagina_04.png": "11de4495abbf79f2027abddd0f84434b783871e64a6a66d5edd083f5b205e0a2",
+      "pagina_05.png": "3544538efc4982cfb6fd3ce7239d0f9a3fe1dd73a78b288402a963fee53ed789"
+    }
+  },
+  "watershed_hibrido/round3": {
+    "pdf_hash_verified": true,
+    "archived_generator_verified": true,
+    "inputs_verified": [
+      "plano.json",
+      "resumo.json"
+    ],
+    "rendered_pages": 5,
+    "current_page_sha256": {
+      "pagina_01.png": "d155ab12f7689d009d8ccb25f0ed246c4b8a534ff723ab7c2a780f7c49945efa",
+      "pagina_02.png": "7958e8a960af03b920af1f2b80e07620844c2af580450358db625fea1a639c86",
+      "pagina_03.png": "57d937ff8b8005bfdf989617c939bf7967b20ad5ecb164b32ec4692cd26b607f",
+      "pagina_04.png": "c774595c50d69a08e32afd4cb855f42bf8fcf18db6e096c68ada0434a0367143",
+      "pagina_05.png": "96a3be01fc477f153019693ceadc73990b48e251eb8ce2b4aa84b4bedb618f4d"
+    }
+  },
+  "limiarizacao_classico/round4": {
+    "pdf_hash_verified": true,
+    "archived_generator_verified": true,
+    "inputs_verified": [
+      "plano.json",
+      "resumo.json"
+    ],
+    "rendered_pages": 5,
+    "current_page_sha256": {
+      "pagina_01.png": "6857855031c2b667bf9856c1468aa4cf785b43cbef24d6803f731092ddc6c668",
+      "pagina_02.png": "f37c60057b75ff0d6ff60d173047ec4aaed46cae41c621ae2b43c69edbcb1915",
+      "pagina_03.png": "6acb492729254cf71f740477f7e77d6a86a35a8d0ba20941fdac9850679f4207",
+      "pagina_04.png": "98c32de3d0804522fcef436ff0f250826da1b9e6a68729c17ce9de4fd4ef9b86",
+      "pagina_05.png": "2aedb68e14050b90c646c47d7a72f079196c65517ef3506ad20b73acb6ac16eb"
+    }
+  },
+  "limiarizacao_hibrido/round4": {
+    "pdf_hash_verified": true,
+    "archived_generator_verified": true,
+    "inputs_verified": [
+      "plano.json",
+      "resumo.json",
+      "treinamento.json"
+    ],
+    "rendered_pages": 6,
+    "current_page_sha256": {
+      "pagina_01.png": "10491f28317fde95a8b3b3614116b78f901f0d2bc610a46b98a3eb08f347b18c",
+      "pagina_02.png": "1465b2e06a9b1dc9d998ae44f68d352e23250abe8b7d468a33aa9dbe73ec46d1",
+      "pagina_03.png": "9b9fe6ffc3fbd443a9928aa032cb94f0d3be3ae7aae0a89ac7e25012e3b92154",
+      "pagina_04.png": "951042b746ec262accf7582e182b32c5a8b486c690c02c3960f8556c88d9d2a9",
+      "pagina_05.png": "ea93fbdbb4c32a75e2e4b97d186cc067c588931b83c4e03e3eb08359309cdc9c",
+      "pagina_06.png": "3bc7321ea829c721f291c46131af8f642647b6f59ce80ca3cf91dfa4aae71753"
+    }
+  },
+  "blobs_classico/round4": {
+    "pdf_hash_verified": true,
+    "archived_generator_verified": true,
+    "inputs_verified": [
+      "plano.json",
+      "resumo.json"
+    ],
+    "rendered_pages": 5,
+    "current_page_sha256": {
+      "pagina_01.png": "858cdf0eb5bae95e2c6ff23898bafe615d9ae2906b5c9fd78511d29d45363b29",
+      "pagina_02.png": "b3ceca96f4be13dbe37ed5e83017098fc60d95a5b7879c08299565a02c84aed9",
+      "pagina_03.png": "a4334dd8b55f0b60369d732c92e18236ef5c7fde997e4db50112e6afa8d66102",
+      "pagina_04.png": "9deea20032a7fefd3dc07e2a0f6e7112733141cdc10db56cb3a4adcd293d3f2f",
+      "pagina_05.png": "40395f518917960856c91de5bffea80bc38a0ffc4a643b4e126a64af977b05d4"
+    }
+  },
+  "blobs_hibrido/round4": {
+    "pdf_hash_verified": true,
+    "archived_generator_verified": true,
+    "inputs_verified": [
+      "plano.json",
+      "resumo.json",
+      "treinamento.json"
+    ],
+    "rendered_pages": 6,
+    "current_page_sha256": {
+      "pagina_01.png": "cfcf3066f75c025f1ab3188dfafd111740244a7e6c60c2a03a454f15b2f143a5",
+      "pagina_02.png": "710745c5b046877a828aed8301646fd33a81622c072f05c4f556db0c53165dde",
+      "pagina_03.png": "0e0ad2a2d52daf1698d4f09eb98bc2ff4335511ffd79600223f671fa2a760532",
+      "pagina_04.png": "64087f35774c9b60c684a2127b33c13d09cdf925f77f6a2c61cf4b42b9c9a705",
+      "pagina_05.png": "1a845b8d3652388d5e04350fb441b76ecfd692389241155529de1b8463c2e46b",
+      "pagina_06.png": "3157a07e9dc662cdaac8238c8695e4d13e0c174a45748f1b1130344fba984d27"
+    }
+  },
+  "watershed_classico/round4": {
+    "pdf_hash_verified": true,
+    "archived_generator_verified": true,
+    "inputs_verified": [
+      "plano.json",
+      "resumo.json"
+    ],
+    "rendered_pages": 5,
+    "current_page_sha256": {
+      "pagina_01.png": "f49a3e50492e5c6ec7e0965c86a7784e45795aecd069bf75d1ccd3e033b1afbe",
+      "pagina_02.png": "c68a227c450ba38e19403e76831786e84114bcf6a0c103b04a88919de63d1a38",
+      "pagina_03.png": "84104d4b9927d0eaa294dc054d80517175ebf60d18cca19b90377bf5479b80b6",
+      "pagina_04.png": "11de4495abbf79f2027abddd0f84434b783871e64a6a66d5edd083f5b205e0a2",
+      "pagina_05.png": "3544538efc4982cfb6fd3ce7239d0f9a3fe1dd73a78b288402a963fee53ed789"
+    }
+  },
+  "watershed_hibrido/round4": {
+    "pdf_hash_verified": true,
+    "archived_generator_verified": true,
+    "inputs_verified": [
+      "plano.json",
+      "resumo.json",
+      "treinamento.json"
+    ],
+    "rendered_pages": 6,
+    "current_page_sha256": {
+      "pagina_01.png": "cbd51b35ae9858b80c4ea675e7c6a7d3c8fc401bce9af50a65e6acd2154935a9",
+      "pagina_02.png": "e862471cd8df25d100dbf7b4bae6d665bd4469d6439384c92202f44ca9d30be1",
+      "pagina_03.png": "a1d7bca630dcaebae6def9723cdaae637decdddecaf904a64dab914d6d0693b1",
+      "pagina_04.png": "437c982ef5d6ecd8aa01bfe1c35d328c4d6082be61375f7b34c69e22562844b7",
+      "pagina_05.png": "e0798eb21170bfdfafe5837a982885d11bbca2bc0d7f7d91a1a3087eb02dea51",
+      "pagina_06.png": "8e176ccd818c3985f31a77087ac12fbdad413e8c18ff239aae22a0082bd2638b"
+    }
+  },
+  "limiarizacao_classico/round5": {
+    "pdf_hash_verified": true,
+    "archived_generator_verified": true,
+    "inputs_verified": [
+      "plano.json",
+      "resumo.json",
+      "selecao_interna.json"
+    ],
+    "rendered_pages": 6,
+    "current_page_sha256": {
+      "pagina_01.png": "ebc3b4399a2954a9538033413d681a535287b8ef265a71fb75ab9e56d3b0b46d",
+      "pagina_02.png": "9ff2633c916732884ccdb730c519e203980ae1db5a3c0b59c3cd5c663bde9dc3",
+      "pagina_03.png": "e8fb46eb9a19d2c69e3f78463d470e6c62732b790e1ad6948370b3a021e5c2a0",
+      "pagina_04.png": "034c6619119b3d4b705c6b7854fbdafa86ab1fed070b7f0d18a3ff9a1bd93e5f",
+      "pagina_05.png": "4b0646f47df57828d5b798fe1a549b453f029c4842d6b202d9d73595fd556a7a",
+      "pagina_06.png": "4731105432434f36db6ba3aa9d03b87799bc6e07a4e18ce2047d81312af18f10"
+    }
+  },
+  "limiarizacao_hibrido/round5": {
+    "pdf_hash_verified": true,
+    "archived_generator_verified": true,
+    "inputs_verified": [
+      "plano.json",
+      "resumo.json",
+      "treinamento.json"
+    ],
+    "rendered_pages": 6,
+    "current_page_sha256": {
+      "pagina_01.png": "3eec17bad4a7081b763aea88f006a08146a48a3a3826e714a271074436b73790",
+      "pagina_02.png": "cdbbcdcec87c1c85b97448c422305bfc41c1b3502aacb91a4ddaf4d686c53e95",
+      "pagina_03.png": "f05d5c1aff6fb263cab9dcf59f7b4c4796996de537a00f59cd0047f82466fe8c",
+      "pagina_04.png": "895c9372039493aaa5ae7f1bec5057ddf7a177d96443c21ff7705958fca262d2",
+      "pagina_05.png": "bae2a7f7b71121806c8b2a6bc99c9258f27c86e383b2bcafdadecff8665e6b41",
+      "pagina_06.png": "b89ea6c47ee87a62736851c616cb53b5f744d1888ad3429bb04bba85c361428b"
+    }
+  },
+  "blobs_classico/round5": {
+    "pdf_hash_verified": true,
+    "archived_generator_verified": true,
+    "inputs_verified": [
+      "plano.json",
+      "resumo.json",
+      "selecao_interna.json"
+    ],
+    "rendered_pages": 6,
+    "current_page_sha256": {
+      "pagina_01.png": "84224f5e4b4f696b15458aab2ffbdc51c2544799bc29b315b72e104f764a45ef",
+      "pagina_02.png": "7c04ef8eac09561f64966eeedc56459d8af7d93134d251b6693801f767c5c056",
+      "pagina_03.png": "8b73169a3b68a9bf5f2acbe56799f740e81bf700a1f0e2f7e2ad42a2b9f34831",
+      "pagina_04.png": "1ff100ecda470dd1637114e0dac91d3fc9a7118cc7ceba42bcbe9c5afbf45517",
+      "pagina_05.png": "1b127e3a4e9aad6320cffc6f05ed009ade0fc8fab2c4481b7c2ae409e0a6ee5f",
+      "pagina_06.png": "eb3d2a4adc9fb92cfea8f73cb9968f6a40685fd48f997c8b01be1efa7386ca91"
+    }
+  },
+  "blobs_hibrido/round5": {
+    "pdf_hash_verified": true,
+    "archived_generator_verified": true,
+    "inputs_verified": [
+      "plano.json",
+      "resumo.json",
+      "treinamento.json"
+    ],
+    "rendered_pages": 6,
+    "current_page_sha256": {
+      "pagina_01.png": "e01234454515a0e97aeb53efab10ca20cc3ef8fb0bffeeadb7626adc092d3bae",
+      "pagina_02.png": "b1d67e46d8a52cf57b94e5b7634635f01b83611d21cdbce080b322ca42165791",
+      "pagina_03.png": "bf57557b58b4cb1c6449e35b26c8c900e1c46bf622ee436d159c762f82c52b58",
+      "pagina_04.png": "16c9392d63b8b78be19588507c981a43ba405f9855d4b805c1dc1bce4c855f0c",
+      "pagina_05.png": "7ad6ac7fd555fc753254406959e989847d8dfd52fc1d7d3742a76ab7e063301e",
+      "pagina_06.png": "fb88b6b76fa11cfb97b2660d157b6851632eb7583a734c498a253361609f477e"
+    }
+  },
+  "watershed_classico/round5": {
+    "pdf_hash_verified": true,
+    "archived_generator_verified": true,
+    "inputs_verified": [
+      "plano.json",
+      "resumo.json",
+      "selecao_interna.json"
+    ],
+    "rendered_pages": 6,
+    "current_page_sha256": {
+      "pagina_01.png": "0786930b90e87a69f0e3a3263e2012cac8f54e20cd69e834d24b1223dc411cff",
+      "pagina_02.png": "fd064b3843037e8f5ddd8cc69f4b35af92343e393d4fd7a1ce5aecb11d89ff99",
+      "pagina_03.png": "4b2471e319a5cf7c5861ab5b16815096a6d5afc467d4054bc5fa39f41da158e7",
+      "pagina_04.png": "c5acca107428ae140fe4fa9200c20c1014d390e12476e5891e80ad6560cca31d",
+      "pagina_05.png": "a9b95d53259a63d1b9cbeb973df420eded1ab02fbaf2d4bdff8eae326ab67156",
+      "pagina_06.png": "aa1e3c85e482755d9af7eada6ab5da750e7d2322ac0bf2555c7c7250a8830154"
+    }
+  },
+  "watershed_hibrido/round5": {
+    "pdf_hash_verified": true,
+    "archived_generator_verified": true,
+    "inputs_verified": [
+      "plano.json",
+      "resumo.json",
+      "treinamento.json"
+    ],
+    "rendered_pages": 6,
+    "current_page_sha256": {
+      "pagina_01.png": "dd29608a22b614f33354f2f1ab2761ca313c6a2d1a6e292932fbeae4e125bb2c",
+      "pagina_02.png": "d65d1f337ff7bee84bcd0307914a0a060c052adcc3388ca69d4a16a5e944566c",
+      "pagina_03.png": "99fdfe711e9a7aead75aeb371f725d6f09f7b4d528153389ab6d1b734420b6a6",
+      "pagina_04.png": "cb40b5f6e0366f5091bd50dbaf983af0932c4e1577865fec5fdd0fa0bf128a73",
+      "pagina_05.png": "5df4214b8f5cf9ba26e91b6e2eb4b641ee0f1510496050d75dbaf40ee4b47ec9",
+      "pagina_06.png": "bcc065f155c8eda853682f968a389b61870157db9a26cb9b4b5f1d4b3c3c58ae"
+    }
+  },
+  "blobs_hibrido/historical_panel": {
+    "pdf_hash_verified": true,
+    "archived_generator_verified": true,
+    "inputs_verified": [
+      "plano.json",
+      "resumo.json"
+    ],
+    "rendered_pages": 5,
+    "current_page_sha256": {
+      "pagina_01.png": "0a435f1c6dc078e43e6527194bf04af35d10242e31952f1d606dc356ff395fc7",
+      "pagina_02.png": "558d2f7b92c311ad172c216e23a3f02fa57caf9d40deca631e699ca4c3b0128e",
+      "pagina_03.png": "fb06c8003486cde6b77e0567ad422d18f6fcf1836ba90ff0900ce602243e65bb",
+      "pagina_04.png": "aacb1f1dd6f204bb46f5406d69900225dc89405020dfa707fb0ed920ee20a51f",
+      "pagina_05.png": "72a676daf47212803747efc2f1b705eedb47353ba8e8c370ef9d52be168a84aa"
+    }
+  },
+  "watershed_classico/historical_panel": {
+    "pdf_hash_verified": true,
+    "archived_generator_verified": true,
+    "inputs_verified": [
+      "plano.json",
+      "resumo.json"
+    ],
+    "rendered_pages": 5,
+    "current_page_sha256": {
+      "pagina_01.png": "577c0375c919e7c97a7a5b25fb8415c133f1825a8d68f319cd25c5b941b5dae3",
+      "pagina_02.png": "f25bb2fd5d108ad5e5a5f952363e0aef271a5565052888fb02c39b8791656a48",
+      "pagina_03.png": "1ed7995f60734cf96ff0c472361d4a3a9c64215b965cd5ec52b3f5ee1d8b0532",
+      "pagina_04.png": "ae38bd7a4ac71a1f65a385f6457c1c5baa663909da07468571197ec0d934b793",
+      "pagina_05.png": "7888a252a60173b0d0d15c4fa5d2a6b187615e14822e7e30fa20a0b1bfd66dc3"
+    }
+  },
+  "limiarizacao_classico/historical_panel": {
+    "pdf_hash_verified": true,
+    "archived_generator_verified": true,
+    "inputs_verified": [
+      "plano.json",
+      "resumo.json"
+    ],
+    "rendered_pages": 5,
+    "current_page_sha256": {
+      "pagina_01.png": "5759c13fa522ec9e17f8e6bf58df61d95dde7097bf128fd306ec765c8eef6c0a",
+      "pagina_02.png": "c184a0c5d6c82509b0ea32b22c419117aef3ccf96e3584c539512d8a4b28419f",
+      "pagina_03.png": "5574c896738bd6cdc08ccb03894e6bb843e58684f0db1657d5698bc75b05ce28",
+      "pagina_04.png": "37bec133bf5564934d59c93a89c2c51f1aa18b5fa4d0562767fb050a4c70b76e",
+      "pagina_05.png": "7491f1d91764a86bc282280a69ec11583c24e58b4c3563c4a029c7d060ca729a"
+    }
+  },
+  "blobs_classico/historical_panel": {
+    "pdf_hash_verified": true,
+    "archived_generator_verified": true,
+    "inputs_verified": [
+      "plano.json",
+      "resumo.json"
+    ],
+    "rendered_pages": 5,
+    "current_page_sha256": {
+      "pagina_01.png": "b237574951d23fb1f223fd3254c245651fdda31b5b079c5144a193377e12edc2",
+      "pagina_02.png": "a3dfe6394071c898fb404f6c7c00b9f5d4e6f9af4483c40dd83966f4295bcd7b",
+      "pagina_03.png": "3b217689ff5a780c3fcd4d2ed44dd8f23878bdc20466cb8a1667888f676a5e63",
+      "pagina_04.png": "897862b690e74581fe64d53a0f89874cc67b365dcc5aa7da6b7969baacb6ae32",
+      "pagina_05.png": "1161128034d4f619bb3345ec92609a56256ee9be2378a3cbd31e8a85066d834f"
+    }
+  },
+  "limiarizacao_hibrido/historical_panel": {
+    "pdf_hash_verified": true,
+    "archived_generator_verified": true,
+    "inputs_verified": [
+      "plano.json",
+      "resumo.json"
+    ],
+    "rendered_pages": 5,
+    "current_page_sha256": {
+      "pagina_01.png": "e781a2b0c0c9694999d4dff7f441d1a7c868038f0fa15bfbc69817a8b7fb9ac6",
+      "pagina_02.png": "2095ce5b9a9a219c0dfdbf0ca8631cbe54caec3d6ceb4a9f01995e6c2fdb4364",
+      "pagina_03.png": "1fbff28a6ec56f0d2c8600a17b34f9dca519d11e73f9bafc21f8e494ef371216",
+      "pagina_04.png": "afe2a9f2a4033b73e25b79ee61e9dd26bc206598dee10ab5dd04999d78f52225",
+      "pagina_05.png": "b6f111f80626f2765f4b8e5c410bd711bfb203f9b13a1cedf9b84d56aab418bd"
+    }
+  },
+  "watershed_hibrido/historical_panel": {
+    "pdf_hash_verified": true,
+    "archived_generator_verified": true,
+    "inputs_verified": [
+      "plano.json",
+      "resumo.json"
+    ],
+    "rendered_pages": 5,
+    "current_page_sha256": {
+      "pagina_01.png": "57ab83ae8d5793b630ea9e4b69e0eda00bcd9e472019c5fb449ad2a2f91e6d69",
+      "pagina_02.png": "a2fe75294c5d6e4ae31ec15a925fb837c397edbf41c248e6c187af386bd60bc1",
+      "pagina_03.png": "bf437a051d1f9b65c77cced5fef1c83feb8767f137484c08017b6d886caca7e2",
+      "pagina_04.png": "87f2f9bfe03a75917eef3872b4878440378e5123ee2a903d6924af78845bc810",
+      "pagina_05.png": "c204f339639885bfbc3a007a2f77a5ced63e5fd8e6cd370be4b9d007ebd65cde"
+    }
+  },
+  "blobs_hibrido/selection_images": {
+    "pdf_hash_verified": true,
+    "archived_generator_verified": true,
+    "inputs_verified": [
+      "plano.json",
+      "resumo.json"
+    ],
+    "rendered_pages": 5,
+    "current_page_sha256": {
+      "pagina_01.png": "6a1e1077aa33e682dc29c9182969115aa14e7b70f90c95272552ec06133f6962",
+      "pagina_02.png": "4840652e38ee0a4703457333a9fa082ccda37bdb0196ae6ad8059dee8b8dad92",
+      "pagina_03.png": "6bddb60f917368fed8f26cc625b9408588401798b5a6c74eac16bf89476ff768",
+      "pagina_04.png": "a46832f92acb98e09d6fefc9b3291f1d16d459d04ee350678869d3b3475a91e6",
+      "pagina_05.png": "56a20c4dad7df30c2176492e30f1acb5c88590a081d89e7721b184e0573145aa"
+    }
+  },
+  "watershed_classico/selection_images": {
+    "pdf_hash_verified": true,
+    "archived_generator_verified": true,
+    "inputs_verified": [
+      "plano.json",
+      "resumo.json"
+    ],
+    "rendered_pages": 5,
+    "current_page_sha256": {
+      "pagina_01.png": "e310fb113940e1204875f14aa9dbba95f38fd3a6c90e99586d8a8165d7ef921a",
+      "pagina_02.png": "2e7d73dc73d610c9503bff4fd5b0a551dbe1e640f9c2b5b8ccbe3d3648faa0e3",
+      "pagina_03.png": "4c182966bbd9d14a46ed40ea927ca2a8ab21e4200d0eebe367fc626ef853bb20",
+      "pagina_04.png": "63ee89cc9d0a28110db64896f471b82c547b0d33ecf916724d1120ce8965f4ea",
+      "pagina_05.png": "c7f07183f83c4b23acb90cc0af75fba6c85b7418ffb0a0965c338e502591b8ea"
+    }
+  },
+  "limiarizacao_classico/selection_images": {
+    "pdf_hash_verified": true,
+    "archived_generator_verified": true,
+    "inputs_verified": [
+      "plano.json",
+      "resumo.json"
+    ],
+    "rendered_pages": 5,
+    "current_page_sha256": {
+      "pagina_01.png": "e695c40ca5d22cd6ac173bb6f13428afbc5b080797c61e7758a9788b61988a7d",
+      "pagina_02.png": "fa4efdf29412ead3def4e831c443ff8a26bed6b15bbc6b2039d577552e7dca69",
+      "pagina_03.png": "5262fc33e078d2dd2afd6f23d18b5d0736f78ed3680bebe4233c891c4913dd3f",
+      "pagina_04.png": "982ad2eba9d28a1a284704aaec30c29649fe6c8de5f4eee390dc1257b1d5ec21",
+      "pagina_05.png": "08e3661961f6b997096f6ccbbe0f5a707530ab2affd1565d00112bd9d6b2999a"
+    }
+  },
+  "blobs_classico/selection_images": {
+    "pdf_hash_verified": true,
+    "archived_generator_verified": true,
+    "inputs_verified": [
+      "plano.json",
+      "resumo.json"
+    ],
+    "rendered_pages": 5,
+    "current_page_sha256": {
+      "pagina_01.png": "cb0fedb6c023b5febe5df55d1bc969d29822ac37324e9f196b370658f3273fe3",
+      "pagina_02.png": "b6ce52acb130b201cbbecf4d0102935f21f13c7ad7e97263bce8f2a6bf70a7ad",
+      "pagina_03.png": "4ecf8d12c986d2ab7ddc35e6f5eb7a0ba2af5b5a21663e1a5c2c3f7361e1eafd",
+      "pagina_04.png": "01d0a9b706c93c5754edc9eac8477033168e7f2b38d716e5473cc00fbe443581",
+      "pagina_05.png": "1a8a300df923c951424e1b9f954b54c1094d9808ab622037f3ee1c24f391335e"
+    }
+  },
+  "limiarizacao_hibrido/selection_images": {
+    "pdf_hash_verified": true,
+    "archived_generator_verified": true,
+    "inputs_verified": [
+      "plano.json",
+      "resumo.json"
+    ],
+    "rendered_pages": 5,
+    "current_page_sha256": {
+      "pagina_01.png": "db4910111ff85df9750d4bbcf7181469efcec272efbc1e53600575189dae029c",
+      "pagina_02.png": "cafeb73c98765f45d42b226ffd0bff942fef224b3cdca3d7be66164f02234496",
+      "pagina_03.png": "526065d0f619f02634d57f0b15fed09a1958add68e3caa13cf28af967e96e9e3",
+      "pagina_04.png": "4e7a1d106ec7b9d7a5c4ebda40d4305dcba22dbf1870a46181ec4af42026c0dd",
+      "pagina_05.png": "4838811f3fc0a3bc8389e43837a5b4ce6ceecd91671f844c8d115a98c6fefc8f"
+    }
+  },
+  "watershed_hibrido/selection_images": {
+    "pdf_hash_verified": true,
+    "archived_generator_verified": true,
+    "inputs_verified": [
+      "plano.json",
+      "resumo.json"
+    ],
+    "rendered_pages": 5,
+    "current_page_sha256": {
+      "pagina_01.png": "c30c92ef01bcb9a752e67947c4ff694b8c624684ad79b532928d4df6549b83f3",
+      "pagina_02.png": "66a3c5444859f6ca306088d6f9493d11e8cdf700b5de71f6e8e1297de596a1b9",
+      "pagina_03.png": "c50f4cf77a4b3694d7bebe88354b3acd7e326299f5984823f45b0af839e63224",
+      "pagina_04.png": "9f0ab82c4ef60789fd775da01ebdffa5caa9919c4fbf028ecc75d5dfb2d3d8d2",
+      "pagina_05.png": "e6e8445726062f607ab5df076ec73b8427dfb487cf58f36ee1bb252abde632a1"
+    }
+  },
+  "blobs_hibrido/selection": {
+    "pdf_hash_verified": true,
+    "archived_generator_verified": true,
+    "inputs_verified": [
+      "plano.json",
+      "resumo.json"
+    ],
+    "rendered_pages": 5,
+    "current_page_sha256": {
+      "pagina_01.png": "098b38d0c3e93b6f0831cd3d77ae4e7e74ee27922ae13e24155427b50a3e595a",
+      "pagina_02.png": "d1c04bd4bbc7ca074886f3b34f8e0e57fc08336f43710ecf76894c91f8c4cf45",
+      "pagina_03.png": "0d5a9bc6b97f5c2b836674bf8bebe38eabd450cb301bb486d3516c50d0f7c55b",
+      "pagina_04.png": "260ecef88d83f6fbe19d12122d289a7e5dabbe32cc30fd3b7ea85d72856f9611",
+      "pagina_05.png": "6d765a7f02945d259f53cd339c58a7767f712f70e043bbd84ca3ae6c084948ea"
+    }
+  },
+  "limiarizacao_classico/selection": {
+    "pdf_hash_verified": true,
+    "archived_generator_verified": true,
+    "inputs_verified": [
+      "plano.json",
+      "resumo.json"
+    ],
+    "rendered_pages": 5,
+    "current_page_sha256": {
+      "pagina_01.png": "6d90e119c1ee3a77825150ba6b2c779b2da9be21df237b656904a35d560b193d",
+      "pagina_02.png": "b40c0104182f37acfdd55fbcb7c9564f9bfd72fe6a0a49d09ddce67f961062f3",
+      "pagina_03.png": "e0102d33cbc0aa94c41f0c503895646fb5810fe7f580a6105a7ec5b2ffc10e42",
+      "pagina_04.png": "9e9c6df199af050aac887d4cc32a49555917977e074f2857be31c849bff3d76a",
+      "pagina_05.png": "cbe5b128e74a7a88b6959bcc512d56939ca538a0364cb9b00bf665ec9931b7cc"
+    }
+  },
+  "limiarizacao_hibrido/selection": {
+    "pdf_hash_verified": true,
+    "archived_generator_verified": true,
+    "inputs_verified": [
+      "plano.json",
+      "resumo.json"
+    ],
+    "rendered_pages": 5,
+    "current_page_sha256": {
+      "pagina_01.png": "7f44c26a02c40fa92a973911053112e7599c20e3d4ec71881321656f52d73254",
+      "pagina_02.png": "b96caee45ea818ae67de28e4e103f0c276c8b747434366355e803a4973b6c651",
+      "pagina_03.png": "49547377c83a85fb22d91a6e16254c66117fc7320b6d7ebd4531e900a25bfc1a",
+      "pagina_04.png": "c876fcbe5a2f3d6f0198fe036b22ec1e64dfa447e39d9707f78a81a0effe95cb",
+      "pagina_05.png": "1fb6e6fffe9aa780a856e97c0aa223404b1403e2a4ed85eda0ff33040a64263f"
+    }
+  },
+  "watershed_classico/selection": {
+    "pdf_hash_verified": true,
+    "archived_generator_verified": true,
+    "inputs_verified": [
+      "plano.json",
+      "resumo.json"
+    ],
+    "rendered_pages": 5,
+    "current_page_sha256": {
+      "pagina_01.png": "b124da1e581b687ccd5b8e228c77de0537ff49dba7155729cbfcb94fb565bf7d",
+      "pagina_02.png": "57bd3523ef7e1e6b2cade4c4f6cbc8dd836492a4f9a776dd92ab41fdabd49d4d",
+      "pagina_03.png": "896a49c8f85528b680802beb46b081308f3a29b2e4fec05e4075ad1550c4f643",
+      "pagina_04.png": "18402b5ba0342f748f058e7d6f947525fced8e9be636d5eb4954d453cf2a6e6c",
+      "pagina_05.png": "6d40f8b836f9ee087c249e443e5a7c6e657a3e738495f24a068051e00a975f58"
+    }
+  },
+  "blobs_classico/selection": {
+    "pdf_hash_verified": true,
+    "archived_generator_verified": true,
+    "inputs_verified": [
+      "plano.json",
+      "resumo.json"
+    ],
+    "rendered_pages": 5,
+    "current_page_sha256": {
+      "pagina_01.png": "0cc599b7e4a757ae0081277052cc56f2da6aa8dbfe085f5a67a43c8f3e30fab9",
+      "pagina_02.png": "b0d0a714b2a803bc49d86d325e7fb1508d52540e79248aa7265f00beb1d8da65",
+      "pagina_03.png": "5d209472969ce73673ac80e1b3a3cdd385910dc1a2e5a1edf143b117d6915997",
+      "pagina_04.png": "680c678d759cfbfa4b9a2a623696949a99e6f59da8c5745ed4b70d36dd3180d0",
+      "pagina_05.png": "449cfaecfbafebd89188bba0c71e688ca9e35bb23ac0e38b087071b1bd6349ba"
+    }
+  },
+  "watershed_hibrido/selection": {
+    "pdf_hash_verified": true,
+    "archived_generator_verified": true,
+    "inputs_verified": [
+      "plano.json",
+      "resumo.json"
+    ],
+    "rendered_pages": 5,
+    "current_page_sha256": {
+      "pagina_01.png": "a8daa12508d1519e9505dbed1aa24e2e8cf463cfada253c6224ca36d30e8935c",
+      "pagina_02.png": "dd021a6badb71e42ce7a62e65ea909a69a3a3e0dcc24d3a9432e91b1cb9cc6d7",
+      "pagina_03.png": "bb75c49b8d00036ddfbad5c91b4534ff2554d8b5c904b3c9377dbc1dede0be45",
+      "pagina_04.png": "3e3272fce1be50406879385dcc61d07e75b56ff0f7c83a532b17849207b74109",
+      "pagina_05.png": "d184e6849ceb7b605296c507f7c690e91f62eb13206ec885648d93518ca1004c"
+    }
+  },
+  "blobs_hibrido/final": {
+    "pdf_hash_verified": true,
+    "archived_generator_verified": true,
+    "inputs_verified": [
+      "plano.json",
+      "resumo.json"
+    ],
+    "rendered_pages": 5,
+    "current_page_sha256": {
+      "pagina_01.png": "b58c5a12bc01ec13648f1488b8ccd871f604673c9510f3eee51d85af1b57a8d4",
+      "pagina_02.png": "0a06068029fd22253bdb2f38bba372d7f71333d96fa626e4eaa86577e99a2693",
+      "pagina_03.png": "b7e1430870054406bd08934dcb477cb2322eada54d013ce2294997a445b93f20",
+      "pagina_04.png": "b053d7fa42a2696576168d723f49043c1906f0be2302de493518a9e052eea775",
+      "pagina_05.png": "7699e4a7c753b6dc80f5e18cc7af31bb7a6dc346e32dba471824190e3bfc227c"
+    }
+  },
+  "limiarizacao_classico/final": {
+    "pdf_hash_verified": true,
+    "archived_generator_verified": true,
+    "inputs_verified": [
+      "plano.json",
+      "resumo.json"
+    ],
+    "rendered_pages": 5,
+    "current_page_sha256": {
+      "pagina_01.png": "274187d8178daf708a4bdf0a892b85154ec59bbfe533f2ca280ec92fde303109",
+      "pagina_02.png": "6ca8f8fa60cd011b750f63f716af13c9a75daf1e9a60e99fc433d6dd7f686f2d",
+      "pagina_03.png": "dd4902575eb141c88bacba1893519deeb7ffa99f5eb9feb59e25f7ef1a231179",
+      "pagina_04.png": "39fd0db01b8771c5953fb15c0cc92745c045a2f1ab27bc25283535b51af1c519",
+      "pagina_05.png": "67106ce6e25ab240c01a4229794ad846bee253c2aa0457f7b3fba4ba18d40e20"
+    }
+  },
+  "limiarizacao_hibrido/final": {
+    "pdf_hash_verified": true,
+    "archived_generator_verified": true,
+    "inputs_verified": [
+      "plano.json",
+      "resumo.json"
+    ],
+    "rendered_pages": 5,
+    "current_page_sha256": {
+      "pagina_01.png": "534deeaa9f399c59de54c0cc34a2881a0476f86545d6d7d8c5d9b1b06895b5cc",
+      "pagina_02.png": "b2b0bd4c070ea54cd51597df31b510829071df45d8798308a79f9be0a13d583e",
+      "pagina_03.png": "cf03f7efeead843b75b811dcc537a89f3a648675b2aea51cdac6a628d1598f83",
+      "pagina_04.png": "e09db281c36be9261c5dbcf4ae25509d31f366ba27c9a06eb5f337e62b97cee7",
+      "pagina_05.png": "7f165ec192d66aad54577689f56447fed43ed48cbf5ab73f83adf4bbc7f15d4f"
+    }
+  },
+  "watershed_classico/final": {
+    "pdf_hash_verified": true,
+    "archived_generator_verified": true,
+    "inputs_verified": [
+      "plano.json",
+      "resumo.json"
+    ],
+    "rendered_pages": 5,
+    "current_page_sha256": {
+      "pagina_01.png": "5d574105e9c3cb719b6056053f236f1449410004ad97937b364d3481b2453ebc",
+      "pagina_02.png": "f34530f46b85be64b049c05a32eb382e1c8da43437f651e04b3335a24c98ace8",
+      "pagina_03.png": "9ac2a84691aec9165f30d66c1d5eda99f78c04a43080ceb2e7234f42a25db670",
+      "pagina_04.png": "6ac52a093f90f6946d40d864c62cee921e925aabc024cebedf33cd90e66fa421",
+      "pagina_05.png": "6d2c850527fff55c4ac462419a6a6b25a08358b917ebaf339e8f229817c6c906"
+    }
+  },
+  "blobs_classico/final": {
+    "pdf_hash_verified": true,
+    "archived_generator_verified": true,
+    "inputs_verified": [
+      "plano.json",
+      "resumo.json"
+    ],
+    "rendered_pages": 5,
+    "current_page_sha256": {
+      "pagina_01.png": "f574f24f28b47ea7a5891a1bcc75207d774146a459e9abfc9ae837027aa47b2a",
+      "pagina_02.png": "bc76e52dbd5f53695a01ef124273640fa5e0d3cf01824285bb762fb6d0020ace",
+      "pagina_03.png": "bfce33bd2197a2cb9f2aa1e3c5c7f41b92d64368298092464707eb3a3b008ea3",
+      "pagina_04.png": "398933186ce27580d7f1b92807e917585fe72c3b9d0b90ef8dc404ddd6de6b63",
+      "pagina_05.png": "021f757bbcf930154e30bcd3ea15ba6c8e7a75587368bb5165ca1bf1aa497ed0"
+    }
+  },
+  "watershed_hibrido/final": {
+    "pdf_hash_verified": true,
+    "archived_generator_verified": true,
+    "inputs_verified": [
+      "plano.json",
+      "resumo.json"
+    ],
+    "rendered_pages": 5,
+    "current_page_sha256": {
+      "pagina_01.png": "515d262f93560afcf8821981d57977c360e28975bf708f9b86ce0bd268149efb",
+      "pagina_02.png": "a006a7988c02a2b750094b3923f8d9acc25b111a7d8eb9756b6220eaab35c2f8",
+      "pagina_03.png": "87f07eb7c9951ace05a7b3c1487fdd1e80906fb057da7ae557d7bb70d6dc7e16",
+      "pagina_04.png": "da6d8dc281ed7c5942fc88c6a723998b3962f152780d174610ad1a8f90e620f9",
+      "pagina_05.png": "d69acd7846d91e54f11ee1ff22230f1e463e110a8c16da5abbfc9e3c05c7eb8d"
+    }
+  }
+}

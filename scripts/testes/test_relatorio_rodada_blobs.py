@@ -13,7 +13,7 @@ import tempfile
 import unittest
 from unittest.mock import patch
 
-from analise import relatorio_rodada_blobs as relatorio
+from scripts.analise import relatorio_rodada_blobs as relatorio
 
 
 def _json(dados):

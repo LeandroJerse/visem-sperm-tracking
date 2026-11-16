@@ -1,0 +1,12 @@
+{
+  "selection_images": 0,
+  "stages": {
+    "final": {
+      "evaluations": 29550,
+      "media_files": 20,
+      "directory": "resultados\\videos\\blobs_hibrido\\final\\batch__20261005T230730548818Z",
+      "verified_geometry_metrics": true,
+      "verified_media_hashes": true
+    }
+  }
+}

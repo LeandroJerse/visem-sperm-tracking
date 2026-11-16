@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Blobs — revisão extensa dos erros</title>
+<style>
+:root{font:17px/1.5 system-ui;color:#163449;background:#edf2f5}body{max-width:1300px;margin:24px auto;padding:0 20px}h1{line-height:1.2}a{color:#096789}button,select,input,textarea{font:inherit;padding:8px;border:1px solid #99acba;border-radius:5px;background:white;color:#163449}button{cursor:pointer}button.primary{background:#146780;color:white}header,.card,details{background:white;border-radius:10px;padding:18px;margin:14px 0}header{position:sticky;top:0;z-index:2;border:1px solid #b9c9d3}label{display:inline-block;margin:5px 12px 5px 0}#image{width:100%;height:auto;display:block;background:#181818}textarea{box-sizing:border-box;width:100%;min-height:90px}.answers{display:grid;grid-template-columns:1fr 1fr;gap:16px}.answers select{width:100%}.muted{color:#476273}.warning{color:#903600;font-weight:600}table{border-collapse:collapse;width:100%}th,td{padding:6px;border-bottom:1px solid #d7e0e5;text-align:left}progress{width:180px}#import{max-width:270px}.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center}button:disabled{opacity:.45;cursor:default}@media(max-width:700px){.answers{grid-template-columns:1fr}header{position:static}body{padding:0 8px}}
+</style>
+<h1>Blobs: revisão dos erros e dos pequenos</h1>
+<p>Revise o <strong>alvo laranja</strong>, usando o original e as três versões. Os casos foram selecionados nos participantes de treinamento. “FP” e “perdido” descrevem o pareamento com as anotações: <strong>não provam que o objeto seja artefato ou que a anotação esteja correta</strong>.</p>
+<details><summary>Como responder e interpretar as opções</summary>
+<p><strong>1. Natureza do alvo:</strong> indivíduo (classe 0 ou 2), artefato/fundo, aglomerado ou incerto. Não precisa distinguir 0 de 2 nesta revisão.</p>
+<p><strong>2. Problema principal:</strong> caixa adequada; caixa deslocada/tamanho inadequado; detecção duplicada (mais de uma caixa para o mesmo indivíduo); indivíduo sem detecção; possível falha/ausência de anotação; incerto. Se houver mais de um problema, registre o principal e explique os demais nas observações. Nos casos de perda, compare as três versões: uma pode ter recuperado o indivíduo.</p>
+<p>Incerto é uma resposta válida. “Ainda não revisado” significa que falta responder. As cores amarelo/roxo/ciano indicam classes 0/1/2, não acerto ou erro. As imagens são ampliadas sem suavização. Clique para ampliar ou abra os quadros inteiros.</p>
+<p>Salvamento local depende do navegador e deste endereço de arquivo. <strong>Exporte o JSON ao interromper a sessão</strong>; ele permite retomar em outro navegador e entregar suas respostas. Nenhuma escolha altera o modelo ou a base de dados.</p>
+</details>
+<header>
+<div class="toolbar"><label>Revisor <input id="reviewer" placeholder="Seu nome" maxlength="120"></label><button class="primary" id="export">Exportar respostas JSON</button><label>Retomar JSON <input id="import" type="file" accept=".json,application/json"></label></div>
+<div><label>Participante <select id="participant"></select></label><label>Tipo de caso <select id="stratum"></select></label><label>Estado <select id="status"><option value="all">Todos</option><option value="pending">Pendentes ou incompletos</option><option value="complete">Respondidos</option></select></label></div>
+<div class="toolbar"><button id="previous">← Anterior</button><select id="case" aria-label="Caso"></select><button id="next">Próximo →</button><progress id="progress"></progress><span id="count"></span></div>
+<button id="pendingNext" class="primary">Continuar pendentes (todos)</button>
+<span class="muted">Abre um caso pendente de qualquer participante, removendo os filtros.</span>
+<div id="storage" class="muted" role="status"></div>
+</header>
+<section class="card" id="review"><h2 id="title"></h2><p id="description"></p><a id="imageLink" target="_blank" rel="noopener"><img id="image" alt="Mesmo recorte: original, anotações, base, RBF HOG e RBF compacto"></a><p id="links"></p>
+<div class="answers"><label>1. O que é o alvo? <select id="object"><option value="pending">Ainda não revisado</option><option value="individual">Indivíduo (0 ou 2)</option><option value="artifact">Artefato ou fundo</option><option value="aggregate">Aglomerado</option><option value="uncertain">Incerto</option></select></label>
+<label>2. Qual o problema principal? <select id="issue"><option value="pending">Ainda não revisado</option><option value="adequate">Caixa adequada / sem problema visível</option><option value="misaligned">Caixa deslocada ou tamanho inadequado</option><option value="duplicate">Detecção duplicada</option><option value="missed">Indivíduo sem detecção</option><option value="missing_annotation">Possível falha ou ausência de anotação</option><option value="uncertain">Incerto</option></select></label></div>
+<label for="notes">Observações (opcional; informe a versão quando necessário)</label><textarea id="notes" maxlength="4000" placeholder="Ex.: HOG marca duas caixas; compacto encontra o indivíduo, mas a anotação parece deslocada."></textarea>
+<p class="muted">Mudar uma resposta salva o rascunho, mas mantém o caso na tela até você navegar. Exporte inclusive revisões parciais.</p></section>
+<p id="empty" hidden>Nenhum caso corresponde aos filtros.</p>
+<details><summary>Distribuição dos casos e limites da revisão</summary><p id="distribution"></p><p>Amostragem por cotas, priorizando pequenos e diversidade de quadros. Há sobreposição entre estratos e quadros do mesmo vídeo podem mostrar o mesmo indivíduo. Estas proporções não estimam a frequência global das causas. As decisões ainda precisam ser analisadas antes de qualquer treinamento.</p><table><thead><tr><th>Participante</th><th>Estrato</th><th>Disponíveis</th><th>Selecionados</th></tr></thead><tbody id="table"></tbody></table></details>
+<script>
+'use strict';
+const data=/*REVIEW_DATA*/null;
+const $=id=>document.getElementById(id);
+const objectValues=new Set(['pending','individual','artifact','aggregate','uncertain']);
+const issueValues=new Set(['pending','adequate','misaligned','duplicate','missed','missing_annotation','uncertain']);
+const storageKey='blobs-error-review-'+data.dataset_id;
+let answers=Object.fromEntries(data.cases.map(c=>[c.id,{object:'pending',issue:'pending',notes:''}]));
+let current=data.cases[0]?.id, reviewer='', visible=[];
+function complete(a){return a.object!=='pending'&&a.issue!=='pending'}
+function validate(p){
+ if(!p||p.version!==1||p.dataset_id!==data.dataset_id||typeof p.reviewer!=='string'||!p.reviewer.trim())throw Error('Arquivo pertence a outra revisão ou não identifica o revisor.');
+ if(!p.answers||typeof p.answers!=='object'||Array.isArray(p.answers)||Object.keys(p.answers).length!==data.cases.length)throw Error('Quantidade de casos incorreta.');
+ for(const c of data.cases){const a=p.answers[c.id];if(!Object.prototype.hasOwnProperty.call(p.answers,c.id)||!a||!objectValues.has(a.object)||!issueValues.has(a.issue)||typeof a.notes!=='string'||a.notes.length>4000)throw Error('Respostas inválidas no caso '+c.id);}
+ return p;
+}
+function payload(){return {version:1,dataset_id:data.dataset_id,reviewer:$('reviewer').value.trim(),exported_at:new Date().toISOString(),answers}}
+function save(){
+ reviewer=$('reviewer').value;
+ try{localStorage.setItem(storageKey,JSON.stringify({...payload(),reviewer:reviewer.trim()||'Rascunho sem identificação',current}));$('storage').textContent='Rascunho salvo neste navegador. Exporte uma cópia para garantir a recuperação.';$('storage').className='muted'}
+ catch(e){$('storage').textContent='Não foi possível salvar no navegador. Exporte o JSON antes de fechar.';$('storage').className='warning'}
+ updateProgress();
+}
+function updateProgress(){const done=Object.values(answers).filter(complete).length;$('progress').max=data.cases.length;$('progress').value=done;$('count').textContent=`${done}/${data.cases.length} respondidos · ${visible.length} no filtro`}
+function fillOptions(element,items){element.replaceChildren();for(const [value,label] of items){const o=document.createElement('option');o.value=value;o.textContent=label;element.append(o)}}
+function filter(){
+ visible=data.cases.filter(c=>(!$('participant').value||c.participant===$('participant').value)&&(!$('stratum').value||c.stratum===$('stratum').value)&&($('status').value==='all'||complete(answers[c.id])===($('status').value==='complete')));
+ if(!visible.some(c=>c.id===current))current=visible[0]?.id;
+ fillOptions($('case'),visible.map(c=>[c.id,c.id+' · '+c.video+'/'+c.frame]));if(current)$('case').value=current;show();
+}
+function show(){
+ const c=data.cases.find(c=>c.id===current);$('review').hidden=!c;$('empty').hidden=Boolean(c);
+ const index=visible.findIndex(c=>c.id===current);$('previous').disabled=index<=0;$('next').disabled=index<0||index>=visible.length-1;
+ updateProgress();if(!c)return;
+ $('title').textContent=`${c.id} — participante ${c.participant}, quadro ${c.frame}`;
+ $('description').textContent=c.stratum_label+' · Alvo: '+(c.target==='annotation'?'caixa anotada':'detecção de '+c.model)+'. Compare o mesmo local nas três versões.';
+ $('image').src=c.image;$('imageLink').href=c.image;$('links').replaceChildren();
+ for(const [m,href] of Object.entries(c.full_frames)){const a=document.createElement('a');a.href=href;a.target='_blank';a.rel='noopener';a.textContent='Quadro inteiro '+m;a.style.marginRight='18px';$('links').append(a)}
+ for(const field of ['object','issue','notes'])$(field).value=answers[c.id][field];
+}
+for(const field of ['object','issue','notes'])$(field).addEventListener(field==='notes'?'input':'change',()=>{if(current){answers[current][field]=$(field).value;save()}});
+$('reviewer').addEventListener('input',save);
+for(const field of ['participant','stratum','status'])$(field).onchange=filter;
+$('case').onchange=()=>{current=$('case').value;show();save()};
+$('pendingNext').onclick=()=>{
+ const start=data.cases.findIndex(c=>c.id===current);
+ const ordered=[...data.cases.slice(start+1),...data.cases.slice(0,start+1)];
+ const candidate=ordered.find(c=>!complete(answers[c.id]));
+ if(!candidate){alert('Todos os casos estão respondidos. Exporte o JSON para guardar suas respostas.');return}
+ $('participant').value='';$('stratum').value='';$('status').value='pending';current=candidate.id;filter();save();
+};
+for(const [id,delta] of [['previous',-1],['next',1]])$(id).onclick=()=>{const previous=current;filter();let index=visible.findIndex(c=>c.id===previous);if(index<0){show();return}index=Math.max(0,Math.min(visible.length-1,index+delta));current=visible[index]?.id;$('case').value=current||'';show();save()};
+$('export').onclick=()=>{try{const p=validate(payload());const url=URL.createObjectURL(new Blob([JSON.stringify(p,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download='revisao_erros_blobs_round5.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);$('storage').textContent='Exportação solicitada. Guarde o JSON e envie-o ao concluir ou para análise parcial.'}catch(e){alert(e.message)}};
+$('import').onchange=async()=>{try{const file=$('import').files[0];if(!file)return;const p=validate(JSON.parse(await file.text()));if(Object.values(answers).some(a=>a.object!=='pending'||a.issue!=='pending'||a.notes)&&!confirm('Substituir o rascunho atual pelas respostas deste JSON? Exporte antes se quiser preservá-lo.'))return;answers=p.answers;$('reviewer').value=p.reviewer;filter();save()}catch(e){alert('Não foi possível importar: '+e.message)}finally{$('import').value=''}};
+fillOptions($('participant'),[['','Todos'],...data.summary.participants.map(p=>[p,p])]);
+const strata=[...new Map(data.cases.map(c=>[c.stratum,c.stratum_label]))];fillOptions($('stratum'),[['','Todos'],...strata]);
+$('distribution').textContent=`${data.cases.length} casos em ${data.summary.frames} quadros, de ${data.summary.participants.length} participantes. Todos eram participantes de treino; as predições OOF excluíram cada participante do respectivo treinamento.`;
+for(const r of data.summary.strata){const tr=document.createElement('tr');for(const value of [r.participant,new Map(strata).get(r.stratum)||r.stratum,r.available,r.selected]){const td=document.createElement('td');td.textContent=value;tr.append(td)}$('table').append(tr)}
+try{const raw=localStorage.getItem(storageKey);if(raw){const p=validate(JSON.parse(raw));answers=p.answers;current=p.current||current;$('reviewer').value=p.reviewer==='Rascunho sem identificação'?'':p.reviewer;$('storage').textContent='Rascunho anterior recuperado deste navegador.'}else{$('storage').textContent='Preencha seu nome e exporte uma cópia ao terminar a sessão.'}}catch(e){$('storage').textContent='Rascunho local indisponível ou inválido; você pode importar um JSON exportado.';$('storage').className='warning'}
+filter();
+</script></html>

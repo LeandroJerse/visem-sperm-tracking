@@ -18,7 +18,7 @@ import sys
 RAIZ = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(RAIZ))
 
-from analise.avaliacao_deteccao import Objeto, avaliar
+from scripts.analise.avaliacao_deteccao import Objeto, avaliar
 
 
 CAMPOS_CAIXA = ["caixa_x_px", "caixa_y_px", "caixa_largura_px", "caixa_altura_px"]

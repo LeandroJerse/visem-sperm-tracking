@@ -10,8 +10,8 @@ from algoritmos.classicos.classificacao import ConfiguracaoArea
 from algoritmos.classicos.comum import ClasseObjeto
 from algoritmos.classicos.limiarizacao import ConfiguracaoLimiarizacao, ConfiguracaoMorfologia
 from algoritmos.classicos.watershed import ConfiguracaoWatershed, configuracao_de_dict, detectar, inspecionar
-from analise.avaliacao_deteccao import Objeto
-from analise.avaliacao_individuos import avaliar
+from scripts.analise.avaliacao_deteccao import Objeto
+from scripts.analise.avaliacao_individuos import avaliar
 from scripts.blobs.executar_inspecao import objetos
 from scripts.limiarizacao.inspecionar_imagem import ler_anotacoes
 

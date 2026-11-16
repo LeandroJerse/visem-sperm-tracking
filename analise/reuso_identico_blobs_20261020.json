@@ -1,0 +1,21 @@
+{
+  "status": "structural_checked_pending_adoption",
+  "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\blobs_pequenos\\selecao\\batch__20261020T132627173234Z",
+  "reason": "Exact duplicate native configuration; verified source hashes and temporal parameters.",
+  "audit": {
+    "key": "blobs_classico/selection",
+    "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\blobs_pequenos\\selecao\\batch__20261020T132627173234Z",
+    "samples": 5850,
+    "conditions": 3,
+    "images": 192,
+    "videos": 12,
+    "encoded_frames": 17550,
+    "pages": 6,
+    "predictions": {
+      "predicoes_frozen.json": "70638f2be6711f316261711f3a636ef43fca6568dbc7f3ec1e802a732bcff54e",
+      "predicoes_k1.json": "aef5dac7aef39d29a6b98ed5011fd12b7e1d3b9b596ab6cc67a4d4bf754d6b3f",
+      "predicoes_r4c01.json": "70638f2be6711f316261711f3a636ef43fca6568dbc7f3ec1e802a732bcff54e"
+    },
+    "pdf_sha256": "788a79b3db69556d1f3ca3a10012ebd422f2382ef68888a65a8c960b689477d2"
+  }
+}

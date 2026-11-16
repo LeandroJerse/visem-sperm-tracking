@@ -8,7 +8,7 @@ import sys
 RAIZ = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(RAIZ))
 
-from analise.avaliacao_individuos import CRITERIOS
+from scripts.analise.avaliacao_individuos import CRITERIOS
 from scripts.blobs.executar_inspecao import carregar_json, hash_configuracao
 from scripts.watershed.planejamento import ARQUIVOS_CONTROLE, bytes_json, sha
 

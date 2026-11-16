@@ -228,14 +228,14 @@ class FluxoTest(unittest.TestCase):
             manifesto.write_text('{"situacao": "concluida"}\n', encoding="utf-8")
             conteudo_original = manifesto.read_bytes()
             with patch.object(script, "RAIZ", raiz), \
-                    patch("analise.relatorio_individuos.gerar_relatorio", side_effect=ValueError("dependência ausente")):
+                    patch("scripts.analise.relatorio_individuos.gerar_relatorio", side_effect=ValueError("dependência ausente")):
                 with self.assertRaisesRegex(ValueError, "dependência ausente"):
                     script.gerar_relatorio(pasta)
                 estado = json.loads((pasta / "relatorio.json").read_text(encoding="utf-8"))
                 self.assertEqual(estado["situacao"], "falhou")
             pdf = pasta / "relatorios" / "segunda_tentativa" / "relatorio.pdf"
             with patch.object(script, "RAIZ", raiz), \
-                    patch("analise.relatorio_individuos.gerar_relatorio", return_value=pdf):
+                    patch("scripts.analise.relatorio_individuos.gerar_relatorio", return_value=pdf):
                 script.gerar_relatorio(pasta)
                 estado = json.loads((pasta / "relatorio.json").read_text(encoding="utf-8"))
                 self.assertEqual(estado["situacao"], "concluido")

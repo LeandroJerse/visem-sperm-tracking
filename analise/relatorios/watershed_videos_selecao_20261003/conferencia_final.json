@@ -1,0 +1,19 @@
+{
+  "pdf_sha256": "6875896890cd6c57a7a5940813eba7dd61e6bf736c65faeef36d4a3732e1905c",
+  "pages_rendered_and_visually_reviewed": 7,
+  "layout": "A4 landscape; original pages plus three analysis pages; no observed clipping or overlap",
+  "artifact_hashes_verified": true,
+  "local_markdown_links_verified": true,
+  "experiment_rerun": false,
+  "video_redecoding": false,
+  "python": "3.12.14",
+  "analysis_dependencies": {
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "opencv-python-headless": "5.0.0.93",
+    "scikit-image": "0.26.0",
+    "reportlab": "4.4.9",
+    "pypdf": "6.10.0",
+    "pypdfium2": "5.13.0"
+  }
+}

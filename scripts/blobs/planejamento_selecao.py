@@ -9,7 +9,7 @@ import re
 import sys
 from zipfile import ZipFile
 
-from analise.avaliacao_individuos import CRITERIOS
+from scripts.analise.avaliacao_individuos import CRITERIOS
 from algoritmos.classicos.caixas_blobs import configuracao_caixa_de_dict, configuracao_canonica
 from algoritmos.classicos.variantes_blobs import validar_preprocessamento
 from scripts.blobs import planejamento as p

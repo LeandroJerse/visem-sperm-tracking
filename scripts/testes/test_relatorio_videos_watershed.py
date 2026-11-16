@@ -10,9 +10,9 @@ import unittest
 from unittest.mock import patch
 from zipfile import ZipFile
 
-from analise import relatorio_videos_watershed as r
-from analise.avaliacao_deteccao import Objeto
-from analise.avaliacao_individuos import avaliar, agregar
+from scripts.analise import relatorio_videos_watershed as r
+from scripts.analise.avaliacao_deteccao import Objeto
+from scripts.analise.avaliacao_individuos import avaliar, agregar
 from scripts.watershed import planejamento_videos as p
 from scripts.watershed.planejamento import bytes_json, sha
 from scripts.blobs.executar_inspecao import colunas_metricas
@@ -21,14 +21,15 @@ from scripts.testes.test_relatorio_selecao_blobs import bytes_csv
 PROJETO = Path(__file__).resolve().parents[2]
 
 
-def criar_fixture(raiz, vazio=False):
+def criar_fixture(raiz, vazio=False, etapa="selecao"):
     """Copia a proveniência aprovada, mas fabrica métricas/mídias para testar o PDF."""
-    plano_bytes = p.PLANO.read_bytes()
+    plano_bytes = (PROJETO / f"scripts/watershed/videos/plano_{etapa}.json").read_bytes()
     plano = json.loads(plano_bytes)
-    pasta = raiz / "resultados/videos/watershed/selecao/batch__sintetico"
+    quantity = sum(v["quantidade_quadros"] for v in plano["videos"])
+    pasta = raiz / f"resultados/videos/watershed/{etapa}/batch__sintetico"
     pasta.mkdir(parents=True)
     saidas, execucoes, resumos, por_video = {}, [], [], []
-    hashes = {"scripts/watershed/videos/plano_selecao.json": sha(plano_bytes)}
+    hashes = {f"scripts/watershed/videos/plano_{etapa}.json": sha(plano_bytes)}
 
     def gravar(path, blob):
         path.parent.mkdir(parents=True, exist_ok=True)
@@ -102,16 +103,16 @@ def criar_fixture(raiz, vazio=False):
         gravar(local / "avaliacao.json", bytes_json({"criterios": r.CRITERIOS, "total": total, "por_video": aval_por_video}))
         gravar(local / "execucao.json", bytes_json({"situacao": "concluida", "configuracao_id": ident,
             "configuracao_sha256": item["parametros_sha256"], "plano_sha256": sha(plano_bytes),
-            "batch": pasta.relative_to(raiz).as_posix(), "quadros_concluidos": 5850, "videos": medias}))
+            "batch": pasta.relative_to(raiz).as_posix(), "quadros_concluidos": quantity, "videos": medias}))
         resumos.append({"configuracao_id": ident, "pasta_origem": local_rel, "bloco": item["bloco"],
-            "quantidade_quadros": 5850, **diag, **colunas_metricas(total)})
+            "quantidade_quadros": quantity, **diag, **colunas_metricas(total)})
     gravar(pasta / "resumo_configuracoes.csv", bytes_csv(resumos))
     gravar(pasta / "resumo_por_video.csv", bytes_csv(por_video))
     gravar(pasta / "ranking.csv", bytes_csv(r.ordenar_por_f1(resumos)))
-    manifesto = {"versao": 1, "tipo": "videos_selecao_watershed", "etapa": "selecao_videos",
-        "particao": "selecao", "algoritmo": "watershed", "situacao": "concluida", "criterios": r.CRITERIOS,
-        "configuracoes_previstas": 5, "configuracoes_concluidas": 5, "quadros_por_configuracao": 5850,
-        "avaliacoes_concluidas": 29250, "videos_concluidos": 20, "alinhamento_conferido": True,
+    manifesto = {"versao": 1, "tipo": plano["tipo"], "etapa": plano["etapa"],
+        "particao": etapa, "algoritmo": "watershed", "situacao": "concluida", "criterios": r.CRITERIOS,
+        "configuracoes_previstas": 5, "configuracoes_concluidas": 5, "quadros_por_configuracao": quantity,
+        "avaliacoes_concluidas": quantity * 5, "videos_concluidos": 20, "alinhamento_conferido": True,
         "plano_sha256": sha(plano_bytes), "origens_sha256": hashes, "saidas_sha256": saidas,
         "pasta_origens": "origens", "execucoes": execucoes,
         "codigo": {"sha256_zip": sha(codigo), "sha256_arquivos": {"sintetico.py": sha(b"# fixture de teste\n")}}}
@@ -220,4 +221,3 @@ class RelatorioVideosWatershedTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
-

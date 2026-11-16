@@ -1,0 +1,3606 @@
+{
+  "checked": 720,
+  "cases": [
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_extreme_k3",
+      "frame": "13:0"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_extreme_k3",
+      "frame": "13:100"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_extreme_k3",
+      "frame": "13:200"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_extreme_k3",
+      "frame": "13:300"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_extreme_k3",
+      "frame": "13:400"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_extreme_k3",
+      "frame": "13:500"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_extreme_k3",
+      "frame": "13:600"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_extreme_k3",
+      "frame": "13:700"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_extreme_k3",
+      "frame": "13:800"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_extreme_k3",
+      "frame": "13:900"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_extreme_k3",
+      "frame": "13:1000"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_extreme_k3",
+      "frame": "13:1100"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_extreme_k3",
+      "frame": "13:1200"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_extreme_k3",
+      "frame": "13:1300"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_extreme_k3",
+      "frame": "13:1400"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_extreme_k3",
+      "frame": "29:0"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_extreme_k3",
+      "frame": "29:100"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_extreme_k3",
+      "frame": "29:200"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_extreme_k3",
+      "frame": "29:300"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_extreme_k3",
+      "frame": "29:400"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_extreme_k3",
+      "frame": "29:500"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_extreme_k3",
+      "frame": "29:600"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_extreme_k3",
+      "frame": "29:700"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_extreme_k3",
+      "frame": "29:800"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_extreme_k3",
+      "frame": "29:900"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_extreme_k3",
+      "frame": "29:1000"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_extreme_k3",
+      "frame": "29:1100"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_extreme_k3",
+      "frame": "29:1200"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_extreme_k3",
+      "frame": "29:1300"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_extreme_k3",
+      "frame": "29:1400"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_extreme_k3",
+      "frame": "52:0"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_extreme_k3",
+      "frame": "52:100"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_extreme_k3",
+      "frame": "52:200"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_extreme_k3",
+      "frame": "52:300"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_extreme_k3",
+      "frame": "52:400"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_extreme_k3",
+      "frame": "52:500"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_extreme_k3",
+      "frame": "52:600"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_extreme_k3",
+      "frame": "52:700"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_extreme_k3",
+      "frame": "52:800"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_extreme_k3",
+      "frame": "52:900"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_extreme_k3",
+      "frame": "52:1000"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_extreme_k3",
+      "frame": "52:1100"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_extreme_k3",
+      "frame": "52:1200"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_extreme_k3",
+      "frame": "52:1300"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_extreme_k3",
+      "frame": "52:1400"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_extreme_k3",
+      "frame": "54:0"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_extreme_k3",
+      "frame": "54:100"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_extreme_k3",
+      "frame": "54:200"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_extreme_k3",
+      "frame": "54:300"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_extreme_k3",
+      "frame": "54:400"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_extreme_k3",
+      "frame": "54:500"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_extreme_k3",
+      "frame": "54:600"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_extreme_k3",
+      "frame": "54:700"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_extreme_k3",
+      "frame": "54:800"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_extreme_k3",
+      "frame": "54:900"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_extreme_k3",
+      "frame": "54:1000"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_extreme_k3",
+      "frame": "54:1100"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_extreme_k3",
+      "frame": "54:1200"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_extreme_k3",
+      "frame": "54:1300"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_extreme_k3",
+      "frame": "54:1400"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:0"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:100"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:200"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:300"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:400"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:500"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:600"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:700"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:800"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:900"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:1000"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:1100"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:1200"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:1300"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:1400"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:0"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:100"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:200"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:300"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:400"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:500"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:600"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:700"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:800"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:900"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:1000"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:1100"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:1200"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:1300"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:1400"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:0"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:100"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:200"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:300"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:400"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:500"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:600"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:700"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:800"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:900"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:1000"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:1100"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:1200"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:1300"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:1400"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:0"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:100"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:200"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:300"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:400"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:500"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:600"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:700"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:800"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:900"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:1000"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:1100"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:1200"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:1300"
+    },
+    {
+      "track": "blobs_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:1400"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:0"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:100"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:200"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:300"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:400"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:500"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:600"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:700"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:800"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:900"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:1000"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:1100"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:1200"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:1300"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:1400"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_nlm_k7",
+      "frame": "13:0"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_nlm_k7",
+      "frame": "13:100"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_nlm_k7",
+      "frame": "13:200"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_nlm_k7",
+      "frame": "13:300"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_nlm_k7",
+      "frame": "13:400"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_nlm_k7",
+      "frame": "13:500"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_nlm_k7",
+      "frame": "13:600"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_nlm_k7",
+      "frame": "13:700"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_nlm_k7",
+      "frame": "13:800"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_nlm_k7",
+      "frame": "13:900"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_nlm_k7",
+      "frame": "13:1000"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_nlm_k7",
+      "frame": "13:1100"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_nlm_k7",
+      "frame": "13:1200"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_nlm_k7",
+      "frame": "13:1300"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_nlm_k7",
+      "frame": "13:1400"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_aligned_median_k7",
+      "frame": "13:0"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_aligned_median_k7",
+      "frame": "13:100"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_aligned_median_k7",
+      "frame": "13:200"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_aligned_median_k7",
+      "frame": "13:300"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_aligned_median_k7",
+      "frame": "13:400"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_aligned_median_k7",
+      "frame": "13:500"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_aligned_median_k7",
+      "frame": "13:600"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_aligned_median_k7",
+      "frame": "13:700"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_aligned_median_k7",
+      "frame": "13:800"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_aligned_median_k7",
+      "frame": "13:900"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_aligned_median_k7",
+      "frame": "13:1000"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_aligned_median_k7",
+      "frame": "13:1100"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_aligned_median_k7",
+      "frame": "13:1200"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_aligned_median_k7",
+      "frame": "13:1300"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_aligned_median_k7",
+      "frame": "13:1400"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:0"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:100"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:200"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:300"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:400"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:500"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:600"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:700"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:800"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:900"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:1000"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:1100"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:1200"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:1300"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:1400"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_aligned_median_k9",
+      "frame": "13:0"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_aligned_median_k9",
+      "frame": "13:100"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_aligned_median_k9",
+      "frame": "13:200"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_aligned_median_k9",
+      "frame": "13:300"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_aligned_median_k9",
+      "frame": "13:400"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_aligned_median_k9",
+      "frame": "13:500"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_aligned_median_k9",
+      "frame": "13:600"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_aligned_median_k9",
+      "frame": "13:700"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_aligned_median_k9",
+      "frame": "13:800"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_aligned_median_k9",
+      "frame": "13:900"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_aligned_median_k9",
+      "frame": "13:1000"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_aligned_median_k9",
+      "frame": "13:1100"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_aligned_median_k9",
+      "frame": "13:1200"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_aligned_median_k9",
+      "frame": "13:1300"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_aligned_median_k9",
+      "frame": "13:1400"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:0"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:100"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:200"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:300"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:400"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:500"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:600"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:700"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:800"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:900"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:1000"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:1100"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:1200"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:1300"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:1400"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:0"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:100"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:200"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:300"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:400"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:500"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:600"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:700"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:800"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:900"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:1000"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:1100"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:1200"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:1300"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:1400"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "13:0"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "13:100"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "13:200"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "13:300"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "13:400"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "13:500"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "13:600"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "13:700"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "13:800"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "13:900"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "13:1000"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "13:1100"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "13:1200"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "13:1300"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "13:1400"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:0"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:100"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:200"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:300"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:400"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:500"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:600"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:700"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:800"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:900"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:1000"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:1100"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:1200"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:1300"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:1400"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "29:0"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "29:100"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "29:200"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "29:300"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "29:400"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "29:500"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "29:600"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "29:700"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "29:800"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "29:900"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "29:1000"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "29:1100"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "29:1200"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "29:1300"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "29:1400"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:0"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:100"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:200"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:300"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:400"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:500"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:600"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:700"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:800"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:900"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:1000"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:1100"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:1200"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:1300"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:1400"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:0"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:100"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:200"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:300"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:400"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:500"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:600"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:700"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:800"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:900"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:1000"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:1100"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:1200"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:1300"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:1400"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_nlm_k7",
+      "frame": "29:0"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_nlm_k7",
+      "frame": "29:100"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_nlm_k7",
+      "frame": "29:200"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_nlm_k7",
+      "frame": "29:300"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_nlm_k7",
+      "frame": "29:400"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_nlm_k7",
+      "frame": "29:500"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_nlm_k7",
+      "frame": "29:600"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_nlm_k7",
+      "frame": "29:700"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_nlm_k7",
+      "frame": "29:800"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_nlm_k7",
+      "frame": "29:900"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_nlm_k7",
+      "frame": "29:1000"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_nlm_k7",
+      "frame": "29:1100"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_nlm_k7",
+      "frame": "29:1200"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_nlm_k7",
+      "frame": "29:1300"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_nlm_k7",
+      "frame": "29:1400"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_nlm_k7",
+      "frame": "52:0"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_nlm_k7",
+      "frame": "52:100"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_nlm_k7",
+      "frame": "52:200"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_nlm_k7",
+      "frame": "52:300"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_nlm_k7",
+      "frame": "52:400"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_nlm_k7",
+      "frame": "52:500"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_nlm_k7",
+      "frame": "52:600"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_nlm_k7",
+      "frame": "52:700"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_nlm_k7",
+      "frame": "52:800"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_nlm_k7",
+      "frame": "52:900"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_nlm_k7",
+      "frame": "52:1000"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_nlm_k7",
+      "frame": "52:1100"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_nlm_k7",
+      "frame": "52:1200"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_nlm_k7",
+      "frame": "52:1300"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_nlm_k7",
+      "frame": "52:1400"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_aligned_median_k9",
+      "frame": "29:0"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_aligned_median_k9",
+      "frame": "29:100"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_aligned_median_k9",
+      "frame": "29:200"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_aligned_median_k9",
+      "frame": "29:300"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_aligned_median_k9",
+      "frame": "29:400"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_aligned_median_k9",
+      "frame": "29:500"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_aligned_median_k9",
+      "frame": "29:600"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_aligned_median_k9",
+      "frame": "29:700"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_aligned_median_k9",
+      "frame": "29:800"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_aligned_median_k9",
+      "frame": "29:900"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_aligned_median_k9",
+      "frame": "29:1000"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_aligned_median_k9",
+      "frame": "29:1100"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_aligned_median_k9",
+      "frame": "29:1200"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_aligned_median_k9",
+      "frame": "29:1300"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_aligned_median_k9",
+      "frame": "29:1400"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:0"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:100"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:200"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:300"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:400"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:500"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:600"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:700"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:800"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:900"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:1000"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:1100"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:1200"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:1300"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:1400"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_aligned_median_k7",
+      "frame": "29:0"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_aligned_median_k7",
+      "frame": "29:100"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_aligned_median_k7",
+      "frame": "29:200"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_aligned_median_k7",
+      "frame": "29:300"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_aligned_median_k7",
+      "frame": "29:400"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_aligned_median_k7",
+      "frame": "29:500"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_aligned_median_k7",
+      "frame": "29:600"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_aligned_median_k7",
+      "frame": "29:700"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_aligned_median_k7",
+      "frame": "29:800"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_aligned_median_k7",
+      "frame": "29:900"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_aligned_median_k7",
+      "frame": "29:1000"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_aligned_median_k7",
+      "frame": "29:1100"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_aligned_median_k7",
+      "frame": "29:1200"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_aligned_median_k7",
+      "frame": "29:1300"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_aligned_median_k7",
+      "frame": "29:1400"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:0"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:100"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:200"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:300"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:400"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:500"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:600"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:700"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:800"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:900"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:1000"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:1100"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:1200"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:1300"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:1400"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:0"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:100"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:200"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:300"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:400"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:500"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:600"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:700"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:800"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:900"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:1000"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:1100"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:1200"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:1300"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "13:1400"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "13:0"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "13:100"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "13:200"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "13:300"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "13:400"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "13:500"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "13:600"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "13:700"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "13:800"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "13:900"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "13:1000"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "13:1100"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "13:1200"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "13:1300"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "13:1400"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:0"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:100"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:200"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:300"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:400"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:500"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:600"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:700"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:800"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:900"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:1000"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:1100"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:1200"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:1300"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:1400"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "52:0"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "52:100"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "52:200"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "52:300"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "52:400"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "52:500"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "52:600"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "52:700"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "52:800"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "52:900"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "52:1000"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "52:1100"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "52:1200"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "52:1300"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "52:1400"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:0"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:100"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:200"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:300"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:400"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:500"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:600"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:700"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:800"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:900"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:1000"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:1100"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:1200"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:1300"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:1400"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_nlm_k7",
+      "frame": "54:0"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_nlm_k7",
+      "frame": "54:100"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_nlm_k7",
+      "frame": "54:200"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_nlm_k7",
+      "frame": "54:300"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_nlm_k7",
+      "frame": "54:400"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_nlm_k7",
+      "frame": "54:500"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_nlm_k7",
+      "frame": "54:600"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_nlm_k7",
+      "frame": "54:700"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_nlm_k7",
+      "frame": "54:800"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_nlm_k7",
+      "frame": "54:900"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_nlm_k7",
+      "frame": "54:1000"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_nlm_k7",
+      "frame": "54:1100"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_nlm_k7",
+      "frame": "54:1200"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_nlm_k7",
+      "frame": "54:1300"
+    },
+    {
+      "track": "limiarizacao_classico/selection_images",
+      "condition": "predicoes_nlm_k7",
+      "frame": "54:1400"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_aligned_median_k9",
+      "frame": "52:0"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_aligned_median_k9",
+      "frame": "52:100"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_aligned_median_k9",
+      "frame": "52:200"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_aligned_median_k9",
+      "frame": "52:300"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_aligned_median_k9",
+      "frame": "52:400"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_aligned_median_k9",
+      "frame": "52:500"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_aligned_median_k9",
+      "frame": "52:600"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_aligned_median_k9",
+      "frame": "52:700"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_aligned_median_k9",
+      "frame": "52:800"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_aligned_median_k9",
+      "frame": "52:900"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_aligned_median_k9",
+      "frame": "52:1000"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_aligned_median_k9",
+      "frame": "52:1100"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_aligned_median_k9",
+      "frame": "52:1200"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_aligned_median_k9",
+      "frame": "52:1300"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_aligned_median_k9",
+      "frame": "52:1400"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:0"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:100"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:200"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:300"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:400"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:500"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:600"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:700"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:800"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:900"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:1000"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:1100"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:1200"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:1300"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:1400"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_aligned_median_k7",
+      "frame": "52:0"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_aligned_median_k7",
+      "frame": "52:100"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_aligned_median_k7",
+      "frame": "52:200"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_aligned_median_k7",
+      "frame": "52:300"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_aligned_median_k7",
+      "frame": "52:400"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_aligned_median_k7",
+      "frame": "52:500"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_aligned_median_k7",
+      "frame": "52:600"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_aligned_median_k7",
+      "frame": "52:700"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_aligned_median_k7",
+      "frame": "52:800"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_aligned_median_k7",
+      "frame": "52:900"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_aligned_median_k7",
+      "frame": "52:1000"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_aligned_median_k7",
+      "frame": "52:1100"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_aligned_median_k7",
+      "frame": "52:1200"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_aligned_median_k7",
+      "frame": "52:1300"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_aligned_median_k7",
+      "frame": "52:1400"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_aligned_median_k7",
+      "frame": "54:0"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_aligned_median_k7",
+      "frame": "54:100"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_aligned_median_k7",
+      "frame": "54:200"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_aligned_median_k7",
+      "frame": "54:300"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_aligned_median_k7",
+      "frame": "54:400"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_aligned_median_k7",
+      "frame": "54:500"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_aligned_median_k7",
+      "frame": "54:600"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_aligned_median_k7",
+      "frame": "54:700"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_aligned_median_k7",
+      "frame": "54:800"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_aligned_median_k7",
+      "frame": "54:900"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_aligned_median_k7",
+      "frame": "54:1000"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_aligned_median_k7",
+      "frame": "54:1100"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_aligned_median_k7",
+      "frame": "54:1200"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_aligned_median_k7",
+      "frame": "54:1300"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_aligned_median_k7",
+      "frame": "54:1400"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:0"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:100"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:200"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:300"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:400"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:500"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:600"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:700"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:800"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:900"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:1000"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:1100"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:1200"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:1300"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:1400"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:0"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:100"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:200"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:300"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:400"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:500"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:600"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:700"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:800"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:900"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:1000"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:1100"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:1200"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:1300"
+    },
+    {
+      "track": "limiarizacao_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:1400"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:0"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:100"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:200"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:300"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:400"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:500"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:600"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:700"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:800"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:900"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:1000"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:1100"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:1200"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:1300"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:1400"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "54:0"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "54:100"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "54:200"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "54:300"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "54:400"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "54:500"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "54:600"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "54:700"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "54:800"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "54:900"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "54:1000"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "54:1100"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "54:1200"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "54:1300"
+    },
+    {
+      "track": "watershed_classico/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "54:1400"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_aligned_median_k9",
+      "frame": "54:0"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_aligned_median_k9",
+      "frame": "54:100"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_aligned_median_k9",
+      "frame": "54:200"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_aligned_median_k9",
+      "frame": "54:300"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_aligned_median_k9",
+      "frame": "54:400"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_aligned_median_k9",
+      "frame": "54:500"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_aligned_median_k9",
+      "frame": "54:600"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_aligned_median_k9",
+      "frame": "54:700"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_aligned_median_k9",
+      "frame": "54:800"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_aligned_median_k9",
+      "frame": "54:900"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_aligned_median_k9",
+      "frame": "54:1000"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_aligned_median_k9",
+      "frame": "54:1100"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_aligned_median_k9",
+      "frame": "54:1200"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_aligned_median_k9",
+      "frame": "54:1300"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_aligned_median_k9",
+      "frame": "54:1400"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:0"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:100"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:200"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:300"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:400"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:500"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:600"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:700"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:800"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:900"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:1000"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:1100"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:1200"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:1300"
+    },
+    {
+      "track": "blobs_classico/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:1400"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:0"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:100"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:200"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:300"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:400"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:500"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:600"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:700"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:800"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:900"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:1000"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:1100"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:1200"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:1300"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "29:1400"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:0"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:100"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:200"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:300"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:400"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:500"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:600"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:700"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:800"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:900"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:1000"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:1100"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:1200"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:1300"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "52:1400"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:0"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:100"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:200"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:300"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:400"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:500"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:600"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:700"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:800"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:900"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:1000"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:1100"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:1200"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:1300"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_k1",
+      "frame": "54:1400"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "29:0"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "29:100"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "29:200"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "29:300"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "29:400"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "29:500"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "29:600"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "29:700"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "29:800"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "29:900"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "29:1000"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "29:1100"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "29:1200"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "29:1300"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "29:1400"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "52:0"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "52:100"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "52:200"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "52:300"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "52:400"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "52:500"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "52:600"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "52:700"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "52:800"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "52:900"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "52:1000"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "52:1100"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "52:1200"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "52:1300"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "52:1400"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "54:0"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "54:100"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "54:200"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "54:300"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "54:400"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "54:500"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "54:600"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "54:700"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "54:800"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "54:900"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "54:1000"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "54:1100"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "54:1200"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "54:1300"
+    },
+    {
+      "track": "watershed_hibrido/selection_images",
+      "condition": "predicoes_nlm_k9",
+      "frame": "54:1400"
+    }
+  ],
+  "status": "all_720_selection_image_video_cases_exact"
+}

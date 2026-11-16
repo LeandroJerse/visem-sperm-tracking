@@ -19,7 +19,7 @@ SAIDA = RAIZ / "resultados/frame-to-frame/blobs/selecao"
 PLANO_PADRAO = "scripts/blobs/selecao/plano.json"
 FONTES_CODIGO = tuple(dict.fromkeys((*rodada.FONTES_CODIGO,
     "scripts/blobs/executar_selecao.py", "scripts/blobs/planejamento_selecao.py",
-    "analise/relatorio_selecao_blobs.py",
+    "scripts/analise/relatorio_selecao_blobs.py",
 )))
 
 
@@ -54,7 +54,7 @@ def congelar_entradas(caminho_plano: Path) -> dict:
 
 def atualizar_relatorio(pasta: Path) -> Path:
     """Gera outro PDF a partir dos resumos salvos, preservando relatórios anteriores."""
-    from analise.relatorio_selecao_blobs import gerar_relatorio
+    from scripts.analise.relatorio_selecao_blobs import gerar_relatorio
     pasta = Path(pasta).expanduser().resolve(strict=True)
     if (pasta.parent != SAIDA.resolve() or not pasta.is_relative_to(RAIZ.resolve())
             or not pasta.name.startswith("batch__")):

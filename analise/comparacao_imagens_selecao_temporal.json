@@ -1,0 +1,194 @@
+{
+  "blobs_hibrido/selection_images": [
+    {
+      "condition": "k1",
+      "tp": 621,
+      "fp": 483,
+      "fn": 639,
+      "precisao": 0.5625,
+      "recall": 0.4928571428571429,
+      "f1": 0.5253807106598984,
+      "situacao_f1": "definido"
+    },
+    {
+      "condition": "extreme_k3",
+      "tp": 669,
+      "fp": 538,
+      "fn": 591,
+      "precisao": 0.5542667771333886,
+      "recall": 0.530952380952381,
+      "f1": 0.542359140656668,
+      "situacao_f1": "definido"
+    },
+    {
+      "condition": "aligned_mean_k4",
+      "tp": 649,
+      "fp": 539,
+      "fn": 611,
+      "precisao": 0.5462962962962963,
+      "recall": 0.515079365079365,
+      "f1": 0.5302287581699346,
+      "situacao_f1": "definido"
+    }
+  ],
+  "watershed_classico/selection_images": [
+    {
+      "condition": "k1",
+      "tp": 393,
+      "fp": 654,
+      "fn": 867,
+      "precisao": 0.3753581661891118,
+      "recall": 0.3119047619047619,
+      "f1": 0.34070221066319895,
+      "situacao_f1": "definido"
+    },
+    {
+      "condition": "extreme_k7",
+      "tp": 325,
+      "fp": 642,
+      "fn": 935,
+      "precisao": 0.3360910031023785,
+      "recall": 0.25793650793650796,
+      "f1": 0.2918724741805119,
+      "situacao_f1": "definido"
+    },
+    {
+      "condition": "nlm_k9",
+      "tp": 375,
+      "fp": 663,
+      "fn": 885,
+      "precisao": 0.36127167630057805,
+      "recall": 0.2976190476190476,
+      "f1": 0.3263707571801567,
+      "situacao_f1": "definido"
+    }
+  ],
+  "limiarizacao_classico/selection_images": [
+    {
+      "condition": "k1",
+      "tp": 355,
+      "fp": 1059,
+      "fn": 905,
+      "precisao": 0.25106082036775107,
+      "recall": 0.28174603174603174,
+      "f1": 0.2655198204936425,
+      "situacao_f1": "definido"
+    },
+    {
+      "condition": "nlm_k9",
+      "tp": 324,
+      "fp": 1064,
+      "fn": 936,
+      "precisao": 0.2334293948126801,
+      "recall": 0.2571428571428571,
+      "f1": 0.24471299093655588,
+      "situacao_f1": "definido"
+    },
+    {
+      "condition": "nlm_k7",
+      "tp": 330,
+      "fp": 1058,
+      "fn": 930,
+      "precisao": 0.2377521613832853,
+      "recall": 0.2619047619047619,
+      "f1": 0.24924471299093656,
+      "situacao_f1": "definido"
+    }
+  ],
+  "blobs_classico/selection_images": [
+    {
+      "condition": "k1",
+      "tp": 902,
+      "fp": 544,
+      "fn": 358,
+      "precisao": 0.623789764868603,
+      "recall": 0.7158730158730159,
+      "f1": 0.6666666666666666,
+      "situacao_f1": "definido"
+    },
+    {
+      "condition": "aligned_mean_k9",
+      "tp": 904,
+      "fp": 559,
+      "fn": 356,
+      "precisao": 0.6179084073820916,
+      "recall": 0.7174603174603175,
+      "f1": 0.663973558575101,
+      "situacao_f1": "definido"
+    },
+    {
+      "condition": "aligned_median_k9",
+      "tp": 904,
+      "fp": 551,
+      "fn": 356,
+      "precisao": 0.6213058419243986,
+      "recall": 0.7174603174603175,
+      "f1": 0.6659300184162062,
+      "situacao_f1": "definido"
+    }
+  ],
+  "limiarizacao_hibrido/selection_images": [
+    {
+      "condition": "k1",
+      "tp": 606,
+      "fp": 159,
+      "fn": 654,
+      "precisao": 0.792156862745098,
+      "recall": 0.48095238095238096,
+      "f1": 0.5985185185185186,
+      "situacao_f1": "definido"
+    },
+    {
+      "condition": "aligned_median_k9",
+      "tp": 668,
+      "fp": 188,
+      "fn": 592,
+      "precisao": 0.780373831775701,
+      "recall": 0.5301587301587302,
+      "f1": 0.6313799621928167,
+      "situacao_f1": "definido"
+    },
+    {
+      "condition": "aligned_median_k7",
+      "tp": 693,
+      "fp": 206,
+      "fn": 567,
+      "precisao": 0.7708565072302559,
+      "recall": 0.55,
+      "f1": 0.6419638721630384,
+      "situacao_f1": "definido"
+    }
+  ],
+  "watershed_hibrido/selection_images": [
+    {
+      "condition": "k1",
+      "tp": 310,
+      "fp": 255,
+      "fn": 950,
+      "precisao": 0.5486725663716814,
+      "recall": 0.24603174603174602,
+      "f1": 0.33972602739726027,
+      "situacao_f1": "definido"
+    },
+    {
+      "condition": "extreme_k7",
+      "tp": 269,
+      "fp": 264,
+      "fn": 991,
+      "precisao": 0.5046904315196998,
+      "recall": 0.21349206349206348,
+      "f1": 0.3000557724484105,
+      "situacao_f1": "definido"
+    },
+    {
+      "condition": "nlm_k9",
+      "tp": 324,
+      "fp": 309,
+      "fn": 936,
+      "precisao": 0.5118483412322274,
+      "recall": 0.2571428571428571,
+      "f1": 0.34231378763866877,
+      "situacao_f1": "definido"
+    }
+  ]
+}

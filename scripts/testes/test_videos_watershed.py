@@ -27,12 +27,14 @@ def csv_ler(path):
         return list(csv.DictReader(f))
 
 
-def criar_dados(raiz):
+def criar_dados(raiz, etapa="selecao"):
     """Duas sequências de três frames fabricados; nenhum frame da base."""
     plano = json.loads(p.PLANO.read_bytes())
+    if etapa == "final":
+        plano.update(tipo="videos_final_watershed", etapa="final_videos", particao="final")
     hashes, anotacoes, imagens = {}, {}, {}
     videos = []
-    for v in ("13", "29"):
+    for v in (("14", "24", "38", "82") if etapa == "final" else ("13", "29")):
         pasta = raiz / f"bases_de_dados/visem_tracking/dataset/Train/{v}"
         pasta.mkdir(parents=True)
         path = pasta / f"{v}.mp4"
@@ -219,11 +221,10 @@ class VideosWatershedTest(unittest.TestCase):
             pasta = s.processar(self.dados, {"dependencias": comum.dependencias()})
         self.assertEqual(json.loads((pasta / "execucao.json").read_bytes())["situacao"], "concluida")
 
-    def test_final_nao_preparado(self):
+    def test_etapa_desconhecida_recusada(self):
         with self.assertRaises(ValueError):
-            s.especificacao_etapa("final")
+            s.especificacao_etapa("inexistente")
 
 
 if __name__ == "__main__":
     unittest.main()
-

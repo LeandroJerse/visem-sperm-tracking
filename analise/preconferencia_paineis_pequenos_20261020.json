@@ -1,0 +1,77 @@
+{
+  "status": "complete",
+  "checks": [
+    {
+      "track": "limiarizacao_classico",
+      "samples": 60,
+      "conditions": 3,
+      "anchor": {
+        "path": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\limiarizacao_temporal\\selection_images\\batch__20261018T180458926952Z\\predicoes_k1.json",
+        "sha256": "c1e61dff13145e988b7e89de19c2cfad88657c6f08808e8a0a6b810e73193e9a",
+        "plan": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\limiarizacao_temporal\\selection_images\\batch__20261018T180458926952Z\\plano.json",
+        "plan_sha256": "2c9a4ce8234bb4542ad460b1f5e581491c58155a14857cb967b0591c6606123a",
+        "mode": "saved_prediction_replay"
+      }
+    },
+    {
+      "track": "limiarizacao_hibrido",
+      "samples": 60,
+      "conditions": 5,
+      "anchor": {
+        "path": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\limiarizacao_hibrido_temporal\\selection_images\\batch__20261018T180458927021Z\\predicoes_aligned_median_k7.json",
+        "sha256": "4f4e46ae6545577049b1ce0fdfcf865a39ee15536fa7905c2e22de13b98f0372",
+        "plan": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\limiarizacao_hibrido_temporal\\selection_images\\batch__20261018T180458927021Z\\plano.json",
+        "plan_sha256": "fdb6ae8e7720ce61e83c26c869214826c1a85622ccb461997ebaa04f1a2b2046",
+        "mode": "saved_prediction_replay"
+      }
+    },
+    {
+      "track": "blobs_classico",
+      "samples": 60,
+      "conditions": 5,
+      "anchor": {
+        "path": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\blobs_temporal\\selection_images\\batch__20261018T180458927025Z\\predicoes_aligned_median_k9.json",
+        "sha256": "6148fbcb79a77340d4c50f22fa0bad2b75e2c88ee430a2b033471095f4896bca",
+        "plan": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\blobs_temporal\\selection_images\\batch__20261018T180458927025Z\\plano.json",
+        "plan_sha256": "bef5f4e4d494ac8947c805689b7adcad81b202788e30741e47efec48c3ffce27",
+        "mode": "saved_prediction_replay"
+      }
+    },
+    {
+      "track": "blobs_hibrido",
+      "samples": 60,
+      "conditions": 5,
+      "anchor": {
+        "path": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\blobs_hibrido_temporal\\selection_images\\batch__20261018T180458926951Z\\predicoes_extreme_k3.json",
+        "sha256": "e10b3de22bd18b9cd6bdf69888d3f7498bd34a620af36172f11ad68a0d23a18d",
+        "plan": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\blobs_hibrido_temporal\\selection_images\\batch__20261018T180458926951Z\\plano.json",
+        "plan_sha256": "218298513b0b8c06be0d7a9984647e335f1caf5a88e8f8334b48295bc5960eef",
+        "mode": "saved_prediction_replay"
+      }
+    },
+    {
+      "track": "watershed_classico",
+      "samples": 60,
+      "conditions": 3,
+      "anchor": {
+        "path": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\watershed_temporal\\selection_images\\batch__20261018T180612187685Z\\predicoes_k1.json",
+        "sha256": "faf00c2180fafb9c26c567cc577014abaeecd954117615d531a1e69b27f95bd6",
+        "plan": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\watershed_temporal\\selection_images\\batch__20261018T180612187685Z\\plano.json",
+        "plan_sha256": "2116ad84c8c7cdfadf6f10d80c052d1ae0d64f6f082b2457bf79403d840e996f",
+        "mode": "saved_prediction_replay"
+      }
+    },
+    {
+      "track": "watershed_hibrido",
+      "samples": 60,
+      "conditions": 5,
+      "anchor": {
+        "path": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\watershed_hibrido_temporal\\selection_images\\batch__20261018T180859024940Z\\predicoes_k1.json",
+        "sha256": "574fa07854a9c37edf451f5fb8dd156ecfb3e508eb5678bd39baea5c41a511e5",
+        "plan": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\frame-to-frame\\watershed_hibrido_temporal\\selection_images\\batch__20261018T180859024940Z\\plano.json",
+        "plan_sha256": "51301e8ea30253fcfaf65419071f1c96d121fd1ee630cca72faf5eb8e3ed6062",
+        "mode": "saved_prediction_replay"
+      }
+    }
+  ]
+}

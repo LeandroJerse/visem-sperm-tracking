@@ -1,0 +1,182 @@
+{
+  "limiarizacao_classico/round0": {
+    "no_python_in_results": true
+  },
+  "limiarizacao_hibrido/round0": {
+    "no_python_in_results": true
+  },
+  "blobs_classico/round0": {
+    "no_python_in_results": true
+  },
+  "blobs_hibrido/round0": {
+    "no_python_in_results": true
+  },
+  "watershed_classico/round0": {
+    "no_python_in_results": true
+  },
+  "watershed_hibrido/round0": {
+    "no_python_in_results": true
+  },
+  "limiarizacao_classico/round1": {
+    "no_python_in_results": true
+  },
+  "limiarizacao_hibrido/round1": {
+    "no_python_in_results": true
+  },
+  "blobs_classico/round1": {
+    "no_python_in_results": true
+  },
+  "blobs_hibrido/round1": {
+    "no_python_in_results": true
+  },
+  "watershed_classico/round1": {
+    "no_python_in_results": true
+  },
+  "watershed_hibrido/round1": {
+    "no_python_in_results": true
+  },
+  "limiarizacao_classico/round2": {
+    "no_python_in_results": true
+  },
+  "limiarizacao_hibrido/round2": {
+    "no_python_in_results": true
+  },
+  "blobs_classico/round2": {
+    "no_python_in_results": true
+  },
+  "blobs_hibrido/round2": {
+    "no_python_in_results": true
+  },
+  "watershed_classico/round2": {
+    "no_python_in_results": true
+  },
+  "watershed_hibrido/round2": {
+    "no_python_in_results": true
+  },
+  "limiarizacao_classico/round3": {
+    "no_python_in_results": true
+  },
+  "limiarizacao_hibrido/round3": {
+    "no_python_in_results": true
+  },
+  "blobs_classico/round3": {
+    "no_python_in_results": true
+  },
+  "blobs_hibrido/round3": {
+    "no_python_in_results": true
+  },
+  "watershed_classico/round3": {
+    "no_python_in_results": true
+  },
+  "watershed_hibrido/round3": {
+    "no_python_in_results": true
+  },
+  "limiarizacao_classico/round4": {
+    "no_python_in_results": true
+  },
+  "limiarizacao_hibrido/round4": {
+    "no_python_in_results": true
+  },
+  "blobs_classico/round4": {
+    "no_python_in_results": true
+  },
+  "blobs_hibrido/round4": {
+    "no_python_in_results": true
+  },
+  "watershed_classico/round4": {
+    "no_python_in_results": true
+  },
+  "watershed_hibrido/round4": {
+    "no_python_in_results": true
+  },
+  "limiarizacao_classico/round5": {
+    "no_python_in_results": true
+  },
+  "limiarizacao_hibrido/round5": {
+    "no_python_in_results": true
+  },
+  "blobs_classico/round5": {
+    "no_python_in_results": true
+  },
+  "blobs_hibrido/round5": {
+    "no_python_in_results": true
+  },
+  "watershed_classico/round5": {
+    "no_python_in_results": true
+  },
+  "watershed_hibrido/round5": {
+    "no_python_in_results": true
+  },
+  "blobs_hibrido/historical_panel": {
+    "no_python_in_results": true
+  },
+  "watershed_classico/historical_panel": {
+    "no_python_in_results": true
+  },
+  "limiarizacao_classico/historical_panel": {
+    "no_python_in_results": true
+  },
+  "blobs_classico/historical_panel": {
+    "no_python_in_results": true
+  },
+  "limiarizacao_hibrido/historical_panel": {
+    "no_python_in_results": true
+  },
+  "watershed_hibrido/historical_panel": {
+    "no_python_in_results": true
+  },
+  "blobs_hibrido/selection_images": {
+    "no_python_in_results": true
+  },
+  "watershed_classico/selection_images": {
+    "no_python_in_results": true
+  },
+  "limiarizacao_classico/selection_images": {
+    "no_python_in_results": true
+  },
+  "blobs_classico/selection_images": {
+    "no_python_in_results": true
+  },
+  "limiarizacao_hibrido/selection_images": {
+    "no_python_in_results": true
+  },
+  "watershed_hibrido/selection_images": {
+    "no_python_in_results": true
+  },
+  "blobs_hibrido/selection": {
+    "no_python_in_results": true
+  },
+  "limiarizacao_classico/selection": {
+    "no_python_in_results": true
+  },
+  "limiarizacao_hibrido/selection": {
+    "no_python_in_results": true
+  },
+  "watershed_classico/selection": {
+    "no_python_in_results": true
+  },
+  "blobs_classico/selection": {
+    "no_python_in_results": true
+  },
+  "watershed_hibrido/selection": {
+    "no_python_in_results": true
+  },
+  "blobs_hibrido/final": {
+    "no_python_in_results": true
+  },
+  "limiarizacao_classico/final": {
+    "no_python_in_results": true
+  },
+  "limiarizacao_hibrido/final": {
+    "no_python_in_results": true
+  },
+  "watershed_classico/final": {
+    "no_python_in_results": true
+  },
+  "blobs_classico/final": {
+    "no_python_in_results": true
+  },
+  "watershed_hibrido/final": {
+    "no_python_in_results": true
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "cases": [
+    {
+      "track": "limiarizacao_classico",
+      "condition": "k1",
+      "sample": "15:0",
+      "exact": true
+    },
+    {
+      "track": "limiarizacao_hibrido",
+      "condition": "k1",
+      "sample": "15:0",
+      "exact": true
+    },
+    {
+      "track": "limiarizacao_hibrido",
+      "condition": "aligned_median_k7",
+      "sample": "15:0",
+      "exact": true
+    },
+    {
+      "track": "blobs_classico",
+      "condition": "k1",
+      "sample": "15:0",
+      "exact": true
+    },
+    {
+      "track": "blobs_classico",
+      "condition": "aligned_median_k9",
+      "sample": "15:0",
+      "exact": true
+    },
+    {
+      "track": "blobs_hibrido",
+      "condition": "k1",
+      "sample": "15:0",
+      "exact": true
+    },
+    {
+      "track": "blobs_hibrido",
+      "condition": "extreme_k3",
+      "sample": "15:0",
+      "exact": true
+    },
+    {
+      "track": "watershed_classico",
+      "condition": "k1",
+      "sample": "15:0",
+      "exact": true
+    },
+    {
+      "track": "watershed_hibrido",
+      "condition": "k1",
+      "sample": "15:0",
+      "exact": true
+    }
+  ],
+  "scope": "one_development_frame_per_condition_not_full_dataset"
+}

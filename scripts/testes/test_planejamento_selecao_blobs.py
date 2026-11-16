@@ -12,7 +12,7 @@ import unittest
 from unittest.mock import patch
 from zipfile import ZipFile
 
-from analise.avaliacao_individuos import CRITERIOS
+from scripts.analise.avaliacao_individuos import CRITERIOS
 from scripts.blobs import planejamento as p
 from scripts.blobs import planejamento_selecao as s
 from scripts.blobs.planejamento_round2 import gerar_round2

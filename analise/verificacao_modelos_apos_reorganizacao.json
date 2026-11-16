@@ -1,0 +1,14 @@
+{
+  "limiarizacao": {
+    "models_loaded": 42,
+    "round0_predictions_reproduced": 45
+  },
+  "blobs": {
+    "models_loaded": 1,
+    "round0_predictions_reproduced": 45
+  },
+  "watershed": {
+    "models_loaded": 1,
+    "round0_predictions_reproduced": 45
+  }
+}

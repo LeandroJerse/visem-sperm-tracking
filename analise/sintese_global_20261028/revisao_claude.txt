@@ -1,0 +1,107 @@
+# Revisão científica: YOLO, painéis de pequenos, ciclo temporal e síntese global
+
+Revisei somente o texto enviado, sem ferramentas. Conferi as contagens: as somas TP+FN batem nas três etapas (1260, 123259 e 159452) e as precisões, recalls e F1 recalculados conferem com as tabelas. Os problemas estão na interpretação, não na aritmética.
+
+## Problemas que valem para os quatro documentos
+
+### 1. A métrica agregada inverte o ranking, e nenhum documento diz isso
+No final, o F1 macro por participante coloca o Blobs híbrido à frente do YOLO (0,767267 contra 0,707772). No micro, a ordem se inverte (0,811953 contra 0,782017).
+
+- A síntese global diz que micro e macro "devem acompanhar o ranking", mas a conclusão fala em "evidência favorável ao YOLO" sem citar essa inversão.
+- A distância entre o micro e o macro do YOLO (cerca de 0,10) indica que pelo menos um participante vai mal. O micro dá mais peso aos participantes com mais anotações.
+- **Correção:** escrever explicitamente "YOLO lidera no micro; Blobs híbrido lidera no macro". Incluir também a tabela de F1 por participante para os 7 sistemas e o placar do tipo "YOLO > Blobs híbrido em x/4 participantes".
+
+### 2. A seleção não prevê o final
+Comparando a posição de cada sistema no F1 micro, seleção → final:
+
+- Blobs clássico: 1º → 5º
+- Limiar híbrido: 3º → 6º
+- Blobs híbrido: 4º → 2º
+- Watershed híbrido: 5º → 3º
+
+As escolhas seguiram o protocolo, mas essa instabilidade mostra que o desempenho depende muito dos participantes. Com isso, nenhum ranking geral tem sustentação.
+
+- **Correção:** trocar "evidência descritiva favorável ao YOLO e ao Blobs híbrido" por: "No painel final (4 participantes, já expostos), YOLO e Blobs híbrido têm os maiores F1 0+2, em ordens opostas no micro e no macro; na seleção, nenhum dos dois liderou. Não há base para um ranking geral."
+
+### 3. A comparação na seleção favorece os clássicos
+O "Blobs clássico superou o YOLO na seleção (0,6694 contra 0,6392)" aparece nos documentos de YOLO e global. Esse 0,6694 é o máximo entre opções escolhidas nos próprios vídeos de seleção, portanto é otimista. O YOLO só teve a confiança ajustada, e nas imagens de seleção.
+
+- **Correção:** marcar as linhas de seleção como "dados usados na escolha, estimativa otimista". Dizer que a comparação na seleção tende a favorecer os clássicos.
+
+### 4. Intervalos com 4 participantes não informam quase nada
+- Com 4 participantes, o bootstrap só gera C(7,4) = 35 reamostragens distintas. As 2.000 réplicas não acrescentam precisão, e o intervalo percentil tende a ficar curto demais.
+- Um teste exato pareado com sinais trocados tem p mínimo de 1/16 = 0,0625 unilateral (0,125 bilateral). Ou seja, nenhum desenho com 4 participantes chega a ser significativo.
+- **Correção:** dizer isso logo de início e chamar o intervalo [−0,1999; +0,0806] de "não informativo", e não só "inclui zero". A forte assimetria em torno de +0,03 é coerente com a inversão no macro.
+
+### 5. A cobertura de pequenos no final vem de um único participante
+Todos os 2936 pequenos do final pertencem ao participante 82. Logo, "0/2936" significa "0 no participante 82", com n = 1.
+
+- Na seleção, o YOLO localizou 564/5973 (9,4%), praticamente igual ao Blobs clássico (571).
+- **Correção ao YOLO:** trocar "nenhum pequeno foi localizado" por: "0/2936 no final, todos do participante 82; 564/5973 na seleção. A falha nos pequenos depende do participante e não é demonstrada como geral."
+
+### 6. O F1 0+2 quase não enxerga os pequenos
+Os pequenos são 1,84% do final. Mesmo errando todos, o recall máximo possível ainda seria 0,9816. Por isso "o F1 elevado é sustentado pela classe 0" é verdade por construção, não uma descoberta.
+
+- **Correção:** apresentar a cobertura de pequenos (localizados/GT por participante) sempre ao lado do F1. Isso não muda a métrica principal acordada.
+- Um ponto a verificar: com IoU ≥ 0,50, poucos pixels de deslocamento derrubam o IoU de caixas pequenas. A resolução de entrada do YOLO também pode apagar objetos pequenos.
+- **Sugestão:** um diagnóstico secundário, por exemplo distância entre centros, para separar "não detectou" de "detectou com caixa imprecisa". Sem mudar o critério principal e sem usar isso para escolher configurações.
+
+### 7. Falta dizer como a classe 1 entra nos falsos positivos
+Os documentos não informam se uma predição sobre um aglomerado anotado (classe 1) conta como FP ou é ignorada.
+
+- O YOLO foi treinado só com 0/2 e aprendeu a evitar aglomerados. Os clássicos podem detectá-los, o que pesaria contra eles na precisão.
+- **Correção:** declarar a regra explicitamente na seção "Base comum". Se for FP, citar isso como fonte de assimetria na comparação.
+
+### 8. Contaminação pelo pesquisador
+O YOLO foi concebido em 26/10, depois de o final dos clássicos ser observado em 20/10. Pesos, confiança e NMS não foram ajustados pelo final. Mesmo assim, as escolhas de desenho (modelo, resolução, quando treinar) foram feitas por quem já conhecia o painel final, inclusive que os pequenos estão todos no participante 82.
+
+- **Correção:** declarar isso como limitação no documento do YOLO e na síntese global.
+
+## Documento: `conclusao_yolo_20261026.md`
+
+1. Acrescentar o macro e a inversão com o Blobs híbrido (item 1).
+2. Apontar a falta de paridade no pré-processamento temporal: os clássicos tiveram agregação temporal escolhida na seleção e o YOLO roda quadro a quadro. Isso entra na limitação "comparação de sistemas".
+3. Deixar explícito de quais participantes vieram as 1312 imagens de treino. Pela síntese, o YOLO usou 12, 30 e 47 além dos 9 de desenvolvimento, que os clássicos não usaram. Isso vai além do pré-treino externo.
+4. O 0,0195 da limiarização clássica entra na tabela sem ressalva (ver item 1 da seção seguinte).
+
+## Documento: `analise_paineis_pequenos_20261020.md`
+
+1. **Limiarização clássica no final (0,0195; precisão 1,8%; 181380 FP).** A queda a partir de 0,2572 na seleção e o máximo histórico de 0,5668 indicam colapso de transferência ou um possível artefato (polaridade, escala, coordenadas). Recomendo auditar antes de manter o número em qualquer ranking, sem trocar a configuração escolhida.
+2. **"Seis trilhas independentes" está incorreto.** As trilhas compartilham participantes, os híbridos usam as propostas dos clássicos e há múltiplas comparações. **Correção:** "seis trilhas avaliadas separadamente".
+3. **Blobs clássico não teve candidata real.** O r4c01 é idêntico à referência k9. **Correção:** dizer que só 5 trilhas testaram uma candidata distinta.
+4. **A promoção do Watershed híbrido está dentro do ruído.** Ganho de +0,0020 na seleção, pequenos de 44 para 42, final igual (0,6079 → 0,6078). A regra "empate mantém" só cobre igualdade exata. **Correção:** registrar que a promoção não tem relevância prática. Para estudos futuros, pré-registrar uma margem mínima, sem aplicá-la retroativamente.
+5. **Contagens de pequenos idênticas com detecções diferentes:**
+   - Watershed clássico no final: frozen e r4c01 com 445/2936, embora o TP difira em cerca de 22 mil e na seleção as contagens tenham divergido (133 contra 344).
+   - Limiarização clássica na seleção: 265 contra 265.
+
+   Isso pode ser real, mas merece verificar se a contagem está ligada ao conjunto de predições certo.
+6. **O rótulo "frozen" confunde.** No Watershed híbrido, a linha "frozen" aparece com Congelada = não. **Correção:** renomear para `ref_temporal`.
+
+## Documento: `conclusao_ciclo_temporal_20261018.md`
+
+1. **A coluna "Temporal" mistura valores escolhidos e não escolhidos.** Nas linhas congeladas em 1 frame (Limiar clássico 0,046264, Watershed clássico 0,597947, Watershed híbrido 0,636261), o valor não foi escolhido, e não se diz qual agregação ele representa. Se for o melhor valor no final, é um máximo post-hoc. **Correção:** colunas "F1 final da escolha congelada" e "F1 temporal (descritivo, não escolhido) + configuração".
+2. **Faltam os F1 de seleção que justificaram cada escolha.** Sem eles, o leitor não consegue ver que a decisão não usou o final.
+3. **"Recall dos pequenos insuficiente" não traz números.** Incluir localizados/GT.
+4. **A escolha do Watershed híbrido está desatualizada.** O ciclo de 20/10 a substituiu por r4c01. Adicionar nota de remissão.
+5. **Mediana ou máximo "alinhado" usa quadros futuros?** Se usa, é uma agregação offline, o que limita o uso futuro em rastreamento online. Vale registrar.
+
+## Documento: `sintese_global_20261028/analise_global.md`
+
+1. **"Interpretação científica":** acrescentar a inversão micro/macro e a instabilidade de ranking entre seleção e final (itens 1 e 2).
+2. **"Todos os pequenos finais pertencem ao participante 82":** está correto. Falta tirar a consequência: a cobertura de pequenos no final é n = 1 e deve ser lida junto com a seleção.
+3. **Watershed clássico (445/2936, cerca de 15%):** é o único sistema com cobertura relevante de pequenos no final, e não tem treino supervisionado. Merece destaque, mas a evidência continua vindo de um único participante.
+4. **"Os sete sistemas compartilham quadros, anotações e avaliador":** acrescentar que os dados de seleção serviram para escolher configurações (item 3) e a regra para a classe 1 (item 7).
+5. **"Evidência descritiva favorável ao YOLO e ao Blobs híbrido":** reescrever conforme o item 2. O Blobs híbrido teve 417/5973 pequenos na seleção e 2/2936 no final, o que reforça a dependência do participante.
+6. **Detalhe numérico:** 0,811953 − 0,782017 = 0,029936, e o texto traz 0,029935. Provavelmente arredondamento de valores não arredondados; basta indicar a origem.
+7. **"Próximos contrastes" estão adequados.** Acrescentaria:
+   - definir de antemão uma margem mínima para promover candidatas;
+   - tratar a cobertura de pequenos por participante como métrica co-reportada obrigatória;
+   - incluir mais participantes com pequenos nos dados novos; com 4 participantes, nenhum teste chega a ser significativo (item 4).
+
+## Correções de redação
+
+- "Ocorrências individuais" → "ocorrências anotadas por quadro de indivíduos (classes 0/2)".
+- "IC95%" → "intervalo bootstrap exploratório (4 participantes, 35 reamostragens distintas)".
+- "Promovidas: watershed_hibrido" → acrescentar "(+0,0020 na seleção; sem efeito prático no final)".
+
+O que já está bem feito e deve ser mantido: escolhas congeladas antes do final, máximos históricos separados das escolhas prospectivas, aviso de exposição prévia dos dados, a distinção "comparação de sistemas, não ablação" e a separação entre cobertura e F1 por classe.

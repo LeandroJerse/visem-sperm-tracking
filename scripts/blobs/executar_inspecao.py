@@ -16,8 +16,8 @@ from zipfile import ZIP_DEFLATED, ZipFile
 RAIZ = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(RAIZ))
 
-from analise.avaliacao_deteccao import Objeto
-from analise.avaliacao_individuos import CRITERIOS, agregar, avaliar
+from scripts.analise.avaliacao_deteccao import Objeto
+from scripts.analise.avaliacao_individuos import CRITERIOS, agregar, avaliar
 from scripts.limiarizacao.inspecionar_imagem import (
     CAMPOS_ANOTACAO, CAMPOS_DETECCAO, CAMPOS_ORIGEM, agora, desenhar_painel,
     gravar_csv, gravar_json, identificar_origem, ler_anotacoes,
@@ -44,12 +44,12 @@ CAMPOS_METRICAS = [
 ]
 CAMPOS_CAIXA = ["caixa_x_px", "caixa_y_px", "caixa_largura_px", "caixa_altura_px"]
 FONTES_CODIGO = (
-    "scripts/blobs/executar_inspecao.py", "analise/relatorio_inspecao_blobs.py",
+    "scripts/blobs/executar_inspecao.py", "scripts/analise/relatorio_inspecao_blobs.py",
     "scripts/limiarizacao/inspecionar_imagem.py",
     "algoritmos/__init__.py", "algoritmos/classicos/__init__.py",
     "algoritmos/classicos/blobs.py", "algoritmos/classicos/comum.py",
-    "algoritmos/classicos/classificacao.py", "analise/__init__.py",
-    "analise/avaliacao_deteccao.py", "analise/avaliacao_individuos.py",
+    "algoritmos/classicos/classificacao.py", "scripts/analise/__init__.py",
+    "scripts/analise/avaliacao_deteccao.py", "scripts/analise/avaliacao_individuos.py",
     "algoritmos/classicos/requirements.txt", "algoritmos/classicos/requirements-blobs.txt", "analise/requirements.txt",
     "analise/requirements-relatorio.txt",
 )
@@ -420,7 +420,7 @@ def executar(caminho_plano: Path = PLANO) -> Path:
         raise
     # O relatório é posterior à conclusão das métricas; falhas não invalidam o lote.
     try:
-        from analise.relatorio_inspecao_blobs import gerar_relatorio
+        from scripts.analise.relatorio_inspecao_blobs import gerar_relatorio
         pdf = gerar_relatorio(pasta)
         registro = {"situacao": "concluido", "arquivo": relativo(pdf)}
     except Exception as erro:
@@ -438,7 +438,7 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
     try:
         if args.somente_relatorio is not None:
-            from analise.relatorio_inspecao_blobs import gerar_relatorio
+            from scripts.analise.relatorio_inspecao_blobs import gerar_relatorio
             print(f"Relatório salvo em: {gerar_relatorio(args.somente_relatorio)}")
         else:
             pasta = executar(args.plano or PLANO)

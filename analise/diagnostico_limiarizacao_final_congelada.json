@@ -1,0 +1,84 @@
+{
+  "question": "Does the frozen global threshold include most background in participant 14?",
+  "scope": "Three saved target images; fixed manual 90 bright, close ellipse 5x1; no parameter search, training or selection on final data.",
+  "frames": [
+    {
+      "frame": 0,
+      "image_path": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\limiarizacao_temporal\\final\\batch__20261018T230718785447Z\\alvos\\14_0.png",
+      "sha256": "536476fb80292e0689de3f71ff180677f3f3333996c9f7f40cf395e883104381",
+      "gray_quantiles": [
+        10.0,
+        95.0,
+        99.0,
+        104.0,
+        254.0
+      ],
+      "fraction_above_frozen_threshold": 0.98400390625,
+      "fraction_after_frozen_closing": 0.9982942708333333,
+      "largest_component_fraction": 0.9982942708333333,
+      "saved_boxes": [
+        [
+          0.0,
+          0.0,
+          640.0,
+          480.0
+        ]
+      ],
+      "saved_labels": [
+        1
+      ]
+    },
+    {
+      "frame": 700,
+      "image_path": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\limiarizacao_temporal\\final\\batch__20261018T230718785447Z\\alvos\\14_700.png",
+      "sha256": "d58148386da143e6ad8d53c2869895e7e39f295985ed402c89bd7487457e5420",
+      "gray_quantiles": [
+        9.0,
+        95.0,
+        99.0,
+        104.0,
+        254.0
+      ],
+      "fraction_above_frozen_threshold": 0.982119140625,
+      "fraction_after_frozen_closing": 0.9975553385416667,
+      "largest_component_fraction": 0.9975553385416667,
+      "saved_boxes": [
+        [
+          0.0,
+          0.0,
+          640.0,
+          480.0
+        ]
+      ],
+      "saved_labels": [
+        1
+      ]
+    },
+    {
+      "frame": 1469,
+      "image_path": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\limiarizacao_temporal\\final\\batch__20261018T230718785447Z\\alvos\\14_1469.png",
+      "sha256": "9c048d341174d988109d8a874d1370b4b5482aa4fa05b47ac1da965229fc6708",
+      "gray_quantiles": [
+        13.0,
+        96.0,
+        99.0,
+        104.0,
+        254.0
+      ],
+      "fraction_above_frozen_threshold": 0.9809993489583333,
+      "fraction_after_frozen_closing": 0.9971126302083333,
+      "largest_component_fraction": 0.9971126302083333,
+      "saved_boxes": [
+        [
+          0.0,
+          0.0,
+          640.0,
+          480.0
+        ]
+      ],
+      "saved_labels": [
+        1
+      ]
+    }
+  ]
+}

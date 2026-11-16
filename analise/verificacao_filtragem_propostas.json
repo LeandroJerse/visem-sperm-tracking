@@ -1,0 +1,34 @@
+{
+  "status": "passed",
+  "tests": 27,
+  "legacy_predictions": 135,
+  "checks": [
+    {
+      "family": "limiarizacao",
+      "rows": 1021,
+      "chosen": "dedup95",
+      "protected_files": 362,
+      "cache_files": 178,
+      "public_api_matches": true,
+      "pdf_pages": 2
+    },
+    {
+      "family": "blobs",
+      "rows": 1021,
+      "chosen": "dedup95",
+      "protected_files": 362,
+      "cache_files": 178,
+      "public_api_matches": true,
+      "pdf_pages": 2
+    },
+    {
+      "family": "watershed",
+      "rows": 1021,
+      "chosen": "dedup95",
+      "protected_files": 362,
+      "cache_files": 178,
+      "public_api_matches": true,
+      "pdf_pages": 2
+    }
+  ]
+}

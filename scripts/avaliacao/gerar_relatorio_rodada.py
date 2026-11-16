@@ -10,7 +10,7 @@ import sys
 RAIZ = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(RAIZ))
 
-from analise.relatorio_rodada import gerar_relatorio
+from scripts.analise.relatorio_rodada import gerar_relatorio
 
 
 def main() -> int:

@@ -190,7 +190,7 @@ class DiagnosticarRound0Test(unittest.TestCase):
 
     def test_falha_diagnostico_preserva_original_e_registra_incompleto(self):
         self.construir(); antes = self.assinaturas_origem()
-        with patch("analise.diagnostico_blobs.diagnosticar_quadro", side_effect=RuntimeError("falha sintética")):
+        with patch("scripts.analise.diagnostico_blobs.diagnosticar_quadro", side_effect=RuntimeError("falha sintética")):
             with self.assertRaisesRegex(RuntimeError, "falha sintética"):
                 cli.executar(self.origem)
         destino = next(self.saida.glob("diagnostico__*"))

@@ -1,0 +1,12 @@
+{
+  "selection_images": 2160,
+  "stages": {
+    "selecao": {
+      "evaluations": 29250,
+      "media_files": 20,
+      "directory": "resultados\\videos\\limiarizacao_hibrido\\selecao\\batch__20261005T204316319914Z",
+      "verified_geometry_metrics": true,
+      "verified_media_hashes": true
+    }
+  }
+}

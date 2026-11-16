@@ -1,0 +1,44 @@
+{
+  "limiarizacao_classico/round0": {
+    "last_page": 5,
+    "blank": true,
+    "resolved": true,
+    "current_pages": 4,
+    "correction_evidence": "analise/correcao_pdfs_round0_temporais.json"
+  },
+  "limiarizacao_hibrido/round0": {
+    "last_page": 5,
+    "blank": true,
+    "resolved": true,
+    "current_pages": 4,
+    "correction_evidence": "analise/correcao_pdfs_round0_temporais.json"
+  },
+  "blobs_classico/round0": {
+    "last_page": 5,
+    "blank": true,
+    "resolved": true,
+    "current_pages": 4,
+    "correction_evidence": "analise/correcao_pdfs_round0_temporais.json"
+  },
+  "blobs_hibrido/round0": {
+    "last_page": 5,
+    "blank": true,
+    "resolved": true,
+    "current_pages": 4,
+    "correction_evidence": "analise/correcao_pdfs_round0_temporais.json"
+  },
+  "watershed_classico/round0": {
+    "last_page": 5,
+    "blank": true,
+    "resolved": true,
+    "current_pages": 4,
+    "correction_evidence": "analise/correcao_pdfs_round0_temporais.json"
+  },
+  "watershed_hibrido/round0": {
+    "last_page": 5,
+    "blank": true,
+    "resolved": true,
+    "current_pages": 4,
+    "correction_evidence": "analise/correcao_pdfs_round0_temporais.json"
+  }
+}

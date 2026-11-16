@@ -1,4 +1,4 @@
-"""Avalia as cinco configurações congeladas nos vídeos completos de seleção."""
+"""Avalia as cinco configurações congeladas nos vídeos de seleção ou finais."""
 
 from __future__ import annotations
 
@@ -13,7 +13,7 @@ from time import perf_counter_ns
 RAIZ = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(RAIZ))
 
-from analise.avaliacao_individuos import CRITERIOS, agregar, avaliar
+from scripts.analise.avaliacao_individuos import CRITERIOS, agregar, avaliar
 from algoritmos.classicos.variantes_watershed import inspecionar
 from scripts.watershed import executar_rodada as rodada
 from scripts.blobs.arquivos import gravar_json
@@ -26,10 +26,12 @@ from scripts.watershed.planejamento_videos import carregar_plano, caminhos_orige
 from scripts.limiarizacao import executar_videos as video_base
 
 SAIDA = RAIZ / "resultados/videos/watershed/selecao"
+SAIDA_FINAL = RAIZ / "resultados/videos/watershed/final"
 PLANO_PADRAO = "scripts/watershed/videos/plano_selecao.json"
+PLANO_FINAL = "scripts/watershed/videos/plano_final.json"
 FONTES_CODIGO = tuple(dict.fromkeys((*FONTES_SELECAO, *video_base.FONTES_CODIGO,
     "scripts/watershed/executar_videos.py", "scripts/watershed/planejamento_videos.py",
-    "analise/relatorio_videos_watershed.py",
+    "scripts/analise/relatorio_videos_watershed.py", "scripts/watershed/planejamento_videos_final.py",
 )))
 CAMPOS_ORIGEM = video_base.CAMPOS_ORIGEM
 CAMPOS_SEGMENTACAO = ["limiar_otsu_original", "deslocamento_otsu", "limiar_efetivo",
@@ -52,7 +54,11 @@ def especificacao_etapa(etapa: str) -> dict:
         return {"saida": SAIDA, "plano": RAIZ / PLANO_PADRAO, "tipo": "videos_selecao_watershed",
                 "etapa": "selecao_videos", "particao": "selecao",
                 "interpretacao": "Vídeos completos de seleção; parâmetros congelados. Não é avaliação final independente."}
-    raise ValueError("Apenas os vídeos de seleção estão preparados.")
+    if etapa == "final":
+        return {"saida": SAIDA_FINAL, "plano": RAIZ / PLANO_FINAL, "tipo": "videos_final_watershed",
+                "etapa": "final_videos", "particao": "final",
+                "interpretacao": "Avaliação final das cinco configurações congeladas; sem novos ajustes. Preservar o histórico anterior de exposição aos dados."}
+    raise ValueError("Etapa deve ser selecao ou final.")
 
 
 def conferir_etapa(plano: dict, especificacao: dict) -> None:
@@ -67,9 +73,15 @@ def congelar_entradas(caminho_plano: Path, etapa: str = "selecao") -> dict:
         raise ValueError("O plano deve ser um arquivo dentro do projeto.")
     especificacao = especificacao_etapa(etapa)
     conteudo = caminho.read_bytes()
-    plano = carregar_plano(conteudo)
-    conferir_etapa(plano, especificacao)
-    origens = conferir_origens(plano, RAIZ)
+    if etapa == "final":
+        from scripts.watershed import planejamento_videos_final as final
+        plano = final.carregar_plano(conteudo)
+        conferir_etapa(plano, especificacao)
+        origens = final.conferir_origens(plano, RAIZ)
+    else:
+        plano = carregar_plano(conteudo)
+        conferir_etapa(plano, especificacao)
+        origens = conferir_origens(plano, RAIZ)
     caminhos = caminhos_origens(plano)
     hashes = {relativo(caminho): sha(conteudo)}
     hashes.update({caminhos[n]: sha(b) for n, b in origens.items()})
@@ -95,6 +107,11 @@ def congelar_entradas(caminho_plano: Path, etapa: str = "selecao") -> dict:
     for nome, digest in anterior["codigo"]["sha256_arquivos"].items():
         if nome not in codigo or sha(codigo[nome]) != digest:
             raise ValueError(f"Código da seleção modificado: {nome}. Rever antes de executar.")
+    if etapa == "final":
+        anterior_video = rodada.carregar_json(origens["execucao_videos_selecao"])
+        for nome, digest in anterior_video["codigo"]["sha256_arquivos"].items():
+            if nome not in final.FONTES_ADAPTADAS and (nome not in codigo or sha(codigo[nome]) != digest):
+                raise ValueError(f"Código do detector/avaliador modificado desde os vídeos: {nome}.")
     return {"plano": plano, "plano_bytes": conteudo, "origens": origens,
             "hashes": hashes, "anotacoes": anotacoes, "codigo": codigo}
 
@@ -165,11 +182,11 @@ def salvar_pendentes(tabela, origem, avaliacao, reais, previsoes):
 
 
 def atualizar_relatorio(pasta: Path) -> Path:
-    from analise.relatorio_videos_watershed import gerar_relatorio
+    from scripts.analise.relatorio_videos_watershed import gerar_relatorio
     pasta = Path(pasta).expanduser().resolve(strict=True)
-    if (pasta.parent != SAIDA.resolve()
+    if (pasta.parent not in (SAIDA.resolve(), SAIDA_FINAL.resolve())
             or not pasta.is_relative_to(RAIZ.resolve()) or not pasta.name.startswith("batch__")):
-        raise ValueError("Informe uma pasta batch dos vídeos de seleção de watershed.")
+        raise ValueError("Informe uma pasta batch dos vídeos de seleção ou finais de watershed.")
     try:
         pdf = gerar_relatorio(pasta)
     except Exception as erro:
@@ -365,8 +382,8 @@ def processar(dados, ambiente, etapa="selecao"):
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(description="Avalia as cinco configurações congeladas nos vídeos de seleção de watershed.")
-    parser.add_argument("--etapa", choices=("selecao",), default="selecao")
+    parser = argparse.ArgumentParser(description="Avalia as cinco configurações congeladas nos vídeos de seleção ou finais de watershed.")
+    parser.add_argument("--etapa", choices=("selecao", "final"), default="selecao")
     origem = parser.add_mutually_exclusive_group()
     origem.add_argument("--plano", type=Path)
     origem.add_argument("--somente-relatorio", type=Path, metavar="BATCH")
@@ -396,4 +413,3 @@ def main(argv: list[str] | None = None) -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
-

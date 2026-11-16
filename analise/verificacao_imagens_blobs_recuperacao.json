@@ -1,0 +1,36 @@
+{
+  "rounds": [
+    {
+      "round": "round0",
+      "count": 538,
+      "gallery": "round0/batch__20261006T031327884937Z/imagens/index.html"
+    },
+    {
+      "round": "round1",
+      "count": 356,
+      "gallery": "round1/batch__20261006T122701922194Z/imagens/index.html"
+    },
+    {
+      "round": "round2",
+      "count": 1465,
+      "gallery": "round2/batch__20261006T124418151252Z/imagens/index.html"
+    }
+  ],
+  "count": 2359,
+  "all_pngs_reopened_and_pixel_verified": true,
+  "gallery_javascript_smoke_test": true,
+  "visually_inspected": [
+    "round2/oof/r2c01/11_frame_0",
+    "round2/oof/r2c02/21_frame_0"
+  ],
+  "archives": {
+    "algoritmos": {
+      "path": "algoritmos/hibridos/historico/blobs/integracao_imagens/batch__20261006T130415311638Z/codigo.zip",
+      "sha256": "8739c76e681f900923b900c9df0ef75cf421d39cabb54650c4b9ad19b6a76d85"
+    },
+    "scripts": {
+      "path": "scripts/historico/blobs/integracao_imagens/batch__20261006T130415311638Z/codigo.zip",
+      "sha256": "ae4077c6dda8141a535242a71c0349b65b35f333108ab2baada9e55a992c3fbc"
+    }
+  }
+}

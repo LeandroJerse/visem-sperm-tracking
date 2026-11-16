@@ -13,7 +13,7 @@ from time import perf_counter_ns
 RAIZ = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(RAIZ))
 
-from analise.avaliacao_individuos import CRITERIOS, agregar, avaliar
+from scripts.analise.avaliacao_individuos import CRITERIOS, agregar, avaliar
 from algoritmos.classicos.caixas_blobs import adaptar_caixas, configuracao_caixa_de_dict
 from algoritmos.classicos.variantes_blobs import aplicar_preprocessamento, validar_preprocessamento
 from scripts.blobs import executar_rodada as rodada
@@ -31,7 +31,7 @@ PLANO_PADRAO = "scripts/blobs/videos/plano_selecao.json"
 PLANO_FINAL = "scripts/blobs/videos/plano_final.json"
 FONTES_CODIGO = tuple(dict.fromkeys((*FONTES_SELECAO, *video_base.FONTES_CODIGO,
     "scripts/blobs/executar_videos.py", "scripts/blobs/planejamento_videos.py",
-    "analise/relatorio_videos_blobs.py", "scripts/blobs/planejamento_videos_final.py",
+    "scripts/analise/relatorio_videos_blobs.py", "scripts/blobs/planejamento_videos_final.py",
 )))
 CAMPOS_ORIGEM = video_base.CAMPOS_ORIGEM
 CAMPOS_VARIANTES = ["modo_caixa", "metodo_detector", "preprocessamento", "sigma_blob_px"]
@@ -176,7 +176,7 @@ def salvar_pendentes(tabela, origem, avaliacao, reais, previsoes):
 
 
 def atualizar_relatorio(pasta: Path) -> Path:
-    from analise.relatorio_videos_blobs import gerar_relatorio
+    from scripts.analise.relatorio_videos_blobs import gerar_relatorio
     pasta = Path(pasta).expanduser().resolve(strict=True)
     if (pasta.parent not in (SAIDA.resolve(), SAIDA_FINAL.resolve())
             or not pasta.is_relative_to(RAIZ.resolve()) or not pasta.name.startswith("batch__")):

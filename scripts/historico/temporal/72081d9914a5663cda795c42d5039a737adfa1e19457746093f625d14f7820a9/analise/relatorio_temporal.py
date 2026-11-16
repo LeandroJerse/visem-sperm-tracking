@@ -1,0 +1,78 @@
+"""Grouped-individual report generated exclusively from saved results."""
+from io import BytesIO
+from pathlib import Path
+from xml.sax.saxutils import escape
+import os
+os.environ.setdefault('MPLCONFIGDIR',str(Path(__file__).resolve().parents[2]/'tmp/matplotlib'))
+from matplotlib.figure import Figure
+from matplotlib.backends.backend_agg import FigureCanvasAgg
+from reportlab.platypus import SimpleDocTemplate,Paragraph,Spacer,Image,Table,TableStyle,PageBreak
+from reportlab.lib.styles import getSampleStyleSheet
+from reportlab.lib.pagesizes import A4,landscape
+from reportlab.lib import colors
+from scripts.temporais.planos import read,save
+
+
+def generate_report(batch: Path) -> Path:
+    batch=Path(batch);data=read(batch/'resumo.json');plan=read(batch/'plano.json')
+    styles=getSampleStyleSheet();story=[];buffers=[]
+    def text(value,style='BodyText'):story.extend([Paragraph(escape(str(value)),styles[style]),Spacer(1,8)])
+    def table(rows):
+        t=Table(rows,repeatRows=1,hAlign='LEFT');t.setStyle(TableStyle([('BACKGROUND',(0,0),(-1,0),colors.HexColor('#173e50')),('TEXTCOLOR',(0,0),(-1,0),colors.white),('FONTNAME',(0,0),(-1,0),'Helvetica-Bold'),('FONTSIZE',(0,0),(-1,-1),8),('BOTTOMPADDING',(0,0),(-1,-1),6),('GRID',(0,0),(-1,-1),.3,colors.lightgrey)]));story.extend([t,Spacer(1,12)])
+    fmt=lambda value:'—' if value is None else f'{value:.4f}'
+    text(f'{plan["family"]} | {plan["variant"]} | round{plan["round"]}','Title')
+    text('Objetivo: melhorar a localização de indivíduos 0+2, preservando aglomerados e classificação como diagnósticos.')
+    text('Escopo da avaliação: '+plan['evaluation_scope']+'. Dados com exposição histórica; resultados exploratórios.')
+    text('Pareamento exclusivo, IoU >= 0,50. Troca 0/2 localizada conta como TP de indivíduo e erro de classificação separado. Contagens somadas antes do F1.')
+    trials=data['trials'];fig=Figure(figsize=(10,3.2));FigureCanvasAgg(fig);ax=fig.subplots()
+    for method in sorted({r['condition']['method'] for r in trials}):
+        rows=sorted([r for r in trials if r['condition']['method']==method],key=lambda r:r['condition']['k'])
+        ax.plot([r['condition']['k'] for r in rows],[r['summary']['aggregate']['por_grupo']['individuos']['f1'] or 0 for r in rows],marker='o',label=method)
+    ax.set(xlabel='k frames (seleção aninhada varia por fold)',ylabel='F1 indivíduos 0+2',ylim=(0,1));ax.set_xticks(sorted({r['condition']['k'] for r in trials}));ax.grid(alpha=.2);ax.legend(fontsize=8,ncol=3)
+    buf=BytesIO();fig.savefig(buf,format='png',dpi=130,bbox_inches='tight');buf.seek(0);buffers.append(buf);story.append(Image(buf,width=720,height=225))
+    text(data.get('analysis','Sem promoção automática; comparar ganho, perdas e custo.'))
+    story.append(PageBreak());text('Classes e incerteza da comparação','Heading1')
+    fig=Figure(figsize=(10,3));FigureCanvasAgg(fig);axes=fig.subplots(1,2)
+    chosen=sorted(trials,key=lambda r:-(r['summary']['aggregate']['por_grupo']['individuos']['f1'] or 0))[:6]
+    positions=list(range(len(chosen)))
+    for c,color in zip(('0','1','2'),('#17834c','#bb6930','#365db0')):
+        values=[r['summary']['per_class'][c]['f1'] if r['summary']['per_class'] else float('nan') for r in chosen]
+        axes[0].plot(positions,values,marker='o',label='Classe '+c,color=color)
+    axes[0].set(ylim=(0,1),ylabel='F1 estrito (diagnóstico)',title='Até seis líderes; binário = não aplicável');axes[0].legend(fontsize=8)
+    for c,color in zip(('0','2'),('#17834c','#365db0')):
+        values=[r['summary']['aggregate']['cobertura_por_classe'][c]['recall'] for r in chosen]
+        axes[1].plot(positions,values,marker='o',label='Anotação '+c,color=color)
+    axes[1].set(ylim=(0,1),ylabel='Recall de localização',title='Normais e pequenos');axes[1].legend(fontsize=8)
+    for axis in axes:axis.set_xticks(positions,[r['id'] for r in chosen],rotation=25,ha='right',fontsize=7);axis.grid(alpha=.2)
+    fig.tight_layout();buf=BytesIO();fig.savefig(buf,format='png',dpi=130);buf.seek(0);buffers.append(buf);story.append(Image(buf,width=720,height=216))
+    text('Intervalos exploratórios de 95% para delta F1 vs. k=1; bootstrap pareado por participante (2.000 réplicas). Não corrigem a seleção do melhor resultado.')
+    intervals=[]
+    for r in chosen:
+        value=data.get('bootstrap',{}).get(r['id'],{}).get('interval_95')
+        if value is not None:intervals.append(f"{r['id']}: [{value[0]:+.4f}, {value[1]:+.4f}]")
+    text('; '.join(intervals))
+    for start in range(0,len(trials),10):
+        story.append(PageBreak());text('Resultados por configuração','Heading1')
+        rows=[['Configuração','k','Precisão','Recall','F1 0+2','TP','FP','FN','F1 0','F1 1','F1 2']]
+        for r in trials[start:start+10]:
+            m=r['summary']['aggregate']['por_grupo']['individuos'];pc=r['summary']['per_class']
+            rows.append([r['id'],r['condition']['k'],*[fmt(m[x]) for x in ('precisao','recall','f1')],*[m[x] for x in ('tp','fp','fn')],*[fmt(pc[str(c)]['f1']) if pc else 'N/A' for c in (0,1,2)]])
+        table(rows);text('N/A: saída binária não distingue subclasses; seus códigos não demonstram classificação correta. F1 estrito por classe é diagnóstico, não critério de escolha.')
+    story.append(PageBreak());text('Participantes, pequenos e limitações','Heading1')
+    control=next(r for r in trials if r['id']=='k1') if any(r['id']=='k1' for r in trials) else trials[0]
+    leader=max(trials,key=lambda r:r['summary']['aggregate']['por_grupo']['individuos']['f1'] or -1)
+    for r in [control]+([leader] if leader['id']!=control['id'] else []):
+        text(r['id'],'Heading2');rows=[['Participante','F1 0+2','TP','FP','FN','Recall normal','Recall pequeno']]
+        for group,s in r['summary']['by_participant'].items():
+            m=s['por_grupo']['individuos'];cov=s['cobertura_por_classe']
+            rows.append([group,fmt(m['f1']),m['tp'],m['fp'],m['fn'],fmt(cov['0']['recall']),fmt(cov['2']['recall'])])
+        table(rows)
+    text('F1 maior pode resultar de menos falsos positivos mesmo com menos indivíduos encontrados. Verificar TP/FN e pequenos. Bootstrap por participante não corrige busca adaptativa ou exposição anterior.')
+    text('Métodos congelados nos rounds iniciais medem transferência de domínio, não generalização independente. Nenhum parâmetro é escolhido pelo painel final.')
+    path=batch/'relatorio.pdf';SimpleDocTemplate(str(path),pagesize=landscape(A4),leftMargin=35,rightMargin=35,topMargin=28,bottomMargin=28).build(story)
+    import pypdfium2
+    document=pypdfium2.PdfDocument(str(path));rendered=batch/'relatorios';rendered.mkdir(exist_ok=True)
+    for i in range(len(document)):
+        page=document[i];bitmap=page.render(scale=1);bitmap.to_pil().save(rendered/f'pagina_{i+1:02d}.png');bitmap.close();page.close()
+    save(batch/'verificacao_pdf.json',dict(pages=len(document),rendered=True,visual_review='pending'));document.close()
+    return path

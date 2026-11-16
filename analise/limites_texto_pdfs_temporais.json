@@ -1,0 +1,242 @@
+{
+  "limiarizacao_classico/round0": {
+    "text_within_page": true,
+    "pages": 4
+  },
+  "limiarizacao_hibrido/round0": {
+    "text_within_page": true,
+    "pages": 4
+  },
+  "blobs_classico/round0": {
+    "text_within_page": true,
+    "pages": 4
+  },
+  "blobs_hibrido/round0": {
+    "text_within_page": true,
+    "pages": 4
+  },
+  "watershed_classico/round0": {
+    "text_within_page": true,
+    "pages": 4
+  },
+  "watershed_hibrido/round0": {
+    "text_within_page": true,
+    "pages": 4
+  },
+  "limiarizacao_classico/round1": {
+    "text_within_page": true,
+    "pages": 6
+  },
+  "limiarizacao_hibrido/round1": {
+    "text_within_page": true,
+    "pages": 6
+  },
+  "blobs_classico/round1": {
+    "text_within_page": true,
+    "pages": 6
+  },
+  "blobs_hibrido/round1": {
+    "text_within_page": true,
+    "pages": 6
+  },
+  "watershed_classico/round1": {
+    "text_within_page": true,
+    "pages": 6
+  },
+  "watershed_hibrido/round1": {
+    "text_within_page": true,
+    "pages": 6
+  },
+  "limiarizacao_classico/round2": {
+    "text_within_page": true,
+    "pages": 6
+  },
+  "limiarizacao_hibrido/round2": {
+    "text_within_page": true,
+    "pages": 6
+  },
+  "blobs_classico/round2": {
+    "text_within_page": true,
+    "pages": 6
+  },
+  "blobs_hibrido/round2": {
+    "text_within_page": true,
+    "pages": 6
+  },
+  "watershed_classico/round2": {
+    "text_within_page": true,
+    "pages": 6
+  },
+  "watershed_hibrido/round2": {
+    "text_within_page": true,
+    "pages": 6
+  },
+  "limiarizacao_classico/round3": {
+    "text_within_page": true,
+    "pages": 5
+  },
+  "limiarizacao_hibrido/round3": {
+    "text_within_page": true,
+    "pages": 5
+  },
+  "blobs_classico/round3": {
+    "text_within_page": true,
+    "pages": 5
+  },
+  "blobs_hibrido/round3": {
+    "text_within_page": true,
+    "pages": 5
+  },
+  "watershed_classico/round3": {
+    "text_within_page": true,
+    "pages": 5
+  },
+  "watershed_hibrido/round3": {
+    "text_within_page": true,
+    "pages": 5
+  },
+  "limiarizacao_classico/round4": {
+    "text_within_page": true,
+    "pages": 5
+  },
+  "limiarizacao_hibrido/round4": {
+    "text_within_page": true,
+    "pages": 6
+  },
+  "blobs_classico/round4": {
+    "text_within_page": true,
+    "pages": 5
+  },
+  "blobs_hibrido/round4": {
+    "text_within_page": true,
+    "pages": 6
+  },
+  "watershed_classico/round4": {
+    "text_within_page": true,
+    "pages": 5
+  },
+  "watershed_hibrido/round4": {
+    "text_within_page": true,
+    "pages": 6
+  },
+  "limiarizacao_classico/round5": {
+    "text_within_page": true,
+    "pages": 6
+  },
+  "limiarizacao_hibrido/round5": {
+    "text_within_page": true,
+    "pages": 6
+  },
+  "blobs_classico/round5": {
+    "text_within_page": true,
+    "pages": 6
+  },
+  "blobs_hibrido/round5": {
+    "text_within_page": true,
+    "pages": 6
+  },
+  "watershed_classico/round5": {
+    "text_within_page": true,
+    "pages": 6
+  },
+  "watershed_hibrido/round5": {
+    "text_within_page": true,
+    "pages": 6
+  },
+  "blobs_hibrido/historical_panel": {
+    "text_within_page": true,
+    "pages": 5
+  },
+  "watershed_classico/historical_panel": {
+    "text_within_page": true,
+    "pages": 5
+  },
+  "limiarizacao_classico/historical_panel": {
+    "text_within_page": true,
+    "pages": 5
+  },
+  "blobs_classico/historical_panel": {
+    "text_within_page": true,
+    "pages": 5
+  },
+  "limiarizacao_hibrido/historical_panel": {
+    "text_within_page": true,
+    "pages": 5
+  },
+  "watershed_hibrido/historical_panel": {
+    "text_within_page": true,
+    "pages": 5
+  },
+  "blobs_hibrido/selection_images": {
+    "text_within_page": true,
+    "pages": 5
+  },
+  "watershed_classico/selection_images": {
+    "text_within_page": true,
+    "pages": 5
+  },
+  "limiarizacao_classico/selection_images": {
+    "text_within_page": true,
+    "pages": 5
+  },
+  "blobs_classico/selection_images": {
+    "text_within_page": true,
+    "pages": 5
+  },
+  "limiarizacao_hibrido/selection_images": {
+    "text_within_page": true,
+    "pages": 5
+  },
+  "watershed_hibrido/selection_images": {
+    "text_within_page": true,
+    "pages": 5
+  },
+  "blobs_hibrido/selection": {
+    "text_within_page": true,
+    "pages": 5
+  },
+  "limiarizacao_classico/selection": {
+    "text_within_page": true,
+    "pages": 5
+  },
+  "limiarizacao_hibrido/selection": {
+    "text_within_page": true,
+    "pages": 5
+  },
+  "watershed_classico/selection": {
+    "text_within_page": true,
+    "pages": 5
+  },
+  "blobs_classico/selection": {
+    "text_within_page": true,
+    "pages": 5
+  },
+  "watershed_hibrido/selection": {
+    "text_within_page": true,
+    "pages": 5
+  },
+  "blobs_hibrido/final": {
+    "text_within_page": true,
+    "pages": 5
+  },
+  "limiarizacao_classico/final": {
+    "text_within_page": true,
+    "pages": 5
+  },
+  "limiarizacao_hibrido/final": {
+    "text_within_page": true,
+    "pages": 5
+  },
+  "watershed_classico/final": {
+    "text_within_page": true,
+    "pages": 5
+  },
+  "blobs_classico/final": {
+    "text_within_page": true,
+    "pages": 5
+  },
+  "watershed_hibrido/final": {
+    "text_within_page": true,
+    "pages": 5
+  }
+}

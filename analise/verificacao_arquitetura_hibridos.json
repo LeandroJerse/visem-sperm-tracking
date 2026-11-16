@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "algorithm": "limiarizacao",
+      "matching_frames": 45,
+      "entrypoint": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\limiarizacao.py"
+    },
+    {
+      "algorithm": "blobs",
+      "matching_frames": 45,
+      "entrypoint": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\blobs.py"
+    },
+    {
+      "algorithm": "watershed",
+      "matching_frames": 45,
+      "entrypoint": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\watershed.py"
+    }
+  ],
+  "frozen_files_unchanged": 15,
+  "tests_passed": 18,
+  "architecture": "Three independent algorithms; no fusion in active executor."
+}

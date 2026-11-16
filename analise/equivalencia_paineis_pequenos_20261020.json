@@ -1,0 +1,125 @@
+{
+  "status": "complete",
+  "checks": [
+    {
+      "track": "limiarizacao_classico",
+      "condition": "k1",
+      "sample": "11:0",
+      "equal": true
+    },
+    {
+      "track": "limiarizacao_classico",
+      "condition": "r4c01",
+      "sample": "11:0",
+      "equal": true
+    },
+    {
+      "track": "limiarizacao_hibrido",
+      "condition": "k1",
+      "sample": "11:0",
+      "equal": true
+    },
+    {
+      "track": "limiarizacao_hibrido",
+      "condition": "r4c04",
+      "sample": "11:0",
+      "equal": true
+    },
+    {
+      "track": "limiarizacao_hibrido",
+      "condition": "r4c06",
+      "sample": "11:0",
+      "equal": true
+    },
+    {
+      "track": "limiarizacao_hibrido",
+      "condition": "r4c05",
+      "sample": "11:0",
+      "equal": true
+    },
+    {
+      "track": "blobs_classico",
+      "condition": "k1",
+      "sample": "11:0",
+      "equal": true
+    },
+    {
+      "track": "blobs_classico",
+      "condition": "r4c01",
+      "sample": "11:0",
+      "equal": true
+    },
+    {
+      "track": "blobs_classico",
+      "condition": "r4c03",
+      "sample": "11:0",
+      "equal": true
+    },
+    {
+      "track": "blobs_classico",
+      "condition": "r4c02",
+      "sample": "11:0",
+      "equal": true
+    },
+    {
+      "track": "blobs_hibrido",
+      "condition": "k1",
+      "sample": "11:0",
+      "equal": true
+    },
+    {
+      "track": "blobs_hibrido",
+      "condition": "r4c06",
+      "sample": "11:0",
+      "equal": true
+    },
+    {
+      "track": "blobs_hibrido",
+      "condition": "r4c07",
+      "sample": "11:0",
+      "equal": true
+    },
+    {
+      "track": "blobs_hibrido",
+      "condition": "r4c01",
+      "sample": "11:0",
+      "equal": true
+    },
+    {
+      "track": "watershed_classico",
+      "condition": "k1",
+      "sample": "11:0",
+      "equal": true
+    },
+    {
+      "track": "watershed_classico",
+      "condition": "r4c01",
+      "sample": "11:0",
+      "equal": true
+    },
+    {
+      "track": "watershed_hibrido",
+      "condition": "k1",
+      "sample": "11:0",
+      "equal": true
+    },
+    {
+      "track": "watershed_hibrido",
+      "condition": "r4c03",
+      "sample": "11:0",
+      "equal": true
+    },
+    {
+      "track": "watershed_hibrido",
+      "condition": "r4c02",
+      "sample": "11:0",
+      "equal": true
+    },
+    {
+      "track": "watershed_hibrido",
+      "condition": "r4c01",
+      "sample": "11:0",
+      "equal": true
+    }
+  ]
+}

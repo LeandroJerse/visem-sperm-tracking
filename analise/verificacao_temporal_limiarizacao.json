@@ -1,0 +1,153 @@
+{
+  "status": "passed",
+  "scope": "synthetic compatibility only; no baseline selection or F1 measurement",
+  "references": [
+    {
+      "id": "historical/classic/s068",
+      "family": "limiarizacao",
+      "variant": "classico",
+      "loader": "native_classic",
+      "config": {
+        "family": "limiarizacao",
+        "classic": {
+          "id": "s068",
+          "parametros": {
+            "metodo": "manual",
+            "polaridade": "claro",
+            "limiar_manual": 90,
+            "abertura": {
+              "forma": "elipse",
+              "tamanho": 3,
+              "iteracoes": 0
+            },
+            "fechamento": {
+              "forma": "elipse",
+              "tamanho": 5,
+              "iteracoes": 1
+            },
+            "conectividade": 8,
+            "area_minima": 24,
+            "area_maxima": null,
+            "classificacao": {
+              "area_maxima_pequeno": 80,
+              "area_minima_aglomerado": 1000
+            }
+          },
+          "sha256_parametros_canonicos": "f053ad5ec1307d347f5de7676283754678f40f1223b966a653c93d79de0a986d",
+          "origens": [
+            {
+              "rodada": "round2",
+              "configuracao_id": "c22",
+              "arquivo_plano": "resultados/frame-to-frame/limiarizacao/round2/batch__20260919T203029199281Z/rodada.json",
+              "sha256_plano": "99bd477d4a9c4674f138762a416b2021dcfde7dcf21083173df21f29114ecb55",
+              "pasta_execucao": "resultados/frame-to-frame/limiarizacao/round2/manual90-claro-abe3x0-fee5x1-area__cfg-f053ad5ec130__20260919T203029199281Z"
+            }
+          ]
+        }
+      },
+      "config_sha256": "eb53a1dc4e2ce6787fb72d4c9f8fc1a0f77a721659c47d6a310247797c3a5d38"
+    },
+    {
+      "id": "historical/20261005T203812339611Z/s017",
+      "family": "limiarizacao",
+      "variant": "hibrido",
+      "loader": "algoritmos.hibridos.limiarizacao",
+      "config": {
+        "family": "limiarizacao",
+        "id": "c04",
+        "method": "sauvola",
+        "margin": 5
+      },
+      "config_sha256": "448e56c7bb07ba1daf91feb4618a80135b5fcc2d939fa1309d444cc9c373c729",
+      "model_path": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\selecao\\batch__20261005T203812339611Z\\s017",
+      "model_sha256": "303f140a2efffcdd8606228ec4ddd7aadde624a4e8ee2fa2b060523bf7449bc7",
+      "metadata_sha256": "cc0057c18837e8c5326a9328600388c6bcbe703b56617ca5222021d11e1d1896"
+    }
+  ],
+  "checks": [
+    {
+      "reference": "historical/classic/s068",
+      "scene": 0,
+      "detections": 3,
+      "exact_equal": true
+    },
+    {
+      "reference": "historical/classic/s068",
+      "scene": 1,
+      "detections": 1,
+      "exact_equal": true
+    },
+    {
+      "reference": "historical/classic/s068",
+      "scene": 2,
+      "detections": 3,
+      "exact_equal": true
+    },
+    {
+      "reference": "historical/classic/s068",
+      "scene": 3,
+      "detections": 1,
+      "exact_equal": true
+    },
+    {
+      "reference": "historical/classic/s068",
+      "scene": 4,
+      "detections": 1,
+      "exact_equal": true
+    },
+    {
+      "reference": "historical/classic/s068",
+      "scene": 5,
+      "detections": 1,
+      "exact_equal": true
+    },
+    {
+      "reference": "historical/classic/s068",
+      "scene": 6,
+      "detections": 0,
+      "exact_equal": true
+    },
+    {
+      "reference": "historical/20261005T203812339611Z/s017",
+      "scene": 0,
+      "detections": 4,
+      "exact_equal": true
+    },
+    {
+      "reference": "historical/20261005T203812339611Z/s017",
+      "scene": 1,
+      "detections": 2,
+      "exact_equal": true
+    },
+    {
+      "reference": "historical/20261005T203812339611Z/s017",
+      "scene": 2,
+      "detections": 4,
+      "exact_equal": true
+    },
+    {
+      "reference": "historical/20261005T203812339611Z/s017",
+      "scene": 3,
+      "detections": 3,
+      "exact_equal": true
+    },
+    {
+      "reference": "historical/20261005T203812339611Z/s017",
+      "scene": 4,
+      "detections": 4,
+      "exact_equal": true
+    },
+    {
+      "reference": "historical/20261005T203812339611Z/s017",
+      "scene": 5,
+      "detections": 2,
+      "exact_equal": true
+    },
+    {
+      "reference": "historical/20261005T203812339611Z/s017",
+      "scene": 6,
+      "detections": 0,
+      "exact_equal": true
+    }
+  ]
+}

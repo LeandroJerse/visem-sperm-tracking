@@ -1,0 +1,26 @@
+{
+  "completed_rounds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "conditions_including_controls": 48,
+  "reevaluated_frames": 6654,
+  "unchanged_originals": 356,
+  "unchanged_frozen_sources": 207,
+  "disjoint_logo_folds": true,
+  "round5_exact_reproduction": true,
+  "detectors_or_training_executed": false,
+  "pdfs": [
+    "round0/batch__20261006T010430051145Z/relatorio.pdf",
+    "round1/batch__20261006T011109606165Z/relatorio_revisado.pdf",
+    "round2/batch__20261006T013203991171Z/relatorio.pdf",
+    "round3/batch__20261006T013431351625Z/relatorio.pdf",
+    "round4/batch__20261006T013510827486Z/relatorio.pdf",
+    "round5/batch__20261006T013526595618Z/relatorio.pdf"
+  ],
+  "visual_review": "See revisao_relatorio.json in each batch."
+}

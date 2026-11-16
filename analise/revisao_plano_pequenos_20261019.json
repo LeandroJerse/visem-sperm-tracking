@@ -1,0 +1,27 @@
+{
+  "status": "planning_complete_not_executed",
+  "cycle_id": "pequenos_20261019",
+  "authority": "User requested next-cycle planning; implementation and experimental execution not started.",
+  "independent_review": "superpowers brainstorming builder check",
+  "resolved_findings": [
+    "Two distinct controls and promotion against both",
+    "Deterministic shortlist transitions and budgets",
+    "Classical proposal suppression without mixed backend scores",
+    "Isolated verified historical runtime and compatible prediction replay"
+  ],
+  "self_review": {
+    "families_separate": true,
+    "metric_grouped_0_2_unchanged": true,
+    "original_annotations_unchanged": true,
+    "historical_exposure_disclosed": true,
+    "rounds_0_5_and_reports_planned": true,
+    "training_fit_ceiling": 3936,
+    "conservative_image_condition_ceiling_through_round4": 23142,
+    "video_ceiling_selection": 72,
+    "video_ceiling_final": 72
+  },
+  "documents": {
+    "desenho_pequenos_20261019.md": "e8fd6ecfb87a7261f2c0ac8f252a96fb21ccd52ccd2a7977e88c3da759787da7",
+    "plano_pequenos_20261019.md": "8853ba8d586f613c3d877436030ce38e28d48938c0d3db2b6cda4b4b07dd2170"
+  }
+}

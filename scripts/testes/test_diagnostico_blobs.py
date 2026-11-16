@@ -5,7 +5,7 @@ import json
 from math import ceil, floor, pi
 import unittest
 
-from analise.diagnostico_blobs import diagnosticar_quadro
+from scripts.analise.diagnostico_blobs import diagnosticar_quadro
 
 
 def anotacao(indice=0, classe=0, caixa=(10, 10, 20, 20)):

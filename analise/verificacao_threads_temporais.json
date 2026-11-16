@@ -1,0 +1,187 @@
+{
+  "comparisons": [
+    {
+      "sample": "11:0",
+      "method": "nlm",
+      "k": 9,
+      "exact": true,
+      "seconds": {
+        "2": 3.087356299998646,
+        "4": 2.0618732000002638
+      }
+    },
+    {
+      "sample": "11:0",
+      "method": "aligned_mean",
+      "k": 9,
+      "exact": true,
+      "seconds": {
+        "2": 2.1107826000006753,
+        "4": 2.0426640000005136
+      }
+    },
+    {
+      "sample": "11:0",
+      "method": "aligned_median",
+      "k": 9,
+      "exact": true,
+      "seconds": {
+        "2": 2.249903500000073,
+        "4": 2.1959591999984696
+      }
+    },
+    {
+      "sample": "19:0",
+      "method": "nlm",
+      "k": 9,
+      "exact": true,
+      "seconds": {
+        "2": 2.2465592000007746,
+        "4": 1.6050503999977082
+      }
+    },
+    {
+      "sample": "19:0",
+      "method": "aligned_mean",
+      "k": 9,
+      "exact": true,
+      "seconds": {
+        "2": 1.6542159999989963,
+        "4": 1.649591399997007
+      }
+    },
+    {
+      "sample": "19:0",
+      "method": "aligned_median",
+      "k": 9,
+      "exact": true,
+      "seconds": {
+        "2": 2.2806083999967086,
+        "4": 2.2509549999995215
+      }
+    },
+    {
+      "sample": "60:0",
+      "method": "nlm",
+      "k": 9,
+      "exact": true,
+      "seconds": {
+        "2": 2.311509600000136,
+        "4": 1.5413569000011194
+      }
+    },
+    {
+      "sample": "60:0",
+      "method": "aligned_mean",
+      "k": 9,
+      "exact": true,
+      "seconds": {
+        "2": 1.6411967000021832,
+        "4": 1.5927284999997937
+      }
+    },
+    {
+      "sample": "60:0",
+      "method": "aligned_median",
+      "k": 9,
+      "exact": true,
+      "seconds": {
+        "2": 2.2690995000011753,
+        "4": 2.171660399999382
+      }
+    }
+  ],
+  "scope": "development pixel equivalence; concurrent timings are indicative, not an isolated benchmark",
+  "detectors": [
+    {
+      "track": "limiarizacao_classico",
+      "sample": "11:0",
+      "exact": true
+    },
+    {
+      "track": "limiarizacao_hibrido",
+      "sample": "11:0",
+      "exact": true
+    },
+    {
+      "track": "blobs_classico",
+      "sample": "11:0",
+      "exact": true
+    },
+    {
+      "track": "blobs_hibrido",
+      "sample": "11:0",
+      "exact": true
+    },
+    {
+      "track": "watershed_classico",
+      "sample": "11:0",
+      "exact": true
+    },
+    {
+      "track": "watershed_hibrido",
+      "sample": "11:0",
+      "exact": true
+    },
+    {
+      "track": "limiarizacao_classico",
+      "sample": "19:0",
+      "exact": true
+    },
+    {
+      "track": "limiarizacao_hibrido",
+      "sample": "19:0",
+      "exact": true
+    },
+    {
+      "track": "blobs_classico",
+      "sample": "19:0",
+      "exact": true
+    },
+    {
+      "track": "blobs_hibrido",
+      "sample": "19:0",
+      "exact": true
+    },
+    {
+      "track": "watershed_classico",
+      "sample": "19:0",
+      "exact": true
+    },
+    {
+      "track": "watershed_hibrido",
+      "sample": "19:0",
+      "exact": true
+    },
+    {
+      "track": "limiarizacao_classico",
+      "sample": "60:0",
+      "exact": true
+    },
+    {
+      "track": "limiarizacao_hibrido",
+      "sample": "60:0",
+      "exact": true
+    },
+    {
+      "track": "blobs_classico",
+      "sample": "60:0",
+      "exact": true
+    },
+    {
+      "track": "blobs_hibrido",
+      "sample": "60:0",
+      "exact": true
+    },
+    {
+      "track": "watershed_classico",
+      "sample": "60:0",
+      "exact": true
+    },
+    {
+      "track": "watershed_hibrido",
+      "sample": "60:0",
+      "exact": true
+    }
+  ]
+}

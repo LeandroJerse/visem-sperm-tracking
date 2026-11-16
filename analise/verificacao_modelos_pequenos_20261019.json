@@ -1,0 +1,2598 @@
+{
+  "status": "complete",
+  "scope": "first frame per development participant per full model; not OOF equivalence",
+  "checks": [
+    {
+      "track": "limiarizacao_hibrido/round3",
+      "condition": "k1",
+      "sample": "11:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round3\\selected_2236d104a8050f6de5a0a99e8e62397c7c38ace2da225e50de1c44c20c0c7596_8399b28719b2.joblib",
+      "sha256": "72faa95333c98df1c0472bcbd335e568f837a914f7d45efb775a9b84baf4bfb5",
+      "detections": 23,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round3",
+      "condition": "k1",
+      "sample": "15:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round3\\selected_2236d104a8050f6de5a0a99e8e62397c7c38ace2da225e50de1c44c20c0c7596_8399b28719b2.joblib",
+      "sha256": "72faa95333c98df1c0472bcbd335e568f837a914f7d45efb775a9b84baf4bfb5",
+      "detections": 10,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round3",
+      "condition": "k1",
+      "sample": "19:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round3\\selected_2236d104a8050f6de5a0a99e8e62397c7c38ace2da225e50de1c44c20c0c7596_8399b28719b2.joblib",
+      "sha256": "72faa95333c98df1c0472bcbd335e568f837a914f7d45efb775a9b84baf4bfb5",
+      "detections": 14,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round3",
+      "condition": "k1",
+      "sample": "21:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round3\\selected_2236d104a8050f6de5a0a99e8e62397c7c38ace2da225e50de1c44c20c0c7596_8399b28719b2.joblib",
+      "sha256": "72faa95333c98df1c0472bcbd335e568f837a914f7d45efb775a9b84baf4bfb5",
+      "detections": 13,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round3",
+      "condition": "k1",
+      "sample": "22:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round3\\selected_2236d104a8050f6de5a0a99e8e62397c7c38ace2da225e50de1c44c20c0c7596_8399b28719b2.joblib",
+      "sha256": "72faa95333c98df1c0472bcbd335e568f837a914f7d45efb775a9b84baf4bfb5",
+      "detections": 12,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round3",
+      "condition": "k1",
+      "sample": "23:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round3\\selected_2236d104a8050f6de5a0a99e8e62397c7c38ace2da225e50de1c44c20c0c7596_8399b28719b2.joblib",
+      "sha256": "72faa95333c98df1c0472bcbd335e568f837a914f7d45efb775a9b84baf4bfb5",
+      "detections": 5,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round3",
+      "condition": "k1",
+      "sample": "35:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round3\\selected_2236d104a8050f6de5a0a99e8e62397c7c38ace2da225e50de1c44c20c0c7596_8399b28719b2.joblib",
+      "sha256": "72faa95333c98df1c0472bcbd335e568f837a914f7d45efb775a9b84baf4bfb5",
+      "detections": 21,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round3",
+      "condition": "k1",
+      "sample": "36:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round3\\selected_2236d104a8050f6de5a0a99e8e62397c7c38ace2da225e50de1c44c20c0c7596_8399b28719b2.joblib",
+      "sha256": "72faa95333c98df1c0472bcbd335e568f837a914f7d45efb775a9b84baf4bfb5",
+      "detections": 32,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round3",
+      "condition": "k1",
+      "sample": "60:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round3\\selected_2236d104a8050f6de5a0a99e8e62397c7c38ace2da225e50de1c44c20c0c7596_8399b28719b2.joblib",
+      "sha256": "72faa95333c98df1c0472bcbd335e568f837a914f7d45efb775a9b84baf4bfb5",
+      "detections": 12,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round3",
+      "condition": "r2c03",
+      "sample": "11:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round3\\selected_77e69717a4b0270a3b66eca95b05bef996e2498a5930f7a0e0d675fb23d0549e_b51cbca8e7dd.joblib",
+      "sha256": "b0e1546d1a0761ad67333a32f9887c40dfb763ae7323b2a281eab5bbda0e0914",
+      "detections": 47,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round3",
+      "condition": "r2c03",
+      "sample": "15:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round3\\selected_77e69717a4b0270a3b66eca95b05bef996e2498a5930f7a0e0d675fb23d0549e_b51cbca8e7dd.joblib",
+      "sha256": "b0e1546d1a0761ad67333a32f9887c40dfb763ae7323b2a281eab5bbda0e0914",
+      "detections": 18,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round3",
+      "condition": "r2c03",
+      "sample": "19:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round3\\selected_77e69717a4b0270a3b66eca95b05bef996e2498a5930f7a0e0d675fb23d0549e_b51cbca8e7dd.joblib",
+      "sha256": "b0e1546d1a0761ad67333a32f9887c40dfb763ae7323b2a281eab5bbda0e0914",
+      "detections": 24,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round3",
+      "condition": "r2c03",
+      "sample": "21:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round3\\selected_77e69717a4b0270a3b66eca95b05bef996e2498a5930f7a0e0d675fb23d0549e_b51cbca8e7dd.joblib",
+      "sha256": "b0e1546d1a0761ad67333a32f9887c40dfb763ae7323b2a281eab5bbda0e0914",
+      "detections": 28,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round3",
+      "condition": "r2c03",
+      "sample": "22:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round3\\selected_77e69717a4b0270a3b66eca95b05bef996e2498a5930f7a0e0d675fb23d0549e_b51cbca8e7dd.joblib",
+      "sha256": "b0e1546d1a0761ad67333a32f9887c40dfb763ae7323b2a281eab5bbda0e0914",
+      "detections": 22,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round3",
+      "condition": "r2c03",
+      "sample": "23:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round3\\selected_77e69717a4b0270a3b66eca95b05bef996e2498a5930f7a0e0d675fb23d0549e_b51cbca8e7dd.joblib",
+      "sha256": "b0e1546d1a0761ad67333a32f9887c40dfb763ae7323b2a281eab5bbda0e0914",
+      "detections": 9,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round3",
+      "condition": "r2c03",
+      "sample": "35:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round3\\selected_77e69717a4b0270a3b66eca95b05bef996e2498a5930f7a0e0d675fb23d0549e_b51cbca8e7dd.joblib",
+      "sha256": "b0e1546d1a0761ad67333a32f9887c40dfb763ae7323b2a281eab5bbda0e0914",
+      "detections": 32,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round3",
+      "condition": "r2c03",
+      "sample": "36:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round3\\selected_77e69717a4b0270a3b66eca95b05bef996e2498a5930f7a0e0d675fb23d0549e_b51cbca8e7dd.joblib",
+      "sha256": "b0e1546d1a0761ad67333a32f9887c40dfb763ae7323b2a281eab5bbda0e0914",
+      "detections": 51,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round3",
+      "condition": "r2c03",
+      "sample": "60:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round3\\selected_77e69717a4b0270a3b66eca95b05bef996e2498a5930f7a0e0d675fb23d0549e_b51cbca8e7dd.joblib",
+      "sha256": "b0e1546d1a0761ad67333a32f9887c40dfb763ae7323b2a281eab5bbda0e0914",
+      "detections": 24,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round3",
+      "condition": "r2c04",
+      "sample": "11:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round3\\selected_a9c02a5da03c94642ffac3f4c8afe5732b67aa532a17da5a039a23ae544ddb93_ae14a00b1954.joblib",
+      "sha256": "b4db18635b6f906862ea9acd8e4923c51ef40b0ee93a2e85d6be451d350d65aa",
+      "detections": 59,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round3",
+      "condition": "r2c04",
+      "sample": "15:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round3\\selected_a9c02a5da03c94642ffac3f4c8afe5732b67aa532a17da5a039a23ae544ddb93_ae14a00b1954.joblib",
+      "sha256": "b4db18635b6f906862ea9acd8e4923c51ef40b0ee93a2e85d6be451d350d65aa",
+      "detections": 25,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round3",
+      "condition": "r2c04",
+      "sample": "19:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round3\\selected_a9c02a5da03c94642ffac3f4c8afe5732b67aa532a17da5a039a23ae544ddb93_ae14a00b1954.joblib",
+      "sha256": "b4db18635b6f906862ea9acd8e4923c51ef40b0ee93a2e85d6be451d350d65aa",
+      "detections": 27,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round3",
+      "condition": "r2c04",
+      "sample": "21:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round3\\selected_a9c02a5da03c94642ffac3f4c8afe5732b67aa532a17da5a039a23ae544ddb93_ae14a00b1954.joblib",
+      "sha256": "b4db18635b6f906862ea9acd8e4923c51ef40b0ee93a2e85d6be451d350d65aa",
+      "detections": 25,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round3",
+      "condition": "r2c04",
+      "sample": "22:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round3\\selected_a9c02a5da03c94642ffac3f4c8afe5732b67aa532a17da5a039a23ae544ddb93_ae14a00b1954.joblib",
+      "sha256": "b4db18635b6f906862ea9acd8e4923c51ef40b0ee93a2e85d6be451d350d65aa",
+      "detections": 22,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round3",
+      "condition": "r2c04",
+      "sample": "23:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round3\\selected_a9c02a5da03c94642ffac3f4c8afe5732b67aa532a17da5a039a23ae544ddb93_ae14a00b1954.joblib",
+      "sha256": "b4db18635b6f906862ea9acd8e4923c51ef40b0ee93a2e85d6be451d350d65aa",
+      "detections": 10,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round3",
+      "condition": "r2c04",
+      "sample": "35:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round3\\selected_a9c02a5da03c94642ffac3f4c8afe5732b67aa532a17da5a039a23ae544ddb93_ae14a00b1954.joblib",
+      "sha256": "b4db18635b6f906862ea9acd8e4923c51ef40b0ee93a2e85d6be451d350d65aa",
+      "detections": 33,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round3",
+      "condition": "r2c04",
+      "sample": "36:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round3\\selected_a9c02a5da03c94642ffac3f4c8afe5732b67aa532a17da5a039a23ae544ddb93_ae14a00b1954.joblib",
+      "sha256": "b4db18635b6f906862ea9acd8e4923c51ef40b0ee93a2e85d6be451d350d65aa",
+      "detections": 51,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round3",
+      "condition": "r2c04",
+      "sample": "60:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round3\\selected_a9c02a5da03c94642ffac3f4c8afe5732b67aa532a17da5a039a23ae544ddb93_ae14a00b1954.joblib",
+      "sha256": "b4db18635b6f906862ea9acd8e4923c51ef40b0ee93a2e85d6be451d350d65aa",
+      "detections": 23,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round3",
+      "condition": "r2c01",
+      "sample": "11:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round3\\selected_18d77024f7bd8ca1d098f8180aa2c03d1cb5abe7502c00b240af96a0ec9edf88_2bd6db03c54b.joblib",
+      "sha256": "8e4af4d31abfe2ac12be3b1b62f51d2084e13cee5379580ae9035646b79549ad",
+      "detections": 39,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round3",
+      "condition": "r2c01",
+      "sample": "15:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round3\\selected_18d77024f7bd8ca1d098f8180aa2c03d1cb5abe7502c00b240af96a0ec9edf88_2bd6db03c54b.joblib",
+      "sha256": "8e4af4d31abfe2ac12be3b1b62f51d2084e13cee5379580ae9035646b79549ad",
+      "detections": 15,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round3",
+      "condition": "r2c01",
+      "sample": "19:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round3\\selected_18d77024f7bd8ca1d098f8180aa2c03d1cb5abe7502c00b240af96a0ec9edf88_2bd6db03c54b.joblib",
+      "sha256": "8e4af4d31abfe2ac12be3b1b62f51d2084e13cee5379580ae9035646b79549ad",
+      "detections": 23,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round3",
+      "condition": "r2c01",
+      "sample": "21:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round3\\selected_18d77024f7bd8ca1d098f8180aa2c03d1cb5abe7502c00b240af96a0ec9edf88_2bd6db03c54b.joblib",
+      "sha256": "8e4af4d31abfe2ac12be3b1b62f51d2084e13cee5379580ae9035646b79549ad",
+      "detections": 27,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round3",
+      "condition": "r2c01",
+      "sample": "22:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round3\\selected_18d77024f7bd8ca1d098f8180aa2c03d1cb5abe7502c00b240af96a0ec9edf88_2bd6db03c54b.joblib",
+      "sha256": "8e4af4d31abfe2ac12be3b1b62f51d2084e13cee5379580ae9035646b79549ad",
+      "detections": 22,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round3",
+      "condition": "r2c01",
+      "sample": "23:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round3\\selected_18d77024f7bd8ca1d098f8180aa2c03d1cb5abe7502c00b240af96a0ec9edf88_2bd6db03c54b.joblib",
+      "sha256": "8e4af4d31abfe2ac12be3b1b62f51d2084e13cee5379580ae9035646b79549ad",
+      "detections": 8,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round3",
+      "condition": "r2c01",
+      "sample": "35:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round3\\selected_18d77024f7bd8ca1d098f8180aa2c03d1cb5abe7502c00b240af96a0ec9edf88_2bd6db03c54b.joblib",
+      "sha256": "8e4af4d31abfe2ac12be3b1b62f51d2084e13cee5379580ae9035646b79549ad",
+      "detections": 31,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round3",
+      "condition": "r2c01",
+      "sample": "36:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round3\\selected_18d77024f7bd8ca1d098f8180aa2c03d1cb5abe7502c00b240af96a0ec9edf88_2bd6db03c54b.joblib",
+      "sha256": "8e4af4d31abfe2ac12be3b1b62f51d2084e13cee5379580ae9035646b79549ad",
+      "detections": 51,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round3",
+      "condition": "r2c01",
+      "sample": "60:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round3\\selected_18d77024f7bd8ca1d098f8180aa2c03d1cb5abe7502c00b240af96a0ec9edf88_2bd6db03c54b.joblib",
+      "sha256": "8e4af4d31abfe2ac12be3b1b62f51d2084e13cee5379580ae9035646b79549ad",
+      "detections": 24,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round3",
+      "condition": "k1",
+      "sample": "11:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round3\\selected_bda91b403089b14c86d51a9073a6c3251cd4428ad5229e2a7422620880880318_2902a85dac7d.joblib",
+      "sha256": "648da2f65546406b18d1796eee8594eaf23dc9f66da2694a3c44537623b32257",
+      "detections": 41,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round3",
+      "condition": "k1",
+      "sample": "15:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round3\\selected_bda91b403089b14c86d51a9073a6c3251cd4428ad5229e2a7422620880880318_2902a85dac7d.joblib",
+      "sha256": "648da2f65546406b18d1796eee8594eaf23dc9f66da2694a3c44537623b32257",
+      "detections": 16,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round3",
+      "condition": "k1",
+      "sample": "19:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round3\\selected_bda91b403089b14c86d51a9073a6c3251cd4428ad5229e2a7422620880880318_2902a85dac7d.joblib",
+      "sha256": "648da2f65546406b18d1796eee8594eaf23dc9f66da2694a3c44537623b32257",
+      "detections": 26,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round3",
+      "condition": "k1",
+      "sample": "21:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round3\\selected_bda91b403089b14c86d51a9073a6c3251cd4428ad5229e2a7422620880880318_2902a85dac7d.joblib",
+      "sha256": "648da2f65546406b18d1796eee8594eaf23dc9f66da2694a3c44537623b32257",
+      "detections": 20,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round3",
+      "condition": "k1",
+      "sample": "22:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round3\\selected_bda91b403089b14c86d51a9073a6c3251cd4428ad5229e2a7422620880880318_2902a85dac7d.joblib",
+      "sha256": "648da2f65546406b18d1796eee8594eaf23dc9f66da2694a3c44537623b32257",
+      "detections": 12,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round3",
+      "condition": "k1",
+      "sample": "23:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round3\\selected_bda91b403089b14c86d51a9073a6c3251cd4428ad5229e2a7422620880880318_2902a85dac7d.joblib",
+      "sha256": "648da2f65546406b18d1796eee8594eaf23dc9f66da2694a3c44537623b32257",
+      "detections": 6,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round3",
+      "condition": "k1",
+      "sample": "35:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round3\\selected_bda91b403089b14c86d51a9073a6c3251cd4428ad5229e2a7422620880880318_2902a85dac7d.joblib",
+      "sha256": "648da2f65546406b18d1796eee8594eaf23dc9f66da2694a3c44537623b32257",
+      "detections": 26,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round3",
+      "condition": "k1",
+      "sample": "36:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round3\\selected_bda91b403089b14c86d51a9073a6c3251cd4428ad5229e2a7422620880880318_2902a85dac7d.joblib",
+      "sha256": "648da2f65546406b18d1796eee8594eaf23dc9f66da2694a3c44537623b32257",
+      "detections": 43,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round3",
+      "condition": "k1",
+      "sample": "60:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round3\\selected_bda91b403089b14c86d51a9073a6c3251cd4428ad5229e2a7422620880880318_2902a85dac7d.joblib",
+      "sha256": "648da2f65546406b18d1796eee8594eaf23dc9f66da2694a3c44537623b32257",
+      "detections": 11,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round3",
+      "condition": "r2c01",
+      "sample": "11:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round3\\selected_0de1d5aa601b0a2835bb5fc4c4df24138424b1007016f4ab6e426975e55e03ad_a93b0e0c10b3.joblib",
+      "sha256": "0bb9d3c31e40ea0afffc292cffe7dad520421b0da25d7459fdad15d44066c610",
+      "detections": 53,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round3",
+      "condition": "r2c01",
+      "sample": "15:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round3\\selected_0de1d5aa601b0a2835bb5fc4c4df24138424b1007016f4ab6e426975e55e03ad_a93b0e0c10b3.joblib",
+      "sha256": "0bb9d3c31e40ea0afffc292cffe7dad520421b0da25d7459fdad15d44066c610",
+      "detections": 21,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round3",
+      "condition": "r2c01",
+      "sample": "19:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round3\\selected_0de1d5aa601b0a2835bb5fc4c4df24138424b1007016f4ab6e426975e55e03ad_a93b0e0c10b3.joblib",
+      "sha256": "0bb9d3c31e40ea0afffc292cffe7dad520421b0da25d7459fdad15d44066c610",
+      "detections": 42,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round3",
+      "condition": "r2c01",
+      "sample": "21:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round3\\selected_0de1d5aa601b0a2835bb5fc4c4df24138424b1007016f4ab6e426975e55e03ad_a93b0e0c10b3.joblib",
+      "sha256": "0bb9d3c31e40ea0afffc292cffe7dad520421b0da25d7459fdad15d44066c610",
+      "detections": 26,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round3",
+      "condition": "r2c01",
+      "sample": "22:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round3\\selected_0de1d5aa601b0a2835bb5fc4c4df24138424b1007016f4ab6e426975e55e03ad_a93b0e0c10b3.joblib",
+      "sha256": "0bb9d3c31e40ea0afffc292cffe7dad520421b0da25d7459fdad15d44066c610",
+      "detections": 15,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round3",
+      "condition": "r2c01",
+      "sample": "23:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round3\\selected_0de1d5aa601b0a2835bb5fc4c4df24138424b1007016f4ab6e426975e55e03ad_a93b0e0c10b3.joblib",
+      "sha256": "0bb9d3c31e40ea0afffc292cffe7dad520421b0da25d7459fdad15d44066c610",
+      "detections": 9,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round3",
+      "condition": "r2c01",
+      "sample": "35:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round3\\selected_0de1d5aa601b0a2835bb5fc4c4df24138424b1007016f4ab6e426975e55e03ad_a93b0e0c10b3.joblib",
+      "sha256": "0bb9d3c31e40ea0afffc292cffe7dad520421b0da25d7459fdad15d44066c610",
+      "detections": 30,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round3",
+      "condition": "r2c01",
+      "sample": "36:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round3\\selected_0de1d5aa601b0a2835bb5fc4c4df24138424b1007016f4ab6e426975e55e03ad_a93b0e0c10b3.joblib",
+      "sha256": "0bb9d3c31e40ea0afffc292cffe7dad520421b0da25d7459fdad15d44066c610",
+      "detections": 53,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round3",
+      "condition": "r2c01",
+      "sample": "60:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round3\\selected_0de1d5aa601b0a2835bb5fc4c4df24138424b1007016f4ab6e426975e55e03ad_a93b0e0c10b3.joblib",
+      "sha256": "0bb9d3c31e40ea0afffc292cffe7dad520421b0da25d7459fdad15d44066c610",
+      "detections": 13,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round3",
+      "condition": "r2c04",
+      "sample": "11:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round3\\selected_77a8fc243c68ea2684e8ff38f1e6ed3181f1ca2dcfe77f195ff58f0cede15424_aa4a1144571c.joblib",
+      "sha256": "d33c5b4d1552e7173435ed300e194da33807a1e70f57e73732bc1571834390d8",
+      "detections": 48,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round3",
+      "condition": "r2c04",
+      "sample": "15:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round3\\selected_77a8fc243c68ea2684e8ff38f1e6ed3181f1ca2dcfe77f195ff58f0cede15424_aa4a1144571c.joblib",
+      "sha256": "d33c5b4d1552e7173435ed300e194da33807a1e70f57e73732bc1571834390d8",
+      "detections": 19,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round3",
+      "condition": "r2c04",
+      "sample": "19:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round3\\selected_77a8fc243c68ea2684e8ff38f1e6ed3181f1ca2dcfe77f195ff58f0cede15424_aa4a1144571c.joblib",
+      "sha256": "d33c5b4d1552e7173435ed300e194da33807a1e70f57e73732bc1571834390d8",
+      "detections": 36,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round3",
+      "condition": "r2c04",
+      "sample": "21:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round3\\selected_77a8fc243c68ea2684e8ff38f1e6ed3181f1ca2dcfe77f195ff58f0cede15424_aa4a1144571c.joblib",
+      "sha256": "d33c5b4d1552e7173435ed300e194da33807a1e70f57e73732bc1571834390d8",
+      "detections": 22,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round3",
+      "condition": "r2c04",
+      "sample": "22:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round3\\selected_77a8fc243c68ea2684e8ff38f1e6ed3181f1ca2dcfe77f195ff58f0cede15424_aa4a1144571c.joblib",
+      "sha256": "d33c5b4d1552e7173435ed300e194da33807a1e70f57e73732bc1571834390d8",
+      "detections": 12,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round3",
+      "condition": "r2c04",
+      "sample": "23:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round3\\selected_77a8fc243c68ea2684e8ff38f1e6ed3181f1ca2dcfe77f195ff58f0cede15424_aa4a1144571c.joblib",
+      "sha256": "d33c5b4d1552e7173435ed300e194da33807a1e70f57e73732bc1571834390d8",
+      "detections": 7,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round3",
+      "condition": "r2c04",
+      "sample": "35:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round3\\selected_77a8fc243c68ea2684e8ff38f1e6ed3181f1ca2dcfe77f195ff58f0cede15424_aa4a1144571c.joblib",
+      "sha256": "d33c5b4d1552e7173435ed300e194da33807a1e70f57e73732bc1571834390d8",
+      "detections": 27,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round3",
+      "condition": "r2c04",
+      "sample": "36:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round3\\selected_77a8fc243c68ea2684e8ff38f1e6ed3181f1ca2dcfe77f195ff58f0cede15424_aa4a1144571c.joblib",
+      "sha256": "d33c5b4d1552e7173435ed300e194da33807a1e70f57e73732bc1571834390d8",
+      "detections": 45,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round3",
+      "condition": "r2c04",
+      "sample": "60:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round3\\selected_77a8fc243c68ea2684e8ff38f1e6ed3181f1ca2dcfe77f195ff58f0cede15424_aa4a1144571c.joblib",
+      "sha256": "d33c5b4d1552e7173435ed300e194da33807a1e70f57e73732bc1571834390d8",
+      "detections": 12,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round3",
+      "condition": "r2c03",
+      "sample": "11:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round3\\selected_1f84caaaa3c111b20d2d376b6bde1e35aa3619ca5622681a9016ec1c0c4ea717_d00c29675c48.joblib",
+      "sha256": "611f9777aa59dd23e9b03048018e870c9b1aea9b51e74338ee6726e1e28bbf6b",
+      "detections": 42,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round3",
+      "condition": "r2c03",
+      "sample": "15:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round3\\selected_1f84caaaa3c111b20d2d376b6bde1e35aa3619ca5622681a9016ec1c0c4ea717_d00c29675c48.joblib",
+      "sha256": "611f9777aa59dd23e9b03048018e870c9b1aea9b51e74338ee6726e1e28bbf6b",
+      "detections": 16,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round3",
+      "condition": "r2c03",
+      "sample": "19:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round3\\selected_1f84caaaa3c111b20d2d376b6bde1e35aa3619ca5622681a9016ec1c0c4ea717_d00c29675c48.joblib",
+      "sha256": "611f9777aa59dd23e9b03048018e870c9b1aea9b51e74338ee6726e1e28bbf6b",
+      "detections": 32,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round3",
+      "condition": "r2c03",
+      "sample": "21:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round3\\selected_1f84caaaa3c111b20d2d376b6bde1e35aa3619ca5622681a9016ec1c0c4ea717_d00c29675c48.joblib",
+      "sha256": "611f9777aa59dd23e9b03048018e870c9b1aea9b51e74338ee6726e1e28bbf6b",
+      "detections": 17,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round3",
+      "condition": "r2c03",
+      "sample": "22:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round3\\selected_1f84caaaa3c111b20d2d376b6bde1e35aa3619ca5622681a9016ec1c0c4ea717_d00c29675c48.joblib",
+      "sha256": "611f9777aa59dd23e9b03048018e870c9b1aea9b51e74338ee6726e1e28bbf6b",
+      "detections": 11,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round3",
+      "condition": "r2c03",
+      "sample": "23:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round3\\selected_1f84caaaa3c111b20d2d376b6bde1e35aa3619ca5622681a9016ec1c0c4ea717_d00c29675c48.joblib",
+      "sha256": "611f9777aa59dd23e9b03048018e870c9b1aea9b51e74338ee6726e1e28bbf6b",
+      "detections": 8,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round3",
+      "condition": "r2c03",
+      "sample": "35:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round3\\selected_1f84caaaa3c111b20d2d376b6bde1e35aa3619ca5622681a9016ec1c0c4ea717_d00c29675c48.joblib",
+      "sha256": "611f9777aa59dd23e9b03048018e870c9b1aea9b51e74338ee6726e1e28bbf6b",
+      "detections": 21,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round3",
+      "condition": "r2c03",
+      "sample": "36:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round3\\selected_1f84caaaa3c111b20d2d376b6bde1e35aa3619ca5622681a9016ec1c0c4ea717_d00c29675c48.joblib",
+      "sha256": "611f9777aa59dd23e9b03048018e870c9b1aea9b51e74338ee6726e1e28bbf6b",
+      "detections": 33,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round3",
+      "condition": "r2c03",
+      "sample": "60:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round3\\selected_1f84caaaa3c111b20d2d376b6bde1e35aa3619ca5622681a9016ec1c0c4ea717_d00c29675c48.joblib",
+      "sha256": "611f9777aa59dd23e9b03048018e870c9b1aea9b51e74338ee6726e1e28bbf6b",
+      "detections": 10,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round3",
+      "condition": "k1",
+      "sample": "11:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round3\\selected_3c26e1ce8fe6e31e04a45ba88d32e64b34acc13f7eef59fd503f736e7477bf44_4e754ff74522.joblib",
+      "sha256": "ae0715454d4552bac9daf8bbc81d0d6996f2aa163b941b2fa4d7027f022df028",
+      "detections": 24,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round3",
+      "condition": "k1",
+      "sample": "15:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round3\\selected_3c26e1ce8fe6e31e04a45ba88d32e64b34acc13f7eef59fd503f736e7477bf44_4e754ff74522.joblib",
+      "sha256": "ae0715454d4552bac9daf8bbc81d0d6996f2aa163b941b2fa4d7027f022df028",
+      "detections": 11,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round3",
+      "condition": "k1",
+      "sample": "19:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round3\\selected_3c26e1ce8fe6e31e04a45ba88d32e64b34acc13f7eef59fd503f736e7477bf44_4e754ff74522.joblib",
+      "sha256": "ae0715454d4552bac9daf8bbc81d0d6996f2aa163b941b2fa4d7027f022df028",
+      "detections": 18,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round3",
+      "condition": "k1",
+      "sample": "21:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round3\\selected_3c26e1ce8fe6e31e04a45ba88d32e64b34acc13f7eef59fd503f736e7477bf44_4e754ff74522.joblib",
+      "sha256": "ae0715454d4552bac9daf8bbc81d0d6996f2aa163b941b2fa4d7027f022df028",
+      "detections": 13,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round3",
+      "condition": "k1",
+      "sample": "22:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round3\\selected_3c26e1ce8fe6e31e04a45ba88d32e64b34acc13f7eef59fd503f736e7477bf44_4e754ff74522.joblib",
+      "sha256": "ae0715454d4552bac9daf8bbc81d0d6996f2aa163b941b2fa4d7027f022df028",
+      "detections": 12,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round3",
+      "condition": "k1",
+      "sample": "23:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round3\\selected_3c26e1ce8fe6e31e04a45ba88d32e64b34acc13f7eef59fd503f736e7477bf44_4e754ff74522.joblib",
+      "sha256": "ae0715454d4552bac9daf8bbc81d0d6996f2aa163b941b2fa4d7027f022df028",
+      "detections": 5,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round3",
+      "condition": "k1",
+      "sample": "35:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round3\\selected_3c26e1ce8fe6e31e04a45ba88d32e64b34acc13f7eef59fd503f736e7477bf44_4e754ff74522.joblib",
+      "sha256": "ae0715454d4552bac9daf8bbc81d0d6996f2aa163b941b2fa4d7027f022df028",
+      "detections": 24,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round3",
+      "condition": "k1",
+      "sample": "36:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round3\\selected_3c26e1ce8fe6e31e04a45ba88d32e64b34acc13f7eef59fd503f736e7477bf44_4e754ff74522.joblib",
+      "sha256": "ae0715454d4552bac9daf8bbc81d0d6996f2aa163b941b2fa4d7027f022df028",
+      "detections": 32,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round3",
+      "condition": "k1",
+      "sample": "60:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round3\\selected_3c26e1ce8fe6e31e04a45ba88d32e64b34acc13f7eef59fd503f736e7477bf44_4e754ff74522.joblib",
+      "sha256": "ae0715454d4552bac9daf8bbc81d0d6996f2aa163b941b2fa4d7027f022df028",
+      "detections": 11,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round3",
+      "condition": "r2c01",
+      "sample": "11:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round3\\selected_6f836b290d5d2cb0c61a2c3388ff6d70399d3dcb420a01b92cd197d32d534c4d_a1fcd6467153.joblib",
+      "sha256": "07ee67ef8268f3e72b8cba75052b6cb06aed0593f7cb730b1d1c597087a4acb3",
+      "detections": 42,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round3",
+      "condition": "r2c01",
+      "sample": "15:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round3\\selected_6f836b290d5d2cb0c61a2c3388ff6d70399d3dcb420a01b92cd197d32d534c4d_a1fcd6467153.joblib",
+      "sha256": "07ee67ef8268f3e72b8cba75052b6cb06aed0593f7cb730b1d1c597087a4acb3",
+      "detections": 13,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round3",
+      "condition": "r2c01",
+      "sample": "19:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round3\\selected_6f836b290d5d2cb0c61a2c3388ff6d70399d3dcb420a01b92cd197d32d534c4d_a1fcd6467153.joblib",
+      "sha256": "07ee67ef8268f3e72b8cba75052b6cb06aed0593f7cb730b1d1c597087a4acb3",
+      "detections": 22,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round3",
+      "condition": "r2c01",
+      "sample": "21:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round3\\selected_6f836b290d5d2cb0c61a2c3388ff6d70399d3dcb420a01b92cd197d32d534c4d_a1fcd6467153.joblib",
+      "sha256": "07ee67ef8268f3e72b8cba75052b6cb06aed0593f7cb730b1d1c597087a4acb3",
+      "detections": 19,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round3",
+      "condition": "r2c01",
+      "sample": "22:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round3\\selected_6f836b290d5d2cb0c61a2c3388ff6d70399d3dcb420a01b92cd197d32d534c4d_a1fcd6467153.joblib",
+      "sha256": "07ee67ef8268f3e72b8cba75052b6cb06aed0593f7cb730b1d1c597087a4acb3",
+      "detections": 12,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round3",
+      "condition": "r2c01",
+      "sample": "23:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round3\\selected_6f836b290d5d2cb0c61a2c3388ff6d70399d3dcb420a01b92cd197d32d534c4d_a1fcd6467153.joblib",
+      "sha256": "07ee67ef8268f3e72b8cba75052b6cb06aed0593f7cb730b1d1c597087a4acb3",
+      "detections": 7,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round3",
+      "condition": "r2c01",
+      "sample": "35:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round3\\selected_6f836b290d5d2cb0c61a2c3388ff6d70399d3dcb420a01b92cd197d32d534c4d_a1fcd6467153.joblib",
+      "sha256": "07ee67ef8268f3e72b8cba75052b6cb06aed0593f7cb730b1d1c597087a4acb3",
+      "detections": 27,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round3",
+      "condition": "r2c01",
+      "sample": "36:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round3\\selected_6f836b290d5d2cb0c61a2c3388ff6d70399d3dcb420a01b92cd197d32d534c4d_a1fcd6467153.joblib",
+      "sha256": "07ee67ef8268f3e72b8cba75052b6cb06aed0593f7cb730b1d1c597087a4acb3",
+      "detections": 44,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round3",
+      "condition": "r2c01",
+      "sample": "60:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round3\\selected_6f836b290d5d2cb0c61a2c3388ff6d70399d3dcb420a01b92cd197d32d534c4d_a1fcd6467153.joblib",
+      "sha256": "07ee67ef8268f3e72b8cba75052b6cb06aed0593f7cb730b1d1c597087a4acb3",
+      "detections": 12,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round3",
+      "condition": "r2c03",
+      "sample": "11:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round3\\selected_4ef456d26976ded374273ec3eabff4ad49b18d9e8824b369a22f15cdea92537e_7006303e8afb.joblib",
+      "sha256": "ee5508a2b9b908d3d6b2ca4fd5e5a4031020289ab60438e80a58e185f5de7ae5",
+      "detections": 46,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round3",
+      "condition": "r2c03",
+      "sample": "15:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round3\\selected_4ef456d26976ded374273ec3eabff4ad49b18d9e8824b369a22f15cdea92537e_7006303e8afb.joblib",
+      "sha256": "ee5508a2b9b908d3d6b2ca4fd5e5a4031020289ab60438e80a58e185f5de7ae5",
+      "detections": 13,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round3",
+      "condition": "r2c03",
+      "sample": "19:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round3\\selected_4ef456d26976ded374273ec3eabff4ad49b18d9e8824b369a22f15cdea92537e_7006303e8afb.joblib",
+      "sha256": "ee5508a2b9b908d3d6b2ca4fd5e5a4031020289ab60438e80a58e185f5de7ae5",
+      "detections": 28,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round3",
+      "condition": "r2c03",
+      "sample": "21:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round3\\selected_4ef456d26976ded374273ec3eabff4ad49b18d9e8824b369a22f15cdea92537e_7006303e8afb.joblib",
+      "sha256": "ee5508a2b9b908d3d6b2ca4fd5e5a4031020289ab60438e80a58e185f5de7ae5",
+      "detections": 18,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round3",
+      "condition": "r2c03",
+      "sample": "22:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round3\\selected_4ef456d26976ded374273ec3eabff4ad49b18d9e8824b369a22f15cdea92537e_7006303e8afb.joblib",
+      "sha256": "ee5508a2b9b908d3d6b2ca4fd5e5a4031020289ab60438e80a58e185f5de7ae5",
+      "detections": 14,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round3",
+      "condition": "r2c03",
+      "sample": "23:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round3\\selected_4ef456d26976ded374273ec3eabff4ad49b18d9e8824b369a22f15cdea92537e_7006303e8afb.joblib",
+      "sha256": "ee5508a2b9b908d3d6b2ca4fd5e5a4031020289ab60438e80a58e185f5de7ae5",
+      "detections": 7,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round3",
+      "condition": "r2c03",
+      "sample": "35:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round3\\selected_4ef456d26976ded374273ec3eabff4ad49b18d9e8824b369a22f15cdea92537e_7006303e8afb.joblib",
+      "sha256": "ee5508a2b9b908d3d6b2ca4fd5e5a4031020289ab60438e80a58e185f5de7ae5",
+      "detections": 29,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round3",
+      "condition": "r2c03",
+      "sample": "36:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round3\\selected_4ef456d26976ded374273ec3eabff4ad49b18d9e8824b369a22f15cdea92537e_7006303e8afb.joblib",
+      "sha256": "ee5508a2b9b908d3d6b2ca4fd5e5a4031020289ab60438e80a58e185f5de7ae5",
+      "detections": 45,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round3",
+      "condition": "r2c03",
+      "sample": "60:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round3\\selected_4ef456d26976ded374273ec3eabff4ad49b18d9e8824b369a22f15cdea92537e_7006303e8afb.joblib",
+      "sha256": "ee5508a2b9b908d3d6b2ca4fd5e5a4031020289ab60438e80a58e185f5de7ae5",
+      "detections": 12,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round3",
+      "condition": "r2c04",
+      "sample": "11:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round3\\selected_02ba236b5bb60e6a89aa40bc02cf69212036285d4057583f3bfb0efe44fa9d10_3b7d6a45f131.joblib",
+      "sha256": "1771329cbd24ef5b52ef86878faa1df4dba7c376945c494fd00730fd2f4db8a3",
+      "detections": 46,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round3",
+      "condition": "r2c04",
+      "sample": "15:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round3\\selected_02ba236b5bb60e6a89aa40bc02cf69212036285d4057583f3bfb0efe44fa9d10_3b7d6a45f131.joblib",
+      "sha256": "1771329cbd24ef5b52ef86878faa1df4dba7c376945c494fd00730fd2f4db8a3",
+      "detections": 15,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round3",
+      "condition": "r2c04",
+      "sample": "19:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round3\\selected_02ba236b5bb60e6a89aa40bc02cf69212036285d4057583f3bfb0efe44fa9d10_3b7d6a45f131.joblib",
+      "sha256": "1771329cbd24ef5b52ef86878faa1df4dba7c376945c494fd00730fd2f4db8a3",
+      "detections": 24,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round3",
+      "condition": "r2c04",
+      "sample": "21:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round3\\selected_02ba236b5bb60e6a89aa40bc02cf69212036285d4057583f3bfb0efe44fa9d10_3b7d6a45f131.joblib",
+      "sha256": "1771329cbd24ef5b52ef86878faa1df4dba7c376945c494fd00730fd2f4db8a3",
+      "detections": 18,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round3",
+      "condition": "r2c04",
+      "sample": "22:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round3\\selected_02ba236b5bb60e6a89aa40bc02cf69212036285d4057583f3bfb0efe44fa9d10_3b7d6a45f131.joblib",
+      "sha256": "1771329cbd24ef5b52ef86878faa1df4dba7c376945c494fd00730fd2f4db8a3",
+      "detections": 13,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round3",
+      "condition": "r2c04",
+      "sample": "23:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round3\\selected_02ba236b5bb60e6a89aa40bc02cf69212036285d4057583f3bfb0efe44fa9d10_3b7d6a45f131.joblib",
+      "sha256": "1771329cbd24ef5b52ef86878faa1df4dba7c376945c494fd00730fd2f4db8a3",
+      "detections": 6,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round3",
+      "condition": "r2c04",
+      "sample": "35:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round3\\selected_02ba236b5bb60e6a89aa40bc02cf69212036285d4057583f3bfb0efe44fa9d10_3b7d6a45f131.joblib",
+      "sha256": "1771329cbd24ef5b52ef86878faa1df4dba7c376945c494fd00730fd2f4db8a3",
+      "detections": 27,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round3",
+      "condition": "r2c04",
+      "sample": "36:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round3\\selected_02ba236b5bb60e6a89aa40bc02cf69212036285d4057583f3bfb0efe44fa9d10_3b7d6a45f131.joblib",
+      "sha256": "1771329cbd24ef5b52ef86878faa1df4dba7c376945c494fd00730fd2f4db8a3",
+      "detections": 46,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round3",
+      "condition": "r2c04",
+      "sample": "60:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round3\\selected_02ba236b5bb60e6a89aa40bc02cf69212036285d4057583f3bfb0efe44fa9d10_3b7d6a45f131.joblib",
+      "sha256": "1771329cbd24ef5b52ef86878faa1df4dba7c376945c494fd00730fd2f4db8a3",
+      "detections": 12,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "k1",
+      "sample": "11:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_2236d104a8050f6de5a0a99e8e62397c7c38ace2da225e50de1c44c20c0c7596_8399b28719b2.joblib",
+      "sha256": "72faa95333c98df1c0472bcbd335e568f837a914f7d45efb775a9b84baf4bfb5",
+      "detections": 23,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "k1",
+      "sample": "15:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_2236d104a8050f6de5a0a99e8e62397c7c38ace2da225e50de1c44c20c0c7596_8399b28719b2.joblib",
+      "sha256": "72faa95333c98df1c0472bcbd335e568f837a914f7d45efb775a9b84baf4bfb5",
+      "detections": 10,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "k1",
+      "sample": "19:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_2236d104a8050f6de5a0a99e8e62397c7c38ace2da225e50de1c44c20c0c7596_8399b28719b2.joblib",
+      "sha256": "72faa95333c98df1c0472bcbd335e568f837a914f7d45efb775a9b84baf4bfb5",
+      "detections": 14,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "k1",
+      "sample": "21:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_2236d104a8050f6de5a0a99e8e62397c7c38ace2da225e50de1c44c20c0c7596_8399b28719b2.joblib",
+      "sha256": "72faa95333c98df1c0472bcbd335e568f837a914f7d45efb775a9b84baf4bfb5",
+      "detections": 13,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "k1",
+      "sample": "22:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_2236d104a8050f6de5a0a99e8e62397c7c38ace2da225e50de1c44c20c0c7596_8399b28719b2.joblib",
+      "sha256": "72faa95333c98df1c0472bcbd335e568f837a914f7d45efb775a9b84baf4bfb5",
+      "detections": 12,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "k1",
+      "sample": "23:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_2236d104a8050f6de5a0a99e8e62397c7c38ace2da225e50de1c44c20c0c7596_8399b28719b2.joblib",
+      "sha256": "72faa95333c98df1c0472bcbd335e568f837a914f7d45efb775a9b84baf4bfb5",
+      "detections": 5,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "k1",
+      "sample": "35:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_2236d104a8050f6de5a0a99e8e62397c7c38ace2da225e50de1c44c20c0c7596_8399b28719b2.joblib",
+      "sha256": "72faa95333c98df1c0472bcbd335e568f837a914f7d45efb775a9b84baf4bfb5",
+      "detections": 21,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "k1",
+      "sample": "36:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_2236d104a8050f6de5a0a99e8e62397c7c38ace2da225e50de1c44c20c0c7596_8399b28719b2.joblib",
+      "sha256": "72faa95333c98df1c0472bcbd335e568f837a914f7d45efb775a9b84baf4bfb5",
+      "detections": 32,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "k1",
+      "sample": "60:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_2236d104a8050f6de5a0a99e8e62397c7c38ace2da225e50de1c44c20c0c7596_8399b28719b2.joblib",
+      "sha256": "72faa95333c98df1c0472bcbd335e568f837a914f7d45efb775a9b84baf4bfb5",
+      "detections": 12,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "r4c01",
+      "sample": "11:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_78de07354ca9a3dfc7517cc95950c8a55b692752e036d8c9672c17d820db1a3c_922cc931a187.joblib",
+      "sha256": "3c7ca400bd75b645e6a8d6886e7d4a7e35e55472ffbfb1ab6193244470b160ba",
+      "detections": 23,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "r4c01",
+      "sample": "15:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_78de07354ca9a3dfc7517cc95950c8a55b692752e036d8c9672c17d820db1a3c_922cc931a187.joblib",
+      "sha256": "3c7ca400bd75b645e6a8d6886e7d4a7e35e55472ffbfb1ab6193244470b160ba",
+      "detections": 11,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "r4c01",
+      "sample": "19:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_78de07354ca9a3dfc7517cc95950c8a55b692752e036d8c9672c17d820db1a3c_922cc931a187.joblib",
+      "sha256": "3c7ca400bd75b645e6a8d6886e7d4a7e35e55472ffbfb1ab6193244470b160ba",
+      "detections": 14,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "r4c01",
+      "sample": "21:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_78de07354ca9a3dfc7517cc95950c8a55b692752e036d8c9672c17d820db1a3c_922cc931a187.joblib",
+      "sha256": "3c7ca400bd75b645e6a8d6886e7d4a7e35e55472ffbfb1ab6193244470b160ba",
+      "detections": 13,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "r4c01",
+      "sample": "22:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_78de07354ca9a3dfc7517cc95950c8a55b692752e036d8c9672c17d820db1a3c_922cc931a187.joblib",
+      "sha256": "3c7ca400bd75b645e6a8d6886e7d4a7e35e55472ffbfb1ab6193244470b160ba",
+      "detections": 12,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "r4c01",
+      "sample": "23:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_78de07354ca9a3dfc7517cc95950c8a55b692752e036d8c9672c17d820db1a3c_922cc931a187.joblib",
+      "sha256": "3c7ca400bd75b645e6a8d6886e7d4a7e35e55472ffbfb1ab6193244470b160ba",
+      "detections": 5,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "r4c01",
+      "sample": "35:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_78de07354ca9a3dfc7517cc95950c8a55b692752e036d8c9672c17d820db1a3c_922cc931a187.joblib",
+      "sha256": "3c7ca400bd75b645e6a8d6886e7d4a7e35e55472ffbfb1ab6193244470b160ba",
+      "detections": 22,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "r4c01",
+      "sample": "36:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_78de07354ca9a3dfc7517cc95950c8a55b692752e036d8c9672c17d820db1a3c_922cc931a187.joblib",
+      "sha256": "3c7ca400bd75b645e6a8d6886e7d4a7e35e55472ffbfb1ab6193244470b160ba",
+      "detections": 32,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "r4c01",
+      "sample": "60:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_78de07354ca9a3dfc7517cc95950c8a55b692752e036d8c9672c17d820db1a3c_922cc931a187.joblib",
+      "sha256": "3c7ca400bd75b645e6a8d6886e7d4a7e35e55472ffbfb1ab6193244470b160ba",
+      "detections": 12,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "r4c02",
+      "sample": "11:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_c3d21768d9255521ddb567110a571f6ce620b17cf673b39ae03feb6310db3850_cff0fdd76f3d.joblib",
+      "sha256": "6b6715bc601f2763ee43696ae3489acd4f7008b253db4281de89ad4f1f2bd664",
+      "detections": 30,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "r4c02",
+      "sample": "15:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_c3d21768d9255521ddb567110a571f6ce620b17cf673b39ae03feb6310db3850_cff0fdd76f3d.joblib",
+      "sha256": "6b6715bc601f2763ee43696ae3489acd4f7008b253db4281de89ad4f1f2bd664",
+      "detections": 12,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "r4c02",
+      "sample": "19:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_c3d21768d9255521ddb567110a571f6ce620b17cf673b39ae03feb6310db3850_cff0fdd76f3d.joblib",
+      "sha256": "6b6715bc601f2763ee43696ae3489acd4f7008b253db4281de89ad4f1f2bd664",
+      "detections": 16,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "r4c02",
+      "sample": "21:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_c3d21768d9255521ddb567110a571f6ce620b17cf673b39ae03feb6310db3850_cff0fdd76f3d.joblib",
+      "sha256": "6b6715bc601f2763ee43696ae3489acd4f7008b253db4281de89ad4f1f2bd664",
+      "detections": 16,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "r4c02",
+      "sample": "22:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_c3d21768d9255521ddb567110a571f6ce620b17cf673b39ae03feb6310db3850_cff0fdd76f3d.joblib",
+      "sha256": "6b6715bc601f2763ee43696ae3489acd4f7008b253db4281de89ad4f1f2bd664",
+      "detections": 12,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "r4c02",
+      "sample": "23:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_c3d21768d9255521ddb567110a571f6ce620b17cf673b39ae03feb6310db3850_cff0fdd76f3d.joblib",
+      "sha256": "6b6715bc601f2763ee43696ae3489acd4f7008b253db4281de89ad4f1f2bd664",
+      "detections": 5,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "r4c02",
+      "sample": "35:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_c3d21768d9255521ddb567110a571f6ce620b17cf673b39ae03feb6310db3850_cff0fdd76f3d.joblib",
+      "sha256": "6b6715bc601f2763ee43696ae3489acd4f7008b253db4281de89ad4f1f2bd664",
+      "detections": 22,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "r4c02",
+      "sample": "36:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_c3d21768d9255521ddb567110a571f6ce620b17cf673b39ae03feb6310db3850_cff0fdd76f3d.joblib",
+      "sha256": "6b6715bc601f2763ee43696ae3489acd4f7008b253db4281de89ad4f1f2bd664",
+      "detections": 34,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "r4c02",
+      "sample": "60:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_c3d21768d9255521ddb567110a571f6ce620b17cf673b39ae03feb6310db3850_cff0fdd76f3d.joblib",
+      "sha256": "6b6715bc601f2763ee43696ae3489acd4f7008b253db4281de89ad4f1f2bd664",
+      "detections": 12,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "r4c03",
+      "sample": "11:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_6b6fedcc6ab84462a7c6b066534e26ad0ad4be52d0166790112853e936ea2cb9_cbd1a69c92e3.joblib",
+      "sha256": "6a81f978f558b9674b711f868e7d08f308db75d1e5195d06f3f0bb06078a6e64",
+      "detections": 27,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "r4c03",
+      "sample": "15:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_6b6fedcc6ab84462a7c6b066534e26ad0ad4be52d0166790112853e936ea2cb9_cbd1a69c92e3.joblib",
+      "sha256": "6a81f978f558b9674b711f868e7d08f308db75d1e5195d06f3f0bb06078a6e64",
+      "detections": 12,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "r4c03",
+      "sample": "19:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_6b6fedcc6ab84462a7c6b066534e26ad0ad4be52d0166790112853e936ea2cb9_cbd1a69c92e3.joblib",
+      "sha256": "6a81f978f558b9674b711f868e7d08f308db75d1e5195d06f3f0bb06078a6e64",
+      "detections": 14,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "r4c03",
+      "sample": "21:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_6b6fedcc6ab84462a7c6b066534e26ad0ad4be52d0166790112853e936ea2cb9_cbd1a69c92e3.joblib",
+      "sha256": "6a81f978f558b9674b711f868e7d08f308db75d1e5195d06f3f0bb06078a6e64",
+      "detections": 16,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "r4c03",
+      "sample": "22:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_6b6fedcc6ab84462a7c6b066534e26ad0ad4be52d0166790112853e936ea2cb9_cbd1a69c92e3.joblib",
+      "sha256": "6a81f978f558b9674b711f868e7d08f308db75d1e5195d06f3f0bb06078a6e64",
+      "detections": 12,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "r4c03",
+      "sample": "23:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_6b6fedcc6ab84462a7c6b066534e26ad0ad4be52d0166790112853e936ea2cb9_cbd1a69c92e3.joblib",
+      "sha256": "6a81f978f558b9674b711f868e7d08f308db75d1e5195d06f3f0bb06078a6e64",
+      "detections": 5,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "r4c03",
+      "sample": "35:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_6b6fedcc6ab84462a7c6b066534e26ad0ad4be52d0166790112853e936ea2cb9_cbd1a69c92e3.joblib",
+      "sha256": "6a81f978f558b9674b711f868e7d08f308db75d1e5195d06f3f0bb06078a6e64",
+      "detections": 22,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "r4c03",
+      "sample": "36:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_6b6fedcc6ab84462a7c6b066534e26ad0ad4be52d0166790112853e936ea2cb9_cbd1a69c92e3.joblib",
+      "sha256": "6a81f978f558b9674b711f868e7d08f308db75d1e5195d06f3f0bb06078a6e64",
+      "detections": 35,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "r4c03",
+      "sample": "60:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_6b6fedcc6ab84462a7c6b066534e26ad0ad4be52d0166790112853e936ea2cb9_cbd1a69c92e3.joblib",
+      "sha256": "6a81f978f558b9674b711f868e7d08f308db75d1e5195d06f3f0bb06078a6e64",
+      "detections": 12,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "r4c04",
+      "sample": "11:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_7a4e7dcf461402c30ab7551087e773dc369e3778f65c46e0abf91e716eb4b530_e69c28e08ebf.joblib",
+      "sha256": "bcf637b1cf4e85217db55096486f8ba266e251790f4ea721e7afafb9646e9534",
+      "detections": 47,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "r4c04",
+      "sample": "15:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_7a4e7dcf461402c30ab7551087e773dc369e3778f65c46e0abf91e716eb4b530_e69c28e08ebf.joblib",
+      "sha256": "bcf637b1cf4e85217db55096486f8ba266e251790f4ea721e7afafb9646e9534",
+      "detections": 18,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "r4c04",
+      "sample": "19:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_7a4e7dcf461402c30ab7551087e773dc369e3778f65c46e0abf91e716eb4b530_e69c28e08ebf.joblib",
+      "sha256": "bcf637b1cf4e85217db55096486f8ba266e251790f4ea721e7afafb9646e9534",
+      "detections": 24,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "r4c04",
+      "sample": "21:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_7a4e7dcf461402c30ab7551087e773dc369e3778f65c46e0abf91e716eb4b530_e69c28e08ebf.joblib",
+      "sha256": "bcf637b1cf4e85217db55096486f8ba266e251790f4ea721e7afafb9646e9534",
+      "detections": 28,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "r4c04",
+      "sample": "22:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_7a4e7dcf461402c30ab7551087e773dc369e3778f65c46e0abf91e716eb4b530_e69c28e08ebf.joblib",
+      "sha256": "bcf637b1cf4e85217db55096486f8ba266e251790f4ea721e7afafb9646e9534",
+      "detections": 22,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "r4c04",
+      "sample": "23:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_7a4e7dcf461402c30ab7551087e773dc369e3778f65c46e0abf91e716eb4b530_e69c28e08ebf.joblib",
+      "sha256": "bcf637b1cf4e85217db55096486f8ba266e251790f4ea721e7afafb9646e9534",
+      "detections": 9,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "r4c04",
+      "sample": "35:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_7a4e7dcf461402c30ab7551087e773dc369e3778f65c46e0abf91e716eb4b530_e69c28e08ebf.joblib",
+      "sha256": "bcf637b1cf4e85217db55096486f8ba266e251790f4ea721e7afafb9646e9534",
+      "detections": 32,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "r4c04",
+      "sample": "36:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_7a4e7dcf461402c30ab7551087e773dc369e3778f65c46e0abf91e716eb4b530_e69c28e08ebf.joblib",
+      "sha256": "bcf637b1cf4e85217db55096486f8ba266e251790f4ea721e7afafb9646e9534",
+      "detections": 51,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "r4c04",
+      "sample": "60:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_7a4e7dcf461402c30ab7551087e773dc369e3778f65c46e0abf91e716eb4b530_e69c28e08ebf.joblib",
+      "sha256": "bcf637b1cf4e85217db55096486f8ba266e251790f4ea721e7afafb9646e9534",
+      "detections": 24,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "r4c05",
+      "sample": "11:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_27a6ed15c3f304e5dc4dbec6266b20f90bb9303a5a9abe24eca1773bb30b865f_84973a62c747.joblib",
+      "sha256": "893e82568c7114882300f386be9b21f928aa2d2eb721cd27a2ad4ab97046a515",
+      "detections": 45,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "r4c05",
+      "sample": "15:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_27a6ed15c3f304e5dc4dbec6266b20f90bb9303a5a9abe24eca1773bb30b865f_84973a62c747.joblib",
+      "sha256": "893e82568c7114882300f386be9b21f928aa2d2eb721cd27a2ad4ab97046a515",
+      "detections": 18,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "r4c05",
+      "sample": "19:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_27a6ed15c3f304e5dc4dbec6266b20f90bb9303a5a9abe24eca1773bb30b865f_84973a62c747.joblib",
+      "sha256": "893e82568c7114882300f386be9b21f928aa2d2eb721cd27a2ad4ab97046a515",
+      "detections": 23,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "r4c05",
+      "sample": "21:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_27a6ed15c3f304e5dc4dbec6266b20f90bb9303a5a9abe24eca1773bb30b865f_84973a62c747.joblib",
+      "sha256": "893e82568c7114882300f386be9b21f928aa2d2eb721cd27a2ad4ab97046a515",
+      "detections": 27,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "r4c05",
+      "sample": "22:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_27a6ed15c3f304e5dc4dbec6266b20f90bb9303a5a9abe24eca1773bb30b865f_84973a62c747.joblib",
+      "sha256": "893e82568c7114882300f386be9b21f928aa2d2eb721cd27a2ad4ab97046a515",
+      "detections": 22,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "r4c05",
+      "sample": "23:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_27a6ed15c3f304e5dc4dbec6266b20f90bb9303a5a9abe24eca1773bb30b865f_84973a62c747.joblib",
+      "sha256": "893e82568c7114882300f386be9b21f928aa2d2eb721cd27a2ad4ab97046a515",
+      "detections": 9,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "r4c05",
+      "sample": "35:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_27a6ed15c3f304e5dc4dbec6266b20f90bb9303a5a9abe24eca1773bb30b865f_84973a62c747.joblib",
+      "sha256": "893e82568c7114882300f386be9b21f928aa2d2eb721cd27a2ad4ab97046a515",
+      "detections": 32,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "r4c05",
+      "sample": "36:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_27a6ed15c3f304e5dc4dbec6266b20f90bb9303a5a9abe24eca1773bb30b865f_84973a62c747.joblib",
+      "sha256": "893e82568c7114882300f386be9b21f928aa2d2eb721cd27a2ad4ab97046a515",
+      "detections": 50,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "r4c05",
+      "sample": "60:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_27a6ed15c3f304e5dc4dbec6266b20f90bb9303a5a9abe24eca1773bb30b865f_84973a62c747.joblib",
+      "sha256": "893e82568c7114882300f386be9b21f928aa2d2eb721cd27a2ad4ab97046a515",
+      "detections": 24,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "r4c06",
+      "sample": "11:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_e2dfc8032b83e94a4b995a9430c4def54f899c62bf363522477cc019078d4e24_36063d4c6b05.joblib",
+      "sha256": "20e55b4d94b25c56ec1c6fd66cc8baeaf61e85c1513c27c0aa87111fd29d4b3a",
+      "detections": 49,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "r4c06",
+      "sample": "15:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_e2dfc8032b83e94a4b995a9430c4def54f899c62bf363522477cc019078d4e24_36063d4c6b05.joblib",
+      "sha256": "20e55b4d94b25c56ec1c6fd66cc8baeaf61e85c1513c27c0aa87111fd29d4b3a",
+      "detections": 19,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "r4c06",
+      "sample": "19:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_e2dfc8032b83e94a4b995a9430c4def54f899c62bf363522477cc019078d4e24_36063d4c6b05.joblib",
+      "sha256": "20e55b4d94b25c56ec1c6fd66cc8baeaf61e85c1513c27c0aa87111fd29d4b3a",
+      "detections": 22,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "r4c06",
+      "sample": "21:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_e2dfc8032b83e94a4b995a9430c4def54f899c62bf363522477cc019078d4e24_36063d4c6b05.joblib",
+      "sha256": "20e55b4d94b25c56ec1c6fd66cc8baeaf61e85c1513c27c0aa87111fd29d4b3a",
+      "detections": 28,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "r4c06",
+      "sample": "22:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_e2dfc8032b83e94a4b995a9430c4def54f899c62bf363522477cc019078d4e24_36063d4c6b05.joblib",
+      "sha256": "20e55b4d94b25c56ec1c6fd66cc8baeaf61e85c1513c27c0aa87111fd29d4b3a",
+      "detections": 24,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "r4c06",
+      "sample": "23:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_e2dfc8032b83e94a4b995a9430c4def54f899c62bf363522477cc019078d4e24_36063d4c6b05.joblib",
+      "sha256": "20e55b4d94b25c56ec1c6fd66cc8baeaf61e85c1513c27c0aa87111fd29d4b3a",
+      "detections": 8,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "r4c06",
+      "sample": "35:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_e2dfc8032b83e94a4b995a9430c4def54f899c62bf363522477cc019078d4e24_36063d4c6b05.joblib",
+      "sha256": "20e55b4d94b25c56ec1c6fd66cc8baeaf61e85c1513c27c0aa87111fd29d4b3a",
+      "detections": 31,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "r4c06",
+      "sample": "36:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_e2dfc8032b83e94a4b995a9430c4def54f899c62bf363522477cc019078d4e24_36063d4c6b05.joblib",
+      "sha256": "20e55b4d94b25c56ec1c6fd66cc8baeaf61e85c1513c27c0aa87111fd29d4b3a",
+      "detections": 50,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "r4c06",
+      "sample": "60:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_e2dfc8032b83e94a4b995a9430c4def54f899c62bf363522477cc019078d4e24_36063d4c6b05.joblib",
+      "sha256": "20e55b4d94b25c56ec1c6fd66cc8baeaf61e85c1513c27c0aa87111fd29d4b3a",
+      "detections": 24,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "r4c07",
+      "sample": "11:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_6d82e1ee704f6b67d33a93f3e5d158cf061b8454ccb691b10606efae45992796_af4f42096046.joblib",
+      "sha256": "c9b76c8499ed15583a6242b083010b755c88d57f6bba475feb068b299a99cc76",
+      "detections": 46,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "r4c07",
+      "sample": "15:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_6d82e1ee704f6b67d33a93f3e5d158cf061b8454ccb691b10606efae45992796_af4f42096046.joblib",
+      "sha256": "c9b76c8499ed15583a6242b083010b755c88d57f6bba475feb068b299a99cc76",
+      "detections": 17,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "r4c07",
+      "sample": "19:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_6d82e1ee704f6b67d33a93f3e5d158cf061b8454ccb691b10606efae45992796_af4f42096046.joblib",
+      "sha256": "c9b76c8499ed15583a6242b083010b755c88d57f6bba475feb068b299a99cc76",
+      "detections": 19,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "r4c07",
+      "sample": "21:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_6d82e1ee704f6b67d33a93f3e5d158cf061b8454ccb691b10606efae45992796_af4f42096046.joblib",
+      "sha256": "c9b76c8499ed15583a6242b083010b755c88d57f6bba475feb068b299a99cc76",
+      "detections": 27,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "r4c07",
+      "sample": "22:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_6d82e1ee704f6b67d33a93f3e5d158cf061b8454ccb691b10606efae45992796_af4f42096046.joblib",
+      "sha256": "c9b76c8499ed15583a6242b083010b755c88d57f6bba475feb068b299a99cc76",
+      "detections": 24,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "r4c07",
+      "sample": "23:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_6d82e1ee704f6b67d33a93f3e5d158cf061b8454ccb691b10606efae45992796_af4f42096046.joblib",
+      "sha256": "c9b76c8499ed15583a6242b083010b755c88d57f6bba475feb068b299a99cc76",
+      "detections": 8,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "r4c07",
+      "sample": "35:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_6d82e1ee704f6b67d33a93f3e5d158cf061b8454ccb691b10606efae45992796_af4f42096046.joblib",
+      "sha256": "c9b76c8499ed15583a6242b083010b755c88d57f6bba475feb068b299a99cc76",
+      "detections": 29,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "r4c07",
+      "sample": "36:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_6d82e1ee704f6b67d33a93f3e5d158cf061b8454ccb691b10606efae45992796_af4f42096046.joblib",
+      "sha256": "c9b76c8499ed15583a6242b083010b755c88d57f6bba475feb068b299a99cc76",
+      "detections": 46,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "limiarizacao_hibrido/round4",
+      "condition": "r4c07",
+      "sample": "60:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\limiarizacao\\pequenos\\cycle_20261019\\round4\\selected_6d82e1ee704f6b67d33a93f3e5d158cf061b8454ccb691b10606efae45992796_af4f42096046.joblib",
+      "sha256": "c9b76c8499ed15583a6242b083010b755c88d57f6bba475feb068b299a99cc76",
+      "detections": 23,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "k1",
+      "sample": "11:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_bda91b403089b14c86d51a9073a6c3251cd4428ad5229e2a7422620880880318_2902a85dac7d.joblib",
+      "sha256": "648da2f65546406b18d1796eee8594eaf23dc9f66da2694a3c44537623b32257",
+      "detections": 41,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "k1",
+      "sample": "15:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_bda91b403089b14c86d51a9073a6c3251cd4428ad5229e2a7422620880880318_2902a85dac7d.joblib",
+      "sha256": "648da2f65546406b18d1796eee8594eaf23dc9f66da2694a3c44537623b32257",
+      "detections": 16,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "k1",
+      "sample": "19:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_bda91b403089b14c86d51a9073a6c3251cd4428ad5229e2a7422620880880318_2902a85dac7d.joblib",
+      "sha256": "648da2f65546406b18d1796eee8594eaf23dc9f66da2694a3c44537623b32257",
+      "detections": 26,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "k1",
+      "sample": "21:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_bda91b403089b14c86d51a9073a6c3251cd4428ad5229e2a7422620880880318_2902a85dac7d.joblib",
+      "sha256": "648da2f65546406b18d1796eee8594eaf23dc9f66da2694a3c44537623b32257",
+      "detections": 20,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "k1",
+      "sample": "22:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_bda91b403089b14c86d51a9073a6c3251cd4428ad5229e2a7422620880880318_2902a85dac7d.joblib",
+      "sha256": "648da2f65546406b18d1796eee8594eaf23dc9f66da2694a3c44537623b32257",
+      "detections": 12,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "k1",
+      "sample": "23:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_bda91b403089b14c86d51a9073a6c3251cd4428ad5229e2a7422620880880318_2902a85dac7d.joblib",
+      "sha256": "648da2f65546406b18d1796eee8594eaf23dc9f66da2694a3c44537623b32257",
+      "detections": 6,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "k1",
+      "sample": "35:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_bda91b403089b14c86d51a9073a6c3251cd4428ad5229e2a7422620880880318_2902a85dac7d.joblib",
+      "sha256": "648da2f65546406b18d1796eee8594eaf23dc9f66da2694a3c44537623b32257",
+      "detections": 26,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "k1",
+      "sample": "36:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_bda91b403089b14c86d51a9073a6c3251cd4428ad5229e2a7422620880880318_2902a85dac7d.joblib",
+      "sha256": "648da2f65546406b18d1796eee8594eaf23dc9f66da2694a3c44537623b32257",
+      "detections": 43,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "k1",
+      "sample": "60:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_bda91b403089b14c86d51a9073a6c3251cd4428ad5229e2a7422620880880318_2902a85dac7d.joblib",
+      "sha256": "648da2f65546406b18d1796eee8594eaf23dc9f66da2694a3c44537623b32257",
+      "detections": 11,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "r4c01",
+      "sample": "11:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_a45c527ffe0cb3f9a6372c501b662ee6f5dd1c141cb957f8065d10309dc110fb_9c372f2194f3.joblib",
+      "sha256": "a90770a83e1f500f374598a8911adf23378bf800b1c56b4e19a7aad7cc3aa420",
+      "detections": 44,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "r4c01",
+      "sample": "15:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_a45c527ffe0cb3f9a6372c501b662ee6f5dd1c141cb957f8065d10309dc110fb_9c372f2194f3.joblib",
+      "sha256": "a90770a83e1f500f374598a8911adf23378bf800b1c56b4e19a7aad7cc3aa420",
+      "detections": 16,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "r4c01",
+      "sample": "19:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_a45c527ffe0cb3f9a6372c501b662ee6f5dd1c141cb957f8065d10309dc110fb_9c372f2194f3.joblib",
+      "sha256": "a90770a83e1f500f374598a8911adf23378bf800b1c56b4e19a7aad7cc3aa420",
+      "detections": 27,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "r4c01",
+      "sample": "21:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_a45c527ffe0cb3f9a6372c501b662ee6f5dd1c141cb957f8065d10309dc110fb_9c372f2194f3.joblib",
+      "sha256": "a90770a83e1f500f374598a8911adf23378bf800b1c56b4e19a7aad7cc3aa420",
+      "detections": 20,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "r4c01",
+      "sample": "22:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_a45c527ffe0cb3f9a6372c501b662ee6f5dd1c141cb957f8065d10309dc110fb_9c372f2194f3.joblib",
+      "sha256": "a90770a83e1f500f374598a8911adf23378bf800b1c56b4e19a7aad7cc3aa420",
+      "detections": 12,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "r4c01",
+      "sample": "23:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_a45c527ffe0cb3f9a6372c501b662ee6f5dd1c141cb957f8065d10309dc110fb_9c372f2194f3.joblib",
+      "sha256": "a90770a83e1f500f374598a8911adf23378bf800b1c56b4e19a7aad7cc3aa420",
+      "detections": 6,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "r4c01",
+      "sample": "35:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_a45c527ffe0cb3f9a6372c501b662ee6f5dd1c141cb957f8065d10309dc110fb_9c372f2194f3.joblib",
+      "sha256": "a90770a83e1f500f374598a8911adf23378bf800b1c56b4e19a7aad7cc3aa420",
+      "detections": 26,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "r4c01",
+      "sample": "36:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_a45c527ffe0cb3f9a6372c501b662ee6f5dd1c141cb957f8065d10309dc110fb_9c372f2194f3.joblib",
+      "sha256": "a90770a83e1f500f374598a8911adf23378bf800b1c56b4e19a7aad7cc3aa420",
+      "detections": 43,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "r4c01",
+      "sample": "60:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_a45c527ffe0cb3f9a6372c501b662ee6f5dd1c141cb957f8065d10309dc110fb_9c372f2194f3.joblib",
+      "sha256": "a90770a83e1f500f374598a8911adf23378bf800b1c56b4e19a7aad7cc3aa420",
+      "detections": 12,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "r4c02",
+      "sample": "11:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_219bcc1348004963d608ab4feaac0bde6bb7ddf047446494eb2839af54504583_dbcbf2001df9.joblib",
+      "sha256": "90f1bba8e4b5ec0a364180257d70fa213e78b7816755b4abd61e3e27469c79a9",
+      "detections": 46,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "r4c02",
+      "sample": "15:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_219bcc1348004963d608ab4feaac0bde6bb7ddf047446494eb2839af54504583_dbcbf2001df9.joblib",
+      "sha256": "90f1bba8e4b5ec0a364180257d70fa213e78b7816755b4abd61e3e27469c79a9",
+      "detections": 17,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "r4c02",
+      "sample": "19:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_219bcc1348004963d608ab4feaac0bde6bb7ddf047446494eb2839af54504583_dbcbf2001df9.joblib",
+      "sha256": "90f1bba8e4b5ec0a364180257d70fa213e78b7816755b4abd61e3e27469c79a9",
+      "detections": 31,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "r4c02",
+      "sample": "21:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_219bcc1348004963d608ab4feaac0bde6bb7ddf047446494eb2839af54504583_dbcbf2001df9.joblib",
+      "sha256": "90f1bba8e4b5ec0a364180257d70fa213e78b7816755b4abd61e3e27469c79a9",
+      "detections": 24,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "r4c02",
+      "sample": "22:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_219bcc1348004963d608ab4feaac0bde6bb7ddf047446494eb2839af54504583_dbcbf2001df9.joblib",
+      "sha256": "90f1bba8e4b5ec0a364180257d70fa213e78b7816755b4abd61e3e27469c79a9",
+      "detections": 17,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "r4c02",
+      "sample": "23:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_219bcc1348004963d608ab4feaac0bde6bb7ddf047446494eb2839af54504583_dbcbf2001df9.joblib",
+      "sha256": "90f1bba8e4b5ec0a364180257d70fa213e78b7816755b4abd61e3e27469c79a9",
+      "detections": 5,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "r4c02",
+      "sample": "35:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_219bcc1348004963d608ab4feaac0bde6bb7ddf047446494eb2839af54504583_dbcbf2001df9.joblib",
+      "sha256": "90f1bba8e4b5ec0a364180257d70fa213e78b7816755b4abd61e3e27469c79a9",
+      "detections": 29,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "r4c02",
+      "sample": "36:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_219bcc1348004963d608ab4feaac0bde6bb7ddf047446494eb2839af54504583_dbcbf2001df9.joblib",
+      "sha256": "90f1bba8e4b5ec0a364180257d70fa213e78b7816755b4abd61e3e27469c79a9",
+      "detections": 44,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "r4c02",
+      "sample": "60:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_219bcc1348004963d608ab4feaac0bde6bb7ddf047446494eb2839af54504583_dbcbf2001df9.joblib",
+      "sha256": "90f1bba8e4b5ec0a364180257d70fa213e78b7816755b4abd61e3e27469c79a9",
+      "detections": 16,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "r4c03",
+      "sample": "11:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_faca35e40806ca0392ec0bd81e1b30a7c96404eddf801e098ae44d74a65e5d12_ba06b6f28bff.joblib",
+      "sha256": "adfce36015571a660a76a1195550b7313f3bd3f12ae2b49eee7ab3a74b476099",
+      "detections": 45,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "r4c03",
+      "sample": "15:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_faca35e40806ca0392ec0bd81e1b30a7c96404eddf801e098ae44d74a65e5d12_ba06b6f28bff.joblib",
+      "sha256": "adfce36015571a660a76a1195550b7313f3bd3f12ae2b49eee7ab3a74b476099",
+      "detections": 17,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "r4c03",
+      "sample": "19:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_faca35e40806ca0392ec0bd81e1b30a7c96404eddf801e098ae44d74a65e5d12_ba06b6f28bff.joblib",
+      "sha256": "adfce36015571a660a76a1195550b7313f3bd3f12ae2b49eee7ab3a74b476099",
+      "detections": 30,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "r4c03",
+      "sample": "21:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_faca35e40806ca0392ec0bd81e1b30a7c96404eddf801e098ae44d74a65e5d12_ba06b6f28bff.joblib",
+      "sha256": "adfce36015571a660a76a1195550b7313f3bd3f12ae2b49eee7ab3a74b476099",
+      "detections": 23,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "r4c03",
+      "sample": "22:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_faca35e40806ca0392ec0bd81e1b30a7c96404eddf801e098ae44d74a65e5d12_ba06b6f28bff.joblib",
+      "sha256": "adfce36015571a660a76a1195550b7313f3bd3f12ae2b49eee7ab3a74b476099",
+      "detections": 17,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "r4c03",
+      "sample": "23:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_faca35e40806ca0392ec0bd81e1b30a7c96404eddf801e098ae44d74a65e5d12_ba06b6f28bff.joblib",
+      "sha256": "adfce36015571a660a76a1195550b7313f3bd3f12ae2b49eee7ab3a74b476099",
+      "detections": 5,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "r4c03",
+      "sample": "35:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_faca35e40806ca0392ec0bd81e1b30a7c96404eddf801e098ae44d74a65e5d12_ba06b6f28bff.joblib",
+      "sha256": "adfce36015571a660a76a1195550b7313f3bd3f12ae2b49eee7ab3a74b476099",
+      "detections": 29,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "r4c03",
+      "sample": "36:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_faca35e40806ca0392ec0bd81e1b30a7c96404eddf801e098ae44d74a65e5d12_ba06b6f28bff.joblib",
+      "sha256": "adfce36015571a660a76a1195550b7313f3bd3f12ae2b49eee7ab3a74b476099",
+      "detections": 43,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "r4c03",
+      "sample": "60:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_faca35e40806ca0392ec0bd81e1b30a7c96404eddf801e098ae44d74a65e5d12_ba06b6f28bff.joblib",
+      "sha256": "adfce36015571a660a76a1195550b7313f3bd3f12ae2b49eee7ab3a74b476099",
+      "detections": 16,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "r4c04",
+      "sample": "11:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_2bddef189148ce48575c49a231c33c7d79797e5ce1916ed4b90ee95131020e2b_58b7c3021d3e.joblib",
+      "sha256": "15a28a09f3a3e479f8a244d581d35cebec9b4d80a11ddef04c8b28e90d258fe2",
+      "detections": 48,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "r4c04",
+      "sample": "15:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_2bddef189148ce48575c49a231c33c7d79797e5ce1916ed4b90ee95131020e2b_58b7c3021d3e.joblib",
+      "sha256": "15a28a09f3a3e479f8a244d581d35cebec9b4d80a11ddef04c8b28e90d258fe2",
+      "detections": 19,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "r4c04",
+      "sample": "19:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_2bddef189148ce48575c49a231c33c7d79797e5ce1916ed4b90ee95131020e2b_58b7c3021d3e.joblib",
+      "sha256": "15a28a09f3a3e479f8a244d581d35cebec9b4d80a11ddef04c8b28e90d258fe2",
+      "detections": 36,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "r4c04",
+      "sample": "21:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_2bddef189148ce48575c49a231c33c7d79797e5ce1916ed4b90ee95131020e2b_58b7c3021d3e.joblib",
+      "sha256": "15a28a09f3a3e479f8a244d581d35cebec9b4d80a11ddef04c8b28e90d258fe2",
+      "detections": 22,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "r4c04",
+      "sample": "22:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_2bddef189148ce48575c49a231c33c7d79797e5ce1916ed4b90ee95131020e2b_58b7c3021d3e.joblib",
+      "sha256": "15a28a09f3a3e479f8a244d581d35cebec9b4d80a11ddef04c8b28e90d258fe2",
+      "detections": 12,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "r4c04",
+      "sample": "23:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_2bddef189148ce48575c49a231c33c7d79797e5ce1916ed4b90ee95131020e2b_58b7c3021d3e.joblib",
+      "sha256": "15a28a09f3a3e479f8a244d581d35cebec9b4d80a11ddef04c8b28e90d258fe2",
+      "detections": 7,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "r4c04",
+      "sample": "35:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_2bddef189148ce48575c49a231c33c7d79797e5ce1916ed4b90ee95131020e2b_58b7c3021d3e.joblib",
+      "sha256": "15a28a09f3a3e479f8a244d581d35cebec9b4d80a11ddef04c8b28e90d258fe2",
+      "detections": 27,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "r4c04",
+      "sample": "36:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_2bddef189148ce48575c49a231c33c7d79797e5ce1916ed4b90ee95131020e2b_58b7c3021d3e.joblib",
+      "sha256": "15a28a09f3a3e479f8a244d581d35cebec9b4d80a11ddef04c8b28e90d258fe2",
+      "detections": 45,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "r4c04",
+      "sample": "60:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_2bddef189148ce48575c49a231c33c7d79797e5ce1916ed4b90ee95131020e2b_58b7c3021d3e.joblib",
+      "sha256": "15a28a09f3a3e479f8a244d581d35cebec9b4d80a11ddef04c8b28e90d258fe2",
+      "detections": 12,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "r4c05",
+      "sample": "11:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_a87c31edcf5dc9b4362a921574cb1ea43aadae79a6a67646fedd79e61826abec_c5b3906fcb5b.joblib",
+      "sha256": "a35490daa03f5dc15d925be3a87acf2c514160b5cff73f2e37b721188e06a9ff",
+      "detections": 48,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "r4c05",
+      "sample": "15:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_a87c31edcf5dc9b4362a921574cb1ea43aadae79a6a67646fedd79e61826abec_c5b3906fcb5b.joblib",
+      "sha256": "a35490daa03f5dc15d925be3a87acf2c514160b5cff73f2e37b721188e06a9ff",
+      "detections": 18,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "r4c05",
+      "sample": "19:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_a87c31edcf5dc9b4362a921574cb1ea43aadae79a6a67646fedd79e61826abec_c5b3906fcb5b.joblib",
+      "sha256": "a35490daa03f5dc15d925be3a87acf2c514160b5cff73f2e37b721188e06a9ff",
+      "detections": 36,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "r4c05",
+      "sample": "21:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_a87c31edcf5dc9b4362a921574cb1ea43aadae79a6a67646fedd79e61826abec_c5b3906fcb5b.joblib",
+      "sha256": "a35490daa03f5dc15d925be3a87acf2c514160b5cff73f2e37b721188e06a9ff",
+      "detections": 22,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "r4c05",
+      "sample": "22:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_a87c31edcf5dc9b4362a921574cb1ea43aadae79a6a67646fedd79e61826abec_c5b3906fcb5b.joblib",
+      "sha256": "a35490daa03f5dc15d925be3a87acf2c514160b5cff73f2e37b721188e06a9ff",
+      "detections": 12,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "r4c05",
+      "sample": "23:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_a87c31edcf5dc9b4362a921574cb1ea43aadae79a6a67646fedd79e61826abec_c5b3906fcb5b.joblib",
+      "sha256": "a35490daa03f5dc15d925be3a87acf2c514160b5cff73f2e37b721188e06a9ff",
+      "detections": 7,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "r4c05",
+      "sample": "35:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_a87c31edcf5dc9b4362a921574cb1ea43aadae79a6a67646fedd79e61826abec_c5b3906fcb5b.joblib",
+      "sha256": "a35490daa03f5dc15d925be3a87acf2c514160b5cff73f2e37b721188e06a9ff",
+      "detections": 27,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "r4c05",
+      "sample": "36:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_a87c31edcf5dc9b4362a921574cb1ea43aadae79a6a67646fedd79e61826abec_c5b3906fcb5b.joblib",
+      "sha256": "a35490daa03f5dc15d925be3a87acf2c514160b5cff73f2e37b721188e06a9ff",
+      "detections": 45,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "r4c05",
+      "sample": "60:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_a87c31edcf5dc9b4362a921574cb1ea43aadae79a6a67646fedd79e61826abec_c5b3906fcb5b.joblib",
+      "sha256": "a35490daa03f5dc15d925be3a87acf2c514160b5cff73f2e37b721188e06a9ff",
+      "detections": 12,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "r4c06",
+      "sample": "11:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_7dc66dd627cc3c92ac268560cfc8d0ffe5ad04772c37c97dbeb00b459a858001_d7ddefe9fe84.joblib",
+      "sha256": "0135f8b95bc3d081d80b39f167de7ade153081546a4285b4b92dee73259da95e",
+      "detections": 46,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "r4c06",
+      "sample": "15:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_7dc66dd627cc3c92ac268560cfc8d0ffe5ad04772c37c97dbeb00b459a858001_d7ddefe9fe84.joblib",
+      "sha256": "0135f8b95bc3d081d80b39f167de7ade153081546a4285b4b92dee73259da95e",
+      "detections": 18,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "r4c06",
+      "sample": "19:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_7dc66dd627cc3c92ac268560cfc8d0ffe5ad04772c37c97dbeb00b459a858001_d7ddefe9fe84.joblib",
+      "sha256": "0135f8b95bc3d081d80b39f167de7ade153081546a4285b4b92dee73259da95e",
+      "detections": 34,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "r4c06",
+      "sample": "21:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_7dc66dd627cc3c92ac268560cfc8d0ffe5ad04772c37c97dbeb00b459a858001_d7ddefe9fe84.joblib",
+      "sha256": "0135f8b95bc3d081d80b39f167de7ade153081546a4285b4b92dee73259da95e",
+      "detections": 25,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "r4c06",
+      "sample": "22:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_7dc66dd627cc3c92ac268560cfc8d0ffe5ad04772c37c97dbeb00b459a858001_d7ddefe9fe84.joblib",
+      "sha256": "0135f8b95bc3d081d80b39f167de7ade153081546a4285b4b92dee73259da95e",
+      "detections": 17,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "r4c06",
+      "sample": "23:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_7dc66dd627cc3c92ac268560cfc8d0ffe5ad04772c37c97dbeb00b459a858001_d7ddefe9fe84.joblib",
+      "sha256": "0135f8b95bc3d081d80b39f167de7ade153081546a4285b4b92dee73259da95e",
+      "detections": 5,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "r4c06",
+      "sample": "35:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_7dc66dd627cc3c92ac268560cfc8d0ffe5ad04772c37c97dbeb00b459a858001_d7ddefe9fe84.joblib",
+      "sha256": "0135f8b95bc3d081d80b39f167de7ade153081546a4285b4b92dee73259da95e",
+      "detections": 29,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "r4c06",
+      "sample": "36:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_7dc66dd627cc3c92ac268560cfc8d0ffe5ad04772c37c97dbeb00b459a858001_d7ddefe9fe84.joblib",
+      "sha256": "0135f8b95bc3d081d80b39f167de7ade153081546a4285b4b92dee73259da95e",
+      "detections": 46,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "r4c06",
+      "sample": "60:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_7dc66dd627cc3c92ac268560cfc8d0ffe5ad04772c37c97dbeb00b459a858001_d7ddefe9fe84.joblib",
+      "sha256": "0135f8b95bc3d081d80b39f167de7ade153081546a4285b4b92dee73259da95e",
+      "detections": 15,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "r4c07",
+      "sample": "11:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_df77d16f4f5f30ad511673d4d070db5154d15ceb0dcf9ba70236dd901aa8c3fd_7c809a67601d.joblib",
+      "sha256": "c470b38459d4c0a41cea362d5600b82785a0b1edc6726da39ef24f3b3352f28c",
+      "detections": 46,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "r4c07",
+      "sample": "15:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_df77d16f4f5f30ad511673d4d070db5154d15ceb0dcf9ba70236dd901aa8c3fd_7c809a67601d.joblib",
+      "sha256": "c470b38459d4c0a41cea362d5600b82785a0b1edc6726da39ef24f3b3352f28c",
+      "detections": 18,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "r4c07",
+      "sample": "19:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_df77d16f4f5f30ad511673d4d070db5154d15ceb0dcf9ba70236dd901aa8c3fd_7c809a67601d.joblib",
+      "sha256": "c470b38459d4c0a41cea362d5600b82785a0b1edc6726da39ef24f3b3352f28c",
+      "detections": 35,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "r4c07",
+      "sample": "21:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_df77d16f4f5f30ad511673d4d070db5154d15ceb0dcf9ba70236dd901aa8c3fd_7c809a67601d.joblib",
+      "sha256": "c470b38459d4c0a41cea362d5600b82785a0b1edc6726da39ef24f3b3352f28c",
+      "detections": 25,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "r4c07",
+      "sample": "22:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_df77d16f4f5f30ad511673d4d070db5154d15ceb0dcf9ba70236dd901aa8c3fd_7c809a67601d.joblib",
+      "sha256": "c470b38459d4c0a41cea362d5600b82785a0b1edc6726da39ef24f3b3352f28c",
+      "detections": 17,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "r4c07",
+      "sample": "23:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_df77d16f4f5f30ad511673d4d070db5154d15ceb0dcf9ba70236dd901aa8c3fd_7c809a67601d.joblib",
+      "sha256": "c470b38459d4c0a41cea362d5600b82785a0b1edc6726da39ef24f3b3352f28c",
+      "detections": 5,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "r4c07",
+      "sample": "35:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_df77d16f4f5f30ad511673d4d070db5154d15ceb0dcf9ba70236dd901aa8c3fd_7c809a67601d.joblib",
+      "sha256": "c470b38459d4c0a41cea362d5600b82785a0b1edc6726da39ef24f3b3352f28c",
+      "detections": 31,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "r4c07",
+      "sample": "36:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_df77d16f4f5f30ad511673d4d070db5154d15ceb0dcf9ba70236dd901aa8c3fd_7c809a67601d.joblib",
+      "sha256": "c470b38459d4c0a41cea362d5600b82785a0b1edc6726da39ef24f3b3352f28c",
+      "detections": 44,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "blobs_hibrido/round4",
+      "condition": "r4c07",
+      "sample": "60:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\blobs\\pequenos\\cycle_20261019\\round4\\selected_df77d16f4f5f30ad511673d4d070db5154d15ceb0dcf9ba70236dd901aa8c3fd_7c809a67601d.joblib",
+      "sha256": "c470b38459d4c0a41cea362d5600b82785a0b1edc6726da39ef24f3b3352f28c",
+      "detections": 15,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round4",
+      "condition": "k1",
+      "sample": "11:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round4\\selected_3c26e1ce8fe6e31e04a45ba88d32e64b34acc13f7eef59fd503f736e7477bf44_4e754ff74522.joblib",
+      "sha256": "ae0715454d4552bac9daf8bbc81d0d6996f2aa163b941b2fa4d7027f022df028",
+      "detections": 24,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round4",
+      "condition": "k1",
+      "sample": "15:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round4\\selected_3c26e1ce8fe6e31e04a45ba88d32e64b34acc13f7eef59fd503f736e7477bf44_4e754ff74522.joblib",
+      "sha256": "ae0715454d4552bac9daf8bbc81d0d6996f2aa163b941b2fa4d7027f022df028",
+      "detections": 11,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round4",
+      "condition": "k1",
+      "sample": "19:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round4\\selected_3c26e1ce8fe6e31e04a45ba88d32e64b34acc13f7eef59fd503f736e7477bf44_4e754ff74522.joblib",
+      "sha256": "ae0715454d4552bac9daf8bbc81d0d6996f2aa163b941b2fa4d7027f022df028",
+      "detections": 18,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round4",
+      "condition": "k1",
+      "sample": "21:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round4\\selected_3c26e1ce8fe6e31e04a45ba88d32e64b34acc13f7eef59fd503f736e7477bf44_4e754ff74522.joblib",
+      "sha256": "ae0715454d4552bac9daf8bbc81d0d6996f2aa163b941b2fa4d7027f022df028",
+      "detections": 13,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round4",
+      "condition": "k1",
+      "sample": "22:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round4\\selected_3c26e1ce8fe6e31e04a45ba88d32e64b34acc13f7eef59fd503f736e7477bf44_4e754ff74522.joblib",
+      "sha256": "ae0715454d4552bac9daf8bbc81d0d6996f2aa163b941b2fa4d7027f022df028",
+      "detections": 12,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round4",
+      "condition": "k1",
+      "sample": "23:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round4\\selected_3c26e1ce8fe6e31e04a45ba88d32e64b34acc13f7eef59fd503f736e7477bf44_4e754ff74522.joblib",
+      "sha256": "ae0715454d4552bac9daf8bbc81d0d6996f2aa163b941b2fa4d7027f022df028",
+      "detections": 5,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round4",
+      "condition": "k1",
+      "sample": "35:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round4\\selected_3c26e1ce8fe6e31e04a45ba88d32e64b34acc13f7eef59fd503f736e7477bf44_4e754ff74522.joblib",
+      "sha256": "ae0715454d4552bac9daf8bbc81d0d6996f2aa163b941b2fa4d7027f022df028",
+      "detections": 24,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round4",
+      "condition": "k1",
+      "sample": "36:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round4\\selected_3c26e1ce8fe6e31e04a45ba88d32e64b34acc13f7eef59fd503f736e7477bf44_4e754ff74522.joblib",
+      "sha256": "ae0715454d4552bac9daf8bbc81d0d6996f2aa163b941b2fa4d7027f022df028",
+      "detections": 32,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round4",
+      "condition": "k1",
+      "sample": "60:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round4\\selected_3c26e1ce8fe6e31e04a45ba88d32e64b34acc13f7eef59fd503f736e7477bf44_4e754ff74522.joblib",
+      "sha256": "ae0715454d4552bac9daf8bbc81d0d6996f2aa163b941b2fa4d7027f022df028",
+      "detections": 11,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round4",
+      "condition": "r4c01",
+      "sample": "11:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round4\\selected_977ed3eb2a7e393341de37048fa15e5f99725b59f29b02c862a928af5f4ab5ec_fbf0f3776b4d.joblib",
+      "sha256": "aff3cad7761e04526ad66b93847196db1faed53587106f30f11ef880ba59a969",
+      "detections": 25,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round4",
+      "condition": "r4c01",
+      "sample": "15:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round4\\selected_977ed3eb2a7e393341de37048fa15e5f99725b59f29b02c862a928af5f4ab5ec_fbf0f3776b4d.joblib",
+      "sha256": "aff3cad7761e04526ad66b93847196db1faed53587106f30f11ef880ba59a969",
+      "detections": 12,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round4",
+      "condition": "r4c01",
+      "sample": "19:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round4\\selected_977ed3eb2a7e393341de37048fa15e5f99725b59f29b02c862a928af5f4ab5ec_fbf0f3776b4d.joblib",
+      "sha256": "aff3cad7761e04526ad66b93847196db1faed53587106f30f11ef880ba59a969",
+      "detections": 17,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round4",
+      "condition": "r4c01",
+      "sample": "21:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round4\\selected_977ed3eb2a7e393341de37048fa15e5f99725b59f29b02c862a928af5f4ab5ec_fbf0f3776b4d.joblib",
+      "sha256": "aff3cad7761e04526ad66b93847196db1faed53587106f30f11ef880ba59a969",
+      "detections": 14,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round4",
+      "condition": "r4c01",
+      "sample": "22:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round4\\selected_977ed3eb2a7e393341de37048fa15e5f99725b59f29b02c862a928af5f4ab5ec_fbf0f3776b4d.joblib",
+      "sha256": "aff3cad7761e04526ad66b93847196db1faed53587106f30f11ef880ba59a969",
+      "detections": 12,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round4",
+      "condition": "r4c01",
+      "sample": "23:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round4\\selected_977ed3eb2a7e393341de37048fa15e5f99725b59f29b02c862a928af5f4ab5ec_fbf0f3776b4d.joblib",
+      "sha256": "aff3cad7761e04526ad66b93847196db1faed53587106f30f11ef880ba59a969",
+      "detections": 5,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round4",
+      "condition": "r4c01",
+      "sample": "35:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round4\\selected_977ed3eb2a7e393341de37048fa15e5f99725b59f29b02c862a928af5f4ab5ec_fbf0f3776b4d.joblib",
+      "sha256": "aff3cad7761e04526ad66b93847196db1faed53587106f30f11ef880ba59a969",
+      "detections": 25,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round4",
+      "condition": "r4c01",
+      "sample": "36:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round4\\selected_977ed3eb2a7e393341de37048fa15e5f99725b59f29b02c862a928af5f4ab5ec_fbf0f3776b4d.joblib",
+      "sha256": "aff3cad7761e04526ad66b93847196db1faed53587106f30f11ef880ba59a969",
+      "detections": 32,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round4",
+      "condition": "r4c01",
+      "sample": "60:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round4\\selected_977ed3eb2a7e393341de37048fa15e5f99725b59f29b02c862a928af5f4ab5ec_fbf0f3776b4d.joblib",
+      "sha256": "aff3cad7761e04526ad66b93847196db1faed53587106f30f11ef880ba59a969",
+      "detections": 11,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round4",
+      "condition": "r4c02",
+      "sample": "11:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round4\\selected_6880b88b101eb2a3e7443a7e015aba4b05dc17fc36f1b456446919423b8b2079_456c5c38c634.joblib",
+      "sha256": "8b624a4fce8fbd90afe840f0640cda0b3ed5b0f57f2a000856610c0258cbff59",
+      "detections": 42,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round4",
+      "condition": "r4c02",
+      "sample": "15:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round4\\selected_6880b88b101eb2a3e7443a7e015aba4b05dc17fc36f1b456446919423b8b2079_456c5c38c634.joblib",
+      "sha256": "8b624a4fce8fbd90afe840f0640cda0b3ed5b0f57f2a000856610c0258cbff59",
+      "detections": 13,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round4",
+      "condition": "r4c02",
+      "sample": "19:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round4\\selected_6880b88b101eb2a3e7443a7e015aba4b05dc17fc36f1b456446919423b8b2079_456c5c38c634.joblib",
+      "sha256": "8b624a4fce8fbd90afe840f0640cda0b3ed5b0f57f2a000856610c0258cbff59",
+      "detections": 22,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round4",
+      "condition": "r4c02",
+      "sample": "21:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round4\\selected_6880b88b101eb2a3e7443a7e015aba4b05dc17fc36f1b456446919423b8b2079_456c5c38c634.joblib",
+      "sha256": "8b624a4fce8fbd90afe840f0640cda0b3ed5b0f57f2a000856610c0258cbff59",
+      "detections": 19,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round4",
+      "condition": "r4c02",
+      "sample": "22:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round4\\selected_6880b88b101eb2a3e7443a7e015aba4b05dc17fc36f1b456446919423b8b2079_456c5c38c634.joblib",
+      "sha256": "8b624a4fce8fbd90afe840f0640cda0b3ed5b0f57f2a000856610c0258cbff59",
+      "detections": 12,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round4",
+      "condition": "r4c02",
+      "sample": "23:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round4\\selected_6880b88b101eb2a3e7443a7e015aba4b05dc17fc36f1b456446919423b8b2079_456c5c38c634.joblib",
+      "sha256": "8b624a4fce8fbd90afe840f0640cda0b3ed5b0f57f2a000856610c0258cbff59",
+      "detections": 7,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round4",
+      "condition": "r4c02",
+      "sample": "35:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round4\\selected_6880b88b101eb2a3e7443a7e015aba4b05dc17fc36f1b456446919423b8b2079_456c5c38c634.joblib",
+      "sha256": "8b624a4fce8fbd90afe840f0640cda0b3ed5b0f57f2a000856610c0258cbff59",
+      "detections": 27,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round4",
+      "condition": "r4c02",
+      "sample": "36:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round4\\selected_6880b88b101eb2a3e7443a7e015aba4b05dc17fc36f1b456446919423b8b2079_456c5c38c634.joblib",
+      "sha256": "8b624a4fce8fbd90afe840f0640cda0b3ed5b0f57f2a000856610c0258cbff59",
+      "detections": 44,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round4",
+      "condition": "r4c02",
+      "sample": "60:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round4\\selected_6880b88b101eb2a3e7443a7e015aba4b05dc17fc36f1b456446919423b8b2079_456c5c38c634.joblib",
+      "sha256": "8b624a4fce8fbd90afe840f0640cda0b3ed5b0f57f2a000856610c0258cbff59",
+      "detections": 12,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round4",
+      "condition": "r4c03",
+      "sample": "11:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round4\\selected_f388ba83a1cf034806bc14aa9489dd1e83a41dc8179393191721b822fe5ac25f_20c590a6d94f.joblib",
+      "sha256": "a577b89ce1871813f7b82b750a0a274e47aaa8814e1d046b28b9a34c703ecbcb",
+      "detections": 39,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round4",
+      "condition": "r4c03",
+      "sample": "15:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round4\\selected_f388ba83a1cf034806bc14aa9489dd1e83a41dc8179393191721b822fe5ac25f_20c590a6d94f.joblib",
+      "sha256": "a577b89ce1871813f7b82b750a0a274e47aaa8814e1d046b28b9a34c703ecbcb",
+      "detections": 13,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round4",
+      "condition": "r4c03",
+      "sample": "19:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round4\\selected_f388ba83a1cf034806bc14aa9489dd1e83a41dc8179393191721b822fe5ac25f_20c590a6d94f.joblib",
+      "sha256": "a577b89ce1871813f7b82b750a0a274e47aaa8814e1d046b28b9a34c703ecbcb",
+      "detections": 18,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round4",
+      "condition": "r4c03",
+      "sample": "21:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round4\\selected_f388ba83a1cf034806bc14aa9489dd1e83a41dc8179393191721b822fe5ac25f_20c590a6d94f.joblib",
+      "sha256": "a577b89ce1871813f7b82b750a0a274e47aaa8814e1d046b28b9a34c703ecbcb",
+      "detections": 18,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round4",
+      "condition": "r4c03",
+      "sample": "22:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round4\\selected_f388ba83a1cf034806bc14aa9489dd1e83a41dc8179393191721b822fe5ac25f_20c590a6d94f.joblib",
+      "sha256": "a577b89ce1871813f7b82b750a0a274e47aaa8814e1d046b28b9a34c703ecbcb",
+      "detections": 12,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round4",
+      "condition": "r4c03",
+      "sample": "23:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round4\\selected_f388ba83a1cf034806bc14aa9489dd1e83a41dc8179393191721b822fe5ac25f_20c590a6d94f.joblib",
+      "sha256": "a577b89ce1871813f7b82b750a0a274e47aaa8814e1d046b28b9a34c703ecbcb",
+      "detections": 6,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round4",
+      "condition": "r4c03",
+      "sample": "35:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round4\\selected_f388ba83a1cf034806bc14aa9489dd1e83a41dc8179393191721b822fe5ac25f_20c590a6d94f.joblib",
+      "sha256": "a577b89ce1871813f7b82b750a0a274e47aaa8814e1d046b28b9a34c703ecbcb",
+      "detections": 26,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round4",
+      "condition": "r4c03",
+      "sample": "36:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round4\\selected_f388ba83a1cf034806bc14aa9489dd1e83a41dc8179393191721b822fe5ac25f_20c590a6d94f.joblib",
+      "sha256": "a577b89ce1871813f7b82b750a0a274e47aaa8814e1d046b28b9a34c703ecbcb",
+      "detections": 39,
+      "public_inference_matches_cache": true
+    },
+    {
+      "track": "watershed_hibrido/round4",
+      "condition": "r4c03",
+      "sample": "60:0",
+      "model": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\algoritmos\\hibridos\\modelos\\watershed\\pequenos\\cycle_20261019\\round4\\selected_f388ba83a1cf034806bc14aa9489dd1e83a41dc8179393191721b822fe5ac25f_20c590a6d94f.joblib",
+      "sha256": "a577b89ce1871813f7b82b750a0a274e47aaa8814e1d046b28b9a34c703ecbcb",
+      "detections": 12,
+      "public_inference_matches_cache": true
+    }
+  ]
+}

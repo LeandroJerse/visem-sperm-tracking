@@ -6,7 +6,7 @@ from copy import deepcopy
 from pathlib import Path
 import sys
 
-from analise.avaliacao_individuos import CRITERIOS, agregar
+from scripts.analise.avaliacao_individuos import CRITERIOS, agregar
 from scripts.blobs import planejamento as p
 from scripts.blobs import planejamento_selecao as selecao
 from scripts.blobs import planejamento_videos as anterior

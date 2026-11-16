@@ -14,7 +14,7 @@ from zipfile import ZipFile
 import cv2
 import numpy as np
 
-from analise.avaliacao_individuos import CRITERIOS
+from scripts.analise.avaliacao_individuos import CRITERIOS
 from algoritmos.classicos.comum import Caixa, ClasseObjeto, Deteccao, MedidasBlob, ResultadoDeteccao
 from scripts.blobs import executar_inspecao as inspecao
 from scripts.blobs import executar_rodada as rodada
@@ -26,7 +26,7 @@ from scripts.testes import test_executar_rodada_blobs as fixture
 PROJETO = Path(__file__).resolve().parents[2]
 FONTES_SELECAO = (
     "scripts/blobs/executar_selecao.py", "scripts/blobs/planejamento_selecao.py",
-    "analise/relatorio_selecao_blobs.py",
+    "scripts/analise/relatorio_selecao_blobs.py",
 )
 FONTES_PRODUCAO = tuple(selecao.FONTES_CODIGO)
 
@@ -142,7 +142,7 @@ class ExecutarSelecaoBlobsTest(unittest.TestCase):
              patch("algoritmos.classicos.blobs.detectar", side_effect=sbd) as detector_sbd, \
              patch("skimage.feature.blob_log", return_value=np.array([[40., 40., 2.]])) as detector_log, \
              patch("skimage.feature.blob_dog", return_value=np.array([[40., 40., 3.2]])) as detector_dog, \
-             patch("analise.relatorio_selecao_blobs.gerar_relatorio", side_effect=pdf) as relatorio, \
+             patch("scripts.analise.relatorio_selecao_blobs.gerar_relatorio", side_effect=pdf) as relatorio, \
              redirect_stdout(StringIO()), redirect_stderr(StringIO()):
             pasta = selecao.executar(self.caminho)
         self.assertEqual((detector_sbd.call_count, detector_log.call_count, detector_dog.call_count), (4, 2, 2))
@@ -270,8 +270,8 @@ class ExecutarSelecaoBlobsTest(unittest.TestCase):
 
     def test_fontes_novas_e_dependencias_compartilhadas_sao_arquivadas(self):
         for nome in (*FONTES_SELECAO, "algoritmos/classicos/variantes_blobs.py",
-                     "algoritmos/classicos/caixas_blobs.py", "analise/avaliacao_individuos.py",
-                     "analise/relatorio_inspecao_blobs.py", "analise/relatorio_rodada_blobs.py",
+                     "algoritmos/classicos/caixas_blobs.py", "scripts/analise/avaliacao_individuos.py",
+                     "scripts/analise/relatorio_inspecao_blobs.py", "scripts/analise/relatorio_rodada_blobs.py",
                      "scripts/limiarizacao/inspecionar_imagem.py", "scripts/blobs/arquivos.py"):
             self.assertIn(nome, FONTES_PRODUCAO)
 

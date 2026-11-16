@@ -1,0 +1,832 @@
+{
+  "records": [
+    {
+      "track": "limiarizacao_classico",
+      "label": "Limiarização clássica",
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\limiarizacao_temporal\\final\\batch__20261018T230718785447Z",
+      "frozen": "k1",
+      "control": {
+        "id": "k1",
+        "tp": 3360,
+        "fp": 181380,
+        "fn": 156092,
+        "precisao": 0.01818772328678142,
+        "recall": 0.021072172189749893,
+        "f1": 0.019523986612123467,
+        "situacao_f1": "definido",
+        "coverage": {
+          "0": {
+            "anotacoes": 156516,
+            "localizadas": 3360,
+            "perdidas": 153156,
+            "recall": 0.021467453806639576
+          },
+          "2": {
+            "anotacoes": 2936,
+            "localizadas": 0,
+            "perdidas": 2936,
+            "recall": 0.0
+          },
+          "1": {
+            "anotacoes": 6601,
+            "localizadas": 519,
+            "perdidas": 6082,
+            "recall": 0.0786244508407817
+          }
+        },
+        "seconds": 24.276545899723715,
+        "by_participant_f1": {
+          "14": 0.0,
+          "24": 0.04042684832596618,
+          "38": 0.0,
+          "82": 0.002307404230643778
+        }
+      },
+      "temporal": {
+        "id": "nlm_k7",
+        "tp": 6756,
+        "fp": 125853,
+        "fn": 152696,
+        "precisao": 0.05094676831889238,
+        "recall": 0.04237011765296139,
+        "f1": 0.04626430779871328,
+        "situacao_f1": "definido",
+        "coverage": {
+          "0": {
+            "anotacoes": 156516,
+            "localizadas": 6756,
+            "perdidas": 149760,
+            "recall": 0.04316491604692172
+          },
+          "2": {
+            "anotacoes": 2936,
+            "localizadas": 0,
+            "perdidas": 2936,
+            "recall": 0.0
+          },
+          "1": {
+            "anotacoes": 6601,
+            "localizadas": 1177,
+            "perdidas": 5424,
+            "recall": 0.17830631722466292
+          }
+        },
+        "seconds": 7233.768601300144,
+        "by_participant_f1": {
+          "14": 0.0,
+          "24": 0.0776906916612799,
+          "38": 0.0,
+          "82": 0.01622181316152784
+        }
+      },
+      "selected": {
+        "id": "k1",
+        "tp": 3360,
+        "fp": 181380,
+        "fn": 156092,
+        "precisao": 0.01818772328678142,
+        "recall": 0.021072172189749893,
+        "f1": 0.019523986612123467,
+        "situacao_f1": "definido",
+        "coverage": {
+          "0": {
+            "anotacoes": 156516,
+            "localizadas": 3360,
+            "perdidas": 153156,
+            "recall": 0.021467453806639576
+          },
+          "2": {
+            "anotacoes": 2936,
+            "localizadas": 0,
+            "perdidas": 2936,
+            "recall": 0.0
+          },
+          "1": {
+            "anotacoes": 6601,
+            "localizadas": 519,
+            "perdidas": 6082,
+            "recall": 0.0786244508407817
+          }
+        },
+        "seconds": 24.276545899723715,
+        "by_participant_f1": {
+          "14": 0.0,
+          "24": 0.04042684832596618,
+          "38": 0.0,
+          "82": 0.002307404230643778
+        }
+      },
+      "delta_final": 0.026740321186589814,
+      "delta_selection": -0.02275127353992107,
+      "selection_f1": {
+        "k1": 0.2572296416257047,
+        "nlm_k7": 0.23447836808578365
+      },
+      "cost_ratio": 297.97355155794503,
+      "interval_95": [
+        0.0,
+        0.03597568768394109
+      ]
+    },
+    {
+      "track": "limiarizacao_hibrido",
+      "label": "Limiarização híbrida",
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\limiarizacao_hibrido_temporal\\final\\batch__20261018T230718785502Z",
+      "frozen": "aligned_median_k7",
+      "control": {
+        "id": "k1",
+        "tp": 53370,
+        "fp": 36600,
+        "fn": 106082,
+        "precisao": 0.5931977325775258,
+        "recall": 0.3347088779068309,
+        "f1": 0.42794941905685946,
+        "situacao_f1": "definido",
+        "coverage": {
+          "0": {
+            "anotacoes": 156516,
+            "localizadas": 53367,
+            "perdidas": 103149,
+            "recall": 0.3409683355056352
+          },
+          "2": {
+            "anotacoes": 2936,
+            "localizadas": 3,
+            "perdidas": 2933,
+            "recall": 0.0010217983651226157
+          },
+          "1": {
+            "anotacoes": 6601,
+            "localizadas": 10,
+            "perdidas": 6591,
+            "recall": 0.0015149219815179518
+          }
+        },
+        "seconds": 345.32225000012113,
+        "by_participant_f1": {
+          "14": 0.35752917734130374,
+          "24": 0.43698478417613784,
+          "38": 0.535447516708164,
+          "82": 0.3770927019558975
+        }
+      },
+      "temporal": {
+        "id": "aligned_median_k7",
+        "tp": 59031,
+        "fp": 42087,
+        "fn": 100421,
+        "precisao": 0.5837833026760814,
+        "recall": 0.37021172515866846,
+        "f1": 0.4530912998426527,
+        "situacao_f1": "definido",
+        "coverage": {
+          "0": {
+            "anotacoes": 156516,
+            "localizadas": 59028,
+            "perdidas": 97488,
+            "recall": 0.37713716169592887
+          },
+          "2": {
+            "anotacoes": 2936,
+            "localizadas": 3,
+            "perdidas": 2933,
+            "recall": 0.0010217983651226157
+          },
+          "1": {
+            "anotacoes": 6601,
+            "localizadas": 59,
+            "perdidas": 6542,
+            "recall": 0.008938039690955916
+          }
+        },
+        "seconds": 9715.044776599767,
+        "by_participant_f1": {
+          "14": 0.42488463510511026,
+          "24": 0.46408713098308974,
+          "38": 0.5454028436018957,
+          "82": 0.39995879368513226
+        }
+      },
+      "selected": {
+        "id": "aligned_median_k7",
+        "tp": 59031,
+        "fp": 42087,
+        "fn": 100421,
+        "precisao": 0.5837833026760814,
+        "recall": 0.37021172515866846,
+        "f1": 0.4530912998426527,
+        "situacao_f1": "definido",
+        "coverage": {
+          "0": {
+            "anotacoes": 156516,
+            "localizadas": 59028,
+            "perdidas": 97488,
+            "recall": 0.37713716169592887
+          },
+          "2": {
+            "anotacoes": 2936,
+            "localizadas": 3,
+            "perdidas": 2933,
+            "recall": 0.0010217983651226157
+          },
+          "1": {
+            "anotacoes": 6601,
+            "localizadas": 59,
+            "perdidas": 6542,
+            "recall": 0.008938039690955916
+          }
+        },
+        "seconds": 9715.044776599767,
+        "by_participant_f1": {
+          "14": 0.42488463510511026,
+          "24": 0.46408713098308974,
+          "38": 0.5454028436018957,
+          "82": 0.39995879368513226
+        }
+      },
+      "delta_final": 0.025141880785793214,
+      "delta_selection": 0.035251137106707575,
+      "selection_f1": {
+        "k1": 0.595166268592713,
+        "aligned_median_k7": 0.6304174056994206
+      },
+      "cost_ratio": 28.133271970156454,
+      "interval_95": [
+        0.015201958129840154,
+        0.03649206963010848
+      ]
+    },
+    {
+      "track": "blobs_classico",
+      "label": "Blobs clássico",
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\blobs_temporal\\final\\batch__20261018T230718785425Z",
+      "frozen": "aligned_median_k9",
+      "control": {
+        "id": "k1",
+        "tp": 76736,
+        "fp": 77087,
+        "fn": 82716,
+        "precisao": 0.49885907829128284,
+        "recall": 0.4812482753430499,
+        "f1": 0.4898954592610326,
+        "situacao_f1": "definido",
+        "coverage": {
+          "0": {
+            "anotacoes": 156516,
+            "localizadas": 76706,
+            "perdidas": 79810,
+            "recall": 0.4900840808607427
+          },
+          "2": {
+            "anotacoes": 2936,
+            "localizadas": 30,
+            "perdidas": 2906,
+            "recall": 0.010217983651226158
+          },
+          "1": {
+            "anotacoes": 6601,
+            "localizadas": 113,
+            "perdidas": 6488,
+            "recall": 0.017118618391152855
+          }
+        },
+        "seconds": 108.80994240026484,
+        "by_participant_f1": {
+          "14": 0.2563102811409809,
+          "24": 0.5441054234593893,
+          "38": 0.6528229553903345,
+          "82": 0.38419549349412885
+        }
+      },
+      "temporal": {
+        "id": "aligned_median_k9",
+        "tp": 77829,
+        "fp": 76173,
+        "fn": 81623,
+        "precisao": 0.5053765535512525,
+        "recall": 0.48810300278453705,
+        "f1": 0.4965896112348223,
+        "situacao_f1": "definido",
+        "coverage": {
+          "0": {
+            "anotacoes": 156516,
+            "localizadas": 77802,
+            "perdidas": 78714,
+            "recall": 0.49708655984052746
+          },
+          "2": {
+            "anotacoes": 2936,
+            "localizadas": 27,
+            "perdidas": 2909,
+            "recall": 0.009196185286103543
+          },
+          "1": {
+            "anotacoes": 6601,
+            "localizadas": 117,
+            "perdidas": 6484,
+            "recall": 0.017724587183760035
+          }
+        },
+        "seconds": 12798.704292199895,
+        "by_participant_f1": {
+          "14": 0.2658469804205197,
+          "24": 0.5494244660946649,
+          "38": 0.6700186003255056,
+          "82": 0.3884152404324187
+        }
+      },
+      "selected": {
+        "id": "aligned_median_k9",
+        "tp": 77829,
+        "fp": 76173,
+        "fn": 81623,
+        "precisao": 0.5053765535512525,
+        "recall": 0.48810300278453705,
+        "f1": 0.4965896112348223,
+        "situacao_f1": "definido",
+        "coverage": {
+          "0": {
+            "anotacoes": 156516,
+            "localizadas": 77802,
+            "perdidas": 78714,
+            "recall": 0.49708655984052746
+          },
+          "2": {
+            "anotacoes": 2936,
+            "localizadas": 27,
+            "perdidas": 2909,
+            "recall": 0.009196185286103543
+          },
+          "1": {
+            "anotacoes": 6601,
+            "localizadas": 117,
+            "perdidas": 6484,
+            "recall": 0.017724587183760035
+          }
+        },
+        "seconds": 12798.704292199895,
+        "by_participant_f1": {
+          "14": 0.2658469804205197,
+          "24": 0.5494244660946649,
+          "38": 0.6700186003255056,
+          "82": 0.3884152404324187
+        }
+      },
+      "delta_final": 0.006694151973789697,
+      "delta_selection": 0.0007030040202808951,
+      "selection_f1": {
+        "k1": 0.6687023477013664,
+        "aligned_median_k9": 0.6694053517216473
+      },
+      "cost_ratio": 117.62440094967592,
+      "interval_95": [
+        0.004695525567016079,
+        0.015009944765010386
+      ]
+    },
+    {
+      "track": "blobs_hibrido",
+      "label": "Blobs híbrido",
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\blobs_hibrido_temporal\\final\\batch__20261018T230718785544Z",
+      "frozen": "extreme_k3",
+      "control": {
+        "id": "k1",
+        "tp": 115550,
+        "fp": 26584,
+        "fn": 43902,
+        "precisao": 0.8129652299942308,
+        "recall": 0.7246694930135715,
+        "f1": 0.7662822544813088,
+        "situacao_f1": "definido",
+        "coverage": {
+          "0": {
+            "anotacoes": 156516,
+            "localizadas": 115550,
+            "perdidas": 40966,
+            "recall": 0.7382631807610723
+          },
+          "2": {
+            "anotacoes": 2936,
+            "localizadas": 0,
+            "perdidas": 2936,
+            "recall": 0.0
+          },
+          "1": {
+            "anotacoes": 6601,
+            "localizadas": 0,
+            "perdidas": 6601,
+            "recall": 0.0
+          }
+        },
+        "seconds": 314.931852099704,
+        "by_participant_f1": {
+          "14": 0.6321641089884121,
+          "24": 0.7541549221646531,
+          "38": 0.8738423416447266,
+          "82": 0.7699556865083541
+        }
+      },
+      "temporal": {
+        "id": "extreme_k3",
+        "tp": 120460,
+        "fp": 28163,
+        "fn": 38992,
+        "precisao": 0.8105071220470587,
+        "recall": 0.7554624589218072,
+        "f1": 0.7820173659011604,
+        "situacao_f1": "definido",
+        "coverage": {
+          "0": {
+            "anotacoes": 156516,
+            "localizadas": 120458,
+            "perdidas": 36058,
+            "recall": 0.7696209972143423
+          },
+          "2": {
+            "anotacoes": 2936,
+            "localizadas": 2,
+            "perdidas": 2934,
+            "recall": 0.0006811989100817438
+          },
+          "1": {
+            "anotacoes": 6601,
+            "localizadas": 0,
+            "perdidas": 6601,
+            "recall": 0.0
+          }
+        },
+        "seconds": 370.9030143001946,
+        "by_participant_f1": {
+          "14": 0.6217568711987066,
+          "24": 0.7702169172500861,
+          "38": 0.8874772036474164,
+          "82": 0.7896185428655915
+        }
+      },
+      "selected": {
+        "id": "extreme_k3",
+        "tp": 120460,
+        "fp": 28163,
+        "fn": 38992,
+        "precisao": 0.8105071220470587,
+        "recall": 0.7554624589218072,
+        "f1": 0.7820173659011604,
+        "situacao_f1": "definido",
+        "coverage": {
+          "0": {
+            "anotacoes": 156516,
+            "localizadas": 120458,
+            "perdidas": 36058,
+            "recall": 0.7696209972143423
+          },
+          "2": {
+            "anotacoes": 2936,
+            "localizadas": 2,
+            "perdidas": 2934,
+            "recall": 0.0006811989100817438
+          },
+          "1": {
+            "anotacoes": 6601,
+            "localizadas": 0,
+            "perdidas": 6601,
+            "recall": 0.0
+          }
+        },
+        "seconds": 370.9030143001946,
+        "by_participant_f1": {
+          "14": 0.6217568711987066,
+          "24": 0.7702169172500861,
+          "38": 0.8874772036474164,
+          "82": 0.7896185428655915
+        }
+      },
+      "delta_final": 0.015735111419851622,
+      "delta_selection": 0.02493359136482598,
+      "selection_f1": {
+        "k1": 0.5142508160834018,
+        "extreme_k3": 0.5391844074482278
+      },
+      "cost_ratio": 1.17772467861641,
+      "interval_95": [
+        0.00692891311596977,
+        0.018318619836235728
+      ]
+    },
+    {
+      "track": "watershed_classico",
+      "label": "Watershed clássico",
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\watershed_temporal\\final\\batch__20261018T232040710416Z",
+      "frozen": "k1",
+      "control": {
+        "id": "k1",
+        "tp": 92520,
+        "fp": 68505,
+        "fn": 66932,
+        "precisao": 0.5745691662785282,
+        "recall": 0.5802373127963274,
+        "f1": 0.5773893290314126,
+        "situacao_f1": "definido",
+        "coverage": {
+          "0": {
+            "anotacoes": 156516,
+            "localizadas": 92075,
+            "perdidas": 64441,
+            "recall": 0.5882785146566485
+          },
+          "2": {
+            "anotacoes": 2936,
+            "localizadas": 445,
+            "perdidas": 2491,
+            "recall": 0.15156675749318801
+          },
+          "1": {
+            "anotacoes": 6601,
+            "localizadas": 75,
+            "perdidas": 6526,
+            "recall": 0.011361914861384638
+          }
+        },
+        "seconds": 266.337147999875,
+        "by_participant_f1": {
+          "14": 0.18623108811961875,
+          "24": 0.5885011990407674,
+          "38": 0.842068009555549,
+          "82": 0.5797022294559079
+        }
+      },
+      "temporal": {
+        "id": "nlm_k9",
+        "tp": 94969,
+        "fp": 63229,
+        "fn": 64483,
+        "precisao": 0.6003173238599729,
+        "recall": 0.595596166871535,
+        "f1": 0.5979474264127184,
+        "situacao_f1": "definido",
+        "coverage": {
+          "0": {
+            "anotacoes": 156516,
+            "localizadas": 94544,
+            "perdidas": 61972,
+            "recall": 0.6040532597306346
+          },
+          "2": {
+            "anotacoes": 2936,
+            "localizadas": 425,
+            "perdidas": 2511,
+            "recall": 0.14475476839237056
+          },
+          "1": {
+            "anotacoes": 6601,
+            "localizadas": 70,
+            "perdidas": 6531,
+            "recall": 0.010604453870625663
+          }
+        },
+        "seconds": 9720.662818999714,
+        "by_participant_f1": {
+          "14": 0.2765334388603087,
+          "24": 0.5981318471032866,
+          "38": 0.8559437252467932,
+          "82": 0.5909638422285977
+        }
+      },
+      "selected": {
+        "id": "k1",
+        "tp": 92520,
+        "fp": 68505,
+        "fn": 66932,
+        "precisao": 0.5745691662785282,
+        "recall": 0.5802373127963274,
+        "f1": 0.5773893290314126,
+        "situacao_f1": "definido",
+        "coverage": {
+          "0": {
+            "anotacoes": 156516,
+            "localizadas": 92075,
+            "perdidas": 64441,
+            "recall": 0.5882785146566485
+          },
+          "2": {
+            "anotacoes": 2936,
+            "localizadas": 445,
+            "perdidas": 2491,
+            "recall": 0.15156675749318801
+          },
+          "1": {
+            "anotacoes": 6601,
+            "localizadas": 75,
+            "perdidas": 6526,
+            "recall": 0.011361914861384638
+          }
+        },
+        "seconds": 266.337147999875,
+        "by_participant_f1": {
+          "14": 0.18623108811961875,
+          "24": 0.5885011990407674,
+          "38": 0.842068009555549,
+          "82": 0.5797022294559079
+        }
+      },
+      "delta_final": 0.020558097381305762,
+      "delta_selection": -0.020370906789431098,
+      "selection_f1": {
+        "k1": 0.3383063445712769,
+        "nlm_k9": 0.3179354377818458
+      },
+      "cost_ratio": 36.497585455125005,
+      "interval_95": [
+        0.009887560410893115,
+        0.06406666175180997
+      ]
+    },
+    {
+      "track": "watershed_hibrido",
+      "label": "Watershed híbrido",
+      "batch": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\watershed_hibrido_temporal\\final\\batch__20261019T011037282640Z",
+      "frozen": "k1",
+      "control": {
+        "id": "k1",
+        "tp": 81600,
+        "fp": 27394,
+        "fn": 77852,
+        "precisao": 0.7486650641319705,
+        "recall": 0.5117527531796403,
+        "f1": 0.6079434970161597,
+        "situacao_f1": "definido",
+        "coverage": {
+          "0": {
+            "anotacoes": 156516,
+            "localizadas": 81599,
+            "perdidas": 74917,
+            "recall": 0.5213460604666615
+          },
+          "2": {
+            "anotacoes": 2936,
+            "localizadas": 1,
+            "perdidas": 2935,
+            "recall": 0.0003405994550408719
+          },
+          "1": {
+            "anotacoes": 6601,
+            "localizadas": 0,
+            "perdidas": 6601,
+            "recall": 0.0
+          }
+        },
+        "seconds": 424.1156426001253,
+        "by_participant_f1": {
+          "14": 0.30395769908668485,
+          "24": 0.5962567765845325,
+          "38": 0.8531612420501309,
+          "82": 0.577776648585475
+        }
+      },
+      "temporal": {
+        "id": "nlm_k9",
+        "tp": 88466,
+        "fp": 30163,
+        "fn": 70986,
+        "precisao": 0.7457367085619874,
+        "recall": 0.5548127336126233,
+        "f1": 0.6362606578658736,
+        "situacao_f1": "definido",
+        "coverage": {
+          "0": {
+            "anotacoes": 156516,
+            "localizadas": 88466,
+            "perdidas": 68050,
+            "recall": 0.5652201691839812
+          },
+          "2": {
+            "anotacoes": 2936,
+            "localizadas": 0,
+            "perdidas": 2936,
+            "recall": 0.0
+          },
+          "1": {
+            "anotacoes": 6601,
+            "localizadas": 4,
+            "perdidas": 6597,
+            "recall": 0.0006059687926071808
+          }
+        },
+        "seconds": 10963.88396420001,
+        "by_participant_f1": {
+          "14": 0.39548184157849586,
+          "24": 0.628211726513322,
+          "38": 0.8621670066135113,
+          "82": 0.6023122684925356
+        }
+      },
+      "selected": {
+        "id": "k1",
+        "tp": 81600,
+        "fp": 27394,
+        "fn": 77852,
+        "precisao": 0.7486650641319705,
+        "recall": 0.5117527531796403,
+        "f1": 0.6079434970161597,
+        "situacao_f1": "definido",
+        "coverage": {
+          "0": {
+            "anotacoes": 156516,
+            "localizadas": 81599,
+            "perdidas": 74917,
+            "recall": 0.5213460604666615
+          },
+          "2": {
+            "anotacoes": 2936,
+            "localizadas": 1,
+            "perdidas": 2935,
+            "recall": 0.0003405994550408719
+          },
+          "1": {
+            "anotacoes": 6601,
+            "localizadas": 0,
+            "perdidas": 6601,
+            "recall": 0.0
+          }
+        },
+        "seconds": 424.1156426001253,
+        "by_participant_f1": {
+          "14": 0.30395769908668485,
+          "24": 0.5962567765845325,
+          "38": 0.8531612420501309,
+          "82": 0.577776648585475
+        }
+      },
+      "delta_final": 0.028317160849713918,
+      "delta_selection": -0.010529849164721883,
+      "selection_f1": {
+        "k1": 0.34106886217538074,
+        "nlm_k9": 0.33053901301065886
+      },
+      "cost_ratio": 25.85116619840697,
+      "interval_95": [
+        0.015372724695825513,
+        0.041425126475738594
+      ]
+    }
+  ],
+  "batch_count": 60,
+  "round_count": 36,
+  "video_count": 96,
+  "comparison_images": 35400,
+  "batch_pdf_pages": 315,
+  "training_fits": {
+    "4": 252,
+    "5": 972
+  },
+  "source_sha256": {
+    "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\ciclo_temporal_20261018.json": "5e9b62335f7689d53682a89ba250d7681c061d527887c227f115405de1b67bec",
+    "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\limiarizacao_temporal\\final\\batch__20261018T230718785447Z\\plano.json": "f881b32e329117c65930b7b88e0ca61db13d9bd15ab2ecd9c69903eea492dee7",
+    "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\limiarizacao_temporal\\final\\batch__20261018T230718785447Z\\resumo.json": "e1072b6ee251a823cc37d5364b25d502ca2dd53aa73999cf3956b5f36ef1d124",
+    "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\limiarizacao_temporal\\selecao\\batch__20261018T181231693614Z\\resumo.json": "878182e375b4fd19718a617e71e1e0e11b60806e9220b1ed34b306db6a589cb9",
+    "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\limiarizacao_temporal\\selecao\\batch__20261018T181231693614Z\\congelamento.json": "abce781dc0a40a87b466938a32416581f62263ef011033300dd34045174b3276",
+    "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\limiarizacao_hibrido_temporal\\final\\batch__20261018T230718785502Z\\plano.json": "5449c03a2ba6fe94867d91383f94daed8e558d2005b66f3450ba1433ae33b54c",
+    "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\limiarizacao_hibrido_temporal\\final\\batch__20261018T230718785502Z\\resumo.json": "20dd3a8efc60beb62028781b6cd0381fee3ab137056c807a074414895a5a9320",
+    "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\limiarizacao_hibrido_temporal\\selecao\\batch__20261018T181231693629Z\\resumo.json": "0e9088bb5cc2f09bd98220c7f993f4260b3962d808ad09ace46b7797a49473f9",
+    "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\limiarizacao_hibrido_temporal\\selecao\\batch__20261018T181231693629Z\\congelamento.json": "4b2e019c6dff81ceb048f7bf0f3445bd90c2e4cdd0d57b0068f62ca5e3966d36",
+    "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\blobs_temporal\\final\\batch__20261018T230718785425Z\\plano.json": "d1c47b5c7b244096c3f2a14c67ac7fc3e9c3d3af245655b778dcb8b0ccee0ff4",
+    "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\blobs_temporal\\final\\batch__20261018T230718785425Z\\resumo.json": "88a3c4c3df88c06778d3f07fe3b27c567d2ff7e052e95199d9e45bf2f18350d9",
+    "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\blobs_temporal\\selecao\\batch__20261018T181231693660Z\\resumo.json": "e1622c164af87130dc0cef84a91fbb765bce36b1f9009f0aee2f5acea86a4c19",
+    "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\blobs_temporal\\selecao\\batch__20261018T181231693660Z\\congelamento.json": "3fd340261dac415c267ac48d9f04717de5622ebf5b37f2d0c279470489103718",
+    "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\blobs_hibrido_temporal\\final\\batch__20261018T230718785544Z\\plano.json": "6a39c966895421ab76f25c95edbec6e38d3470c6ff40c1832600236e7beff907",
+    "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\blobs_hibrido_temporal\\final\\batch__20261018T230718785544Z\\resumo.json": "764d0e6088dfb651736b1430665ffddd2087d95abbd3c0e84e4722c467f72f9b",
+    "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\blobs_hibrido_temporal\\selecao\\batch__20261018T181231693594Z\\resumo.json": "7b0564103743e1e458fbae6b0b6a58b6b33b85a36948a0dcbd0215a5c46f6c25",
+    "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\blobs_hibrido_temporal\\selecao\\batch__20261018T181231693594Z\\congelamento.json": "04da4385b3d7cca202934ba247a55b2e13270e996c85f603849895e730d3a9f3",
+    "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\watershed_temporal\\final\\batch__20261018T232040710416Z\\plano.json": "0309d5579594349f5c7891da2147a9818d246a87489166be0710cb6d23d7e215",
+    "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\watershed_temporal\\final\\batch__20261018T232040710416Z\\resumo.json": "f4ef88e1e85b33989af34fba844b10f89d293826f4f510ac3df596af5b03650b",
+    "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\watershed_temporal\\selecao\\batch__20261018T182642915894Z\\resumo.json": "1a8ca390c77fa54e10a44e52766e763e34c42ef7ce4d050aa4276febfe2286e6",
+    "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\watershed_temporal\\selecao\\batch__20261018T182642915894Z\\congelamento.json": "4371c3c61f4934ab77b7bf40a43986197d042e94f9b46df58794ddbf3177570c",
+    "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\watershed_hibrido_temporal\\final\\batch__20261019T011037282640Z\\plano.json": "191e464b7117d2f46f6d3d633cbadeaf9299fc1a21d29562fab35388717a7d53",
+    "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\watershed_hibrido_temporal\\final\\batch__20261019T011037282640Z\\resumo.json": "817f94adc31ad7b303775246e92a969ccae47c47732adcd6f2f3e36942c50dd8",
+    "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\watershed_hibrido_temporal\\selecao\\batch__20261018T202346085008Z\\resumo.json": "6afc394b861bc228d6765b391d2129507aa1ad5fd0aa486c96b59ea859458f28",
+    "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\resultados\\videos\\watershed_hibrido_temporal\\selecao\\batch__20261018T202346085008Z\\congelamento.json": "eb7b3a4e6b782561971f7a5fe067c4df264b289b48801057ff1a727e6e701f08"
+  },
+  "generator_sha256": "d682494d166a07d8775c33739a7f0bcf6fe7193ee0b2607f9bf7850ab279c2a8",
+  "metric": "grouped_individuals_0_2_iou_0.5",
+  "interpretation": "Exploratory, historically exposed participants; frozen choices unchanged.",
+  "pdf_sha256": "10ac22f9dbc060a3ffc87ff259fff757fc98621d5a7d80994f407181e9e4fdfd",
+  "rendered_pages": [
+    {
+      "path": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\analise\\conclusao_ciclo_temporal_20261018\\pagina_01.png",
+      "sha256": "324e2776b55d420915cc6579fcb2363c8c86cb5911ce603176dc8a396e2c34fe"
+    },
+    {
+      "path": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\analise\\conclusao_ciclo_temporal_20261018\\pagina_02.png",
+      "sha256": "cba14abf9f0a418e0f140f142215a8996724402179ad3aa7368fbc1d9567eb35"
+    },
+    {
+      "path": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\analise\\conclusao_ciclo_temporal_20261018\\pagina_03.png",
+      "sha256": "4c3ad0108ac6b2037d2edf8a515ea069a59062f65263a6e044733e26db3b3ba5"
+    },
+    {
+      "path": "C:\\Users\\leand\\Documents\\ufu\\2026_01\\TCC\\my_tcc\\analise\\conclusao_ciclo_temporal_20261018\\pagina_04.png",
+      "sha256": "a5615370020c8eead130f2f30d5db63cc412e390838dce5bc44d845dca8df501"
+    }
+  ],
+  "visual_review": "all_four_pages_visually_checked",
+  "text_bounds_checked": true
+}

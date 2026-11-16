@@ -1,0 +1,212 @@
+{
+  "selecao": {
+    "rows": [
+      {
+        "id": "s052",
+        "kind": "classic",
+        "tp": 88583,
+        "fp": 53098,
+        "fn": 34676,
+        "f1": 0.6687023477013664
+      },
+      {
+        "id": "s082",
+        "kind": "classic",
+        "tp": 81961,
+        "fp": 42884,
+        "fn": 41298,
+        "f1": 0.660698739238384
+      },
+      {
+        "id": "s084",
+        "kind": "classic",
+        "tp": 81955,
+        "fp": 42884,
+        "fn": 41304,
+        "f1": 0.6606663495876629
+      },
+      {
+        "id": "s103",
+        "kind": "classic",
+        "tp": 75979,
+        "fp": 33075,
+        "fn": 47280,
+        "f1": 0.6541088961874713
+      },
+      {
+        "id": "s051",
+        "kind": "classic",
+        "tp": 84263,
+        "fp": 57418,
+        "fn": 38996,
+        "f1": 0.6360911904582169
+      },
+      {
+        "id": "s004",
+        "kind": "hybrid",
+        "tp": 88897,
+        "fp": 37394,
+        "fn": 34362,
+        "precisao": 0.7039060582305944,
+        "recall": 0.721221168433948,
+        "f1": 0.7124584251652976,
+        "situacao_f1": "definido"
+      },
+      {
+        "id": "s012",
+        "kind": "hybrid",
+        "tp": 88893,
+        "fp": 37855,
+        "fn": 34366,
+        "precisao": 0.7013365102407928,
+        "recall": 0.7211887164426127,
+        "f1": 0.7111240885255213,
+        "situacao_f1": "definido"
+      },
+      {
+        "id": "s008",
+        "kind": "hybrid",
+        "tp": 88911,
+        "fp": 38183,
+        "fn": 34348,
+        "precisao": 0.6995688230758337,
+        "recall": 0.7213347504036216,
+        "f1": 0.7102850774706115,
+        "situacao_f1": "definido"
+      },
+      {
+        "id": "s011",
+        "kind": "hybrid",
+        "tp": 88948,
+        "fp": 41899,
+        "fn": 34311,
+        "precisao": 0.6797863153148334,
+        "recall": 0.7216349313234733,
+        "f1": 0.7000857909691232,
+        "situacao_f1": "definido"
+      },
+      {
+        "id": "s007",
+        "kind": "hybrid",
+        "tp": 88965,
+        "fp": 41996,
+        "fn": 34294,
+        "precisao": 0.6793243790135994,
+        "recall": 0.7217728522866484,
+        "f1": 0.6999055935803634,
+        "situacao_f1": "definido"
+      }
+    ],
+    "hybrid_primary": "s004",
+    "classic_selection_primary": "s052",
+    "sources": {
+      "resultados\\videos\\blobs_hibrido\\selecao\\batch__20261005T225705304439Z\\resumo.json": "0f2615c486a7e6231b675d084a189e44c39bacbe118f47f559fbca38314261b1",
+      "resultados\\videos\\blobs\\selecao\\batch__20260921T022547636341Z\\resumo_configuracoes.csv": "3a94ca51df80025d77c75d9a2f750b89bd8ca83b0bdeb1cc4b2a5d7bd5895f8d"
+    }
+  },
+  "final": {
+    "rows": [
+      {
+        "id": "s052",
+        "kind": "classic",
+        "tp": 76736,
+        "fp": 77087,
+        "fn": 82716,
+        "f1": 0.4898954592610326
+      },
+      {
+        "id": "s082",
+        "kind": "classic",
+        "tp": 88004,
+        "fp": 49698,
+        "fn": 71448,
+        "f1": 0.5923124036694778
+      },
+      {
+        "id": "s084",
+        "kind": "classic",
+        "tp": 87843,
+        "fp": 48970,
+        "fn": 71609,
+        "f1": 0.5930028859298263
+      },
+      {
+        "id": "s103",
+        "kind": "classic",
+        "tp": 95453,
+        "fp": 36007,
+        "fn": 63999,
+        "f1": 0.6562328126718733
+      },
+      {
+        "id": "s051",
+        "kind": "classic",
+        "tp": 90076,
+        "fp": 63747,
+        "fn": 69376,
+        "f1": 0.5750602505785651
+      },
+      {
+        "id": "s004",
+        "kind": "hybrid",
+        "tp": 76677,
+        "fp": 66411,
+        "fn": 82775,
+        "precisao": 0.5358730291848373,
+        "recall": 0.48087825803376566,
+        "f1": 0.5068883453427646,
+        "situacao_f1": "definido"
+      },
+      {
+        "id": "s012",
+        "kind": "hybrid",
+        "tp": 76488,
+        "fp": 66417,
+        "fn": 82964,
+        "precisao": 0.5352366957069382,
+        "recall": 0.47969294834809223,
+        "f1": 0.5059449591046346,
+        "situacao_f1": "definido"
+      },
+      {
+        "id": "s008",
+        "kind": "hybrid",
+        "tp": 76644,
+        "fp": 66709,
+        "fn": 82808,
+        "precisao": 0.5346522221369626,
+        "recall": 0.48067129919975915,
+        "f1": 0.5062267796106406,
+        "situacao_f1": "definido"
+      },
+      {
+        "id": "s011",
+        "kind": "hybrid",
+        "tp": 76529,
+        "fp": 69064,
+        "fn": 82923,
+        "precisao": 0.52563653472351,
+        "recall": 0.47995007902064574,
+        "f1": 0.5017554786998639,
+        "situacao_f1": "definido"
+      },
+      {
+        "id": "s007",
+        "kind": "hybrid",
+        "tp": 76666,
+        "fp": 69254,
+        "fn": 82786,
+        "precisao": 0.5253974780701754,
+        "recall": 0.4808092717557635,
+        "f1": 0.5021154526282697,
+        "situacao_f1": "definido"
+      }
+    ],
+    "hybrid_primary": "s004",
+    "classic_selection_primary": "s052",
+    "sources": {
+      "resultados\\videos\\blobs_hibrido\\final\\batch__20261005T230730548818Z\\resumo.json": "db778eff035a75307c1a3f56e352b61d4c86c5958c1524bc6f002b9f8687b397",
+      "resultados\\videos\\blobs\\final\\batch__20260921T034832637647Z\\resumo_configuracoes.csv": "2daddf33321220522191a843fa21cd4fd6a3bb83100e6f79300046697e09f3fa"
+    }
+  }
+}

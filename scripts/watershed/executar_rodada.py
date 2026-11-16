@@ -11,7 +11,7 @@ import sys
 RAIZ = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(RAIZ))
 
-from analise.avaliacao_individuos import CRITERIOS, agregar
+from scripts.analise.avaliacao_individuos import CRITERIOS, agregar
 from scripts.blobs.arquivos import gravar_json
 from scripts.blobs.executar_inspecao import (
     arquivar_codigo, carregar_json, colunas_metricas, preparar_imagens,
@@ -25,7 +25,7 @@ from scripts.watershed.planejamento import (
 PLANO = RAIZ / "scripts/watershed/rodadas/round1.json"
 SAIDA = RAIZ / "resultados/frame-to-frame/watershed/round1"
 FONTES = (*inspecao.FONTES, "scripts/watershed/planejamento.py",
-          "scripts/watershed/executar_rodada.py", "analise/relatorio_rodada_watershed.py")
+          "scripts/watershed/executar_rodada.py", "scripts/analise/relatorio_rodada_watershed.py")
 
 
 def relativo(p):
@@ -230,7 +230,7 @@ def processar(dados, *, saida=None, ler_config=None, executar_quadro=None, nome_
                  erro=f"{type(erro).__name__}: {erro}", fim_utc=agora().isoformat())
         gravar_json(pasta / "execucao.json", m)
         raise
-    from analise.relatorio_rodada_watershed import gerar_relatorio
+    from scripts.analise.relatorio_rodada_watershed import gerar_relatorio
     gerar_relatorio = gerar_relatorio if relatorio is None else relatorio
     try:
         print(f"PDF: {gerar_relatorio(pasta)}", flush=True)
@@ -261,7 +261,7 @@ def main(argv=None):
             from scripts.watershed.execucao_round2 import executar_argumentos
             return executar_argumentos(args)
         if args.somente_relatorio:
-            from analise.relatorio_rodada_watershed import gerar_relatorio
+            from scripts.analise.relatorio_rodada_watershed import gerar_relatorio
             print(gerar_relatorio(args.somente_relatorio))
         else:
             print("Conferindo plano, origens, controles e dependências...", flush=True)

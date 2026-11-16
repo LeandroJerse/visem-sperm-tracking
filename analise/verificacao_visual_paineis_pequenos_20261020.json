@@ -1,0 +1,158 @@
+{
+  "blobs_classico/selection_images": {
+    "relatorios\\pagina_01.png": "fb40ab4dbc2e15e7fc217fd83598a4049668b06035a46128f341388fb9a742e4",
+    "relatorios\\pagina_02.png": "3e65aaf886b2d41d70407a361628b4b58a67f5f5e3a04465d8d1d7ff33d755a7",
+    "relatorios\\pagina_03.png": "b8daa6a5b49fc44b9007dc6f52353f36767908a631022ca52f7649806e2d887e",
+    "relatorios\\pagina_04.png": "9bbe5642a7a13d695fae653c570bad4d4b001a51528853ccccc25b94968a446c",
+    "relatorios\\pagina_05.png": "3d7601b437ea80b7290d97aa6d4ee12bc0752ac979724b999f53aaea0b26c7e4",
+    "relatorios\\pagina_06.png": "4415271acfb73e1361ff729b52d37834d5727759609341432ca292b90b1157c9"
+  },
+  "watershed_hibrido/selection_images": {
+    "relatorios\\pagina_01.png": "ea9cf7f6ad833e1b8ef6b53d3d3b0f8a0574d59c7c0357f8570e3855896fd42b",
+    "relatorios\\pagina_02.png": "9c63ab1684560763ac4ff838ee9b56d63d3dc64c44736f8fdb6be59a7234ab62",
+    "relatorios\\pagina_03.png": "bdec3037f541f7853e661b0d31a5ea8613b3dcbb9ebcf13c57614e880bbe6727",
+    "relatorios\\pagina_04.png": "707f39ddad6ab956a2e59940e358b458b4399aeab2123518ebe50cf28914ca7d",
+    "relatorios\\pagina_05.png": "b68bbf33d1a759eeb16c532ce21195da5d8483d7ad27d62f10605eae410eb126",
+    "relatorios\\pagina_06.png": "a6540694560353cdc87d1c6d8835518047aec86c4691851685b7a3874326f3b2"
+  },
+  "watershed_classico/selection_images": {
+    "relatorios\\pagina_01.png": "17648c2e64d808ff3a222e02305e6ba900a3971cdc63f39ad94ee932156e459a",
+    "relatorios\\pagina_02.png": "eb21ae4876c6060a333f2cf2493075ca5dfdccbf6cb52c3db60d84ec9e5fe214",
+    "relatorios\\pagina_03.png": "9afafb848133acd9466612ade58a54c29627ee8d59ccb70bd88e1569595fa5eb",
+    "relatorios\\pagina_04.png": "dfc86cbd1973e7fc96eff606bd6bc6e00fa10847101359438e055d7edaa6792c",
+    "relatorios\\pagina_05.png": "c3e65b9d6ac9a9d9a586cb8fd5f67b0106a908997bc145df1b551bfbad41111e",
+    "relatorios\\pagina_06.png": "a6540694560353cdc87d1c6d8835518047aec86c4691851685b7a3874326f3b2"
+  },
+  "limiarizacao_classico/selection_images": {
+    "relatorios\\pagina_01.png": "9b58cc3d5dec939ea3e08d9c758cb49992d025849e4e203c05a1d9ccb42a6cfb",
+    "relatorios\\pagina_02.png": "105f00007eb5f03acc4d8186fdb27d8d6bdb9bb8bfad489071db041f4fa42f92",
+    "relatorios\\pagina_03.png": "4f1e3e9bc60e79519294f4d10d46e60b0cdc13865855ff799a28775f96918952",
+    "relatorios\\pagina_04.png": "7c003a75f435a907a49103b9320335334936085987bdc43fcf6421508880fce5",
+    "relatorios\\pagina_05.png": "609f1c8348d3a00a74d9882a67fec8a7ec3d7d86d2ae1c0f670250542bbcc4ee",
+    "relatorios\\pagina_06.png": "762e6c6cc2fb3d0a428c003e547b9f804bb637a11223858044ce8b910fe70e19"
+  },
+  "blobs_hibrido/selection_images": {
+    "relatorios\\pagina_01.png": "3c23840db3f7721e25ba440f46a8afb377ec6b16efcd9369f9588000d977a1a3",
+    "relatorios\\pagina_02.png": "2774a9fce9d10564496f7db6e11d41b472542d238c5aef697389ae2beaf1668a",
+    "relatorios\\pagina_03.png": "804646c560102b5ade11704c11418c25c21529f9f9e47716e5a6a4d9ba5841b9",
+    "relatorios\\pagina_04.png": "0149016f784f1bcfe04848e891c5a8c3e8da649d47d8613127e14693eb7a3c83",
+    "relatorios\\pagina_05.png": "1d673ef4660219b92d68857aaa5a537d95fdfe52bb1b831c86cc6b8c43fcdf0c",
+    "relatorios\\pagina_06.png": "88feb5ebd930d5bafe62c276c99d2e1b93b787c1858e31dcb62311d5ecfdbf56"
+  },
+  "limiarizacao_hibrido/selection_images": {
+    "relatorios\\pagina_01.png": "b891287824716a668bb607cd6a4a2347401dc2959a57d5b33e7832eb93f353fa",
+    "relatorios\\pagina_02.png": "bef2f69e751df282b9acc29da05602523febdf0a73312383f0073e32030adb2e",
+    "relatorios\\pagina_03.png": "947cb5f2bcdcb08f5b359f296ca376954300d01650a6f1caad56dbc3aa424a2b",
+    "relatorios\\pagina_04.png": "1e72cea8c0ba07efec95e7385b59ae9dd1a015a02b92f2cb0bc35f2a604c6357",
+    "relatorios\\pagina_05.png": "46f956eae890c6448319e11bd748f5cfe80ecaed4827a2441e87711490e1edaa",
+    "relatorios\\pagina_06.png": "9660efc46db0d55efd38989e160d01f69c7eb41e56967ff5148acd27f45148a8"
+  },
+  "limiarizacao_classico/selection": {
+    "relatorios\\pagina_01.png": "f840a172d605f79ba32146b27eb3065aa6fc82c59ef9bb3d895753e1eadb5b1c",
+    "relatorios\\pagina_02.png": "e77f2fac407c738803b5ea6f720fb40757206a99a5a5fba00f504cc7e2b6a436",
+    "relatorios\\pagina_03.png": "c84a46c86d6bc075bf74eadb1b4e0ac29eb4369d959eeea75995ee5868020a9c",
+    "relatorios\\pagina_04.png": "7c003a75f435a907a49103b9320335334936085987bdc43fcf6421508880fce5",
+    "relatorios\\pagina_05.png": "30cfa702d9a8e7c48dd094654c4d6e86ab8f1055dada5d3467729b4fb0412066",
+    "relatorios\\pagina_06.png": "762e6c6cc2fb3d0a428c003e547b9f804bb637a11223858044ce8b910fe70e19",
+    "contato_videos.png": "7c5e5b3d5355e8e0414f71780a0299d1c546e9b202965c2f7b587b6c21f25385"
+  },
+  "blobs_classico/selection": {
+    "relatorios\\pagina_01.png": "442bd820e17f948bd78bbcec2b0052cf30b61e8e40cde910b89ea1ac36469e8e",
+    "relatorios\\pagina_02.png": "042c5dd2f14d769c914e4267fb4aa6fbdab530367b7cb0646d7ad31d1d8c24d0",
+    "relatorios\\pagina_03.png": "225e88624da308865c3de514f6c6cf182235563b813620d6fb59310f258126d7",
+    "relatorios\\pagina_04.png": "e3f02bd84b92633d45880572961e80ee5db8348062f445115a76be45ba8f984e",
+    "relatorios\\pagina_05.png": "e95eaafa6d30207543f47352285f132005937c04ad8815c283769ff783f089b4",
+    "relatorios\\pagina_06.png": "4415271acfb73e1361ff729b52d37834d5727759609341432ca292b90b1157c9",
+    "contato_videos.png": "c588990238743cf06bc4499f8efbf8b471b37bf39cdbbb489fa604b702ac8f76"
+  },
+  "limiarizacao_hibrido/selection": {
+    "relatorios\\pagina_01.png": "9d6c9003f44765be5f5c0dd480562606933e0ac7e1c054195bf9dc0471427302",
+    "relatorios\\pagina_02.png": "f6b0b47605e005ae64129a0ffa92a85ab4d3fde849fc2ecf204fca9cfad0f1ea",
+    "relatorios\\pagina_03.png": "36397c6e123ec8a33ed012f6fd2a9f3c37e9d1b1cad25268015c1b36d3f60db0",
+    "relatorios\\pagina_04.png": "c56e39233d43bc382e1482e297876b4dee645ce489c5926477bc99e4822ad275",
+    "relatorios\\pagina_05.png": "c05010cfa5f9e96a390dc5a6f10cfa473a35b2864e8584da860419d660c4748f",
+    "relatorios\\pagina_06.png": "9660efc46db0d55efd38989e160d01f69c7eb41e56967ff5148acd27f45148a8",
+    "contato_videos.png": "e0cf76855dc27a628c6385ecaf0f748cdaa144c69497315d43fe8e3c230bafde"
+  },
+  "watershed_classico/selection": {
+    "relatorios\\pagina_01.png": "d47a740ba4e502e9f5acbff64da24b13caa7a8e0bf391a2ed4fe51a5e3fc659f",
+    "relatorios\\pagina_02.png": "7d36f2ddd977881c04342977f47645375a92773641669f761fe92f372059761d",
+    "relatorios\\pagina_03.png": "cd58be8bfc5aef15f69a4e73bcc52833c079c155aa0680c64d1ad03df1c7e42f",
+    "relatorios\\pagina_04.png": "dfc86cbd1973e7fc96eff606bd6bc6e00fa10847101359438e055d7edaa6792c",
+    "relatorios\\pagina_05.png": "f116bfdf4f51bef6f17b66907410c38fa484859e8dd6badd77d76155a707bb00",
+    "relatorios\\pagina_06.png": "a6540694560353cdc87d1c6d8835518047aec86c4691851685b7a3874326f3b2",
+    "contato_videos.png": "a1e5ddd5c67206a9a20a68e50b1e06f0f8e70981636deb99875ac2f5404b64c4"
+  },
+  "blobs_hibrido/selection": {
+    "relatorios\\pagina_01.png": "bcdb04b5cdbf478837c0bfd3d58f77c90e15fa2f4698f78e5e6d824a692fc0ce",
+    "relatorios\\pagina_02.png": "2789ef835efd4e983b634820ae5fa50b39afb32558127556deaa29578be2e424",
+    "relatorios\\pagina_03.png": "ec76f4a6a1435abed5bfba565d60719827aa6ca55dc53ebd0239850fb84a1a69",
+    "relatorios\\pagina_04.png": "1d7c9013dec3b25631a4d8f35c57cbf54376c9e80e079ee71ad288788e28fd35",
+    "relatorios\\pagina_05.png": "0c20490c1b4fcaa274264173b7537157fc99330713b40bcbb5955ee035fcaf96",
+    "relatorios\\pagina_06.png": "88feb5ebd930d5bafe62c276c99d2e1b93b787c1858e31dcb62311d5ecfdbf56",
+    "contato_videos.png": "26a22bc13917ebd5e32aa20724a5f982988584c62c535e1966f10b9191243131"
+  },
+  "watershed_hibrido/selection": {
+    "relatorios\\pagina_01.png": "47934445ab4f407c0ac6fd48d01f94271458497f987e7c791304e0fbd0b05e01",
+    "relatorios\\pagina_02.png": "986829bf3ef9fee8196f786eaf07ddc8f28cc9eff555303f29363a6d6be8a641",
+    "relatorios\\pagina_03.png": "76c3626d5cbfcc0f68a078874fd4a4682d6b6976d67bebd624f3d16a882b99f0",
+    "relatorios\\pagina_04.png": "ac26156f395a6924345f533058751c4f22d115c6cacfc5180b2456cfa98fe3e2",
+    "relatorios\\pagina_05.png": "abd130752f1cf1b9392b4ef44e534fb043504dfa569ff37bc5cab55414a9c15f",
+    "relatorios\\pagina_06.png": "a6540694560353cdc87d1c6d8835518047aec86c4691851685b7a3874326f3b2",
+    "contato_videos.png": "84bb04143e53c191c4f0e044cdd0bc785beab666edf4b28aa0da14484182f3e8"
+  },
+  "limiarizacao_classico/final": {
+    "relatorios\\pagina_01.png": "8c90d4b1d6d700caf4c0d380c905fa38d110fbd9e43b821a70bb5c8dca644f44",
+    "relatorios\\pagina_02.png": "1e33dfa28962a5c4ede339743da3e9bfb6131ff74e1a430b3f9a077415b82e9f",
+    "relatorios\\pagina_03.png": "e38052b8eecd6daf2124ce4b21f60ace73f6834278a85f29624ad1aff8a77b96",
+    "relatorios\\pagina_04.png": "7c003a75f435a907a49103b9320335334936085987bdc43fcf6421508880fce5",
+    "relatorios\\pagina_05.png": "2ad182c6680a62da36a6408320e26a7ef7ec843a0676cbfb947917157e501397",
+    "relatorios\\pagina_06.png": "065be27766f3ebda31d08ba1a0524053edf291cd43224c587b03b3f660ccda30",
+    "contato_videos.png": "245360eb98c85d945fc352a04e6a449861e96df5cdd4ad4c8ad046b2e58ec314"
+  },
+  "limiarizacao_hibrido/final": {
+    "relatorios\\pagina_01.png": "6498f8c40612dd4a8d88cbd541888445ecf5073674c1341839cacc742c8216c1",
+    "relatorios\\pagina_02.png": "17e80e859a83c05af8eefdccadca895acd528ccf810d62506ff86ceb1fd44257",
+    "relatorios\\pagina_03.png": "b89dda0ad314a1140320a0304beadbf43ded93d65a64eeac30628751d6b89a9a",
+    "relatorios\\pagina_04.png": "c56e39233d43bc382e1482e297876b4dee645ce489c5926477bc99e4822ad275",
+    "relatorios\\pagina_05.png": "ecab91765e555687c04be49bfa6652b126f35c1e89359eab3ea4846f9d62a387",
+    "relatorios\\pagina_06.png": "89d72a1da913746191358e0c8ca5c5ad1b792b59fd5e6427eeca385fbdf387df",
+    "contato_videos.png": "54a5ef59e51a8029c49bce05327ca1d56ebcbbd823ff2901ad99f90ae221c122"
+  },
+  "watershed_classico/final": {
+    "relatorios\\pagina_01.png": "2af3d641e4d12dfd5d4a175e98894f4c878421dfac702a98322ccb6ad91b0099",
+    "relatorios\\pagina_02.png": "cb727cc18a15d424960121cc95554a713deb00f30c9bf187064bc522ca35196d",
+    "relatorios\\pagina_03.png": "be9b02b67befd195cb5e232a297d3c37fe8255596f4c81af733accc912680ada",
+    "relatorios\\pagina_04.png": "dfc86cbd1973e7fc96eff606bd6bc6e00fa10847101359438e055d7edaa6792c",
+    "relatorios\\pagina_05.png": "fcc87fda0bd358c3824936b4cf6702a57a25c54fea0bc5faf97ec79fb1abc9de",
+    "relatorios\\pagina_06.png": "33ad9861d2bfa7f631a40714a0643e9a28c27b76afbb5d31b398403bd8c6d799",
+    "contato_videos.png": "2d9772c34d26c3b09863ce1fb50dd52aadc2ad17f9048a3d981f157fc9b24412"
+  },
+  "watershed_hibrido/final": {
+    "relatorios\\pagina_01.png": "09da8586d7c82dcc79cf441fbc153cb307aa080e810e71f534fab6a7b44e260f",
+    "relatorios\\pagina_02.png": "51f9d7ec99617e24af3a7b438c8d6d0b1e8a0ad804fa02d0f7d92a5e039fd37e",
+    "relatorios\\pagina_03.png": "33045d7a34bb000df749487aa49a1f600b51b1f24ab0c8a1279e69e347b3485a",
+    "relatorios\\pagina_04.png": "ac26156f395a6924345f533058751c4f22d115c6cacfc5180b2456cfa98fe3e2",
+    "relatorios\\pagina_05.png": "474f8b85287eb423eae6cf4734e5a267cd29fa8281f244f427c77f8c838450ca",
+    "relatorios\\pagina_06.png": "abf49316fb374e9e7d5460f4ec1963bc679e567abffb284d4fe03296801bab4a",
+    "contato_videos.png": "f4f5472cebc3799e0e6141cab0c725622c76e58d62dcf65840f15e366443eb00"
+  },
+  "blobs_hibrido/final": {
+    "relatorios\\pagina_01.png": "27d269043b2babb4a8c89da5f99e513089b4bd6b5458cae0170367ecb703b2a7",
+    "relatorios\\pagina_02.png": "6d8a936b36428f702cae25fffb2b9b920787ad398ed278faee710c016f788d81",
+    "relatorios\\pagina_03.png": "d45d4bab648a35a0366c5bed116e42d4c49f5f719eb3b7c7ab08d961e002de70",
+    "relatorios\\pagina_04.png": "1d7c9013dec3b25631a4d8f35c57cbf54376c9e80e079ee71ad288788e28fd35",
+    "relatorios\\pagina_05.png": "0d91aebf731c90d494f2454cb0cb6899ff9930449a09fbfa48fb30d89c0d508a",
+    "relatorios\\pagina_06.png": "0f607d967d28faad62b60bc90fdc7619dc30a184794fb3bc10267f3379c65112",
+    "contato_videos.png": "54b158c35f9bfbe72e032fbd6363a9500187a1900caa5395004a4d6b09e1bcb4"
+  },
+  "blobs_classico/final": {
+    "relatorios\\pagina_01.png": "cb242e74b800236f597bb89d62f769198af2bfdd1f9f38af740df6a151a48fee",
+    "relatorios\\pagina_02.png": "7f505b2e8b234a1b4660982cf789c1c25288a5479fce02e9189844ff800628b6",
+    "relatorios\\pagina_03.png": "61da52469aeb5c3bd87a5823ac18fe7e5931bae1bdbc97d2c4e69af045f3d70b",
+    "relatorios\\pagina_04.png": "fed5fa40610a334b8093c3390ce2cdce220ad36d0940241b29b78f5872817071",
+    "relatorios\\pagina_05.png": "724d4409616dbe2e41bddbc05f140e4369b461d1a475fb9cd5dfdb812672cee4",
+    "relatorios\\pagina_06.png": "e2619876eb3f97e484bc87c4d6a5f746c7cd7fbdf05d54320b40b419c96ec598",
+    "contato_videos.png": "6d3ffe675c8effbcb028dbefd137846719fe41d5e8a370b7dd9717b2a3f02867"
+  }
+}

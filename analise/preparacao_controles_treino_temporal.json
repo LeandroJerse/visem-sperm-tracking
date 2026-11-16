@@ -1,0 +1,20 @@
+[
+  {
+    "family": "limiarizacao",
+    "samples": 133,
+    "fingerprint": "35f4a0ecb2bf936bb96075cd824bda2c0fd42f540a9fc030a58cceba3fbb7dc7",
+    "fits": 0
+  },
+  {
+    "family": "blobs",
+    "samples": 133,
+    "fingerprint": "6abcbfc33784f8118160ffb5e0fa7c950fbb50e778cd7823400a03a0cc518d23",
+    "fits": 0
+  },
+  {
+    "family": "watershed",
+    "samples": 133,
+    "fingerprint": "0c0054b026d50817c55925aff2cdf348de2f4221a557707c438fbf63516c0b9f",
+    "fits": 0
+  }
+]

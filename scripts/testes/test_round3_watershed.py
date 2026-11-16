@@ -10,7 +10,7 @@ from unittest.mock import patch
 
 import cv2
 
-from analise import relatorio_round3_watershed as pdf
+from scripts.analise import relatorio_round3_watershed as pdf
 from scripts.blobs.arquivos import gravar_json
 from scripts.blobs.executar_inspecao import carregar_json, hash_configuracao
 from scripts.limiarizacao.inspecionar_imagem import ler_anotacoes

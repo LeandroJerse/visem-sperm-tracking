@@ -1,13 +1,36 @@
 # Execução de watershed
 
-Etapa atual: **vídeos de seleção preparados para execução**.
+Etapa atual: **avaliação final executada e analisada**.
+Veja a [análise final](../../analise/analise_videos_final_watershed.md).
+O comando abaixo serve para reprodução; não é necessário repetir a etapa.
+
+```powershell
+& ".\.venv\Scripts\python.exe" ".\scripts\watershed\executar_videos.py" --etapa final
+```
+
+Foram concluídas 29.550 avaliações e vinte MP4s nos vídeos 14, 24, 38 e 82.
+As mesmas cinco configurações permanecem congeladas. O PDF automático tem
+quatro páginas, no padrão da seleção. Acrescente `--conferir` para conferir
+somente arquivos, parâmetros, dependências e metadados, sem detectar quadros.
+Essa conferência e o experimento real foram concluídos.
+Veja o [plano final](../../analise/plano_videos_final_watershed.md).
+
+Histórico dos vídeos de seleção:
+O batch `batch__20260922T025735666411Z` teve 29.250 avaliações conferidas;
+s063 lidera com F1 0,338306. Veja a
+[análise dos vídeos](../../analise/analise_videos_selecao_watershed.md).
+A preparação da avaliação final foi posteriormente autorizada e concluída.
+
+Histórico da seleção em imagens:
 As 6.840 avaliações das 114 configurações estão íntegras. Veja a
 [análise da seleção](../../analise/analise_selecao_watershed.md) e o
 [plano executado](../../analise/plano_selecao_watershed.md).
 Foram aprovadas s063, s064, s061, s062 e s098; a líder teve F1 0,342956
-nas imagens. As cinco serão executadas nos vídeos completos 13, 29, 52 e 54.
+nas imagens. As cinco já foram executadas nos vídeos completos 13, 29, 52 e 54.
 
-## Próxima execução: vídeos de seleção
+## Reprodução: vídeos de seleção
+
+A etapa já foi concluída; não é necessário repeti-la.
 
 Na raiz do projeto:
 
