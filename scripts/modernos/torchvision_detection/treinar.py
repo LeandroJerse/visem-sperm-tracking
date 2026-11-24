@@ -232,20 +232,26 @@ def predict_samples(model, samples, device, cap: int, batch_size: int = 8) -> li
     return rows
 
 
-def grid_trials(rows: list, grid: list) -> list:
+def _trial(rows: list, confidence: float) -> dict:
+    """Project evaluator at one confidence (module-level so worker processes can run it)."""
     from scripts.analise.avaliacao_temporal import evaluate_predictions
-    trials = []
-    truth = {r['id']: r['annotations'] for r in rows}
-    for confidence in grid:
-        candidates = []
-        for row in rows:
-            keep = [i for i, s in enumerate(row['scores']) if s >= confidence]
-            candidates.append(dict(row, boxes=[row['boxes'][i] for i in keep], labels=[row['labels'][i] for i in keep],
-                                   scores=[row['scores'][i] for i in keep]))
-        individuals = evaluate_predictions(candidates, truth)['aggregate']['por_grupo']['individuos']
-        trials.append(dict(confidence=confidence, f1=individuals['f1'], tp=individuals['tp'], fp=individuals['fp'],
-                           fn=individuals['fn'], precision=individuals['precisao'], recall=individuals['recall']))
-    return trials
+    candidates = []
+    for row in rows:
+        keep = [i for i, s in enumerate(row['scores']) if s >= confidence]
+        candidates.append(dict(row, boxes=[row['boxes'][i] for i in keep], labels=[row['labels'][i] for i in keep],
+                               scores=[row['scores'][i] for i in keep]))
+    individuals = evaluate_predictions(candidates, {r['id']: r['annotations'] for r in rows})['aggregate']['por_grupo']['individuos']
+    return dict(confidence=confidence, f1=individuals['f1'], tp=individuals['tp'], fp=individuals['fp'],
+                fn=individuals['fn'], precision=individuals['precisao'], recall=individuals['recall'])
+
+
+def grid_trials(rows: list, grid: list, workers: int = 10) -> list:
+    """Same evaluator per grid point; workers>1 only distributes the grid points over processes."""
+    if workers <= 1:
+        return [_trial(rows, confidence) for confidence in grid]
+    from concurrent.futures import ProcessPoolExecutor
+    with ProcessPoolExecutor(max_workers=min(workers, len(grid))) as pool:
+        return list(pool.map(_trial, [rows] * len(grid), grid))
 
 
 def provenance(model_name, plan, plan_sha, module, model, pretrained) -> dict:

@@ -120,6 +120,21 @@ class CheckpointTests(unittest.TestCase):
             tr.load_checkpoint(self.path, self.model, self.optimizer, self.scheduler, plan_sha256='abc')
 
 
+class GridEvaluationTests(unittest.TestCase):
+    def rows(self):
+        rows = []
+        for i in range(6):
+            rows.append(dict(id=f'11:{i}', participant='11', frame_index=i,
+                             annotations=[[0, 10. + i, 10., 20., 20.], [2, 100., 50., 15., 15.], [1, 300., 300., 40., 40.]],
+                             boxes=[[11. + i, 10., 20., 20.], [101., 52., 15., 15.], [400., 400., 10., 10.]],
+                             labels=[0, 0, 0], scores=[.9, .3, .06], label_semantics='individual_only'))
+        return rows
+
+    def test_parallel_grid_equals_serial_grid(self):
+        grid = [.05, .1, .15, .2, .25, .3, .4, .5, .6, .7]
+        self.assertEqual(tr.grid_trials(self.rows(), grid, workers=1), tr.grid_trials(self.rows(), grid, workers=4))
+
+
 class PlanTests(unittest.TestCase):
     def test_materialized_plan_has_both_models_and_fixed_recipe(self):
         plan = json.loads(tr.PLAN.read_text(encoding='utf-8'))
