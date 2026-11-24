@@ -13,6 +13,7 @@ import cv2
 import numpy as np
 import torch
 
+from algoritmos.modernos.torchvision_common import bgr_to_tensor
 from scripts.modernos.yolo.dataset import OUTPUT, convert_labels, read, verify_artifacts
 from scripts.temporais.inventario import PARTITIONS, read_annotations
 
@@ -59,11 +60,6 @@ def read_image(path) -> torch.Tensor:
     if image is None:
         raise ValueError(f'unreadable image {path}')
     return bgr_to_tensor(image)
-
-
-def bgr_to_tensor(image: np.ndarray) -> torch.Tensor:
-    rgb = cv2.cvtColor(image, cv2.COLOR_BGR2RGB)
-    return torch.from_numpy(np.ascontiguousarray(rgb)).permute(2, 0, 1).float().div(255.)
 
 
 def audit_samples(manifest: dict, expected: dict = EXPECTED_COUNTS) -> dict:

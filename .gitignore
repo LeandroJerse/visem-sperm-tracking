@@ -14,6 +14,10 @@
 .venv-yolo/
 /algoritmos/modernos/yolo/pretreinados/
 /algoritmos/modernos/yolo/modelos/
+/algoritmos/modernos/faster_rcnn/pretreinados/
+/algoritmos/modernos/faster_rcnn/modelos/
+/algoritmos/modernos/ssdlite_mobilenet/pretreinados/
+/algoritmos/modernos/ssdlite_mobilenet/modelos/
 venv/
 __pycache__/
 *.pyc
