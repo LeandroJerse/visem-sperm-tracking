@@ -1,5 +1,38 @@
 # Estado da pesquisa e continuidade
 
+## Comparação justa dos nove sistemas — em execução (25/11/2026)
+
+Plano aprovado integralmente pelo pesquisador em 25/11/2026:
+`plano_comparacao_justa_20261125.md` (E1 inventário, E2 protocolo). Validação
+cruzada aninhada 5×4 por participante, K=8 candidatos por sistema e dobra,
+successive halving igual para as redes, pós-processamento comum (trilhas bruta
+e pipeline), rastreamento sobre todos os detectores, custo na mesma máquina.
+Autorizado seguir até o final, incluindo a monografia.
+
+- Plano executável congelado: `scripts/comparacao_justa/plano.json`
+  (sha `abb0cce8…`). Código em `scripts/comparacao_justa/` e
+  `algoritmos/comparacao_justa/`; resultados em `resultados/comparacao_justa/round0/`.
+- Clássicos e híbridos concluídos: estágio 1, estágio 2 (`posprocessamento/`),
+  teste (`teste/<sistema>/fold*/resumo.json`) e rastreamento (`rastreamento/`).
+  F1 de teste agrupado (5 dobras, 20 participantes), bruta | pipeline:
+  blobs_hibrido 0,668 | 0,643; limiar_hibrido 0,512 | 0,630; blobs_classico
+  0,570 | 0,595; watershed_hibrido 0,498 | 0,541; watershed_classico 0,440 | 0,461;
+  limiar_classico 0,401 | 0,429. HOTA (IoU): limiar_hibrido 0,422; blobs_classico
+  0,409; blobs_hibrido 0,398 (5118 trocas de identidade); watershed_hibrido 0,354;
+  limiar_classico 0,344; watershed_classico 0,338.
+- Nota de método: o vídeo 23 não tem anotação nos quadros 823–972 e 1084–1107;
+  o rastreamento roda por trecho contínuo anotado (rastreador novo por trecho) e
+  combina os trechos como sequências independentes. Único vídeo com lacunas.
+- Redes em treino desde 25/11 em três processos independentes da sessão
+  (`tmp/comparacao_justa/lancar_<sistema>.cmd`, logs `redes_<sistema>.log`);
+  retomam do último checkpoint ao rodar o lançador. Orçamento do plano mantido
+  (opção A em 25/11: sem reduzir épocas). Retomadas registradas em `execucao.json`.
+- Interrupções de memória (logs preservados em `tmp/comparacao_justa/`): agregação
+  com 26 workers (OOM), encerramento pelo ambiente por RAM baixa e `estagio2 test`
+  com 28 workers (arquivo de paginação). Com treinos ativos, usar `--workers 4`.
+- Próximos: estágio 2, teste e rastreamento das redes; custo; consolidação;
+  relatório; monografia.
+
 ## Ampliação dos modernos executada (24/11/2026)
 
 Faster R-CNN e SSDLite-MobileNetV3 treinados (uma execução cada), selecionados,
