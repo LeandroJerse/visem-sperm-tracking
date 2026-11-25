@@ -1,4 +1,5 @@
 """Task D contracts: confidence choice, freezes, completeness, reconciliation, benchmark statistics."""
+import json
 import tempfile
 import unittest
 from pathlib import Path
@@ -49,6 +50,13 @@ class FreezeTests(unittest.TestCase):
 
     def test_valid_freeze_passes(self):
         self.check(self.base())
+
+    def test_runtime_contract_matches_its_saved_json_copy(self):
+        for model in av.MODELS:
+            runtime = av.runtime_contract(model)
+            saved = json.loads(json.dumps(dict(self.base(), model=model, runtime=runtime)))
+            av.verify_freeze(saved, phase='selection', model=model, weights_sha256='w', inventory_sha256='i',
+                             runtime=av.runtime_contract(model))
 
     def test_wrong_phase_model_weights_or_confidence_is_refused(self):
         for change in (dict(phase='selection'), dict(model='ssdlite_mobilenet'), dict(weights_sha256='x'),

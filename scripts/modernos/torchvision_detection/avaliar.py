@@ -81,8 +81,11 @@ def runtime_contract(model: str) -> dict:
             versions[name] = importlib.metadata.version(name)
         except importlib.metadata.PackageNotFoundError:
             versions[name] = None
-    return dict(inference=module.INFERENCE, architecture=module.ARCHITECTURE, matching_iou=.5,
-                code={p: digest(ROOT / p) for p in CODE}, versions=versions)
+    contract = dict(inference=module.INFERENCE, architecture=module.ARCHITECTURE, matching_iou=.5,
+                    code={p: digest(ROOT / p) for p in CODE}, versions=versions)
+    # Normalize to the JSON form stored in congelamento.json (tuples become lists), so a
+    # contract compares equal to its own saved copy.
+    return json.loads(json.dumps(contract))
 
 
 def verify_freeze(freeze: dict, phase: str, model: str, weights_sha256: str, inventory_sha256: str, runtime: dict):

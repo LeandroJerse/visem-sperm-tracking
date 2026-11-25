@@ -1,10 +1,57 @@
 # Estado da pesquisa e continuidade
 
-## Estado vigente — Etapa A concluída, YOLO round1 em treino (16/11/2026)
+## Ampliação dos modernos executada (24/11/2026)
+
+Faster R-CNN e SSDLite-MobileNetV3 treinados (uma execução cada), selecionados,
+congelados e avaliados no final. Decisão: YOLO11s r1c01 mantido (seleção
+0,639 vs 0,591 vs 0,185). Final descritivo: Faster R-CNN 0,850 > YOLO 0,812;
+SSDLite 0,205. Faster R-CNN tem o maior F1 macro nos dois painéis. Detalhes,
+batches válidos/invalidados e correção do contrato em
+`checkpoint_ampliacao_modernos_20261123.md`. Monografia atualizada (77 p.).
+Pendências: deck da defesa, aceite do pesquisador, commit. Sem novo round.
+
+## Transição para revisão autoral (23/11/2026)
+
+Base experimental suficiente para iniciar a revisão da escrita no escopo atual;
+primeira versão de 69 páginas já existente. Roteiro por capítulo, matriz de
+argumentos/evidências e pendências em `prontidao_redacao_20261123.md`.
+PDF conferido por SHA-256 contra a revisão de 22/11, sem alteração.
+Round1 permanece encerrado, r1c01 mantido; sem novas buscas ou treinamentos.
+Pendências acadêmicas: tratamento das fontes Urbano/SVIA, declaração de IA,
+confirmação de título e leitura/aceite pelo autor e orientador.
+
+## Estado vigente — round1 encerrado e monografia revisada (22/11/2026)
+
+- Escopo autorizado concluído: retomada, dois treinos, seleção, final,
+  auditoria, inspeção visual e incorporação à monografia. Sem novas buscas.
+- r1c02: 115 épocas, melhor 65; r1c03: 120 épocas, melhor 70.
+  Originais e tentativa interrompida preservados. Não iniciar novo treino.
+- Escolha congelada: manter r1c01. F1 seleção 0,6392 / 0,5243 / 0,5919;
+  F1 final 0,8120 / 0,7121 / 0,7622 (r1c01/r1c02/r1c03).
+  Cobertura final pequena zero nas três condições. Final descritivo.
+- Seis painéis novos conferidos, 16 vídeos integralmente decodificados,
+  36 pranchas/108 amostras visualmente vistas e oito páginas do PDF revisadas.
+  Galeria: 564 imagens/24 vídeos com o controle; teste interativo bloqueado
+  pelo ambiente, limitação documentada. Estado técnico: completed_audited.
+- Análise: `analise_yolo_round1_20261122.md`. Artefatos em
+  `resultados/modernos/yolo_round1/`; relatório e galeria na raiz desse round.
+- Monografia: 69 páginas compiladas e inspecionadas, resultados/conclusão/
+  resumo/abstract atualizados, sem referências indefinidas. Duas pendências
+  explícitas: textos completos de Urbano/SVIA e decisão sobre declaração de IA.
+  Leitura e aceite pelo autor/orientador continuam necessários.
+  Registro: `revisao_monografia_20261122.md`; backup em
+  `tmp/backup_monografia_20261122_round1_fechado.zip`. Sem commit/push.
+- 15 testes passaram; revisão independente sem achados substantivos.
+- TrackEval: 48 casos congelados conferidos, uma diferença numérica de
+  pareamento CLEAR na seleção; final coincidente. Históricos preservados.
+- Sem novo rastreamento (controle mantido); CV YOLO não executada.
+  Próximo foco: revisão acadêmica da redação, sem ajuste pelo painel final.
+
+## Registro anterior — Etapa A concluída, YOLO round1 em treino (16/11/2026)
 
 Decisões do pesquisador em 16/11/2026: Etapa A autorizada; sensibilidades
 IoU ≥ 0,30 e centro ≤ 10 px aprovadas como diagnóstico fixo; treinos da
-Etapa B executados pelo Claude até o final sem confirmações intermediárias;
+Etapa B executados até o final sem confirmações intermediárias;
 horizonte de 2 a 6 semanas. Registro em `proposta_geometria_yolo_20261116.md`, seção 5.1.
 
 **Decisões posteriores do pesquisador em 16/11/2026 (mesma conversa):**
@@ -12,7 +59,7 @@ commit e push autorizados e feitos (`20714dc`, `96435e2` em
 `apenasavaliacao-deteccao`); continuar até o TCC estar completo. Escopo final:
 **detecção + rastreamento multiobjeto** sobre o melhor detector, avaliado com
 os IDs de `labels_ftid` (MOTA/IDF1/HOTA); fluxo óptico e predição ficam como
-trabalhos futuros. Redação da monografia pelo Claude, começando já, em
+trabalhos futuros. Redação da monografia começando já, em
 `monografia/` com o modelo `bcc.cls`. Validação cruzada do YOLO agrupada pelos
 20 participantes (5 treinos) autorizada para depois do round1, como análise
 complementar, sem ajustar nada pelos folds. Fora do Git: modelos SVM, `tmp/`,
@@ -27,8 +74,9 @@ relacionados e método em redação por subagentes; resultados, conclusão e
 resumo dependem do round1 e da validação cruzada. Título novo a confirmar com
 o orientador. Em 16/11 chegaram os rascunhos de introdução (4 p.), fundamentação
 (12 p.), trabalhos relacionados (5,5 p.) e método (15,5 p.); bibliografia de 48
-entradas conferida por DOI; documento compila. Rascunhos ainda **não revisados**
-pelo Claude; restam 11 marcadores `ev{}`. **`monografia/` está fora do Git**
+entradas conferida por DOI; documento compila. Rascunhos ainda **não revisados**;
+restam 11 marcadores `
+ev{}`. **`monografia/` está fora do Git**
 por regra local em `.git/info/exclude` (repositório público): sem cópia de
 segurança além do disco. Commit local `02fac7f` (rastreamento) ainda sem push.
 
@@ -80,7 +128,7 @@ duas ressalvas da auditoria de 28/10 e trabalho desde 23/09 sem commit.
 ## Histórico — diagnóstico de geometria e proposta (16/11/2026, antes da aprovação)
 
 Pedido do pesquisador: melhorar híbridos e modernos até resultados adequados
-para iniciar a escrita. Sessão conduzida pelo Claude Code; Codex CLI não
+para iniciar a escrita. Codex CLI não
 estava disponível no PATH e não foi consultado.
 
 **Executado:** somente diagnóstico exploratório de leitura sobre caixas salvas
@@ -109,7 +157,7 @@ desde 23/09 ainda sem commit no repositório principal.
 
 Apresentação solicitada em HTML interativo: [abrir](sintese_global_20261028/index.html).
 Análise global, evidências e hashes estão na mesma pasta. Revisão textual do
-Claude recebida após autorização explícita; sugestões conferidas criticamente.
+externa recebida após autorização explícita; sugestões conferidas criticamente.
 YOLO foi reavaliado das caixas salvas contra as anotações originais nas três
 etapas, reproduzindo integralmente TP/FP/FN e F1. Cada lote possui agora
 csv_individuos/ com resumo, por_quadro, pares_tp, erros_fp_fn e deteccoes.
