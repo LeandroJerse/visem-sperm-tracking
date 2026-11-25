@@ -1,0 +1,188 @@
+[
+  {
+    "title": "Detecção e rastreamento de espermatozoides",
+    "body": [
+      "Comparação de métodos clássicos, híbridos e YOLO11s",
+      "Leandro Marques Gontijo Jersé, UFU",
+      "Material de apoio à defesa • 23/11/2026"
+    ],
+    "note": "Apresentação do recorte experimental. Título acadêmico definitivo sujeito à confirmação do orientador.",
+    "source": "analise/sintese_global_20261028/analise_global.md",
+    "chart": null
+  },
+  {
+    "title": "Sete sistemas, três famílias",
+    "body": [
+      "Clássicos: limiarização, Blobs e Watershed",
+      "Híbridos: cada método clássico com filtro SVM próprio",
+      "Moderno: YOLO11s, com controle e duas variantes no round1"
+    ],
+    "note": "Os três híbridos são independentes. Não há fusão entre famílias. A comparação principal usa as escolhas congeladas de cada sistema.",
+    "source": "analise/sintese_global_20261028/analise_global.md",
+    "chart": null
+  },
+  {
+    "title": "Protocolo comum de avaliação",
+    "body": [
+      "Indivíduos: classes 0 e 2 agrupadas",
+      "Pareamento exclusivo, IoU ≥ 0,50",
+      "Mesmos quadros, anotações e avaliador",
+      "Escolha na seleção, congelamento antes do painel final"
+    ],
+    "note": "Uma troca de subtipo 0/2 com localização correta conta como acerto de indivíduo. Classe 1 é diagnóstico separado. F1 = 2TP/(2TP+FP+FN).",
+    "source": "analise/sintese_global_20261028/analise_global.md",
+    "chart": null
+  },
+  {
+    "title": "Participantes e alcance do estudo",
+    "body": [
+      "Treino: 9 participantes. Validação YOLO: 3",
+      "Seleção: 4 participantes. Painel final: outros 4",
+      "Todos os vídeos têm exposição histórica",
+      "Resultados finais descritivos, sem teste independente"
+    ],
+    "note": "Treino: 11,15,19,21,22,23,35,36,60. Validação: 12,30,47. Seleção: 13,29,52,54. Final: 14,24,38,82. Quadros consecutivos não são amostras independentes.",
+    "source": "analise/sintese_global_20261028/analise_global.md",
+    "chart": null
+  },
+  {
+    "title": "YOLO lidera o F1 agregado final",
+    "body": [],
+    "note": "Painel comum antes da calibração geométrica. Não escolher retrospectivamente a melhor candidata pelo final. A limiarização clássica teve forte queda fora da seleção.",
+    "source": "analise/sintese_global_20261028/analise_global.md",
+    "chart": {
+      "categories": [
+        "YOLO",
+        "Blobs híbrido",
+        "Watershed híbrido",
+        "Watershed clássico",
+        "Blobs clássico",
+        "Limiar híbrido",
+        "Limiar clássico"
+      ],
+      "series": [
+        {
+          "name": "F1 micro",
+          "values": [
+            0.8119527009402675,
+            0.7820173659011604,
+            0.6077634753130703,
+            0.5773893290314126,
+            0.4965896112348223,
+            0.4530912998426527,
+            0.019523986612123467
+          ],
+          "fill": "#176B87"
+        }
+      ]
+    }
+  },
+  {
+    "title": "A média por participante muda a liderança",
+    "body": [
+      "F1 micro: YOLO 0,812 e Blobs híbrido 0,782",
+      "F1 macro: YOLO 0,708 e Blobs híbrido 0,767",
+      "YOLO supera Blobs híbrido em 2 dos 4 participantes",
+      "IC95% exploratório da diferença micro: [−0,200; 0,081]"
+    ],
+    "note": "Micro soma contagens; macro calcula a média dos F1 por participante. O intervalo inclui zero. Não afirmar superioridade estatística ou estabilidade universal.",
+    "source": "analise/sintese_global_20261028/analise_global.md",
+    "chart": null
+  },
+  {
+    "title": "O ranking também muda entre painéis",
+    "body": [
+      "Seleção: Blobs clássico 0,669, YOLO 0,639",
+      "Final: YOLO 0,812, Blobs clássico 0,497",
+      "Limiarização clássica: 0,257 na seleção e 0,020 no final",
+      "A escolha congelada permanece mesmo quando falha"
+    ],
+    "note": "A mudança de ranking evidencia heterogeneidade entre participantes. Seleção é usada na escolha, portanto não é teste independente. Não substituir a escolha por máximos históricos do final.",
+    "source": "analise/sintese_global_20261028/analise_global.md",
+    "chart": null
+  },
+  {
+    "title": "Pequenos continuam sendo a principal lacuna",
+    "body": [
+      "Watershed clássico: 445/2.936 ocorrências localizadas",
+      "Blobs clássico: 27/2.936. Blobs híbrido: 2/2.936",
+      "YOLO: 0/2.936, apesar do F1 agregado alto",
+      "Todos os pequenos finais pertencem ao participante 82"
+    ],
+    "note": "Ocorrências por quadro, não células únicas. 445/2936 corresponde a aproximadamente 15,2%. Cobertura de subtipo não equivale a F1 de subtipo. Não atribuir FP binários a classes que o detector não prevê.",
+    "source": "analise/sintese_global_20261028/analise_global.md",
+    "chart": null
+  },
+  {
+    "title": "Calibração melhora a concordância das caixas",
+    "body": [
+      "Etapa separada, aplicada às predições salvas",
+      "YOLO: F1 final 0,812 para 0,866",
+      "Blobs híbrido: 0,782 para 0,805",
+      "A cobertura final dos pequenos permanece igual"
+    ],
+    "note": "Condições a=1,0, 0,5 e 0,0. Regra anterior exigia aumento de F1 sem reduzir pequenos na seleção. YOLO e Blobs adotaram a=0,5. Não adiciona detecções e não integra o ranking original dos sete sistemas.",
+    "source": "analise/analise_geometria_20261116.md",
+    "chart": null
+  },
+  {
+    "title": "Round1 não promoveu novas candidatas",
+    "body": [
+      "Seleção: controle 0,639, aumento 0,524, duas classes 0,592",
+      "Final: controle 0,812, aumento 0,712, duas classes 0,762",
+      "r1c02: 115 épocas. r1c03: 120 épocas",
+      "Uma execução por condição, sem novos parâmetros"
+    ],
+    "note": "Melhores épocas 65 e 70. Os contrastes alteram blocos de fatores, não isolam cada componente. O controle foi mantido antes de avaliar as candidatas no final. As três condições têm zero pequenos localizados no final.",
+    "source": "analise/analise_yolo_round1_20261122.md",
+    "chart": null
+  },
+  {
+    "title": "Rastreamento com configurações congeladas",
+    "body": [
+      "YOLO calibrado + t06: HOTA 0,577, IDF1 0,770",
+      "Blobs híbrido calibrado + t05: HOTA 0,495, IDF1 0,642",
+      "Oráculo de caixas anotadas + t03: HOTA 0,992",
+      "O contraste aponta forte restrição associada à detecção"
+    ],
+    "note": "Oráculo é teto diagnóstico e não concorrente implantável. Há falhas de associação: YOLO produz 369 trajetórias para 232 identidades anotadas. TrackEval conferiu 48 casos, com uma diferença numérica CLEAR na seleção e coincidência no final.",
+    "source": "analise/analise_rastreamento_20261116.md",
+    "chart": null
+  },
+  {
+    "title": "Comparação justa exige limites explícitos",
+    "body": [
+      "Clássicos usam parâmetros selecionados",
+      "Híbridos usam SVM e 133 quadros de 9 participantes no ciclo recente",
+      "YOLO usa pré-treino, 1.312 imagens e 444 de validação",
+      "Comparamos sistemas completos, com orçamentos distintos"
+    ],
+    "note": "Não atribuir causalmente a diferença só à arquitetura. Não há benchmark uniforme de tempo, memória ou energia para declarar melhor eficiência. A validação cruzada do YOLO não foi executada.",
+    "source": "analise/sintese_global_20261028/analise_global.md",
+    "chart": null
+  },
+  {
+    "title": "Conclusões sustentadas pelos dados",
+    "body": [
+      "YOLO tem o maior F1 agregado no painel final",
+      "Blobs híbrido tem a maior média por participante",
+      "Geometria explica parte do erro, sem resolver perdas",
+      "Pequenos e generalização permanecem em aberto"
+    ],
+    "note": "Não reivindicar uso clínico. A contribuição é a comparação rastreável, a decomposição de erros e a análise conjunta de detecção e rastreamento. Novos dados e medidas cinemáticas são trabalhos futuros.",
+    "source": "analise/sintese_global_20261028/analise_global.md",
+    "chart": null
+  },
+  {
+    "title": "Evidências para a banca",
+    "body": [
+      "Predições, contagens e escolhas congeladas preservadas",
+      "Round1 com PDF, galeria e inspeção visual documentados",
+      "Monografia com método, resultados e limitações",
+      "Relatório complementar reúne tabelas e respostas à banca"
+    ],
+    "note": "Fontes locais: analise/sintese_global_20261028/analise_global.md; analise/sintese_global_20261028/evidencias.json; analise/analise_geometria_20261116.md; analise/analise_rastreamento_20261116.md; analise/analise_yolo_round1_20261122.md; analise/conferencia_trackeval_20261122.md. Escopo experimental concluído não equivale a aceite acadêmico. Galeria teve teste interativo bloqueado no ambiente, sem impedir inspeção das imagens salvas.",
+    "source": "analise/sintese_global_20261028/analise_global.md",
+    "chart": null
+  }
+]

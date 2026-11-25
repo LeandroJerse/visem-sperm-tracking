@@ -8,7 +8,7 @@ from matplotlib.figure import Figure
 from reportlab.lib import colors
 from reportlab.lib.pagesizes import A4, landscape
 from reportlab.lib.styles import getSampleStyleSheet
-from reportlab.platypus import Image, PageBreak, Paragraph, SimpleDocTemplate, Spacer, Table, TableStyle
+from reportlab.platypus import Image, KeepTogether, PageBreak, Paragraph, SimpleDocTemplate, Spacer, Table, TableStyle
 
 from scripts.analise.avaliacao_temporal import paired_bootstrap
 from scripts.modernos.yolo.dataset import digest, read, save
@@ -108,11 +108,13 @@ def report(index_path) -> Path:
         ax.legend(fontsize=8, loc='upper center', ncol=3, bbox_to_anchor=(0.5, -0.18), frameon=False)
         figure(fig, 235)
 
-    text('YOLO round1 — contrastes de um fator contra o round0', 'Title')
+    text('YOLO round1 — contrastes delimitados contra o round0', 'Title')
     text('<b>Objetivo.</b> Testar duas hipóteses sobre o YOLO11s de indivíduos (classes 0 e 2 agrupadas), cada uma '
-         'mudando um único fator em relação ao round0, com os mesmos dados, pré-treino, seed e avaliador.')
+         'com os mesmos participantes, pré-treino, seed e avaliador. r1c02 altera conjuntamente o bloco de aumento de dados; não isola mosaic de escala. r1c03 separa os subtipos e usa NMS independente de classe.')
     for c, spec in CONDITIONS.items():
         status = index['conditions'].get(c, {}).get('status', 'controle, sem treino') if spec['trained'] else 'controle, sem novo treino'
+        if status == 'trained_pending_project_selection':
+            status = 'concluído; checkpoint disponível'
         change = ', '.join(f'{k}={v}' for k, v in spec['change'].items()) or ('dataset de duas classes' if spec['dataset'] == 'two_classes' else 'nenhuma')
         text(f'<b>{c}</b> — mudança: {change}. Hipótese: {spec["hypothesis"]}. Situação do treino: {status}.')
     text('<b>Dados.</b> Treino nos participantes 11, 15, 19, 21, 22, 23, 35, 36, 60 (1.312 imagens); validação interna em '
@@ -150,6 +152,12 @@ def report(index_path) -> Path:
     table(rows)
     text('Métricas da biblioteca na validação interna (12, 30, 47); servem para escolher o checkpoint e não substituem o F1 '
          'do projeto. Em r1c03 as métricas são médias de duas classes e não se comparam diretamente às de classe única.')
+    if 'r1c02' in trainings:
+        config = read(Path(index['conditions']['r1c02']['training']) / 'plano.json')['config']
+        if config['close_mosaic'] and trainings['r1c02']['epochs'] <= config['epochs'] - config['close_mosaic']:
+            text('Em r1c02, close_mosaic=10 programa o desligamento nas últimas dez épocas do limite de 300. '
+                 'A parada antecipada ocorreu antes desse trecho; o desligamento não foi acionado. '
+                 'O contraste efetivamente executado combina mosaic e escala, sem isolar seus efeitos.')
     story.append(PageBreak())
 
     for phase in ('selection_images', 'selection', 'final'):
@@ -171,10 +179,13 @@ def report(index_path) -> Path:
                 [LABELS[c] + (' (congelada)' if index.get('freeze') and index['freeze']['winner'] == c else ''),
                  _fmt(p['summary']['aggregate']['por_grupo']['individuos']['f1'] - base),
                  '[' + '; '.join(_fmt(v) for v in intervals[c]['interval_95']) + ']'] for c, p in panels[phase].items() if c != CONTROL])
-            text('Só a escolha congelada na seleção é resultado prospectivo; as demais linhas do final são descritivas.')
+            text('A escolha congelada representa a decisão tomada na seleção; todas as linhas do painel final são descritivas, pois os dados foram historicamente expostos.')
         story.append(PageBreak())
 
     text('Classificação 0/2 e exemplos', 'Heading2')
+    text('Somente r1c03 prevê os subtipos 0 e 2. Em r1c01/r1c02, o rótulo de saída 0 codifica qualquer indivíduo; '
+         'suas matrizes não medem um classificador de subtipos. A cobertura da classe 2 é de localização, '
+         'independentemente do subtipo previsto, e deve ser lida separadamente da acurácia condicional aos pares.')
     for phase in panels:
         for c, p in panels[phase].items():
             matrix = p['summary']['aggregate'].get('classificacao_individuos')
@@ -186,12 +197,29 @@ def report(index_path) -> Path:
     for c, p in panels[last].items():
         cards = read(p['batch'] / 'imagens' / 'manifesto.json')
         card = cards[0]
-        text(f'{LABELS[c]}, {PHASES[last]}, participante {card["participant"]}, quadro {card["frame"]} ({p["batch"].name}/imagens/{card["src"]}).')
-        story.append(Image(str(p['batch'] / 'imagens' / card['src']), width=330, height=330 * 516 / 1280))
-        story.append(Spacer(1, 4))
+        caption = f'{LABELS[c]}, {PHASES[last]}, participante {card["participant"]}, quadro {card["frame"]} ({p["batch"].name}/imagens/{card["src"]}).'
+        story.append(KeepTogether([Paragraph(caption, styles['Normal']), Spacer(1, 7),
+                                  Image(str(p['batch'] / 'imagens' / card['src']), width=330, height=330 * 516 / 1280),
+                                  Spacer(1, 4)]))
     text('<b>Limitações.</b> Um treino por condição, sem repetição de seed; diferenças pequenas podem ser ruído de treino. '
          'Quatro participantes por painel e dados já expostos: resultados descritivos. Contagens por quadro, sem rastreamento. '
          'YOLO usa pré-treino externo e mais imagens supervisionadas que os híbridos.')
+    story.append(PageBreak())
+    text('Rastreabilidade e escopo', 'Heading2')
+    text('Fonte dos painéis e das tabelas: resultados/modernos/yolo_round1/indice.json. '
+         'Cada lote conserva plano, predições, resumo, sensibilidades, congelamento, manifesto de mídia e galeria. '
+         'Os planos registram versões das bibliotecas, hashes do código, pesos e entradas.')
+    table([['Condição', 'Lote de treinamento', 'SHA-256 dos pesos usados']] +
+          [[CONTROL, ROUND0.name, digest(ROUND0 / 'treino/weights/best.pt')]] +
+          [[c, Path(e['training']).name, e['weights_sha256']] for c, e in index['conditions'].items() if e.get('weights')])
+    if index.get('freeze'):
+        text('Decisão: congelamento_round1.json; SHA-256: ' + index['freeze']['sha256'] + '. '
+             'Os planos finais vinculam esse hash antes da inferência. Não houve ampliação da grade de parâmetros.')
+    text('r1c02 preserva a tentativa interrompida e a retomada em lotes separados. '
+         'O CSV reinicia o relógio na retomada; seu último campo de tempo não representa o custo total. '
+         'A retomada preserva o critério de parada, sem alegar equivalência bit a bit com uma execução ininterrupta.')
+    text('A conferência numérica e a inspeção visual são registradas separadamente no diretório do round. '
+         'A geração deste PDF, por si só, não atesta que imagens ou vídeos foram inspecionados.')
     pdf = output / 'relatorio_round1.pdf'
     SimpleDocTemplate(str(pdf), pagesize=landscape(A4), leftMargin=36, rightMargin=36, topMargin=30, bottomMargin=30).build(story)
     pages = output / 'relatorios'

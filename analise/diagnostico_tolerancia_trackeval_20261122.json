@@ -1,0 +1,38 @@
+{
+  "participant": "54",
+  "condition": "blobs_hibrido/t05",
+  "phase": "selection",
+  "frame": 1455,
+  "iou": 0.49999999999999994,
+  "reference_clear_threshold": 0.4999999999999998,
+  "recomputed": {
+    "tp": 10469,
+    "fp": 30226,
+    "fn": 28854,
+    "id_switches": 80,
+    "truth": 39323,
+    "predicted": 40695,
+    "mota": -0.5044630368995244,
+    "motp": 0.5828109948179121,
+    "precisao": 0.2572551910554122,
+    "recall": 0.26623095898074917,
+    "idtp": 8998,
+    "idfp": 31697,
+    "idfn": 30325,
+    "idf1": 0.22489939763553202,
+    "truth_identities": 75,
+    "predicted_identities": 508
+  },
+  "reference": {
+    "hota": 0.33677497395560557,
+    "mota": -0.5044630368995244,
+    "idf1": 0.22487440325926666,
+    "tp": 10469,
+    "fp": 30226,
+    "fn": 28854,
+    "id_switches": 80
+  },
+  "clear_agrees": true,
+  "identity_note": "Identity reference uses direct threshold; do not apply CLEAR epsilon to IDF1",
+  "production_evaluator_changed": false
+}

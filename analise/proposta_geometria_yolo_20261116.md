@@ -144,7 +144,7 @@ ciclos anteriores não melhoraram os pequenos.
 - **Etapa A autorizada**: implementar e executar, reportando antes de outra etapa.
 - **Sensibilidades aprovadas**: F1 em IoU ≥ 0,30 e centro ≤ 10 px como
   diagnósticos fixos nos relatórios novos; métrica principal inalterada.
-- **Etapa B**: os treinos serão executados pelo Claude, seguindo o fluxo até o
+- **Etapa B**: os treinos serão executados seguindo o fluxo até o
   final sem confirmações intermediárias. Não autoriza ajustar pelo final.
 - **Horizonte**: 2 a 6 semanas antes da escrita.
 - Linhagem/destino não foram decididos pelo pesquisador. Adotado, seguindo o

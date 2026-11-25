@@ -1,0 +1,31 @@
+{
+  "status": "compiled_and_visually_reviewed",
+  "pages": 69,
+  "pdf_sha256": "268b0441c35e8728252d1416e0729e087c1f318d1572ca59b41c28a3d771fcc0",
+  "unresolved_references": [],
+  "missing_bib_keys": [],
+  "visual_scope": "Todas as 69 páginas em pranchas de paginação; páginas 56–59 do round1 ampliadas. Revisão textual e numérica complementa a inspeção.",
+  "rendered_contacts": {
+    "contact_01.png": "dc79cbb467f6e4f6d98f0204f0241318df000c074be858b31b8da1b79838147a",
+    "contact_07.png": "26d78fc6a81632aabcb74d95594c67eef3c8715d1ac207c2c99aa93dd932a196",
+    "contact_13.png": "19427aa582647c19278b453e5291e7b66f6429061b659315868370d513a44bdd",
+    "contact_19.png": "5dad4f21fe0b9078222efdc0ee97be0a356a9e78cbbdf033bb8eaad1581a5646",
+    "contact_25.png": "75611ca4b2145c0be01ec28bf8676194422dadfb998ad7c2bcc60b93f2246e56",
+    "contact_31.png": "6584241d73960f9f54a823fecd129c52a08bf965b6b94a5a54d78fb0156433ed",
+    "contact_37.png": "20f8535b6e29c0938b6f08d60621adb3d626ecf4d8058787e03647ddd9413f40",
+    "contact_43.png": "43a37b4e9774c3da4840a83c39a1215920f40dbbcb38ca0c4b9eeb181f1ff482",
+    "contact_49.png": "2f0b328cc46709b31c2ac88c2c95efd1999ec7847942f4e861df2e7e966f84e6",
+    "contact_55.png": "4796b135220c6d5edb2956f825baa935fd98b49963e6aba26a72c651c39a30fd",
+    "contact_61.png": "7105a70e321a2cffd9cdef0f1a0607913590f649235f34f149aff17e4fc46fd6",
+    "contact_67.png": "4424b8608f9138b94b412b2a9e4ea2ed5332d8978dd42d0defe4d05a30b22303"
+  },
+  "remaining": [
+    "Conferir texto completo de Urbano (2017) e SVIA; fontes indiretas explicitadas no texto.",
+    "Decidir declaração de uso de IA com o orientador.",
+    "Leitura e aceite acadêmico pelo autor/orientador."
+  ],
+  "build_notes": [
+    "Aviso overfull vbox da capa sem corte visual; bcc.cls preservado.",
+    "BibTeX dos capítulos sem bibdata/bibstyle; bibliografia global gerada, sem chaves ausentes."
+  ]
+}

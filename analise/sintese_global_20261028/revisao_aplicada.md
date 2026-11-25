@@ -1,4 +1,4 @@
-# Revisão do Claude e decisões
+# Revisão externa e decisões
 
 Revisão recebida dos quatro textos explicitamente autorizados. Incorporados:
 inversão micro/macro; seleção como estimativa usada na escolha; suporte dos

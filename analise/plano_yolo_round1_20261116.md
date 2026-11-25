@@ -1,7 +1,7 @@
 # Plano — YOLO round1 — 16/11/2026
 
 **Autorização:** Etapa B da [proposta](proposta_geometria_yolo_20261116.md),
-aprovada pelo pesquisador em 16/11/2026, com treinos executados pelo Claude e
+aprovada pelo pesquisador em 16/11/2026, com treinos executados e
 fluxo até o final sem confirmações intermediárias. Não autoriza ajustar pelo
 painel final. Plano fixado antes de qualquer treino ou inferência do round1.
 
