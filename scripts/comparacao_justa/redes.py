@@ -28,6 +28,7 @@ import hashlib
 import importlib
 import importlib.metadata
 import json
+import os
 import platform
 import shutil
 import tempfile
@@ -77,11 +78,19 @@ def read_json(path):
     return json.loads(Path(path).read_text(encoding='utf-8'))
 
 
+def flush_to_disk(path) -> None:
+    """fsync a written file before it is renamed over the committed one; without it a power loss
+    can leave the renamed file zero-filled (seen on 27/11/2026)."""
+    with Path(path).open('rb+') as stream:
+        os.fsync(stream.fileno())
+
+
 def save_json(path, data):
     path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
     temporary = path.with_name(path.name + '.tmp')
     temporary.write_text(json.dumps(data, indent=2, ensure_ascii=False), encoding='utf-8')
+    flush_to_disk(temporary)
     temporary.replace(path)
 
 
@@ -354,6 +363,7 @@ def stage_best(directory: Path, writer, epoch: int) -> None:
 def commit_best(directory: Path, extra: dict = None) -> dict:
     staged = directory / 'best.pt.tmp'
     meta = read_json(directory / 'best.json.staged')
+    flush_to_disk(staged)
     staged.replace(directory / 'best.pt')
     meta.update(extra or {}, sha256=sha256(directory / 'best.pt'), committed_at=now())
     save_json(directory / 'best.json', meta)

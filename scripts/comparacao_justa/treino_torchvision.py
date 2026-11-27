@@ -243,6 +243,7 @@ def save_checkpoint(path: Path, model, optimizer, scheduler, scaler, state: dict
     torch.save(dict(model=model.state_dict(), optimizer=optimizer.state_dict(), scheduler=scheduler.state_dict(),
                     scaler=scaler.state_dict(), state=state, identity=identity(ctx, settings), rng=_rng_state(),
                     saved_at=redes.now()), temporary)
+    redes.flush_to_disk(temporary)
     temporary.replace(path)
 
 

@@ -170,6 +170,7 @@ def evaluate_weights(ctx, weights: Path) -> dict:
 def copy_atomic(source: Path, destination: Path) -> None:
     temporary = destination.with_name(destination.name + '.copy')
     shutil.copyfile(source, temporary)
+    redes.flush_to_disk(temporary)
     temporary.replace(destination)
 
 
