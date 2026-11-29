@@ -190,10 +190,15 @@ def training_targets(ctx) -> tuple:
     return ctx.cache['train_targets']
 
 
+def seed_of(settings: dict) -> int:
+    """Recipe seed (42) unless a seed-variance run sets settings['seed'] (scripts/comparacao_justa/sementes.py)."""
+    return int(settings.get('seed', RECIPE['seed']))
+
+
 def loader(ctx, settings: dict, workers: int):
     items, targets = training_targets(ctx)
-    dataset = TrainingDataset(ctx.fold, items, targets, settings['augmentation'], RECIPE['seed'])
-    sampler = EpochSampler(len(dataset), RECIPE['seed'])
+    dataset = TrainingDataset(ctx.fold, items, targets, settings['augmentation'], seed_of(settings))
+    sampler = EpochSampler(len(dataset), seed_of(settings))
     data = torch.utils.data.DataLoader(dataset, batch_size=ctx.spec['recipe']['batch'], sampler=sampler, num_workers=workers,
                                        collate_fn=collate, persistent_workers=workers > 0, pin_memory=True)
     return data, sampler
@@ -219,9 +224,9 @@ def pretrained(ctx) -> dict:
 
 def build(ctx, settings: dict):
     module = module_for(ctx.system)
-    torch.manual_seed(RECIPE['seed'])
-    np.random.seed(RECIPE['seed'])
-    random.seed(RECIPE['seed'])
+    torch.manual_seed(seed_of(settings))
+    np.random.seed(seed_of(settings))
+    random.seed(seed_of(settings))
     model = module.build_model(pretrained=True)
     if model.pretrained_provenance['sha256'] != expected_pretrained_sha(ctx.system):
         raise ValueError('pretrained weights differ from the recorded round0 hash')
@@ -234,8 +239,9 @@ def build(ctx, settings: dict):
 
 
 def identity(ctx, settings: dict) -> dict:
+    extra = {'seed': seed_of(settings)} if 'seed' in settings else {}  # absent for the main runs: their checkpoints stay valid
     return dict(plan_sha256=ctx.plan['sha256'], system=ctx.system, fold=ctx.number, candidate=settings['id'], lr=settings['lr'],
-                augmentation=settings['augmentation_id'])
+                augmentation=settings['augmentation_id'], **extra)
 
 
 def save_checkpoint(path: Path, model, optimizer, scheduler, scaler, state: dict, ctx, settings: dict) -> None:

@@ -142,7 +142,8 @@ def config(ctx, settings: dict) -> dict:
     recipe, augmentation = ctx.spec['recipe'], settings['augmentation']
     if recipe['optimizer'] != 'AdamW':
         raise ValueError('unexpected YOLO optimizer in the plan')
-    return dict(FIXED, data=str(ctx.cache['data_yaml']), epochs=ctx.budget.max_epochs, patience=ctx.budget.max_epochs,
+    seed = int(settings.get('seed', FIXED['seed']))  # 42 for the main runs; sementes.py sets other seeds
+    return dict(FIXED, seed=seed, data=str(ctx.cache['data_yaml']), epochs=ctx.budget.max_epochs, patience=ctx.budget.max_epochs,
                 imgsz=recipe['imgsz'], batch=recipe['batch'], workers=ctx.workers, lr0=settings['lr'],
                 fliplr=augmentation['fliplr'], flipud=augmentation['flipud'], hsv_v=augmentation['hsv_v'],
                 scale=augmentation['scale'], translate=augmentation['translate'], mosaic=augmentation['mosaic'],

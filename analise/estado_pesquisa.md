@@ -30,8 +30,64 @@ Autorizado seguir até o final, incluindo a monografia.
 - Interrupções de memória (logs preservados em `tmp/comparacao_justa/`): agregação
   com 26 workers (OOM), encerramento pelo ambiente por RAM baixa e `estagio2 test`
   com 28 workers (arquivo de paginação). Com treinos ativos, usar `--workers 4`.
+- 27/11/2026 ~13:39: queda de energia. Arquivos gravados segundos antes ficaram
+  zerados (rename sem fsync): Faster R-CNN dobra 1 c01 (`execucao.json`,
+  `metricas_epocas.json`, `last.pt`, época 13–14) e YOLO11s dobra 1 c07
+  (`best.json`, época 6). Ambos movidos para
+  `tmp/comparacao_justa/quarentena_queda_20261127/` e retreinados do zero com a
+  mesma semente e orçamento (a escolha não dependeu de resultado). YOLO reproduziu
+  as épocas 1–3; Faster R-CNN não é determinístico na GPU (época 1: F1 0,6675 vs
+  0,6573 antes), logo o c01 da dobra 1 é uma nova realização sob o mesmo protocolo
+  — registrar como ameaça menor. Correção: `redes.flush_to_disk` (fsync) antes de
+  cada rename; testes 49 OK. Demais arquivos íntegros (JSONs e `gzip -t`).
+- 28/11/2026: treino do SSDLite concluído (27/11) e cadeia pós-treino executada
+  (`tmp/comparacao_justa/cadeia_rede.cmd ssdlite_mobilenet`, log
+  `cadeia_ssdlite_mobilenet.log`, EXIT 0). F1 de teste agregado bruta | pipeline
+  0,476 | 0,488; classe 2 localizada 2.813/22.112 (maior entre os sete já
+  concluídos); HOTA 0,338, MOTA 0,047. Redação do SSDLite na §5.1 (detecção e
+  rastreamento) a partir de síntese provisória de 7 sistemas fora de `monografia/`
+  (backup `tmp/backup_monografia_20261128_antes_ssdlite.zip`). Operação: 2 filas
+  (YOLO + Faster dobras 0–4; a divisão A/B deixou as épocas 3–4× mais lentas);
+  sementes adiadas para depois do Faster (`agendar_sementes.ps1`); cadeia do YOLO
+  agendada para o fim do seu treino (`agendar_cadeia_redes.ps1`); custo só com a
+  máquina ociosa, após todos os treinos.
 - Próximos: estágio 2, teste e rastreamento das redes; custo; consolidação;
   relatório; monografia.
+- 26/11/2026: E5 iniciada em paralelo aos treinos (autorizada pelo pesquisador).
+  Backup `tmp/backup_monografia_20261126_antes_e5_paralela.zip`. Revistos:
+  título (PT/EN), introdução (escopo, pergunta 1, objetivos, método de pesquisa,
+  contribuição), método (nova §4.8 "Comparação justa por validação cruzada
+  aninhada" com dobras, candidatas, redução sucessiva, dois estágios, trilhas,
+  rastreamento, custo e consolidação; incerteza, reprodutibilidade e ameaças),
+  tabela e lacuna dos trabalhos relacionados, `GUIA_REDACAO.md`. Referências
+  novas conferidas na fonte: Jamieson e Talwalkar (2016), Cawley e Talbot (2010).
+  PDF de 83 páginas, sem citação/referência indefinida. Pendentes: resultados,
+  conclusão, resumo/abstract, tabelas/figuras da comparação (após E4); `
+ev`
+  da síntese na introdução e do diagnóstico de 3 seeds.
+- 26/11 (noite): resultados reestruturados — nova §5.1 "Comparação principal"
+  (detecção, sementes, rastreamento, custo; tabelas via `\IfFileExists`) e
+  ciclos de desenvolvimento como §5.2; texto dos seis clássicos/híbridos redigido
+  e conferido contra a síntese provisória; `ev` nas partes das redes, síntese
+  crítica, conclusão, resumo e abstract. Gerador
+  `scripts/monografia/gerar_tabelas_comparacao_justa.py` (detecção, sensibilidade,
+  escolhas, pares, rastreamento, custo, sementes, figura por participante) testado
+  com síntese provisória de 6 sistemas fora de `monografia/`. PDF 84 p.
+  Custo (`custo.py`) deve rodar com a GPU livre, após os treinos.
+- Diagnóstico de sementes (autorizado em 26/11): `scripts/comparacao_justa/sementes.py`
+  retreina a candidata escolhida na dobra 1 (teste = painel final) de cada rede
+  com sementes 43 e 44 (42 = execução principal), mesmo orçamento de sobrevivente;
+  avalia a trilha bruta no teste da dobra 1. Só diagnóstico: não substitui
+  escolhas nem entra na consolidação. Smoke e testes ok; fila agendada para
+  depois do fim do YOLO11s (`tmp/comparacao_justa/agendar_sementes.ps1`).
+- 29/11/2026: para concluir no mesmo dia, sementes de SSDLite/YOLO rodaram em
+  paralelo ao Faster principal (concluídas; F1 bruta teste dobra 1: YOLO 0,818/0,840,
+  SSDLite 0,547/0,635 para 43/44). Corte aprovado pelo pesquisador: Faster R-CNN
+  só com semente 43 (44 interrompida na época 23, checkpoint preservado em
+  `fold1_semente44/`, não usado). Relatar o diagnóstico do Faster com 2 realizações
+  (42, 43). Agendador da cadeia do YOLO travou (cadeia lançada à mão); ordem final
+  em `tmp/comparacao_justa/agendar_final2.ps1`: cadeias YOLO e Faster → custo
+  (máquina ociosa) → consolidação.
 
 ## Ampliação dos modernos executada (24/11/2026)
 
