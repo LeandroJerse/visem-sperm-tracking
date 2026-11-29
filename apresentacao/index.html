@@ -1,0 +1,418 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Detecção e rastreamento de espermatozoides — defesa de TCC</title>
+<meta name="description" content="Comparação justa de nove detectores de espermatozoides no VISEM-Tracking e rastreamento multiobjeto. Trabalho de Conclusão de Curso, Ciência da Computação, UFU.">
+<link rel="preconnect" href="https://api.fontshare.com">
+<link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+<link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='3' y='3' width='18' height='18' fill='none' stroke='%232f9e44' stroke-width='4'/%3E%3Crect x='12' y='12' width='17' height='17' fill='%23f08c00'/%3E%3C/svg%3E">
+</head>
+<body>
+<main id="stage" aria-live="polite">
+
+<!-- 1 ─ capa -->
+<section class="slide cover" data-title="Capa">
+  <div class="pair big-pair" aria-hidden="true"><i class="a"></i><i class="d"></i></div>
+  <h1 class="in">Detecção e rastreamento de espermatozoides</h1>
+  <p class="lead in d1">Uma comparação justa entre métodos clássicos, híbridos e redes profundas em vídeos de microscopia</p>
+  <div class="who in d2">
+    <p><b>Leandro Marques Gontijo Jersé</b>Bacharelado em Ciência da Computação</p>
+    <p><b>Prof. Dr. Bruno Augusto Nassif Travencolo</b>Orientador</p>
+    <p><b>Faculdade de Computação</b>Universidade Federal de Uberlândia · 2026</p>
+  </div>
+  <aside class="notes">Apresentar-se. Uma frase: o trabalho compara, sob as mesmas regras, nove formas de encontrar espermatozoides em vídeos de microscopia e mede quanto isso permite acompanhá-los ao longo do tempo. O motivo visual da apresentação — uma caixa verde e uma laranja se sobrepondo — é a anotação e a detecção: é exatamente o que o trabalho mede.</aside>
+</section>
+
+<!-- 2 ─ contexto -->
+<section class="slide" data-title="Contexto">
+  <div class="row grow">
+    <div class="col" style="flex:1">
+      <h2 class="in">Da amostra de sêmen à medida de motilidade</h2>
+      <p class="lead in d1" style="margin-top:28px">A análise seminal assistida por computador encadeia três etapas. Cada uma herda os erros da anterior.</p>
+      <div class="col in d2" style="margin-top:44px; gap:28px">
+        <p><span class="pair inline" aria-hidden="true"><i class="a"></i><i class="d"></i></span><b>Detecção</b> — onde está cada cabeça, em cada quadro</p>
+        <p><span class="pair inline" aria-hidden="true"><i class="a"></i><i class="d"></i></span><b>Rastreamento</b> — qual caixa é a mesma célula no quadro seguinte</p>
+        <p class="small" style="padding-left:1.2em">Medidas de movimento a partir das trajetórias — fora do escopo deste trabalho</p>
+      </div>
+      <p class="small in d3" style="margin-top:auto">Infertilidade afeta cerca de uma em cada seis pessoas adultas ao longo da vida (OMS, 2023).</p>
+    </div>
+    <div class="frame in d2" style="width:760px; height:570px; align-self:center">
+      <video src="assets/video/p82_original.mp4" poster="assets/video/p82_original.jpg" muted loop playsinline autoplay></video>
+      <span class="tag">Participante 82 · VISEM-Tracking</span>
+    </div>
+  </div>
+  <aside class="notes">O vídeo é um trecho real da base: 49 quadros por segundo, cabeças com cerca de 20 pixels. Se a detecção perde uma célula, o rastreamento não tem o que acompanhar; se troca identidades, as trajetórias ficam erradas. Por isso o trabalho estuda as duas primeiras etapas. Motilidade, fluxo óptico e predição de trajetórias ficaram como trabalho futuro.</aside>
+</section>
+
+<!-- 3 ─ base de dados -->
+<section class="slide dark" data-title="Base de dados">
+  <div class="row grow">
+    <div class="col" style="flex:1">
+      <h2 class="in">VISEM-Tracking</h2>
+      <p class="lead in d1" style="margin-top:24px">20 vídeos anotados quadro a quadro, um por participante, com caixas, classes e identidades persistentes.</p>
+      <div class="classes in d2" style="margin-top:40px">
+        <div><i style="background:var(--gt)"></i>0 · normal</div>
+        <div><i style="background:#63c2d6"></i>2 · pequeno</div>
+        <div><i style="background:#6b7378"></i>1 · aglomerado</div>
+      </div>
+      <p class="small in d3" style="margin-top:20px">Alvo do trabalho: <b>indivíduos</b> = classes 0 e 2. Aglomerados são avaliados à parte.<br>Dados: VISEM-Tracking (Thambawita et al., 2023).</p>
+    </div>
+    <div class="frame in d2" style="width:760px; height:570px; align-self:center">
+      <video src="assets/video/p82_anotacao.mp4" poster="assets/video/p82_anotacao.jpg" muted loop playsinline autoplay></video>
+      <span class="tag">Anotação original</span>
+    </div>
+  </div>
+  <div class="figs in d4">
+    <div><strong class="num">20</strong><span>participantes, um vídeo cada</span></div>
+    <div><strong class="num">29.196</strong><span>quadros anotados</span></div>
+    <div><strong class="num">≈49</strong><span>quadros por segundo, 640 × 480</span></div>
+    <div><strong class="num">≈20 px</strong><span>lado típico de uma caixa anotada</span></div>
+  </div>
+  <aside class="notes">Thambawita et al., 2023. A unidade independente é o participante, não o quadro: quadros vizinhos são quase idênticos. Por isso toda divisão de dados do trabalho é por participante. As contagens são ocorrências por quadro: uma célula visível em mil quadros conta mil vezes. O participante 23 tem 174 quadros sem arquivo de anotação; foram excluídos, não tratados como vazios.</aside>
+</section>
+
+<!-- 4 ─ dificuldade -->
+<section class="slide" data-title="Dificuldades">
+  <div class="head"><h2 class="in">Por que é difícil</h2></div>
+  <div class="row grow">
+    <div class="frame in d1" style="width:820px; height:615px">
+      <video src="assets/video/p29_anotacao.mp4" poster="assets/video/p29_anotacao.jpg" muted loop playsinline autoplay></video>
+      <span class="tag">Participante 29 · anotação</span>
+    </div>
+    <div class="col in d2" style="flex:1; gap:34px; justify-content:center">
+      <div><h3>Objetos minúsculos</h3><p>A cabeça ocupa poucas dezenas de pixels; dois pixels de diferença mudam a sobreposição.</p></div>
+      <div><h3>Todos parecidos</h3><p>Sem cor nem textura que distinga um indivíduo do outro.</p></div>
+      <div><h3>Detritos e aglomerados</h3><p>Produzem falsas detecções e células grudadas numa só caixa.</p></div>
+      <div><h3>Contraste e foco variáveis</h3><p>Cada amostra tem sua óptica e sua iluminação.</p></div>
+    </div>
+  </div>
+  <aside class="notes">Mostrar no vídeo: cabeças pequenas, cruzamentos, células que entram e saem de foco. A classe 2, pequenos ou cabeça em alfinete, é rara: cerca de 3,5% das ocorrências de indivíduos.</aside>
+</section>
+
+<!-- 5 ─ perguntas -->
+<section class="slide tone" data-title="Perguntas">
+  <div class="head"><h2 class="in">Três perguntas de pesquisa</h2></div>
+  <div class="col grow" style="gap:0">
+    <div class="answer in d1"><span class="q">1</span><div><h3>Como se comparam as famílias de detectores?</h3><p>Clássicos, híbridos com filtragem por SVM e redes profundas, sob o mesmo procedimento de ajuste e avaliação.</p></div></div>
+    <div class="answer in d2"><span class="q">2</span><div><h3>Perda de indivíduos ou geometria das caixas?</h3><p>Quando uma detecção “falha”, a célula foi perdida ou foi encontrada com a caixa do tamanho errado?</p></div></div>
+    <div class="answer in d3"><span class="q">3</span><div><h3>O que limita o rastreamento?</h3><p>A detecção ou a associação temporal entre quadros?</p></div></div>
+  </div>
+  <aside class="notes">Estas três perguntas organizam toda a apresentação; a conclusão responde uma a uma.</aside>
+</section>
+
+<!-- 6 ─ nove sistemas -->
+<section class="slide" data-title="Nove sistemas">
+  <div class="head"><h2 class="in">Nove sistemas, três famílias</h2><p class="lead in d1">Três formas de segmentar a imagem, cada uma em versão clássica e híbrida, e três redes profundas.</p></div>
+  <div class="families grow">
+    <div class="family classico in d2">
+      <h3><span class="swatch" style="background:var(--classico)"></span>Clássicos</h3>
+      <ol><li>Limiarização</li><li>Blobs</li><li>Watershed</li></ol>
+      <p class="flow">Regras com parâmetros explícitos, sem aprendizado. Interpretáveis e baratos.</p>
+    </div>
+    <div class="family hibrido in d3">
+      <h3><span class="swatch" style="background:var(--hibrido)"></span>Híbridos</h3>
+      <ol><li>Limiarização + SVM</li><li>Blobs + SVM</li><li>Watershed + SVM</li></ol>
+      <p class="flow">As caixas clássicas viram propostas; 20 atributos e uma SVM decidem quais ficam.</p>
+    </div>
+    <div class="family profundo in d4">
+      <h3><span class="swatch" style="background:var(--profundo)"></span>Redes profundas</h3>
+      <ol><li>YOLO11s — um estágio</li><li>Faster R-CNN — dois estágios</li><li>SSDLite — leve</li></ol>
+      <p class="flow">Pré-treinadas no COCO e ajustadas com uma classe: indivíduo.</p>
+    </div>
+  </div>
+  <aside class="notes">As três famílias de segmentação são trilhas independentes: não há fusão. O híbrido não cria caixas: se a proposta clássica não existe, o filtro não recupera a célula. As redes têm resoluções de entrada diferentes: YOLO 1024, Faster R-CNN 1066×800, SSDLite 320×320 — isso vai importar.</aside>
+</section>
+
+<!-- 7 ─ por que comparação justa -->
+<section class="slide" data-title="O problema da comparação">
+  <div class="head">
+    <h2 class="in">Quatro vídeos não bastam para ordenar</h2>
+    <p class="lead in d1">Nos ciclos de desenvolvimento, cada painel tinha quatro participantes. A ordem mudava de um painel para o outro.</p>
+  </div>
+  <div class="controls in d2" style="margin-bottom:36px">
+    <div class="seg" role="group" aria-label="Painel">
+      <button aria-pressed="true" data-panel="selecao">Painel de seleção</button>
+      <button aria-pressed="false" data-panel="final">Painel final</button>
+    </div>
+  </div>
+  <div class="bars in d3" id="chart-panels"></div>
+  <p class="small in d4" style="margin-top:auto">F1 de indivíduos nos ciclos de desenvolvimento, sem calibração. Daí a decisão: submeter os nove sistemas ao mesmo procedimento, com os 20 participantes.</p>
+  <aside class="notes">Clicar nos dois painéis. Na seleção, a Faster R-CNN perdia para o YOLO (0,591 contra 0,639); no final, ganhava (0,850 contra 0,812). O Blobs clássico liderava a seleção e caía no final. Com quatro vídeos por painel, a ordem é instável — e os sistemas ainda tinham orçamentos diferentes de dados e de ajuste. Isso motivou a comparação principal.</aside>
+</section>
+
+<!-- 8 ─ validação cruzada aninhada -->
+<section class="slide" data-title="Validação cruzada aninhada">
+  <div class="head">
+    <h2 class="in">Cada participante é testado uma única vez</h2>
+    <p class="lead in d1">Validação cruzada aninhada em cinco dobras por participante: 13 treinam, 3 escolhem, 4 são testados.</p>
+  </div>
+  <div class="controls in d2" style="margin-bottom:32px">
+    <div class="seg" role="group" aria-label="Dobra" id="fold-picker"></div>
+    <div class="legend"><span><i style="background:#c5ccd0"></i>treino</span><span><i style="background:var(--hibrido)"></i>validação interna — todas as escolhas</span><span><i style="background:var(--det)"></i>teste</span></div>
+  </div>
+  <div class="cv in d3" id="cv"></div>
+  <p class="small in d4" style="margin-top:auto">Nenhuma escolha — configuração, época, limiar, pós-processamento, rastreador — vê os participantes de teste da dobra. A estimativa final soma os 20.</p>
+  <aside class="notes">Mostrar as dobras com os botões. As dobras 0 e 1 reproduzem como teste os antigos painéis de seleção e final. Treino: quadros a cada dez dos 13 participantes, cerca de 1.910 por dobra. Teste: todos os quadros anotados dos 4 participantes.</aside>
+</section>
+
+<!-- 9 ─ orçamento -->
+<section class="slide" data-title="Orçamento igual">
+  <div class="head">
+    <h2 class="in">O mesmo orçamento para todos</h2>
+    <p class="lead in d1">Oito candidatas por sistema e por dobra. Nas redes, redução sucessiva iguala as épocas.</p>
+  </div>
+  <div class="halving grow">
+    <div class="col">
+      <div class="hv-bars in d2" id="halving"></div>
+      <div class="legend"><span><i style="background:var(--classico)"></i>25 épocas para todas</span><span><i style="background:var(--det)"></i>as 2 melhores continuam até 100</span></div>
+    </div>
+    <div class="col in d3" style="gap:30px; padding-bottom:20px">
+      <div><h3>Mesmos quadros</h3><p>SVMs e redes treinam nos mesmos ~1.910 quadros por dobra.</p></div>
+      <div><h3>Mesmo pós-processamento</h3><p>Agregação temporal <i>k</i> ∈ {1, 3, 7} e calibração das caixas <i>a</i> ∈ {1; 0,5; 0}, escolhidas na validação.</p></div>
+      <div><h3>Duas trilhas</h3><p><b>Bruta</b> compara detectores; <b>pipeline</b> compara sistemas completos.</p></div>
+    </div>
+  </div>
+  <aside class="notes">Redução sucessiva (Jamieson e Talwalkar, 2016): todas as oito candidatas treinam 25 épocas; as duas de maior F1 na validação continuam até 100, com paciência de 20 épocas. Ao todo, 360 candidatas avaliadas, 120 treinamentos de redes. Clássicos: 5 finalistas dos ciclos + 3 sorteadas. Híbridos: 8 SVMs (linear, linear+HOG, RBF; vários C). Redes: 4 taxas de aprendizado × 2 blocos de aumento de dados.</aside>
+</section>
+
+<!-- 10 ─ IoU playground -->
+<section class="slide" data-title="Como medimos">
+  <div class="head">
+    <h2 class="in">Um acerto exige IoU ≥ 0,50</h2>
+    <p class="lead in d1">Arraste a caixa laranja. A verde é a anotação, com 20 pixels de lado.</p>
+  </div>
+  <div class="iou grow in d2">
+    <div class="iou-board" id="iou-board" aria-label="Simulador de interseção sobre união">
+      <div class="gtbox" id="iou-gt"></div>
+      <div class="inter" id="iou-inter"></div>
+      <div class="detbox" id="iou-det" tabindex="0" role="slider" aria-label="Caixa detectada: use as setas para mover"></div>
+    </div>
+    <div class="iou-read">
+      <strong id="iou-value">1,00</strong>
+      <p class="verdict ok" id="iou-verdict">Par válido</p>
+      <dl>
+        <dt>Distância entre centros</dt><dd id="iou-dist">0,0 px</dd>
+        <dt>Lado da caixa detectada</dt><dd id="iou-side">20 px</dd>
+      </dl>
+      <label class="range">Tamanho <input type="range" id="iou-size" min="10" max="34" value="20" step="1"></label>
+      <p class="small" style="margin-top:28px">Centros idênticos, lado de 29 px: a IoU cai abaixo de 0,50 e a célula encontrada conta como um erro duplo — um falso positivo e um falso negativo.</p>
+    </div>
+  </div>
+  <aside class="notes">Pedir para a banca imaginar: a célula foi encontrada, centralizada, mas a caixa tem 29 px em vez de 20. IoU = 20²/29² ≈ 0,48 — não forma par. Métrica principal: F1 de indivíduos, contagens somadas em todos os quadros (micro), pareamento exclusivo que maximiza o número de pares e depois a soma das IoUs. Sensibilidades fixas: IoU ≥ 0,30 e centros a até 10 px.</aside>
+</section>
+
+<!-- 11 ─ resultado principal -->
+<section class="slide" data-title="Resultado principal">
+  <div class="head">
+    <h2 class="in">Duas redes empatadas no topo</h2>
+    <p class="lead in d1">F1 de indivíduos nos 20 participantes de teste, com intervalo de 95% por bootstrap pareado.</p>
+  </div>
+  <div class="controls in d2" style="margin-bottom:30px">
+    <div class="seg" role="group" aria-label="Trilha">
+      <button aria-pressed="true" data-track="pipeline">Trilha pipeline</button>
+      <button aria-pressed="false" data-track="bruta">Trilha bruta</button>
+    </div>
+    <div class="legend"><span><i style="background:var(--classico)"></i>clássico</span><span><i style="background:var(--hibrido)"></i>híbrido</span><span><i style="background:var(--profundo)"></i>profundo</span></div>
+  </div>
+  <div class="bars in d3" id="chart-f1"></div>
+  <aside class="notes">Faster R-CNN e YOLO11s: 0,719 na trilha pipeline; na bruta, 0,725 contra 0,717. Depois Blobs + SVM (0,643) e Limiarização + SVM (0,630). A versão híbrida supera a clássica nas três famílias, pela precisão. O SSDLite fica abaixo dos híbridos: entrada de 320×320 reduz a cabeça a uns 10 px. O pós-processamento ajuda os sistemas fracos (limiarização híbrida: 0,512 → 0,630 com 7 quadros) e é neutro nas redes.</aside>
+</section>
+
+<!-- 12 ─ empate de fato -->
+<section class="slide tone" data-title="Empate de fato">
+  <div class="head">
+    <h2 class="in">O empate é real</h2>
+    <p class="lead in d1">Retreinar a mesma configuração com outra semente muda o F1 mais do que a distância entre as duas redes.</p>
+  </div>
+  <div class="row grow">
+    <div style="flex:1.4" class="in d2">
+      <div class="dots" id="seeds"></div>
+      <p class="small">Teste da dobra 1, trilha bruta. Semente 42 é a execução principal.</p>
+    </div>
+    <div class="col in d3" style="flex:1; gap:34px; justify-content:center">
+      <div><h3>Faster R-CNN × YOLO11s</h3><p class="num">Diferença −0,0003 · IC [−0,076; 0,070]<br>YOLO11s vence em 13 de 20 participantes</p></div>
+      <div><h3>Redes × Blobs + SVM</h3><p class="num">Diferença 0,075 · IC [−0,024; 0,188]<br>Provável, mas não nítida com 20 participantes</p></div>
+    </div>
+  </div>
+  <aside class="notes">Na Faster R-CNN, as sementes 42 e 43 dão 0,756 e 0,805 no mesmo teste: cinco pontos. O YOLO varia de 0,818 a 0,840. Com um treinamento por candidata, não dá para ordenar as duas arquiteturas neste conjunto. Contra os demais sistemas, os intervalos excluem zero.</aside>
+</section>
+
+<!-- 13 ─ vídeos -->
+<section class="slide dark videos" data-title="Veja os sistemas">
+  <div class="head" style="margin-bottom:28px"><h2 class="in">Os nove sistemas no mesmo trecho</h2></div>
+  <div class="controls in d1" style="margin-bottom:22px; justify-content:space-between; flex-wrap:nowrap">
+    <div class="sys-picker" id="sys-picker" role="group" aria-label="Sistema"></div>
+    <div class="seg" role="group" aria-label="Participante" id="part-picker">
+      <button aria-pressed="true" data-p="82">Part. 82</button>
+      <button aria-pressed="false" data-p="29">Part. 29</button>
+    </div>
+  </div>
+  <div class="vc in d2">
+    <div class="frame"><video id="vc-left" muted loop playsinline></video><span class="tag">Anotação</span></div>
+    <div class="frame"><video id="vc-right" muted loop playsinline></video><span class="tag det" id="vc-tag">Sistema</span></div>
+  </div>
+  <div class="vc-meta in d3"><span class="small">Verde: anotação · laranja: detecções (trilha pipeline, dobra de teste do participante). Clique no vídeo para pausar.</span><span id="vc-f1" class="num"></span></div>
+  <aside class="notes">Trocar entre sistemas: os vídeos ficam sincronizados. Mostrar a limiarização clássica (caixas sobre detritos), o Blobs + SVM e as duas redes. No participante 29, notar caixas bem centradas mas de tamanho diferente — o problema da geometria. Trechos escolhidos por regra fixa antes de renderizar: 6 s a partir de 150 quadros antes do quadro central.</aside>
+</section>
+
+<!-- 14 ─ geometria -->
+<section class="slide" data-title="Geometria das caixas">
+  <div class="head">
+    <h2 class="in">A maior parte do erro é o tamanho da caixa</h2>
+    <p class="lead in d1">Com critérios tolerantes ao tamanho, o F1 das redes sobe de 0,72 para cerca de 0,88.</p>
+  </div>
+  <div class="controls in d2" style="margin-bottom:30px">
+    <div class="seg" role="group" aria-label="Critério">
+      <button aria-pressed="true" data-crit="f1">IoU ≥ 0,50</button>
+      <button aria-pressed="false" data-crit="iou30">IoU ≥ 0,30</button>
+      <button aria-pressed="false" data-crit="centro">Centros ≤ 10 px</button>
+    </div>
+  </div>
+  <div class="bars in d3" id="chart-sens"></div>
+  <aside class="notes">Resposta à pergunta 2. A célula foi encontrada, mas com caixa de tamanho diferente do anotado. Todos os sistemas sobem de 15 a 25 pontos; a ordem quase não muda, então a comparação não depende do limiar. A calibração do tamanho converte parte desses casos em acertos, sem criar detecções: nos ciclos, levou o YOLO de 0,812 para 0,866 no painel final.</aside>
+</section>
+
+<!-- 15 ─ pequenos -->
+<section class="slide dark" data-title="Indivíduos pequenos">
+  <div class="row grow" style="align-items:center">
+    <div class="col" style="flex:1">
+      <h2 class="in">Os pequenos continuam perdidos</h2>
+      <p class="statement in d1" style="margin-top:48px"><span class="det num">16%</span> das ocorrências da classe 2 localizadas pelo melhor sistema</p>
+      <p class="small in d2" style="margin-top:36px">22.112 ocorrências de pequenos nos 20 vídeos de teste — cerca de 3,5% dos indivíduos. Por isso a perda quase não aparece no F1 agregado.</p>
+    </div>
+    <div style="flex:1" class="in d3"><div class="bars" id="chart-small"></div></div>
+  </div>
+  <aside class="notes">As redes, mesmo com uma única classe, localizam mais pequenos que os métodos baseados em regras de área: Faster R-CNN 3.609, YOLO 3.169, SSDLite 2.813; nenhum clássico ou híbrido passa de 1.400. A segunda rodada do YOLO com duas classes, nos ciclos, localizou só 25 de 5.973.</aside>
+</section>
+
+<!-- 16 ─ por participante -->
+<section class="slide" data-title="Por participante">
+  <div class="head">
+    <h2 class="in">A variação entre vídeos supera a entre sistemas</h2>
+    <p class="lead in d1">F1 por participante de teste, trilha pipeline. Passe o cursor sobre as células.</p>
+  </div>
+  <div class="heat in d2" id="heat"></div>
+  <p class="small in d3" style="margin-top:22px" id="heat-read">O melhor sistema passa de 0,9 nos participantes 29, 30 e 38 e não chega a 0,65 em 15, 19, 47 e 54.</p>
+  <aside class="notes">Exemplos: no participante 60, a Faster R-CNN tem 0,24 e o Blobs + SVM 0,56; no 35, o Blobs + SVM cai para 0,14 com as redes perto de 0,80. Médias escondem isso — por isso relatamos F1 macro e resultados por participante.</aside>
+</section>
+
+<!-- 17 ─ rastreamento -->
+<section class="slide" data-title="Rastreamento">
+  <div class="head">
+    <h2 class="in">O rastreador não é o gargalo</h2>
+    <p class="lead in d1">HOTA dos nove sistemas, contra 0,992 com as caixas anotadas como entrada.</p>
+  </div>
+  <div class="row grow">
+    <div style="flex:1.2" class="in d2"><div class="bars" id="chart-hota"></div><div class="legend" style="margin-top:20px"><span><i style="background:var(--gt)"></i>oráculo: caixas anotadas, 0,992</span></div></div>
+    <div class="col in d3" style="width:620px">
+      <div class="frame" style="aspect-ratio:4/3"><video id="trk-video" src="assets/video/p82_trajetorias_faster_rcnn.mp4" poster="assets/video/p82_trajetorias_faster_rcnn.jpg" muted loop playsinline autoplay></video><span class="tag det">Trajetórias · Faster R-CNN</span></div>
+      <div class="seg" role="group" aria-label="Detector das trajetórias" id="trk-picker">
+        <button aria-pressed="true" data-t="faster_rcnn">Faster R-CNN</button>
+        <button aria-pressed="false" data-t="yolo11s">YOLO11s</button>
+      </div>
+    </div>
+  </div>
+  <aside class="notes">Resposta à pergunta 3. Mesmo rastreador (Kalman de velocidade constante, memória, dois estágios estilo ByteTrack), condição escolhida na validação de cada dobra. Nos líderes, AssA (≈0,56) supera DetA (≈0,47): o rastreador mantém as identidades do que recebe, mas recebe pouco. O Blobs + SVM, terceiro em detecção, tem 5.118 trocas de identidade — detecções intermitentes. Métricas conferidas contra o TrackEval em 48 casos.</aside>
+</section>
+
+<!-- 18 ─ custo -->
+<section class="slide tone" data-title="Custo">
+  <div class="head">
+    <h2 class="in">Quanto custa um quadro</h2>
+    <p class="lead in d1">Latência da trilha pipeline, RTX 4070 Ti, lote unitário.</p>
+  </div>
+  <div class="grow in d2" id="cost-table"></div>
+  <p class="small in d3" style="margin-top:20px">Redes na GPU; clássicos e híbridos em CPU. Quando a validação escolhe agregação temporal, o fluxo óptico em CPU domina a latência — mesmo para redes na GPU.</p>
+  <aside class="notes">A Faster R-CNN sem agregação roda a ~47 ms na GPU; o YOLO e o SSDLite escolheram agregação temporal na dobra 1, e o fluxo óptico de Farnebäck em CPU custa centenas de milissegundos. O pós-processamento comum tem preço: o ganho de F1 que ele traz precisa ser pesado contra a latência.</aside>
+</section>
+
+<!-- 19 ─ processo com IA -->
+<section class="slide dark" data-title="Processo reprodutível com IA">
+  <div class="head">
+    <h2 class="in">Um protocolo que agentes de IA seguem</h2>
+    <p class="lead in d1">Codex e Claude Code escreveram e executaram o código sob regras codificadas no repositório. As decisões científicas foram do pesquisador.</p>
+  </div>
+  <div class="row grow" style="gap:96px">
+    <div class="col in d2" style="flex:1.25; gap:28px">
+      <div><h3>Engenharia de contexto</h3><p>Instruções de projeto com regras, autorizações e restrições: nunca alterar originais, nunca ajustar pelo teste.</p></div>
+      <div><h3>Uma skill de protocolo</h3><p>Hipótese → plano com hashes → autorização → execução → auditoria → relatório gerado por código.</p></div>
+      <div><h3>Controles</h3><p>~1.000 testes automatizados, plano congelado com SHA-256, métricas conferidas com o TrackEval, retomada após quedas de energia.</p></div>
+    </div>
+    <div class="figs figs-2 in d3" style="flex:1">
+      <div><strong class="num">360</strong><span>candidatas avaliadas</span></div>
+      <div><strong class="num">120</strong><span>treinamentos de redes</span></div>
+      <div><strong class="num">355</strong><span>configurações clássicas nos ciclos</span></div>
+      <div><strong class="num">≈4 dias</strong><span>de GPU contínua</span></div>
+    </div>
+  </div>
+  <aside class="notes">Sem a automação, esse volume de experimentos controlados não caberia no prazo de um TCC. O risco de agentes é código plausível e errado ou decisões implícitas que mudam o protocolo; os controles tratam isso: toda mudança de plano exigiu novo registro e aprovação. As ferramentas não são coautoras. Exemplo real: uma queda de energia corrompeu dois arquivos; o protocolo exigiu isolar, retreinar e acrescentar gravação forçada em disco.</aside>
+</section>
+
+<!-- 20 ─ conclusões -->
+<section class="slide" data-title="Conclusões">
+  <div class="head"><h2 class="in">Respostas</h2></div>
+  <div class="col grow" style="gap:0">
+    <div class="answer in d1"><span class="q">1</span><div><h3>Redes de maior capacidade lideram; a família sozinha não decide</h3><p>Faster R-CNN = YOLO11s (0,719). A SVM melhora os três clássicos. O SSDLite fica abaixo dos híbridos.</p></div></div>
+    <div class="answer in d2"><span class="q">2</span><div><h3>Mais geometria do que perda — exceto nos pequenos</h3><p>Critérios tolerantes levam as redes a ≈0,88. Só 16% dos pequenos são encontrados.</p></div></div>
+    <div class="answer in d3"><span class="q">3</span><div><h3>A detecção limita o rastreamento</h3><p>HOTA ≈0,50 com detectores reais, 0,992 com caixas anotadas.</p></div></div>
+  </div>
+  <aside class="notes">Retomar as três perguntas. Contribuição metodológica: uma comparação de famílias sob as mesmas regras, com cada participante testado uma vez, e um processo reprodutível em que cada número leva ao arquivo que o produziu.</aside>
+</section>
+
+<!-- 21 ─ limitações -->
+<section class="slide tone" data-title="Limitações e futuro">
+  <div class="row grow">
+    <div class="col" style="flex:1">
+      <h2 class="in">Limitações</h2>
+      <ul class="col in d1" style="margin-top:36px; gap:22px; padding-left:1.1em">
+        <li>20 participantes, todos já usados no projeto: resultados descritivos</li>
+        <li>Quadros correlacionados; classe 2 escassa e concentrada</li>
+        <li>A métrica mede também a convenção de tamanho das anotações</li>
+        <li>Um treinamento por candidata das redes</li>
+      </ul>
+    </div>
+    <div class="col" style="flex:1">
+      <h2 class="in d1">Próximos passos</h2>
+      <ul class="col in d2" style="margin-top:36px; gap:22px; padding-left:1.1em">
+        <li>Testar em participantes inéditos, com o protocolo fixado de antemão</li>
+        <li>Detectores para objetos pequenos e maior resolução de entrada</li>
+        <li>Avaliação por pontos, mais próxima da análise de motilidade</li>
+        <li>Fluxo óptico, predição de trajetórias e medidas cinemáticas</li>
+      </ul>
+    </div>
+  </div>
+  <aside class="notes">Ser direto sobre a exposição dos dados: os ciclos de desenvolvimento leram os painéis antigos; a validação aninhada impede que as escolhas de cada dobra vejam seu teste, mas as candidatas vieram desses ciclos.</aside>
+</section>
+
+<!-- 22 ─ obrigado -->
+<section class="slide cover dark" data-title="Obrigado">
+  <div class="pair big-pair" aria-hidden="true"><i class="a"></i><i class="d"></i></div>
+  <h1 class="in">Obrigado</h1>
+  <p class="lead in d1">Perguntas e discussão</p>
+  <div class="who in d2">
+    <p><b>Leandro Marques Gontijo Jersé</b>FACOM · UFU</p>
+    <p><b>Código e apresentação</b>github.com/LeandroJerse/visem-sperm-tracking</p>
+  </div>
+  <aside class="notes">Deixar este slide durante as perguntas. Atalhos úteis: G seguido do número vai direto a um slide (ex.: 13 para os vídeos, 10 para o simulador de IoU).</aside>
+</section>
+
+</main>
+
+<div id="progress"></div>
+<nav id="nav" aria-label="Navegação dos slides">
+  <button id="prev" aria-label="Slide anterior">←</button>
+  <span id="count">1 / 22</span>
+  <button id="next" aria-label="Próximo slide">→</button>
+  <button id="notes-btn" aria-label="Notas do apresentador">N</button>
+  <button id="full-btn" aria-label="Tela cheia">⛶</button>
+</nav>
+<div id="notes" role="region" aria-label="Notas do apresentador"><h4 id="notes-title"></h4><div id="notes-text"></div></div>
+
+<script src="data/dados.js?v=8"></script>
+<script src="deck.js?v=8"></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+{
+  "82": {
+    "fold": 1,
+    "frames": [
+      600,
+      899
+    ],
+    "fps": 50,
+    "systems": {
+      "limiar_classico": "assets/video/p82_limiar_classico.mp4",
+      "blobs_classico": "assets/video/p82_blobs_classico.mp4",
+      "watershed_classico": "assets/video/p82_watershed_classico.mp4",
+      "limiar_hibrido": "assets/video/p82_limiar_hibrido.mp4",
+      "blobs_hibrido": "assets/video/p82_blobs_hibrido.mp4",
+      "watershed_hibrido": "assets/video/p82_watershed_hibrido.mp4",
+      "yolo11s": "assets/video/p82_yolo11s.mp4",
+      "faster_rcnn": "assets/video/p82_faster_rcnn.mp4",
+      "ssdlite_mobilenet": "assets/video/p82_ssdlite_mobilenet.mp4"
+    },
+    "tracks_faster_rcnn": "t03",
+    "tracks_yolo11s": "t05"
+  },
+  "29": {
+    "fold": 0,
+    "frames": [
+      585,
+      878
+    ],
+    "fps": 49,
+    "systems": {
+      "limiar_classico": "assets/video/p29_limiar_classico.mp4",
+      "blobs_classico": "assets/video/p29_blobs_classico.mp4",
+      "watershed_classico": "assets/video/p29_watershed_classico.mp4",
+      "limiar_hibrido": "assets/video/p29_limiar_hibrido.mp4",
+      "blobs_hibrido": "assets/video/p29_blobs_hibrido.mp4",
+      "watershed_hibrido": "assets/video/p29_watershed_hibrido.mp4",
+      "yolo11s": "assets/video/p29_yolo11s.mp4",
+      "faster_rcnn": "assets/video/p29_faster_rcnn.mp4",
+      "ssdlite_mobilenet": "assets/video/p29_ssdlite_mobilenet.mp4"
+    },
+    "tracks_faster_rcnn": "t03",
+    "tracks_yolo11s": "t03"
+  }
+}

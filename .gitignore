@@ -25,3 +25,8 @@ __pycache__/
 .pytest_cache/
 .env
 .env.*
+
+# Artefatos locais de ferramentas de inspeção e design.
+.playwright-mcp/
+.taste-skill/
+.chart-data-*/
