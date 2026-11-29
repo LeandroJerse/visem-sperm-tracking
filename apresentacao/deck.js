@@ -237,20 +237,30 @@
 
   /* ---------- 13: synchronized videos ---------- */
   const vl = document.getElementById('vc-left'), vr = document.getElementById('vc-right');
-  let vcPart = '82', vcSys = 'faster_rcnn';
+  let vcPart = 'best', vcSys = 'faster_rcnn';
+  const bestOf = (k) => { const p = S[k].pipeline.participantes; return Object.keys(p).reduce((a, b) => ((p[b] ?? 0) > (p[a] ?? 0) ? b : a)); };
   const picker = document.getElementById('sys-picker');
   picker.innerHTML = keys.map((k) => `<button data-k="${k}" data-f="${S[k].familia}" aria-pressed="${k === vcSys}">${S[k].nome}</button>`).join('');
   function loadVideos(keepTime) {
-    const t = keepTime ? vl.currentTime : 0;
-    const left = `assets/video/p${vcPart}_anotacao.mp4`;
+    const part = vcPart === 'best' ? bestOf(vcSys) : vcPart;
+    const sameClip = vl.src.endsWith(`p${part}_anotacao.mp4`);
+    const t = keepTime && sameClip ? vl.currentTime : 0;
+    const left = `assets/video/p${part}_anotacao.mp4`;
+    const ready = (v) => new Promise((res) => (v.readyState >= 1 ? res() : v.addEventListener('loadedmetadata', res, { once: true })));
     if (!vl.src.endsWith(left)) { vl.src = left; vl.poster = left.replace('.mp4', '.jpg'); }
-    vr.src = `assets/video/p${vcPart}_${vcSys}.mp4`;
+    vr.src = `assets/video/p${part}_${vcSys}.mp4`;
     vr.poster = vr.src.replace('.mp4', '.jpg');
-    const start = () => { vl.currentTime = t; vr.currentTime = t; if (slides[current].dataset.title === 'Veja os sistemas') { vl.play().catch(() => {}); vr.play().catch(() => {}); } };
-    vr.addEventListener('loadedmetadata', start, { once: true });
+    const token = (loadVideos.token = (loadVideos.token || 0) + 1);
+    Promise.all([ready(vl), ready(vr)]).then(() => {
+      if (token !== loadVideos.token) return;
+      vl.currentTime = t; vr.currentTime = t;
+      if (slides[current].dataset.title === 'Veja os sistemas') { vl.play().catch(() => {}); vr.play().catch(() => {}); }
+    });
     document.getElementById('vc-tag').textContent = S[vcSys].nome;
-    const f1 = S[vcSys].pipeline.participantes[vcPart];
-    document.getElementById('vc-f1').textContent = `F1 neste participante: ${fmt(f1)}`;
+    const f1 = S[vcSys].pipeline.participantes[part];
+    document.getElementById('vc-f1').textContent = vcPart === 'best'
+      ? `Melhor participante: ${part} · F1 ${fmt(f1)}`
+      : `Participante ${part} · F1 ${fmt(f1)}`;
   }
   setInterval(() => { if (!vl.paused && Math.abs(vl.currentTime - vr.currentTime) > 0.08) vr.currentTime = vl.currentTime; }, 500);
   segment(picker, (b) => { vcSys = b.dataset.k; loadVideos(true); });

@@ -272,3 +272,8 @@ tbody tr:nth-child(odd) { background: rgba(0,0,0,0.04); }
 .cost th, .cost td { padding: 9px 16px; }
 
 .cover.dark .who { grid-template-columns: 360px 820px; }
+
+.sys-picker { gap: 6px; }
+.sys-picker button, .slide.videos .seg button { white-space: nowrap; }
+.sys-picker button { padding: 10px 11px; font-size: 19px; }
+.slide.videos .seg button { padding: 10px 16px; font-size: 20px; }

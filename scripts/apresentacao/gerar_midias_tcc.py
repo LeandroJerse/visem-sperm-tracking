@@ -2,7 +2,8 @@
 
 No inference: boxes come from the saved pipeline-track test predictions; trajectories are
 re-run with the deterministic tracker and the condition chosen on internal validation.
-Fixed selection rule (set before rendering): participants 82 (fold 1) and 29 (fold 0);
+Fixed selection rules (set before rendering): participants 82 (fold 1) and 29 (fold 0) for the
+same-clip comparison, plus each system's best test participant (highest pipeline F1);
 a 6-second window starting 150 frames before the middle annotated frame.
 
   .venv/Scripts/python.exe -m scripts.apresentacao.gerar_midias_tcc
@@ -137,8 +138,65 @@ def main():
                 out.append(base)
             encode(out, fps, OUT / f'p{participant}_trajetorias_{system}.mp4')
             manifest[participant][f'tracks_{system}'] = spec['winner']
+    manifest['melhor_caso'] = best_cases()
     (OUT / 'manifest.json').write_text(json.dumps(manifest, indent=2), encoding='utf-8')
 
 
+def fold_of(participant: str) -> int:
+    from scripts.comparacao_justa import plano
+    return next(i for i, f in enumerate(plano.load()['folds']) if participant in f['test'])
+
+
+def system_clip(participant, fold, system, run, fps, video, annotations):
+    rows = load_rows(system, fold, participant)
+    out = []
+    for f in run:
+        base = canvas(video[f])
+        for a in annotations[f]['annotations']:
+            if a[0] in (0, 2):
+                rect(base, a[1:], GT if a[0] == 0 else GT_SMALL, 1)
+        for box, label in zip(rows[f]['boxes'], rows[f]['labels']):
+            if label in (0, 2):
+                rect(base, box, DET, 2)
+        out.append(base)
+    encode(out, fps, OUT / f'p{participant}_{system}.mp4')
+
+
+def best_cases() -> dict:
+    """Each system's best test participant (highest pipeline F1); same fixed 6-second window rule."""
+    synthesis = json.load(open(ROUND / 'sintese.json', encoding='utf-8'))['results']
+    best = {}
+    for system in SYSTEMS:
+        per = synthesis[system]['pipeline']['by_participant']
+        participant = max(per, key=lambda p: per[p]['f1'] or 0)
+        best[system] = dict(participant=participant, f1=per[participant]['f1'], fold=fold_of(participant))
+    done_cases = {p for p, _ in CASES}
+    for participant in sorted({b['participant'] for b in best.values()}):
+        fold = fold_of(participant)
+        run, fps = window(participant)
+        video = dados.frames(participant, 1)
+        annotations = load_rows(SYSTEMS[0], fold, participant)
+        if participant not in done_cases:
+            gt = []
+            for f in run:
+                base = canvas(video[f])
+                for a in annotations[f]['annotations']:
+                    if a[0] in (0, 2):
+                        rect(base, a[1:], GT if a[0] == 0 else GT_SMALL, 1)
+                gt.append(base)
+            encode(gt, fps, OUT / f'p{participant}_anotacao.mp4')
+        for system, b in best.items():
+            if b['participant'] == participant and participant not in done_cases:
+                system_clip(participant, fold, system, run, fps, video, annotations)
+    return best
+
+
 if __name__ == '__main__':
-    main()
+    import sys
+    if '--melhores' in sys.argv:
+        path = OUT / 'manifest.json'
+        manifest = json.loads(path.read_text(encoding='utf-8'))
+        manifest['melhor_caso'] = best_cases()
+        path.write_text(json.dumps(manifest, indent=2), encoding='utf-8')
+    else:
+        main()

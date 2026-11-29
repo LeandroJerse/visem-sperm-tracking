@@ -40,5 +40,52 @@
     },
     "tracks_faster_rcnn": "t03",
     "tracks_yolo11s": "t03"
+  },
+  "melhor_caso": {
+    "limiar_classico": {
+      "participant": "38",
+      "f1": 0.8973425226472447,
+      "fold": 1
+    },
+    "blobs_classico": {
+      "participant": "13",
+      "f1": 0.8336611240240778,
+      "fold": 0
+    },
+    "watershed_classico": {
+      "participant": "38",
+      "f1": 0.842068009555549,
+      "fold": 1
+    },
+    "limiar_hibrido": {
+      "participant": "38",
+      "f1": 0.8896448669443296,
+      "fold": 1
+    },
+    "blobs_hibrido": {
+      "participant": "30",
+      "f1": 0.8992179893847555,
+      "fold": 2
+    },
+    "watershed_hibrido": {
+      "participant": "38",
+      "f1": 0.8310830129936144,
+      "fold": 1
+    },
+    "yolo11s": {
+      "participant": "29",
+      "f1": 0.9872891148601802,
+      "fold": 0
+    },
+    "faster_rcnn": {
+      "participant": "38",
+      "f1": 0.9144992179806523,
+      "fold": 1
+    },
+    "ssdlite_mobilenet": {
+      "participant": "29",
+      "f1": 0.776723163841808,
+      "fold": 0
+    }
   }
 }

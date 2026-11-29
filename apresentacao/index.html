@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://api.fontshare.com">
 <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
 <link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600,700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=8">
+<link rel="stylesheet" href="style.css?v=10">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='3' y='3' width='18' height='18' fill='none' stroke='%232f9e44' stroke-width='4'/%3E%3Crect x='12' y='12' width='17' height='17' fill='%23f08c00'/%3E%3C/svg%3E">
 </head>
 <body>
@@ -243,11 +243,12 @@
 
 <!-- 13 ─ vídeos -->
 <section class="slide dark videos" data-title="Veja os sistemas">
-  <div class="head" style="margin-bottom:28px"><h2 class="in">Os nove sistemas no mesmo trecho</h2></div>
+  <div class="head" style="margin-bottom:28px"><h2 class="in">Cada sistema em vídeo</h2></div>
   <div class="controls in d1" style="margin-bottom:22px; justify-content:space-between; flex-wrap:nowrap">
     <div class="sys-picker" id="sys-picker" role="group" aria-label="Sistema"></div>
     <div class="seg" role="group" aria-label="Participante" id="part-picker">
-      <button aria-pressed="true" data-p="82">Part. 82</button>
+      <button aria-pressed="true" data-p="best">Melhor caso</button>
+      <button aria-pressed="false" data-p="82">Part. 82</button>
       <button aria-pressed="false" data-p="29">Part. 29</button>
     </div>
   </div>
@@ -255,8 +256,8 @@
     <div class="frame"><video id="vc-left" muted loop playsinline></video><span class="tag">Anotação</span></div>
     <div class="frame"><video id="vc-right" muted loop playsinline></video><span class="tag det" id="vc-tag">Sistema</span></div>
   </div>
-  <div class="vc-meta in d3"><span class="small">Verde: anotação · laranja: detecções (trilha pipeline, dobra de teste do participante). Clique no vídeo para pausar.</span><span id="vc-f1" class="num"></span></div>
-  <aside class="notes">Trocar entre sistemas: os vídeos ficam sincronizados. Mostrar a limiarização clássica (caixas sobre detritos), o Blobs + SVM e as duas redes. No participante 29, notar caixas bem centradas mas de tamanho diferente — o problema da geometria. Trechos escolhidos por regra fixa antes de renderizar: 6 s a partir de 150 quadros antes do quadro central.</aside>
+  <div class="vc-meta in d3"><span class="small">Verde: anotação · laranja: detecções da trilha pipeline. Clique no vídeo para pausar.</span><span id="vc-f1" class="num"></span></div>
+  <aside class="notes">"Melhor caso" mostra, para cada sistema, o participante de teste em que ele teve o maior F1 — é o teto de cada um, não uma comparação justa. Para comparar no mesmo trecho, use os participantes 82 ou 29. Trocar entre sistemas: os vídeos ficam sincronizados. Mostrar a limiarização clássica (caixas sobre detritos), o Blobs + SVM e as duas redes. No participante 29, notar caixas bem centradas mas de tamanho diferente — o problema da geometria. Trechos escolhidos por regra fixa antes de renderizar: 6 s a partir de 150 quadros antes do quadro central.</aside>
 </section>
 
 <!-- 14 ─ geometria -->
@@ -412,7 +413,7 @@
 </nav>
 <div id="notes" role="region" aria-label="Notas do apresentador"><h4 id="notes-title"></h4><div id="notes-text"></div></div>
 
-<script src="data/dados.js?v=8"></script>
-<script src="deck.js?v=8"></script>
+<script src="data/dados.js?v=10"></script>
+<script src="deck.js?v=10"></script>
 </body>
 </html>
