@@ -68,7 +68,8 @@ ev`
 - 26/11 (noite): resultados reestruturados — nova §5.1 "Comparação principal"
   (detecção, sementes, rastreamento, custo; tabelas via `\IfFileExists`) e
   ciclos de desenvolvimento como §5.2; texto dos seis clássicos/híbridos redigido
-  e conferido contra a síntese provisória; `ev` nas partes das redes, síntese
+  e conferido contra a síntese provisória; `
+ev` nas partes das redes, síntese
   crítica, conclusão, resumo e abstract. Gerador
   `scripts/monografia/gerar_tabelas_comparacao_justa.py` (detecção, sensibilidade,
   escolhas, pares, rastreamento, custo, sementes, figura por participante) testado
@@ -84,10 +85,13 @@ ev`
   paralelo ao Faster principal (concluídas; F1 bruta teste dobra 1: YOLO 0,818/0,840,
   SSDLite 0,547/0,635 para 43/44). Corte aprovado pelo pesquisador: Faster R-CNN
   só com semente 43 (44 interrompida na época 23, checkpoint preservado em
-  `fold1_semente44/`, não usado). Relatar o diagnóstico do Faster com 2 realizações
+  `fold1_semente44/`, não usado). Semente 44 depois retomada e concluída (F1 bruta teste dobra 1 = 0,758; 37 épocas, melhor 17); o diagnóstico tem 3 realizações por rede. Antes da retomada, relatava-se o Faster com 2 realizações
   (42, 43). Agendador da cadeia do YOLO travou (cadeia lançada à mão); ordem final
   em `tmp/comparacao_justa/agendar_final2.ps1`: cadeias YOLO e Faster → custo
   (máquina ociosa) → consolidação.
+- 29/11/2026 ~20:56: a pedido do pesquisador, a semente 44 da Faster R-CNN foi
+  retomada do checkpoint da época 22 (estado completo, melhor época 17 conferida),
+  restaurando o plano original (sementes 43 e 44 nas três redes). Diagnóstico apenas.
 
 ## Ampliação dos modernos executada (24/11/2026)
 

@@ -1,5 +1,5 @@
 window.TCC = {
- "gerado_em": "2026-11-29T23:12:23.855189+00:00",
+ "gerado_em": "2026-11-30T00:50:11.600324+00:00",
  "fonte": "resultados/comparacao_justa/round0",
  "sistemas": {
   "limiar_classico": {
@@ -2317,6 +2317,10 @@ window.TCC = {
    {
     "semente": 43,
     "f1": 0.805
+   },
+   {
+    "semente": 44,
+    "f1": 0.7577
    }
   ],
   "ssdlite_mobilenet": [
