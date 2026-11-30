@@ -3,12 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#182024">
 <title>Detecção e rastreamento de espermatozoides — defesa de TCC</title>
 <meta name="description" content="Comparação justa de nove detectores de espermatozoides no VISEM-Tracking e rastreamento multiobjeto. Trabalho de Conclusão de Curso, Ciência da Computação, UFU.">
 <link rel="preconnect" href="https://api.fontshare.com">
 <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
 <link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600,700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=12">
+<link rel="stylesheet" href="style.css?v=17">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='3' y='3' width='18' height='18' fill='none' stroke='%232f9e44' stroke-width='4'/%3E%3Crect x='12' y='12' width='17' height='17' fill='%23f08c00'/%3E%3C/svg%3E">
 </head>
 <body>
@@ -41,7 +42,7 @@
       <p class="small in d3" style="margin-top:auto">Infertilidade afeta cerca de uma em cada seis pessoas adultas ao longo da vida (OMS, 2023).</p>
     </div>
     <div class="frame in d2" style="width:760px; height:570px; align-self:center">
-      <video src="assets/video/p82_original.mp4" poster="assets/video/p82_original.jpg" muted loop playsinline autoplay></video>
+      <video aria-label="Trecho original do vídeo do participante 82" src="assets/video/p82_original.mp4" poster="assets/video/p82_original.jpg" muted loop playsinline autoplay></video>
       <span class="tag">Participante 82 · VISEM-Tracking</span>
     </div>
   </div>
@@ -62,7 +63,7 @@
       <p class="small in d3" style="margin-top:20px">Alvo do trabalho: <b>indivíduos</b> = classes 0 e 2. Aglomerados são avaliados à parte.<br>Dados: VISEM-Tracking (Thambawita et al., 2023).</p>
     </div>
     <div class="frame in d2" style="width:760px; height:570px; align-self:center">
-      <video src="assets/video/p82_anotacao.mp4" poster="assets/video/p82_anotacao.jpg" muted loop playsinline autoplay></video>
+      <video aria-label="Vídeo do participante 82 com as caixas anotadas" src="assets/video/p82_anotacao.mp4" poster="assets/video/p82_anotacao.jpg" muted loop playsinline autoplay></video>
       <span class="tag">Anotação original</span>
     </div>
   </div>
@@ -80,7 +81,7 @@
   <div class="head"><h2 class="in">Por que é difícil</h2></div>
   <div class="row grow">
     <div class="frame in d1" style="width:820px; height:615px">
-      <video src="assets/video/p29_anotacao.mp4" poster="assets/video/p29_anotacao.jpg" muted loop playsinline autoplay></video>
+      <video aria-label="Vídeo do participante 29 com as caixas anotadas" src="assets/video/p29_anotacao.mp4" poster="assets/video/p29_anotacao.jpg" muted loop playsinline autoplay></video>
       <span class="tag">Participante 29 · anotação</span>
     </div>
     <div class="col in d2" style="flex:1; gap:34px; justify-content:center">
@@ -106,23 +107,21 @@
 
 <!-- 6 ─ nove sistemas -->
 <section class="slide" data-title="Nove sistemas">
-  <div class="head"><h2 class="in">Nove sistemas, três famílias</h2><p class="lead in d1">Três formas de segmentar a imagem, cada uma em versão clássica e híbrida, e três redes profundas.</p></div>
-  <div class="families grow">
-    <div class="family classico in d2">
-      <h3><span class="swatch" style="background:var(--classico)"></span>Clássicos</h3>
-      <ol><li>Limiarização</li><li>Blobs</li><li>Watershed</li></ol>
-      <p class="flow">Regras com parâmetros explícitos, sem aprendizado. Interpretáveis e baratos.</p>
+  <div class="head"><h2 class="in">Nove sistemas, três famílias</h2><p class="lead in d1">Três caminhos da imagem até a caixa. Depois, todos passam pelo mesmo pós-processamento e pelo mesmo rastreador.</p></div>
+  <div class="lanes grow">
+    <div class="lane classico in d2">
+      <div><h3><span class="swatch" style="background:var(--classico)"></span>Clássicos</h3><p class="who">Limiarização · Blobs · Watershed</p></div>
+      <ol class="steps"><li>Imagem em níveis de cinza</li><li class="key">Segmentação por regras</li><li>Área do componente → caixa</li></ol>
     </div>
-    <div class="family hibrido in d3">
-      <h3><span class="swatch" style="background:var(--hibrido)"></span>Híbridos</h3>
-      <ol><li>Limiarização + SVM</li><li>Blobs + SVM</li><li>Watershed + SVM</li></ol>
-      <p class="flow">As caixas clássicas viram propostas; 20 atributos e uma SVM decidem quais ficam.</p>
+    <div class="lane hibrido in d3">
+      <div><h3><span class="swatch" style="background:var(--hibrido)"></span>Híbridos</h3><p class="who">as mesmas três famílias + SVM</p></div>
+      <ol class="steps"><li>Propostas clássicas</li><li>20 atributos (+ HOG)</li><li class="key">SVM decide quais ficam</li></ol>
     </div>
-    <div class="family profundo in d4">
-      <h3><span class="swatch" style="background:var(--profundo)"></span>Redes profundas</h3>
-      <ol><li>YOLO11s — um estágio</li><li>Faster R-CNN — dois estágios</li><li>SSDLite — leve</li></ol>
-      <p class="flow">Pré-treinadas no COCO e ajustadas com uma classe: indivíduo.</p>
+    <div class="lane profundo in d4">
+      <div><h3><span class="swatch" style="background:var(--profundo)"></span>Redes profundas</h3><p class="who">YOLO11s · Faster R-CNN · SSDLite</p></div>
+      <ol class="steps"><li>Imagem redimensionada</li><li class="key">Rede pré-treinada no COCO, ajustada</li><li>Confiança + NMS → caixas</li></ol>
     </div>
+    <div class="common in d5"><b>Comum aos nove</b><span>agregação temporal de <i>k</i> quadros</span><span>calibração do tamanho das caixas (<i>a</i>)</span><span>rastreador por detecção</span></div>
   </div>
   <aside class="notes">As três famílias de segmentação são trilhas independentes: não há fusão. O híbrido não cria caixas: se a proposta clássica não existe, o filtro não recupera a célula. As redes têm resoluções de entrada diferentes: YOLO 1024, Faster R-CNN 1066×800, SSDLite 320×320 — isso vai importar.</aside>
 </section>
@@ -253,8 +252,8 @@
     </div>
   </div>
   <div class="vc in d2">
-    <div class="frame"><video id="vc-left" muted loop playsinline></video><span class="tag">Anotação</span></div>
-    <div class="frame"><video id="vc-right" muted loop playsinline></video><span class="tag det" id="vc-tag">Sistema</span></div>
+    <div class="frame"><video id="vc-left" aria-label="Vídeo com as caixas anotadas" muted loop playsinline></video><span class="tag">Anotação</span></div>
+    <div class="frame"><video id="vc-right" aria-label="Vídeo com as detecções do sistema escolhido" muted loop playsinline></video><span class="tag det" id="vc-tag">Sistema</span></div>
   </div>
   <div class="vc-meta in d3"><span class="small">Verde: anotação · laranja: detecções da trilha pipeline. Clique no vídeo para pausar.</span><span id="vc-f1" class="num"></span></div>
   <aside class="notes">"Melhor caso" mostra, para cada sistema, o participante de teste em que ele teve o maior F1 — é o teto de cada um, não uma comparação justa. Para comparar no mesmo trecho, use os participantes 82 ou 29. Trocar entre sistemas: os vídeos ficam sincronizados. Mostrar a limiarização clássica (caixas sobre detritos), o Blobs + SVM e as duas redes. No participante 29, notar caixas bem centradas mas de tamanho diferente — o problema da geometria. Trechos escolhidos por regra fixa antes de renderizar: 6 s a partir de 150 quadros antes do quadro central.</aside>
@@ -405,15 +404,15 @@
 
 <div id="progress"></div>
 <nav id="nav" aria-label="Navegação dos slides">
-  <button id="prev" aria-label="Slide anterior">←</button>
+  <button id="prev" aria-label="Slide anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
   <span id="count">1 / 22</span>
-  <button id="next" aria-label="Próximo slide">→</button>
-  <button id="notes-btn" aria-label="Notas do apresentador">N</button>
-  <button id="full-btn" aria-label="Tela cheia">⛶</button>
+  <button id="next" aria-label="Próximo slide"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+  <button id="notes-btn" aria-label="Notas do apresentador"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v16H5z"/><path d="M8 9h8M8 13h8M8 17h5"/></svg></button>
+  <button id="full-btn" aria-label="Tela cheia"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
 </nav>
-<div id="notes" role="region" aria-label="Notas do apresentador"><h4 id="notes-title"></h4><div id="notes-text"></div></div>
+<div id="notes" role="region" aria-label="Notas do apresentador"><p class="notes-title" id="notes-title"></p><div id="notes-text"></div></div>
 
-<script src="data/dados.js?v=12"></script>
-<script src="deck.js?v=12"></script>
+<script src="data/dados.js?v=17"></script>
+<script src="deck.js?v=17"></script>
 </body>
 </html>

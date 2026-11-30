@@ -219,7 +219,7 @@
   /* ---------- 12: seeds ---------- */
   (function seeds() {
     const el = document.getElementById('seeds');
-    const lo = 0.5, hi = 0.9, x = (v) => `calc(330px + (100% - 370px) * ${(v - lo) / (hi - lo)})`;
+    const lo = 0.5, hi = 0.9, x = (v) => `calc(330px + (100% - 520px) * ${(v - lo) / (hi - lo)})`;
     const nets = [['yolo11s', 'YOLO11s'], ['faster_rcnn', 'Faster R-CNN'], ['ssdlite_mobilenet', 'SSDLite']];
     let html = '<div class="axis"></div>';
     [0.5, 0.6, 0.7, 0.8, 0.9].forEach((t) => { html += `<span class="tick" style="left:${x(t)}">${fmt(t, 1)}</span>`; });
@@ -227,9 +227,10 @@
       const vals = D.sementes[k].map((v) => v.f1);
       const top = 20 + i * 100;
       html += `<div class="lane" style="top:${top}px"><span class="name">${name}</span></div>`;
-      html += `<span class="span" style="top:${top + 38}px; left:${x(Math.min(...vals))}; width:calc((100% - 370px) * ${(Math.max(...vals) - Math.min(...vals)) / (hi - lo)})"></span>`;
-      D.sementes[k].forEach((v) => {
-        html += `<span class="dot" title="semente ${v.semente}: ${fmt(v.f1)}" style="top:${top + 30}px; left:${x(v.f1)}; background:${v.semente === 42 ? 'var(--ink)' : COLOR.profundo}"></span>`;
+      html += `<span class="span" style="top:${top + 38}px; left:${x(Math.min(...vals))}; width:calc((100% - 520px) * ${(Math.max(...vals) - Math.min(...vals)) / (hi - lo)})"></span>`;
+      html += `<span class="seeds-range" style="top:${top + 28}px">${fmt(Math.min(...vals))}–${fmt(Math.max(...vals))}</span>`;
+      [...D.sementes[k]].sort((p, q) => (p.semente === 42) - (q.semente === 42)).forEach((v) => {
+        html += `<span class="dot${v.semente === 42 ? ' main' : ''}" title="semente ${v.semente}: ${fmt(v.f1)}" style="top:${top + 30}px; left:${x(v.f1)}; background:${v.semente === 42 ? 'var(--ink)' : COLOR.profundo}"></span>`;
       });
     });
     el.innerHTML = html + `<div class="legend" style="position:absolute; right:40px; top:-6px"><span><i style="background:var(--ink)"></i>semente 42</span><span><i style="background:var(--profundo)"></i>outras sementes</span></div>`;
@@ -324,6 +325,9 @@
     document.getElementById('cost-table').classList.add('cost');
     document.getElementById('cost-table').innerHTML = `<table><thead><tr><th>Sistema</th><th>Dispositivo</th><th>Pós-processamento escolhido</th><th class="n">Mediana (ms)</th><th class="n">p95 (ms)</th><th class="n">Quadros/s</th></tr></thead><tbody>${rows.map((r) => `<tr><td>${S[r.sistema].nome}</td><td>${r.dispositivo === 'cuda' ? 'GPU' : 'CPU'}</td><td>${post(r)}</td><td class="n">${fmt(r.mediana, 1)}</td><td class="n">${fmt(r.p95, 1)}</td><td class="n">${fmt(1000 / r.mediana, 1)}</td></tr>`).join('')}</tbody></table>`;
   })();
+
+  /* any looping clip pauses or resumes on click (the comparison pair stays in step) */
+  document.querySelectorAll('video:not(#vc-left):not(#vc-right)').forEach((v) => v.addEventListener('click', () => (v.paused ? v.play() : v.pause())));
 
   /* ---------- per-slide entry hooks ---------- */
   const onEnter = {
