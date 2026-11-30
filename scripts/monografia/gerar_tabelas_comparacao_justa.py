@@ -82,11 +82,11 @@ def deteccao(w: Escritor, synthesis: dict):
     for s in ordem(results):
         b, p = results[s]['bruta'], results[s]['pipeline']
         c2 = p['coverage']['2']
-        linhas.append([NOMES[s], FAMILIAS[s], num(b['f1']), intervalo(boot['bruta']['f1_ci95'].get(s)), num(p['f1']),
+        linhas.append([NOMES[s], num(b['f1']), intervalo(boot['bruta']['f1_ci95'].get(s)), num(p['f1']),
                        intervalo(boot['pipeline']['f1_ci95'].get(s)), num(p['macro_f1']), num(p['precision']),
                        num(p['recall']), f"{inteiro(c2['localizadas'])}/{inteiro(c2['anotacoes'])}"])
-    w.tabela('cj_deteccao', 'llrrrrrrrr',
-             ['Sistema', 'Família', 'F1 bruta', 'IC 95\\% bruta', 'F1 \\textit{pipeline}', 'IC 95\\% \\textit{pipeline}',
+    w.tabela('cj_deteccao', 'lrrrrrrrr',
+             ['Sistema', 'F1 bruta', 'IC 95\\% bruta', 'F1 \\textit{pipeline}', 'IC 95\\% \\textit{pipeline}',
               'F1 macro', 'Precisão', 'Revocação', 'Classe 2'], linhas,
              'Comparação principal: F1 micro de indivíduos dos nove sistemas nos 20 participantes de teste da validação '
              'cruzada aninhada, nas trilhas bruta e \\textit{pipeline}, ordenados pela trilha \\textit{pipeline}. F1 macro, '
@@ -142,10 +142,21 @@ def rastreamento(w: Escritor, synthesis: dict):
         conditions = ', '.join(winners[k] for k in sorted(winners, key=int))
         linhas.append([NOMES[s], num(h['hota']), num(h['det_a']), num(h['ass_a']), num(c['mota']), num(c['idf1']),
                        inteiro(c['id_switches']), num(tracking[s]['centro_10px']['hota']['hota']), conditions])
+    try:
+        from scripts.comparacao_justa import consolidar
+        oracle = consolidar.tracking('oraculo')
+    except FileNotFoundError:
+        oracle = None
+    if oracle:
+        h, c = oracle['iou']['hota'], oracle['iou']['clear']
+        conditions = ', '.join(oracle['winners'][k] for k in sorted(oracle['winners'], key=int))
+        linhas.append(['Oráculo (caixas anotadas)', num(h['hota']), num(h['det_a']), num(h['ass_a']), num(c['mota']),
+                       num(c['idf1']), inteiro(c['id_switches']), num(oracle['centro_10px']['hota']['hota']), conditions])
     w.tabela('cj_rastreamento', 'lrrrrrrrl', ['Sistema', 'HOTA', 'DetA', 'AssA', 'MOTA', 'IDF1', 'Trocas', 'HOTA centros',
                                               'Condição por dobra'], linhas,
              'Rastreamento sobre a trilha \\textit{pipeline} de cada detector nos 20 vídeos de teste, com a condição do '
-             'rastreador escolhida na validação interna de cada dobra (dobras 0 a 4).', 'tab:cj-rastreamento')
+             'rastreador escolhida na validação interna de cada dobra (dobras 0 a 4). Na última linha, o oráculo: as caixas '
+             'anotadas como entrada do mesmo rastreador, com a mesma regra de escolha.', 'tab:cj-rastreamento')
 
 
 def custo(w: Escritor):

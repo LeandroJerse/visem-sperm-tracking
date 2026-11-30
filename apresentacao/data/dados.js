@@ -1,5 +1,5 @@
 window.TCC = {
- "gerado_em": "2026-11-30T00:50:11.600324+00:00",
+ "gerado_em": "2026-11-30T02:10:36.777590+00:00",
  "fonte": "resultados/comparacao_justa/round0",
  "sistemas": {
   "limiar_classico": {
@@ -1397,6 +1397,11 @@ window.TCC = {
     }
    }
   }
+ },
+ "oraculo": {
+  "hota": 0.9872,
+  "assa": 0.9747,
+  "trocas": 468
  },
  "pares": {
   "bruta": {

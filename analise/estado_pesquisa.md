@@ -92,6 +92,15 @@ ev` nas partes das redes, síntese
 - 29/11/2026 ~20:56: a pedido do pesquisador, a semente 44 da Faster R-CNN foi
   retomada do checkpoint da época 22 (estado completo, melhor época 17 conferida),
   restaurando o plano original (sementes 43 e 44 nas três redes). Diagnóstico apenas.
+- 29/11/2026 ~23h: revisão crítica da monografia. Oráculo do rastreamento calculado
+  na comparação principal (`scripts/comparacao_justa/oraculo_rastreamento.py`): caixas
+  anotadas no mesmo rastreador, condição escolhida na validação interna de cada dobra,
+  20 vídeos de teste: HOTA 0,987 (pior dobra 0,961), AssA 0,975, 468 trocas. Texto
+  corrigido: ganho híbrido x clássico é entre sistemas (gerador difere, SVM não isolada);
+  sensibilidades medem tamanho e posição (tamanho apoiado pela calibração); pequenos
+  16% pipeline / 19% bruta; painéis antigos (dobras 0-1) dão às redes ~+0,09-0,10 de F1
+  médio por participante (exposição ou dificuldade, não separáveis); ameaças: validação
+  interna pequena e mistura gerador/classificador; intervalos sem correção múltipla.
 
 ## Ampliação dos modernos executada (24/11/2026)
 

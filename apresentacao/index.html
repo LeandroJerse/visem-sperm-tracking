@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://api.fontshare.com">
 <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
 <link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600,700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=11">
+<link rel="stylesheet" href="style.css?v=12">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='3' y='3' width='18' height='18' fill='none' stroke='%232f9e44' stroke-width='4'/%3E%3Crect x='12' y='12' width='17' height='17' fill='%23f08c00'/%3E%3C/svg%3E">
 </head>
 <body>
@@ -219,7 +219,7 @@
     <div class="legend"><span><i style="background:var(--classico)"></i>clássico</span><span><i style="background:var(--hibrido)"></i>híbrido</span><span><i style="background:var(--profundo)"></i>profundo</span></div>
   </div>
   <div class="bars in d3" id="chart-f1"></div>
-  <aside class="notes">Faster R-CNN e YOLO11s: 0,719 na trilha pipeline; na bruta, 0,725 contra 0,717. Depois Blobs + SVM (0,643) e Limiarização + SVM (0,630). A versão híbrida supera a clássica nas três famílias, pela precisão. O SSDLite fica abaixo dos híbridos: entrada de 320×320 reduz a cabeça a uns 10 px. O pós-processamento ajuda os sistemas fracos (limiarização híbrida: 0,512 → 0,630 com 7 quadros) e é neutro nas redes.</aside>
+  <aside class="notes">Faster R-CNN e YOLO11s: 0,719 na trilha pipeline; na bruta, 0,725 contra 0,717. Depois Blobs + SVM (0,643) e Limiarização + SVM (0,630). A versão híbrida supera a clássica nas três famílias, pela precisão — mas é comparação entre sistemas: o gerador de propostas do híbrido nem sempre é o detector clássico comparado, então o efeito da SVM sozinha só fica próximo de isolado no Watershed (0,461 → 0,541). O SSDLite fica abaixo dos híbridos: entrada de 320×320 reduz a cabeça a uns 10 px. O pós-processamento ajuda os sistemas fracos (limiarização híbrida: 0,512 → 0,630 com 7 quadros) e é neutro nas redes.</aside>
 </section>
 
 <!-- 12 ─ empate de fato -->
@@ -274,7 +274,7 @@
     </div>
   </div>
   <div class="bars in d3" id="chart-sens"></div>
-  <aside class="notes">Resposta à pergunta 2. A célula foi encontrada, mas com caixa de tamanho diferente do anotado. Todos os sistemas sobem de 15 a 25 pontos; a ordem quase não muda, então a comparação não depende do limiar. A calibração do tamanho converte parte desses casos em acertos, sem criar detecções: nos ciclos, levou o YOLO de 0,812 para 0,866 no painel final.</aside>
+  <aside class="notes">Resposta à pergunta 2. A célula foi encontrada, mas com caixa de tamanho diferente do anotado. Todos os sistemas sobem de 15 a 25 pontos; a ordem quase não muda, então a comparação não depende do limiar. Os critérios tolerantes aceitam também pequenos deslocamentos (10 px ≈ meia caixa); a prova de que é sobretudo o tamanho vem da calibração, que preserva o centro e muda só o tamanho: nos ciclos, levou o YOLO de 0,812 para 0,866 no painel final.</aside>
 </section>
 
 <!-- 15 ─ pequenos -->
@@ -305,10 +305,10 @@
 <section class="slide" data-title="Rastreamento">
   <div class="head">
     <h2 class="in">O rastreador não é o gargalo</h2>
-    <p class="lead in d1">HOTA dos nove sistemas, contra 0,992 com as caixas anotadas como entrada.</p>
+    <p class="lead in d1">HOTA dos nove sistemas, contra 0,987 com as caixas anotadas como entrada, nos mesmos 20 vídeos.</p>
   </div>
   <div class="row grow">
-    <div style="flex:1.2" class="in d2"><div class="bars" id="chart-hota"></div><div class="legend" style="margin-top:20px"><span><i style="background:var(--gt)"></i>oráculo: caixas anotadas, 0,992</span></div></div>
+    <div style="flex:1.2" class="in d2"><div class="bars" id="chart-hota"></div><div class="legend" style="margin-top:20px"><span><i style="background:var(--gt)"></i>oráculo: caixas anotadas, 0,987</span></div></div>
     <div class="col in d3" style="width:620px">
       <div class="frame" style="aspect-ratio:4/3"><video id="trk-video" src="assets/video/p82_trajetorias_faster_rcnn.mp4" poster="assets/video/p82_trajetorias_faster_rcnn.jpg" muted loop playsinline autoplay></video><span class="tag det">Trajetórias · Faster R-CNN</span></div>
       <div class="seg" role="group" aria-label="Detector das trajetórias" id="trk-picker">
@@ -317,7 +317,7 @@
       </div>
     </div>
   </div>
-  <aside class="notes">Resposta à pergunta 3. Mesmo rastreador (Kalman de velocidade constante, memória, dois estágios estilo ByteTrack), condição escolhida na validação de cada dobra. Nos líderes, AssA (≈0,56) supera DetA (≈0,47): o rastreador mantém as identidades do que recebe, mas recebe pouco. O Blobs + SVM, terceiro em detecção, tem 5.118 trocas de identidade — detecções intermitentes. Métricas conferidas contra o TrackEval em 48 casos.</aside>
+  <aside class="notes">Resposta à pergunta 3. Mesmo rastreador (Kalman de velocidade constante, memória, dois estágios estilo ByteTrack), condição escolhida na validação de cada dobra. Nos líderes, AssA (≈0,56) supera DetA (≈0,47): o rastreador mantém as identidades do que recebe, mas recebe pouco. O Blobs + SVM, terceiro em detecção, tem 5.118 trocas de identidade — detecções intermitentes. Oráculo nos mesmos 20 vídeos, com a mesma regra de escolha: HOTA 0,987 (pior dobra 0,961). Métricas conferidas contra o TrackEval em 48 casos.</aside>
 </section>
 
 <!-- 18 ─ custo -->
@@ -357,9 +357,9 @@
 <section class="slide" data-title="Conclusões">
   <div class="head"><h2 class="in">Respostas</h2></div>
   <div class="col grow" style="gap:0">
-    <div class="answer in d1"><span class="q">1</span><div><h3>Redes de maior capacidade lideram; a família sozinha não decide</h3><p>Faster R-CNN = YOLO11s (0,719). A SVM melhora os três clássicos. O SSDLite fica abaixo dos híbridos.</p></div></div>
+    <div class="answer in d1"><span class="q">1</span><div><h3>Redes de maior capacidade lideram; a família sozinha não decide</h3><p>Faster R-CNN = YOLO11s (0,719). Os híbridos superam os clássicos nas três famílias. O SSDLite fica abaixo dos híbridos.</p></div></div>
     <div class="answer in d2"><span class="q">2</span><div><h3>Mais geometria do que perda — exceto nos pequenos</h3><p>Critérios tolerantes levam as redes a ≈0,88. Só 16% dos pequenos são encontrados.</p></div></div>
-    <div class="answer in d3"><span class="q">3</span><div><h3>A detecção limita o rastreamento</h3><p>HOTA ≈0,50 com detectores reais, 0,992 com caixas anotadas.</p></div></div>
+    <div class="answer in d3"><span class="q">3</span><div><h3>A detecção limita o rastreamento</h3><p>HOTA ≈0,50 com detectores reais, 0,987 com caixas anotadas nos mesmos vídeos.</p></div></div>
   </div>
   <aside class="notes">Retomar as três perguntas. Contribuição metodológica: uma comparação de famílias sob as mesmas regras, com cada participante testado uma vez, e um processo reprodutível em que cada número leva ao arquivo que o produziu.</aside>
 </section>
@@ -413,7 +413,7 @@
 </nav>
 <div id="notes" role="region" aria-label="Notas do apresentador"><h4 id="notes-title"></h4><div id="notes-text"></div></div>
 
-<script src="data/dados.js?v=11"></script>
-<script src="deck.js?v=11"></script>
+<script src="data/dados.js?v=12"></script>
+<script src="deck.js?v=12"></script>
 </body>
 </html>

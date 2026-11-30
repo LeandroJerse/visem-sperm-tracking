@@ -310,7 +310,7 @@
   })();
 
   /* ---------- 17: tracking ---------- */
-  bars(document.getElementById('chart-hota'), keys.filter((k) => S[k].rastreamento).map((k) => ({ key: k, label: S[k].nome, value: S[k].rastreamento.hota, color: COLOR[S[k].familia] })), { ref: D.ciclos.oraculo_hota });
+  bars(document.getElementById('chart-hota'), keys.filter((k) => S[k].rastreamento).map((k) => ({ key: k, label: S[k].nome, value: S[k].rastreamento.hota, color: COLOR[S[k].familia] })), { ref: D.oraculo ? D.oraculo.hota : D.ciclos.oraculo_hota });
   const trk = document.getElementById('trk-video');
   segment(document.getElementById('trk-picker'), (b) => {
     trk.src = `assets/video/p82_trajetorias_${b.dataset.t}.mp4`; trk.poster = trk.src.replace('.mp4', '.jpg'); trk.play().catch(() => {});

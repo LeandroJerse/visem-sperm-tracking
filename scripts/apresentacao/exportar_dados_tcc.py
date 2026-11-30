@@ -68,8 +68,12 @@ def main():
             d = read(f)
             values.append(dict(semente=d['seed'], f1=r(d['f1'])))
         sementes[net] = values
+    from scripts.comparacao_justa import consolidar
+    oracle = consolidar.tracking('oraculo')
+    oraculo_cj = dict(hota=r(oracle['iou']['hota']['hota']), assa=r(oracle['iou']['hota']['ass_a']),
+                      trocas=oracle['iou']['clear']['id_switches'])
     dados = dict(gerado_em=datetime.now(timezone.utc).isoformat(), fonte='resultados/comparacao_justa/round0',
-                 sistemas=sistemas, pares=pares, custo=custo, sementes=sementes,
+                 sistemas=sistemas, oraculo=oraculo_cj, pares=pares, custo=custo, sementes=sementes,
                  ciclos=dict(selecao={'faster_rcnn': 0.591, 'yolo11s': 0.639, 'blobs_classico': 0.669, 'blobs_hibrido': 0.539},
                              final={'faster_rcnn': 0.850, 'yolo11s': 0.812, 'blobs_hibrido': 0.782, 'blobs_classico': 0.497},
                              yolo_calibrado=[0.812, 0.866], oraculo_hota=0.992, yolo_hota=0.577))
