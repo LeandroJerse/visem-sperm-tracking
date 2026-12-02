@@ -1,9 +1,73 @@
-# Detecção de espermatozoides em imagens e vídeos
+# Detecção e rastreamento de espermatozoides em imagens e vídeos
 
-Projeto de TCC para comparar métodos de detecção de espermatozoides em imagens
-de microscopia. Os objetos encontrados são comparados com as anotações da base
-VISEM-Tracking, permitindo medir acertos, falsas detecções, perdas e erros de
-classificação.
+Projeto de TCC em Ciência da Computação na Universidade Federal de Uberlândia.
+Implementação e comparação de métodos de visão computacional e aprendizado de
+máquina sobre a base VISEM-Tracking, com avaliação por participante,
+testes automatizados e documentação experimental.
+
+## Visão geral atual — comparação consolidada em novembro de 2026
+
+- **Nove sistemas:** limiarização, blobs e watershed clássicos; três pipelines
+  híbridos independentes com SVM; YOLO11s, Faster R-CNN e SSDLite-MobileNetV3.
+- **Protocolo:** validação cruzada aninhada 5×4 por participante, com 20
+  participantes, oito candidatas por sistema e dobra e pós-processamento comum.
+- **Detecção:** classes 0 e 2 agrupadas como indivíduos, IoU ≥ 0,50,
+  pareamento exclusivo e métricas calculadas a partir das contagens agregadas.
+- **Rastreamento:** associação temporal sobre todos os detectores, avaliação
+  de identidade e localização e análise de oráculo com caixas anotadas.
+- **Engenharia:** executores de treino e avaliação, planos congelados,
+  testes, registros de execução, análise de sementes, custo computacional e
+  apresentação com dados e vídeos derivados dos resultados salvos.
+
+### Para conhecer o projeto
+
+- [Apresentação da defesa (PDF)](apresentacao/apresentacao_defesa.pdf).
+- [Apresentação interativa](https://leandrojerse.github.io/visem-sperm-tracking/)
+  e [instruções para execução local](apresentacao/README.md).
+- [Dados consolidados utilizados pela apresentação](apresentacao/data/dados.js).
+- [Plano metodológico da comparação](analise/plano_comparacao_justa_20261125.md).
+- [Código da comparação](scripts/comparacao_justa/),
+  [detectores da comparação](algoritmos/comparacao_justa/) e
+  [testes](scripts/testes/).
+
+### Resultados de detecção da comparação principal
+
+F1 de indivíduos agregado nos testes das cinco dobras. “Bruta” e “pipeline”
+são trilhas distintas do protocolo; os valores abaixo não devem ser
+misturados com os painéis históricos de quatro participantes.
+
+| Sistema | F1 bruta | F1 pipeline |
+|---|---:|---:|
+| Limiarização clássica | 0,4008 | 0,4289 |
+| Blobs clássico | 0,5699 | 0,5948 |
+| Watershed clássico | 0,4403 | 0,4611 |
+| Limiarização híbrida | 0,5125 | 0,6304 |
+| Blobs híbrido | 0,6675 | 0,6435 |
+| Watershed híbrido | 0,4982 | 0,5406 |
+| YOLO11s | 0,7171 | 0,7185 |
+| Faster R-CNN | 0,7248 | 0,7188 |
+| SSDLite-MobileNetV3 | 0,4756 | 0,4880 |
+
+Fonte: síntese consolidada de 29/11/2026 e exportação da apresentação de
+30/11/2026 em [dados.js](apresentacao/data/dados.js).
+Os valores descrevem este experimento, não desempenho clínico.
+A comparação é entre sistemas completos; ganhos dos híbridos não isolam
+o efeito da SVM. A exposição prévia a participantes, a validação interna
+pequena e as limitações na detecção de pequenos devem acompanhar a leitura.
+
+### Reprodução e limites do repositório público
+
+Código, planos, testes e apresentação estão versionados. As bases originais,
+os resultados completos e diversos pesos permanecem fora do Git. Um clone
+não inclui todos os artefatos necessários para repetir cada experimento.
+Consulte os planos e manifestos antes de executar; não é necessário treinar
+modelos para consultar a apresentação.
+
+## Histórico de desenvolvimento e comandos anteriores
+
+As seções abaixo preservam os ciclos anteriores e seus comandos.
+Indicações de “próxima etapa”, “preparado” ou “a executar” descrevem o
+momento desses registros, não a situação atual da comparação principal.
 
 A **limiarização manual/Otsu** e os detectores de **blobs** concluíram o ciclo
 de desenvolvimento, seleção e avaliação final. Veja a [conclusão de blobs](analise/conclusao_blobs.md)
@@ -33,9 +97,9 @@ Os ciclos posteriores do projeto foram todos concluídos e auditados:
 As saídas incluem caixas, classes, medidas e tempos dos quadros. Na limiarização,
 as medidas vêm dos pixels segmentados; em blobs, centro, diâmetro e área são
 estimativas, registradas em campos próprios.
-Esses dados poderão apoiar estudos de movimento. A implementação atual faz
-detecção quadro a quadro; ainda não associa o mesmo indivíduo entre quadros
-nem calcula trajetórias ou velocidades.
+Na etapa histórica descrita nesta seção, a implementação fazia detecção
+quadro a quadro, sem associação de identidades. A comparação principal
+posterior acrescentou rastreamento, conforme a visão geral acima.
 
 ## Organização do projeto
 
