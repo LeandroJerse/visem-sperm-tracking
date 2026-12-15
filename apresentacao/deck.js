@@ -1,13 +1,15 @@
 /* Defence deck runtime: navigation, scaling and the interactive figures.
    All numbers come from data/dados.js, exported from the saved results by
-   scripts/apresentacao/exportar_dados_tcc.py. */
+   scripts/apresentacao/exportar_dados_tcc.py. This deck covers detection only. */
 (() => {
   'use strict';
   const D = window.TCC;
   const stage = document.getElementById('stage');
   const slides = [...document.querySelectorAll('.slide')];
+  const mainCount = slides.filter((s) => !s.classList.contains('reserve')).length;
   const fmt = (x, d = 3) => (x == null ? '—' : x.toFixed(d).replace('.', ','));
   const COLOR = { classico: 'var(--classico)', hibrido: 'var(--hibrido)', profundo: 'var(--profundo)' };
+  const bySlide = (title) => slides.find((s) => s.dataset.title === title);
   let current = 0;
 
   /* ---------- scaling ---------- */
@@ -23,12 +25,27 @@
     if (s.classList.contains('cover')) return;
     const f = document.createElement('div');
     f.className = 'foot';
-    f.innerHTML = `<span class="mark"><span class="pair inline" aria-hidden="true"><i class="a"></i><i class="d"></i></span>Detecção e rastreamento de espermatozoides · FACOM/UFU</span><span class="num">${i + 1} / ${slides.length}</span>`;
+    const pos = s.classList.contains('reserve') ? `Reserva · ${i + 1}` : `${i + 1} / ${mainCount}`;
+    const part = s.dataset.part ? `<span class="part">${s.dataset.part}</span>` : '';
+    f.innerHTML = `<span class="mark"><span class="pair inline" aria-hidden="true"><i class="a"></i><i class="d"></i></span>Detecção de espermatozoides · FACOM/UFU</span>${part}<span class="num">${pos}</span>`;
     s.appendChild(f);
+  });
+
+  /* ---------- journey rail: where we are in the development story ---------- */
+  const STAGES = ['Clássicos', 'Híbridos', 'Temporal', 'Pequenos', 'Redes', 'Caixas', 'Comparação justa'];
+  slides.forEach((s) => {
+    const st = parseInt(s.dataset.stage, 10);
+    if (!st) return;
+    const r = document.createElement('ol');
+    r.className = 'rail';
+    r.setAttribute('aria-label', `Etapa ${st} de ${STAGES.length}: ${STAGES[st - 1]}`);
+    r.innerHTML = STAGES.map((n, k) => `<li class="${k + 1 < st ? 'done' : k + 1 === st ? 'now' : ''}"><span>${k + 1}</span>${n}</li>`).join('');
+    s.prepend(r);
   });
 
   /* ---------- navigation ---------- */
   const notesEl = document.getElementById('notes');
+  const onEnter = {};
   function go(n, push = true) {
     n = Math.max(0, Math.min(slides.length - 1, n));
     slides[current].classList.remove('active');
@@ -72,7 +89,6 @@
     if (document.fullscreenElement) document.exitFullscreen();
     else document.documentElement.requestFullscreen().catch(() => {});
   }
-  // swipe on touch screens
   let tx = null;
   stage.addEventListener('touchstart', (e) => { tx = e.touches[0].clientX; }, { passive: true });
   stage.addEventListener('touchend', (e) => {
@@ -90,7 +106,6 @@
     }));
   }
   function bars(el, rows, opts = {}) {
-    // rows: [{key,label,value,color,ci}]
     const max = opts.max || 1;
     if (!el.dataset.built) {
       el.innerHTML = '';
@@ -98,12 +113,11 @@
         const row = document.createElement('div');
         row.className = 'bar';
         row.dataset.key = r.key;
-        row.innerHTML = `<span class="label">${r.label}</span><span class="track"><span class="fill"></span><span class="ci" hidden></span>${opts.ref != null ? '<span class="ref"></span>' : ''}</span><span class="value"></span>`;
+        row.innerHTML = `<span class="label">${r.label}</span><span class="track"><span class="fill"></span><span class="ci" hidden></span></span><span class="value"></span>`;
         el.appendChild(row);
       });
       el.dataset.built = '1';
     }
-    // order rows by value, keep elements (animate width; reorder by flex order)
     const sorted = [...rows].sort((a, b) => (b.value ?? 0) - (a.value ?? 0));
     sorted.forEach((r, i) => {
       const row = el.querySelector(`[data-key="${r.key}"]`);
@@ -115,24 +129,64 @@
       const ci = row.querySelector('.ci');
       if (r.ci) { ci.hidden = false; ci.style.left = `${(r.ci[0] / max) * 100}%`; ci.style.width = `${((r.ci[1] - r.ci[0]) / max) * 100}%`; }
       else ci.hidden = true;
-      const ref = row.querySelector('.ref');
-      if (ref) ref.style.left = `${(opts.ref / max) * 100}%`;
     });
   }
   const S = D.sistemas;
+  // exact micro F1 from the summed counts (the exported f1 is pre-rounded to 4 decimals)
+  Object.values(S).forEach((s) => ['bruta', 'pipeline'].forEach((t) => { const x = s[t]; if (x.tp != null) x.f1 = (2 * x.tp) / (2 * x.tp + x.fp + x.fn); }));
   const keys = Object.keys(S);
+  const safe = (name, fn) => { try { fn(); } catch (err) { console.error(`[deck] ${name}`, err); } };
 
-  /* ---------- 7: panels of the development cycles ---------- */
-  const panelNames = { faster_rcnn: 'Faster R-CNN', yolo11s: 'YOLO11s', blobs_hibrido: 'Blobs + SVM', blobs_classico: 'Blobs' };
-  const panelFam = { faster_rcnn: 'profundo', yolo11s: 'profundo', blobs_hibrido: 'hibrido', blobs_classico: 'classico' };
-  function drawPanels(p) {
-    const vals = D.ciclos[p];
-    bars(document.getElementById('chart-panels'), Object.keys(panelNames).map((k) => ({ key: k, label: panelNames[k], value: vals[k], color: COLOR[panelFam[k]] })));
-  }
-  drawPanels('selecao');
-  segment(document.querySelector('[data-title="O problema da comparação"] .seg'), (b) => drawPanels(b.dataset.panel));
+  /* ---------- 2: motivation, expected box ---------- */
+  safe('motivacao', () => {
+    const frame = document.getElementById('motiv-frame');
+    const v = document.getElementById('motiv-video');
+    segment(document.getElementById('motiv-seg'), (b) => {
+      const box = b.dataset.m === 'box';
+      frame.classList.toggle('show-box', box);
+      if (box) { v.pause(); v.currentTime = 0; } else v.play().catch(() => {});
+    });
+    onEnter['Motivação'] = () => {
+      frame.classList.remove('show-box');
+      document.querySelectorAll('#motiv-seg button').forEach((x) => x.setAttribute('aria-pressed', String(x.dataset.m === 'video')));
+    };
+  });
 
-  /* ---------- 8: nested CV ---------- */
+  /* ---------- development-cycle panels, all nine systems (monografia/tabelas/nove_sistemas_*.tex) ---------- */
+  safe('paineis', () => {
+    const CICLOS = {
+      selecao: { limiar_classico: 0.257, blobs_classico: 0.669, watershed_classico: 0.338, limiar_hibrido: 0.630, blobs_hibrido: 0.539, watershed_hibrido: 0.343, yolo11s: 0.639, faster_rcnn: 0.591, ssdlite_mobilenet: 0.185 },
+      final: { limiar_classico: 0.020, blobs_classico: 0.497, watershed_classico: 0.577, limiar_hibrido: 0.453, blobs_hibrido: 0.782, watershed_hibrido: 0.608, yolo11s: 0.812, faster_rcnn: 0.850, ssdlite_mobilenet: 0.205 },
+    };
+    const draw = (p) => bars(document.getElementById('chart-panels'), keys.map((k) => ({ key: k, label: S[k].nome, value: CICLOS[p][k], color: COLOR[S[k].familia] })));
+    draw('selecao');
+    segment(bySlide('Ordem instável').querySelector('.seg'), (b) => draw(b.dataset.panel));
+  });
+
+  /* ---------- box calibration demo: same centre, size pulled toward ~20 px ---------- */
+  safe('calibracao', () => {
+    const PXC = 16, W = 760, H = 560, C = 20;
+    const gtE = document.getElementById('cal-gt'), dtE = document.getElementById('cal-det');
+    const gt = { cx: W / PXC / 2, cy: H / PXC / 2, w: C, h: C };
+    const raw = { cx: gt.cx + 1, cy: gt.cy + 1, w: 32, h: 28 };
+    const put = (el, b) => { el.style.left = `${(b.cx - b.w / 2) * PXC}px`; el.style.top = `${(b.cy - b.h / 2) * PXC}px`; el.style.width = `${b.w * PXC}px`; el.style.height = `${b.h * PXC}px`; };
+    function show(a) {
+      const b = { cx: raw.cx, cy: raw.cy, w: a * raw.w + (1 - a) * C, h: a * raw.h + (1 - a) * C };
+      put(gtE, gt); put(dtE, b);
+      const ix = Math.max(0, Math.min(gt.cx + gt.w / 2, b.cx + b.w / 2) - Math.max(gt.cx - gt.w / 2, b.cx - b.w / 2));
+      const iy = Math.max(0, Math.min(gt.cy + gt.h / 2, b.cy + b.h / 2) - Math.max(gt.cy - gt.h / 2, b.cy - b.h / 2));
+      const iou = (ix * iy) / (gt.w * gt.h + b.w * b.h - ix * iy);
+      document.getElementById('cal-size').textContent = `${fmt(b.w, 0)} × ${fmt(b.h, 0)} px`;
+      document.getElementById('cal-iou').textContent = fmt(iou, 2);
+      const v = document.getElementById('cal-verdict');
+      v.textContent = iou >= 0.5 ? 'par válido' : 'sem par'; v.className = 'verdict ' + (iou >= 0.5 ? 'ok' : 'no');
+    }
+    show(1);
+    segment(document.getElementById('cal-seg'), (b) => show(parseFloat(b.dataset.a)));
+    onEnter['Ajuste das caixas'] = () => { document.querySelectorAll('#cal-seg button').forEach((x) => x.setAttribute('aria-pressed', String(x.dataset.a === '1'))); show(1); };
+  });
+
+  /* ---------- 10: participant-level folds ---------- */
   const FOLDS = [
     { teste: ['13', '29', '52', '54'], val: ['24', '30', '47'] },
     { teste: ['14', '24', '38', '82'], val: ['21', '35', '60'] },
@@ -141,83 +195,169 @@
     { teste: ['11', '12', '21', '47'], val: ['15', '36', '60'] },
   ];
   const PARTS = ['11', '12', '13', '14', '15', '19', '21', '22', '23', '24', '29', '30', '35', '36', '38', '47', '52', '54', '60', '82'];
-  const cv = document.getElementById('cv');
-  FOLDS.forEach((f, i) => {
-    const row = document.createElement('div');
-    row.className = 'cv-row';
-    row.innerHTML = `<span class="lab">Dobra ${i}</span>` + PARTS.map((p) => `<span class="cv-cell ${f.teste.includes(p) ? 'teste' : f.val.includes(p) ? 'val' : 'treino'}">${p}</span>`).join('');
-    cv.appendChild(row);
+  safe('dobras', () => {
+    const cv = document.getElementById('cv');
+    FOLDS.forEach((f, i) => {
+      const row = document.createElement('div');
+      row.className = 'cv-row';
+      row.innerHTML = `<span class="lab">Dobra ${i}</span>` + PARTS.map((p) => `<span class="cv-cell ${f.teste.includes(p) ? 'teste' : f.val.includes(p) ? 'val' : 'treino'}">${p}</span>`).join('');
+      cv.appendChild(row);
+    });
+    const strip = document.getElementById('fold-strip');
+    const picker = document.getElementById('fold-picker');
+    picker.innerHTML = FOLDS.map((_, i) => `<button aria-pressed="${i === 0}" data-f="${i}">Dobra ${i}</button>`).join('');
+    function show(n) {
+      const f = FOLDS[n];
+      const tr = PARTS.filter((p) => !f.teste.includes(p) && !f.val.includes(p));
+      const grp = (cls, title, ps) => `<div class="fs-grp ${cls}"><span class="fs-t">${title}</span><div>${ps.map((p) => `<span class="cv-cell ${cls}">${p}</span>`).join('')}</div></div>`;
+      strip.innerHTML = grp('teste', 'Teste · 4 · fechado durante as escolhas', f.teste) + grp('val', 'Validação · 3', f.val) + grp('treino', 'Treino · 13', tr);
+      cv.querySelectorAll('.cv-row').forEach((r, i) => { r.classList.toggle('on', n === i); r.classList.toggle('past', i < n); r.classList.toggle('future', i > n); });
+    }
+    show(0);
+    segment(picker, (b) => show(parseInt(b.dataset.f, 10)));
+    onEnter['Divisão por participante'] = () => { picker.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', String(x.dataset.f === '0'))); show(0); };
   });
-  const foldPicker = document.getElementById('fold-picker');
-  foldPicker.innerHTML = ['Todas', '0', '1', '2', '3', '4'].map((t, i) => `<button aria-pressed="${i === 0}" data-f="${i - 1}">${i === 0 ? t : 'Dobra ' + t}</button>`).join('');
-  function showFold(n) {
-    cv.querySelectorAll('.cv-row').forEach((r, i) => { r.style.opacity = n < 0 || n === i ? 1 : 0.18; r.classList.toggle('on', n === i); });
+
+  /* ---------- 12: 3x3 post-processing menu, counts of choices ---------- */
+  safe('grade', () => {
+    const ks = [1, 3, 7], as = [1, 0.5, 0];
+    const aName = { 1: 'sem ajuste', 0.5: 'parcial', 0: 'completo' };
+    const count = {};
+    keys.forEach((k) => Object.values(S[k].pipeline.escolhas).forEach((c) => { const id = `${c.k}|${c.alpha}`; count[id] = (count[id] || 0) + 1; }));
+    let html = '<span class="g-corner">janela \\ tamanho</span>' + as.map((a) => `<span class="g-h">${aName[a]}</span>`).join('');
+    ks.forEach((k) => {
+      html += `<span class="g-r">${k} ${k === 1 ? 'quadro' : 'quadros'}</span>`;
+      as.forEach((a) => { const n = count[`${k}|${a}`] || 0; html += `<span class="g-c${k === 1 && a === 1 ? ' plain' : ''}" style="--w:${n / 12}">${n}<small>${k === 1 && a === 1 ? 'sem alteração' : ''}</small></span>`; });
+    });
+    document.getElementById('grid33').innerHTML = html + '<span class="g-note">vezes escolhida nas 45 seleções (9 sistemas × 5 dobras)</span>';
+  });
+
+  /* ---------- 8: IoU playground ---------- */
+  safe('iou', () => {
+    const board = document.getElementById('iou-board');
+    const PX = 14;
+    const gt = { x: 0, y: 0, s: 20 };
+    const det = { x: 0, y: 0, s: 20 };
+    const gtEl = document.getElementById('iou-gt'), detEl = document.getElementById('iou-det'), interEl = document.getElementById('iou-inter');
+    gt.x = 900 / PX / 2 - gt.s / 2; gt.y = 600 / PX / 2 - gt.s / 2;
+    det.s = 26; det.x = gt.x + 1; det.y = gt.y - 1; document.getElementById('iou-size').value = 26;
+    const place = (el, b) => { el.style.left = `${b.x * PX}px`; el.style.top = `${b.y * PX}px`; el.style.width = `${b.s * PX}px`; el.style.height = `${b.s * PX}px`; };
+    function upd() {
+      place(gtEl, gt); place(detEl, det);
+      const ix = Math.max(0, Math.min(gt.x + gt.s, det.x + det.s) - Math.max(gt.x, det.x));
+      const iy = Math.max(0, Math.min(gt.y + gt.s, det.y + det.s) - Math.max(gt.y, det.y));
+      const inter = ix * iy, iou = inter / (gt.s * gt.s + det.s * det.s - inter);
+      if (inter > 0) { interEl.hidden = false; place(interEl, { x: Math.max(gt.x, det.x), y: Math.max(gt.y, det.y), s: 0 }); interEl.style.width = `${ix * PX}px`; interEl.style.height = `${iy * PX}px`; }
+      else interEl.hidden = true;
+      const dist = Math.hypot(gt.x + gt.s / 2 - det.x - det.s / 2, gt.y + gt.s / 2 - det.y - det.s / 2);
+      document.getElementById('iou-value').textContent = fmt(iou, 2);
+      const v = document.getElementById('iou-verdict');
+      v.textContent = iou >= 0.5 ? 'Par válido: verdadeiro positivo' : 'Sem par: 1 falso positivo + 1 falso negativo';
+      v.className = 'verdict ' + (iou >= 0.5 ? 'ok' : 'no');
+      document.getElementById('iou-dist').textContent = `${fmt(dist, 1)} px`;
+      document.getElementById('iou-side').textContent = `${det.s} px`;
+      detEl.setAttribute('aria-valuetext', `IoU ${fmt(iou, 2)}`);
+    }
+    let drag = null;
+    detEl.addEventListener('pointerdown', (e) => { drag = { x: e.clientX, y: e.clientY, bx: det.x, by: det.y }; detEl.setPointerCapture(e.pointerId); });
+    detEl.addEventListener('pointermove', (e) => {
+      if (!drag) return;
+      const scale = board.getBoundingClientRect().width / 900;
+      det.x = Math.round((drag.bx + (e.clientX - drag.x) / scale / PX) * 2) / 2;
+      det.y = Math.round((drag.by + (e.clientY - drag.y) / scale / PX) * 2) / 2;
+      upd();
+    });
+    detEl.addEventListener('pointerup', () => { drag = null; });
+    detEl.addEventListener('keydown', (e) => {
+      const m = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] }[e.key];
+      if (!m) return;
+      e.preventDefault(); det.x += m[0]; det.y += m[1]; upd();
+    });
+    document.getElementById('iou-size').addEventListener('input', (e) => {
+      const c = { x: det.x + det.s / 2, y: det.y + det.s / 2 };
+      det.s = parseInt(e.target.value, 10); det.x = c.x - det.s / 2; det.y = c.y - det.s / 2; upd();
+    });
+    upd();
+  });
+
+  /* ---------- 13: main F1 ---------- */
+  safe('f1', () => {
+    const draw = (t) => bars(document.getElementById('chart-f1'), keys.map((k) => ({ key: k, label: S[k].nome, value: S[k][t].f1, ci: S[k][t].ic, color: COLOR[S[k].familia] })));
+    draw('bruta');
+    segment(bySlide('Resultado principal').querySelector('.seg'), (b) => draw(b.dataset.track));
+  });
+
+  /* ---------- 14: synchronized videos (same participant for every system) ---------- */
+  const vl = document.getElementById('vc-left'), vr = document.getElementById('vc-right');
+  let vcPart = '29', vcSys = 'limiar_classico';
+  safe('videos', () => {
+    const picker = document.getElementById('sys-picker');
+    picker.innerHTML = keys.map((k) => `<button data-k="${k}" data-f="${S[k].familia}" aria-pressed="${k === vcSys}">${S[k].nome}</button>`).join('');
+    segment(picker, (b) => { vcSys = b.dataset.k; loadVideos(true); });
+    segment(document.getElementById('part-picker'), (b) => { vcPart = b.dataset.p; loadVideos(false); });
+    [vl, vr].forEach((v) => v.addEventListener('click', () => { const p = vl.paused; [vl, vr].forEach((x) => (p ? x.play() : x.pause())); }));
+    setInterval(() => { if (!vl.paused && Math.abs(vl.currentTime - vr.currentTime) > 0.08) vr.currentTime = vl.currentTime; }, 500);
+    onEnter['Vídeos'] = () => loadVideos(false);
+  });
+  function loadVideos(keepTime) {
+    const part = vcPart;
+    const sameClip = vl.src.endsWith(`p${part}_anotacao.mp4`);
+    const t = keepTime && sameClip ? vl.currentTime : 0;
+    const left = `assets/video/p${part}_anotacao.mp4`;
+    const ready = (v) => new Promise((res) => (v.readyState >= 1 ? res() : v.addEventListener('loadedmetadata', res, { once: true })));
+    if (!vl.src.endsWith(left)) { vl.src = left; vl.poster = left.replace('.mp4', '.jpg'); }
+    vr.src = `assets/video/p${part}_${vcSys}.mp4`;
+    vr.poster = vr.src.replace('.mp4', '.jpg');
+    const token = (loadVideos.token = (loadVideos.token || 0) + 1);
+    Promise.all([ready(vl), ready(vr)]).then(() => {
+      if (token !== loadVideos.token) return;
+      vl.currentTime = t; vr.currentTime = t;
+      if (slides[current].dataset.title === 'Vídeos') { vl.play().catch(() => {}); vr.play().catch(() => {}); }
+    });
+    document.getElementById('vc-tag').textContent = S[vcSys].nome;
+    document.getElementById('vc-f1').textContent = `Participante ${part} · F1 do participante ${fmt(S[vcSys].pipeline.participantes[part])}`;
   }
-  segment(foldPicker, (b) => { stopCycle(); showFold(parseInt(b.dataset.f, 10)); });
-  let cycleT = null;
-  function stopCycle() { clearInterval(cycleT); cycleT = null; }
+  // static frames so the print/PDF view shows the comparison without playback
+  vl.poster = `assets/video/p${vcPart}_anotacao.jpg`; vr.poster = `assets/video/p${vcPart}_${vcSys}.jpg`;
+  document.getElementById('vc-tag').textContent = S[vcSys].nome;
 
-  /* ---------- 9: successive halving ---------- */
-  const hv = document.getElementById('halving');
-  hv.innerHTML = Array.from({ length: 8 }, (_, i) => `<div class="hv-bar ${[2, 5].includes(i) ? 'win' : ''}"><div class="col100"></div><div class="col25"></div><span>c${i}</span></div>`).join('');
-
-  /* ---------- 10: IoU playground ---------- */
-  const board = document.getElementById('iou-board');
-  const PX = 14; // screen pixels per image pixel
-  const gt = { x: 0, y: 0, s: 20 };
-  const det = { x: 0, y: 0, s: 20 };
-  const gtEl = document.getElementById('iou-gt'), detEl = document.getElementById('iou-det'), interEl = document.getElementById('iou-inter');
-  function centerGt() { gt.x = 900 / PX / 2 - gt.s / 2; gt.y = 600 / PX / 2 - gt.s / 2; }
-  centerGt();
-  det.s = 26; det.x = gt.x + 1; det.y = gt.y - 1; document.getElementById('iou-size').value = 26;
-  function place(el, b) { el.style.left = `${b.x * PX}px`; el.style.top = `${b.y * PX}px`; el.style.width = `${b.s * PX}px`; el.style.height = `${b.s * PX}px`; }
-  function iouUpdate() {
-    place(gtEl, gt); place(detEl, det);
-    const ix = Math.max(0, Math.min(gt.x + gt.s, det.x + det.s) - Math.max(gt.x, det.x));
-    const iy = Math.max(0, Math.min(gt.y + gt.s, det.y + det.s) - Math.max(gt.y, det.y));
-    const inter = ix * iy, uni = gt.s * gt.s + det.s * det.s - inter, iou = inter / uni;
-    if (inter > 0) { interEl.hidden = false; place(interEl, { x: Math.max(gt.x, det.x), y: Math.max(gt.y, det.y), s: 0 }); interEl.style.width = `${ix * PX}px`; interEl.style.height = `${iy * PX}px`; }
-    else interEl.hidden = true;
-    const dist = Math.hypot(gt.x + gt.s / 2 - det.x - det.s / 2, gt.y + gt.s / 2 - det.y - det.s / 2);
-    document.getElementById('iou-value').textContent = fmt(iou, 2);
-    const v = document.getElementById('iou-verdict');
-    v.textContent = iou >= 0.5 ? 'Par válido' : dist <= 10 ? 'Sem par — mas o centro está a menos de 10 px' : 'Sem par';
-    v.className = 'verdict ' + (iou >= 0.5 ? 'ok' : 'no');
-    document.getElementById('iou-dist').textContent = `${fmt(dist, 1)} px`;
-    document.getElementById('iou-side').textContent = `${det.s} px`;
-    detEl.setAttribute('aria-valuetext', `IoU ${fmt(iou, 2)}`);
-  }
-  let drag = null;
-  detEl.addEventListener('pointerdown', (e) => { drag = { x: e.clientX, y: e.clientY, bx: det.x, by: det.y }; detEl.setPointerCapture(e.pointerId); });
-  detEl.addEventListener('pointermove', (e) => {
-    if (!drag) return;
-    const scale = board.getBoundingClientRect().width / 900;
-    det.x = drag.bx + (e.clientX - drag.x) / scale / PX;
-    det.y = drag.by + (e.clientY - drag.y) / scale / PX;
-    det.x = Math.round(det.x * 2) / 2; det.y = Math.round(det.y * 2) / 2;
-    iouUpdate();
+  /* ---------- 15: raw vs pipeline dumbbell ---------- */
+  safe('dumbbell', () => {
+    const el = document.getElementById('dumb');
+    const lo = 0.35, hi = 0.8, x = (v) => ((v - lo) / (hi - lo)) * 100;
+    const order = [...keys].sort((a, b) => S[b].pipeline.f1 - S[a].pipeline.f1);
+    let html = '<div class="d-axis">' + [0.4, 0.5, 0.6, 0.7, 0.8].map((t) => `<span style="left:${x(t)}%">${fmt(t, 1)}</span>`).join('') + '</div>';
+    order.forEach((k) => {
+      const b = S[k].bruta.f1, p = S[k].pipeline.f1, up = p >= b;
+      html += `<div class="d-row"><span class="label">${S[k].nome}</span><span class="d-track"><span class="d-line ${up ? 'up' : 'down'}" style="left:${x(Math.min(b, p))}%; width:${Math.abs(x(p) - x(b))}%"></span><span class="d-dot" style="left:${x(b)}%; background:${COLOR[S[k].familia]}"></span><span class="d-arrow ${up ? 'up' : 'down'}" style="left:${x(p)}%; color:${COLOR[S[k].familia]}">${up ? '▶' : '◀'}</span></span><span class="value">${fmt(b)} → ${fmt(p)}</span></div>`;
+    });
+    el.innerHTML = html;
   });
-  detEl.addEventListener('pointerup', () => { drag = null; });
-  detEl.addEventListener('keydown', (e) => {
-    const m = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] }[e.key];
-    if (!m) return;
-    e.preventDefault(); det.x += m[0]; det.y += m[1]; iouUpdate();
-  });
-  document.getElementById('iou-size').addEventListener('input', (e) => {
-    const c = { x: det.x + det.s / 2, y: det.y + det.s / 2 };
-    det.s = parseInt(e.target.value, 10); det.x = c.x - det.s / 2; det.y = c.y - det.s / 2; iouUpdate();
-  });
-  iouUpdate();
 
-  /* ---------- 11: main F1 ---------- */
-  function drawF1(track) {
-    bars(document.getElementById('chart-f1'), keys.map((k) => ({ key: k, label: S[k].nome, value: S[k][track].f1, ci: S[k][track].ic, color: COLOR[S[k].familia] })));
-  }
-  drawF1('pipeline');
-  segment(document.querySelector('[data-title="Resultado principal"] .seg'), (b) => drawF1(b.dataset.track));
+  /* ---------- 16: cost ---------- */
+  safe('custo', () => {
+    const rows = D.custo.filter((r) => (S[r.sistema].familia === 'profundo' ? r.dispositivo === 'cuda' : true)).sort((a, b) => (a.dispositivo === b.dispositivo ? a.mediana - b.mediana : a.dispositivo === 'cuda' ? -1 : 1));
+    const post = (r) => (r.k > 1 ? `${r.k} quadros (alinhados)` : '1 quadro') + (r.a < 1 ? `, a = ${fmt(r.a, 1)}` : '');
+    const el = document.getElementById('cost-table');
+    el.classList.add('cost');
+    el.innerHTML = `<table><thead><tr><th>Sistema</th><th>Dispositivo</th><th>Janela e ajuste escolhidos (dobra 1)</th><th class="n">Mediana (ms)</th><th class="n">p95 (ms)</th></tr></thead><tbody>${rows.map((r) => `<tr class="${r.k > 1 ? 'nb' : ''}"><td>${S[r.sistema].nome}</td><td>${r.dispositivo === 'cuda' ? 'GPU' : 'CPU'}</td><td>${post(r)}</td><td class="n">${fmt(r.mediana, 1)}</td><td class="n">${fmt(r.p95, 1)}</td></tr>`).join('')}</tbody></table>`;
+  });
 
-  /* ---------- 12: seeds ---------- */
-  (function seeds() {
+  /* ---------- 17: sensitivity ---------- */
+  safe('sensibilidade', () => {
+    const draw = (c) => bars(document.getElementById('chart-sens'), keys.map((k) => ({ key: k, label: S[k].nome, value: S[k].pipeline[c], color: COLOR[S[k].familia] })));
+    draw('f1');
+    segment(bySlide('Geometria das caixas').querySelector('.seg'), (b) => draw(b.dataset.crit));
+  });
+
+  /* ---------- 18: small individuals ---------- */
+  safe('pequenos', () => {
+    bars(document.getElementById('chart-small'), keys.map((k) => ({ key: k, label: S[k].nome, value: S[k].pipeline.pequenos / S[k].pipeline.pequenos_total, color: COLOR[S[k].familia] })),
+      { max: 0.25, format: (v) => (v < 0.01 ? `${(v * 100).toFixed(1).replace('.', ',')}%` : `${Math.round(v * 100)}%`) });
+  });
+
+  /* ---------- 23 (reserve): seeds ---------- */
+  safe('sementes', () => {
     const el = document.getElementById('seeds');
     const lo = 0.5, hi = 0.9, x = (v) => `calc(330px + (100% - 520px) * ${(v - lo) / (hi - lo)})`;
     const nets = [['yolo11s', 'YOLO11s'], ['faster_rcnn', 'Faster R-CNN'], ['ssdlite_mobilenet', 'SSDLite']];
@@ -233,63 +373,16 @@
         html += `<span class="dot${v.semente === 42 ? ' main' : ''}" title="semente ${v.semente}: ${fmt(v.f1)}" style="top:${top + 30}px; left:${x(v.f1)}; background:${v.semente === 42 ? 'var(--ink)' : COLOR.profundo}"></span>`;
       });
     });
-    el.innerHTML = html + `<div class="legend" style="position:absolute; right:40px; top:-6px"><span><i style="background:var(--ink)"></i>semente 42</span><span><i style="background:var(--profundo)"></i>outras sementes</span></div>`;
-  })();
+    el.innerHTML = html + '<div class="legend" style="position:absolute; right:40px; top:-6px"><span><i style="background:var(--ink)"></i>semente 42</span><span><i style="background:var(--profundo)"></i>sementes 43 e 44</span></div>';
+  });
 
-  /* ---------- 13: synchronized videos ---------- */
-  const vl = document.getElementById('vc-left'), vr = document.getElementById('vc-right');
-  let vcPart = 'best', vcSys = 'faster_rcnn';
-  const bestOf = (k) => { const p = S[k].pipeline.participantes; return Object.keys(p).reduce((a, b) => ((p[b] ?? 0) > (p[a] ?? 0) ? b : a)); };
-  const picker = document.getElementById('sys-picker');
-  picker.innerHTML = keys.map((k) => `<button data-k="${k}" data-f="${S[k].familia}" aria-pressed="${k === vcSys}">${S[k].nome}</button>`).join('');
-  function loadVideos(keepTime) {
-    const part = vcPart === 'best' ? bestOf(vcSys) : vcPart;
-    const sameClip = vl.src.endsWith(`p${part}_anotacao.mp4`);
-    const t = keepTime && sameClip ? vl.currentTime : 0;
-    const left = `assets/video/p${part}_anotacao.mp4`;
-    const ready = (v) => new Promise((res) => (v.readyState >= 1 ? res() : v.addEventListener('loadedmetadata', res, { once: true })));
-    if (!vl.src.endsWith(left)) { vl.src = left; vl.poster = left.replace('.mp4', '.jpg'); }
-    vr.src = `assets/video/p${part}_${vcSys}.mp4`;
-    vr.poster = vr.src.replace('.mp4', '.jpg');
-    const token = (loadVideos.token = (loadVideos.token || 0) + 1);
-    Promise.all([ready(vl), ready(vr)]).then(() => {
-      if (token !== loadVideos.token) return;
-      vl.currentTime = t; vr.currentTime = t;
-      if (slides[current].dataset.title === 'Veja os sistemas') { vl.play().catch(() => {}); vr.play().catch(() => {}); }
-    });
-    document.getElementById('vc-tag').textContent = S[vcSys].nome;
-    const f1 = S[vcSys].pipeline.participantes[part];
-    document.getElementById('vc-f1').textContent = vcPart === 'best'
-      ? `Melhor participante: ${part} · F1 ${fmt(f1)}`
-      : `Participante ${part} · F1 ${fmt(f1)}`;
-  }
-  setInterval(() => { if (!vl.paused && Math.abs(vl.currentTime - vr.currentTime) > 0.08) vr.currentTime = vl.currentTime; }, 500);
-  segment(picker, (b) => { vcSys = b.dataset.k; loadVideos(true); });
-  segment(document.getElementById('part-picker'), (b) => { vcPart = b.dataset.p; loadVideos(false); });
-  [vl, vr].forEach((v) => v.addEventListener('click', () => { const p = vl.paused; [vl, vr].forEach((x) => (p ? x.play() : x.pause())); }));
-
-  /* ---------- 14: sensitivity ---------- */
-  function drawSens(c) {
-    bars(document.getElementById('chart-sens'), keys.map((k) => ({ key: k, label: S[k].nome, value: S[k].pipeline[c], color: COLOR[S[k].familia] })));
-  }
-  drawSens('f1');
-  segment(document.querySelector('[data-title="Geometria das caixas"] .seg'), (b) => drawSens(b.dataset.crit));
-
-  /* ---------- 15: small individuals ---------- */
-  bars(document.getElementById('chart-small'), keys.map((k) => ({ key: k, label: S[k].nome, value: S[k].pipeline.pequenos / S[k].pipeline.pequenos_total, color: COLOR[S[k].familia] })),
-    { max: 0.25, format: (v) => (v < 0.01 ? `${(v * 100).toFixed(1).replace('.', ',')}%` : `${Math.round(v * 100)}%`) });
-
-  /* ---------- 16: heatmap ---------- */
-  (function heat() {
+  /* ---------- 24 (reserve): heatmap ---------- */
+  safe('mapa', () => {
     const el = document.getElementById('heat');
     const order = [...keys].sort((a, b) => S[b].pipeline.f1 - S[a].pipeline.f1);
     el.style.gridTemplateColumns = `260px repeat(${PARTS.length}, 1fr)`;
     let html = '<span></span>' + PARTS.map((p) => `<span class="h">${p}</span>`).join('');
-    const shade = (v) => {
-      const t = Math.max(0, Math.min(1, v));
-      const l = 92 - t * 62;
-      return `hsl(205 45% ${l}%)`;
-    };
+    const shade = (v) => `hsl(205 45% ${92 - Math.max(0, Math.min(1, v)) * 62}%)`;
     order.forEach((k) => {
       html += `<span class="r">${S[k].nome}</span>`;
       PARTS.forEach((p) => {
@@ -308,37 +401,10 @@
     });
     el.addEventListener('focusin', (e) => e.target.dispatchEvent(new MouseEvent('mouseover', { bubbles: true })));
     el.addEventListener('mouseleave', () => { read.textContent = base; });
-  })();
-
-  /* ---------- 17: tracking ---------- */
-  bars(document.getElementById('chart-hota'), keys.filter((k) => S[k].rastreamento).map((k) => ({ key: k, label: S[k].nome, value: S[k].rastreamento.hota, color: COLOR[S[k].familia] })), { ref: D.oraculo ? D.oraculo.hota : D.ciclos.oraculo_hota });
-  const trk = document.getElementById('trk-video');
-  segment(document.getElementById('trk-picker'), (b) => {
-    trk.src = `assets/video/p82_trajetorias_${b.dataset.t}.mp4`; trk.poster = trk.src.replace('.mp4', '.jpg'); trk.play().catch(() => {});
-    trk.parentElement.querySelector('.tag').textContent = `Trajetórias · ${S[b.dataset.t].nome}`;
   });
 
-  /* ---------- 18: cost ---------- */
-  (function cost() {
-    const rows = D.custo.filter((r) => S[r.sistema].familia === 'profundo' ? r.dispositivo === 'cuda' : true).sort((a, b) => (a.dispositivo === b.dispositivo ? a.mediana - b.mediana : a.dispositivo === 'cuda' ? -1 : 1));
-    const post = (r) => (r.k > 1 ? `${r.k} quadros` : '1 quadro') + (r.a < 1 ? `, a = ${fmt(r.a, 1)}` : '');
-    document.getElementById('cost-table').classList.add('cost');
-    document.getElementById('cost-table').innerHTML = `<table><thead><tr><th>Sistema</th><th>Dispositivo</th><th>Pós-processamento escolhido</th><th class="n">Mediana (ms)</th><th class="n">p95 (ms)</th><th class="n">Quadros/s</th></tr></thead><tbody>${rows.map((r) => `<tr><td>${S[r.sistema].nome}</td><td>${r.dispositivo === 'cuda' ? 'GPU' : 'CPU'}</td><td>${post(r)}</td><td class="n">${fmt(r.mediana, 1)}</td><td class="n">${fmt(r.p95, 1)}</td><td class="n">${fmt(1000 / r.mediana, 1)}</td></tr>`).join('')}</tbody></table>`;
-  })();
-
-  /* any looping clip pauses or resumes on click (the comparison pair stays in step) */
-  document.querySelectorAll('video:not(#vc-left):not(#vc-right)').forEach((v) => v.addEventListener('click', () => (v.paused ? v.play() : v.pause())));
-
-  /* ---------- per-slide entry hooks ---------- */
-  const onEnter = {
-    'Validação cruzada aninhada': () => {
-      stopCycle();
-      let i = 0; showFold(0);
-      foldPicker.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', String(x.dataset.f === '0')));
-      cycleT = setInterval(() => { i = (i + 1) % 5; showFold(i); foldPicker.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', String(x.dataset.f === String(i)))); }, 2200);
-    },
-    'Veja os sistemas': () => loadVideos(false),
-  };
+  /* any other looping clip pauses or resumes on click */
+  document.querySelectorAll('video:not(#vc-left):not(#vc-right):not(#motiv-video)').forEach((v) => v.addEventListener('click', () => (v.paused ? v.play() : v.pause())));
 
   window.deckGo = (n) => go(n - 1);
   window.addEventListener('hashchange', () => {
