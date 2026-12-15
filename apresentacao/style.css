@@ -515,3 +515,13 @@ tbody tr:nth-child(odd) { background: rgba(0,0,0,0.04); }
 .cover.dark.closing .who { grid-template-columns: 340px 660px 620px; gap: 40px; }
 [data-title="Redes"] h2 { font-size: 64px; } [data-title="Redes"] .trio .frame { height: 300px; } .cover.dark.closing .who { grid-template-columns: 320px 600px 560px; }
 .cover.dark.closing .who a { white-space: nowrap; font-size: 26px; }
+/* v21: eight real-order stages */
+.rail, .journey { grid-template-columns: repeat(8, 1fr); }
+.rail li { font-size: 18px; padding: 8px 8px; gap: 8px; }
+.journey { gap: 12px; } .journey b { font-size: 28px; } .journey span:not(.j-n) { font-size: 22px; } .journey em { font-size: 21px; }
+.pair-nums { display: flex; gap: 56px; margin-top: 36px; }
+.pair-nums span { display: block; font-size: 24px; color: var(--muted); }
+.pair-nums b { font-size: 88px; font-weight: 650; letter-spacing: -0.03em; line-height: 1; font-variant-numeric: tabular-nums; }
+.statement-sm { font-size: 34px; line-height: 1.25; font-weight: 600; margin-top: 12px; }
+.trio-2 { grid-template-columns: repeat(2, 1fr); gap: 40px; }
+.trio-2 .frame { height: 360px; }

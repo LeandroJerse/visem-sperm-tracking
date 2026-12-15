@@ -32,7 +32,7 @@
   });
 
   /* ---------- journey rail: where we are in the development story ---------- */
-  const STAGES = ['Clássicos', 'Híbridos', 'Temporal', 'Pequenos', 'Redes', 'Caixas', 'Comparação justa'];
+  const STAGES = ['Clássicos', 'Híbridos', 'Temporal', 'Pequenos', 'YOLO11s', 'Caixas', 'Mais redes', 'Comparação justa'];
   slides.forEach((s) => {
     const st = parseInt(s.dataset.stage, 10);
     if (!st) return;
