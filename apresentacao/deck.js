@@ -557,7 +557,7 @@
       const best = f.g[f.c[0]][f.c[1]];
       document.getElementById('pq-title').textContent = { 1: 'As nove possibilidades (P1–P9 são rótulos didáticos)', 2: 'F1 de validação das nove combinações · dados reais', 3: 'Quantas vezes cada combinação foi escolhida? · 9 sistemas × 5 dobras = 45 seleções' }[st];
       mx.innerHTML = shell((ki, ai) => {
-        if (st === 1) return `<button class="mx-c p${pick && pick[0] === ki && pick[1] === ai ? ' on' : ''}${ki + ai === 0 ? ' p1' : ''}" data-ki="${ki}" data-ai="${ai}">P${ki * 3 + ai + 1}</button>`;
+        if (st === 1) return `<button class="mx-c p${pick && pick[0] === ki && pick[1] === ai ? ' on' : ''}${!pick && ki + ai === 0 ? ' p1' : ''}" data-ki="${ki}" data-ai="${ai}">P${ki * 3 + ai + 1}</button>`;
         if (st === 2) return `<span class="mx-c v${f.c[0] === ki && f.c[1] === ai ? ' win' : ''}">${fmt(f.g[ki][ai], 4)}${f.c[0] === ki && f.c[1] === ai ? '<small>★ escolhida</small>' : ''}</span>`;
         const n = FREQ[ki][ai];
         return `<span class="mx-c q" style="--w:${n / 12}">${n}</span>`;

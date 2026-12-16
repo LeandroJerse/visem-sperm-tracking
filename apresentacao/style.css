@@ -1012,3 +1012,4 @@ ul.peq-concl li { padding: 4px 0 4px 20px; }
 .tt-step { flex-direction: column; gap: 6px; text-align: center; }
 .tt-step p { display: flex; flex-direction: column; align-items: center; font-size: 22px; } .tt-step em { font-size: 18px; }
 .tt-col { justify-content: flex-start; }
+.mx-c.p.on, .mx-c.p.on:hover { background: var(--ink); color: var(--paper); }
