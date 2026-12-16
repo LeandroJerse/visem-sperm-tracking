@@ -768,9 +768,9 @@
 
 <section class="slide" data-title="Pipeline e teste" data-stage="8" data-part="Meio · Comparação justa">
   <div class="head">
-    <h2 class="in">Nove combinações para cada detector selecionado</h2>
+    <h2 class="in" id="pq-h2">Nove combinações para cada detector selecionado</h2>
     <div class="pp-top in d1">
-      <p class="lead">3 janelas temporais × 3 ajustes de caixa, nos mesmos 3 participantes de validação.</p>
+      <p class="lead" id="pq-lead">3 janelas temporais × 3 ajustes de caixa, nos mesmos 3 participantes de validação.</p>
     </div>
   </div>
   <div class="pq-nav in d1 no-swipe">
@@ -780,7 +780,7 @@
       <button aria-pressed="false" data-s="3">3 · Frequências</button>
       <button aria-pressed="false" data-s="4">4 · Teste final</button>
     </div>
-    <button class="pq-go" id="pq-next">Avançar ▶</button>
+    <button class="pq-go back" id="pq-prev">◀ Voltar</button><button class="pq-go" id="pq-next">Avançar ▶</button>
   </div>
   <div class="pq grow in d2 no-swipe" id="pq">
     <div class="pq-main">
@@ -793,16 +793,41 @@
     </div>
     <div class="pq-side" id="pq-side"></div>
     <div class="fx" id="fx">
-      <div class="fx-row r1"><span class="fx-b">Trilha bruta <small>já escolhida</small></span><span class="fx-b">9 pipelines <i>→</i> <span class="cv-cell val">3</span> validação <i>→</i> melhor pipeline</span></div>
-      <div class="fx-row r1"><span class="fx-lock">🔒 Congelamento das duas escolhas</span></div>
-      <div class="fx-row r2"><span class="fx-test"><span class="cv-cell teste">4</span> participantes de teste liberados</span></div>
-      <div class="fx-row r2"><span class="fx-b">resultado bruto</span><span class="fx-b">resultado pipeline</span></div>
-      <div class="fx-row r3"><span class="fx-b">× 5 dobras → <b>20 participantes</b>, cada um testado uma vez</span></div>
-      <div class="fx-row r3"><span class="fx-sum">Somar TP, FP e FN por sistema e trilha <i>→</i> <b>F1 = 2TP / (2TP + FP + FN)</b></span></div>
-      <div class="fx-row r3"><span class="fx-b out">F1 bruto</span><span class="fx-b out">F1 pipeline</span><span class="fx-note">não é a média dos 5 F1 · trilhas não se misturam</span></div>
+      <div class="fx-reg r-sel">
+        <p class="fx-h"><b>1</b> Seleção e congelamento</p>
+        <div class="fx-n dark">Detector selecionado <small>1 de 8 configurações</small></div>
+        <svg class="fx-fork" viewBox="0 0 400 46" preserveAspectRatio="none" aria-hidden="true"><path d="M200 0 V18 H90 V46 M200 18 H310 V46"/></svg>
+        <div class="fx-two">
+          <div class="fx-n">Trilha bruta <small>já selecionada</small></div>
+          <div class="fx-n stack">9 pipelines<i>↓</i><span><span class="cv-cell val">3</span> validação</span><i>↓</i><b>melhor pipeline</b></div>
+        </div>
+        <svg class="fx-fork" viewBox="0 0 400 46" preserveAspectRatio="none" aria-hidden="true"><path d="M90 0 V28 H310 V0 M200 28 V46"/></svg>
+        <div class="fx-n lock">🔒 Escolhas congeladas <small>o teste não altera nenhuma escolha</small></div>
+        <p class="fx-rep">repetido dentro de cada dobra</p>
+      </div>
+      <svg class="fx-link l1" viewBox="0 0 40 20" aria-hidden="true"><path d="M0 10 H32 M24 3 L33 10 L24 17"/></svg>
+      <div class="fx-reg r-fold">
+        <p class="fx-h"><b>2</b> Cinco dobras, vinte participantes</p>
+        <div class="fx-loop" id="fx-loop"><span>treinar (quando há pesos)</span><i>→</i><span>8 configurações</span><i>→</i><span>9 pipelines</span><i>→</i><span>🔒</span><i>→</i><span class="t">teste nos 4</span></div>
+        <div class="fx-mat" id="fx-mat"></div>
+        <div class="fx-leg"><span><i class="cv-cell treino"></i>treino (13)</span><span><i class="cv-cell val"></i>validação (3)</span><span><i class="cv-cell teste"></i>teste (4)</span></div>
+        <div class="fx-cov"><div class="fx-bar"><i id="fx-bar"></i></div><b id="fx-cnt">4/20</b><span>participantes testados</span></div>
+        <div class="fx-ctl" id="fx-ctl"><button data-a="prev">◀ Dobra</button><button data-a="next">Dobra ▶</button><button data-a="play">▶ Reproduzir</button><button data-a="reset">↺ Reiniciar</button></div>
+      </div>
+      <svg class="fx-link l2" viewBox="0 0 40 20" aria-hidden="true"><path d="M0 10 H32 M24 3 L33 10 L24 17"/></svg>
+      <div class="fx-reg r-sum">
+        <p class="fx-h"><b>3</b> Consolidação por sistema</p>
+        <p class="fx-sub">os mesmos 4 de teste, nas duas trilhas</p>
+        <div class="fx-par">
+          <div class="fx-col"><h4>Bruta</h4><div class="fx-n">5 dobras de resultados</div><i>↓</i><div class="fx-n">Σ TP, FP, FN</div><i>↓</i><div class="fx-n dark">F1 bruto</div></div>
+          <div class="fx-col p"><h4>Pipeline</h4><div class="fx-n">5 dobras de resultados</div><i>↓</i><div class="fx-n">Σ TP, FP, FN</div><i>↓</i><div class="fx-n dark">F1 pipeline</div></div>
+        </div>
+        <p class="fx-sub">contagens separadas para cada um dos 9 sistemas e cada trilha</p>
+      </div>
+      <div class="fx-foot"><span class="fx-f">F1 = 2TP / (2TP + FP + FN)</span><span><b>5 dobras × 4 de teste = 20 participantes avaliados, cada um uma vez.</b> <small>O F1 global usa as contagens acumuladas, sem média dos cinco F1.</small></span></div>
     </div>
   </div>
-  <aside class="notes">[≈80 s] Navegação pelos botões 1–4 ou “Avançar” (as setas do teclado mudam de slide). Fala: “Para descobrir o processamento mais adequado, combinamos três janelas — um, três ou sete quadros — com três calibrações: sem ajuste, parcial ou completa.” [1 · Combinações; tocar em P1 e P9] “São nove configurações de pipeline por detector. A P1 mantém tudo como está: a pipeline pode escolher não processar.” [2 · Validação] “Nos mesmos três de validação, comparamos as nove pelo F1, com os pesos congelados; o limiar de decisão é reescolhido em cada combinação. Este é o YOLO11s na dobra 0: venceu 7 quadros com calibração parcial, 0,8765 contra 0,8729 sem processamento — diferenças pequenas, típicas da validação.” Seletores trocam sistema e dobra (dados reais). Empate: fica o mais simples (menos quadros, α mais próximo de 1, limiar mais alto). [3 · Frequências] “Com nove sistemas e cinco dobras, são 45 seleções. Em 12, a validação preferiu não processar nada; nas outras 33, usou ao menos uma técnica.” Tocar em linhas/colunas: 23 de 45 com agregação; 26 de 45 com calibração (podem coincidir); 11 de 45 em 7 quadros + parcial. “Isso é preferência da validação: ainda era preciso ver se melhorava no teste.” [4 · Teste final; Avançar duas vezes] “Só depois de congelar as duas escolhas usamos os quatro de teste de cada dobra, nas duas trilhas. Repetindo nas cinco dobras, cada um dos 20 participantes é testado uma vez. Somamos TP, FP e FN de cada sistema e trilha e calculamos o F1 — não é a média dos cinco F1.” Contagem: 405 avaliações de combinações principais (9 × 5 × 9), cada uma com sua grade de limiares quando há escore. Fonte: resultados/comparacao_justa/round0/posprocessamento/&lt;sistema&gt;/fold&lt;n&gt;.json. Transição: “Vamos aos resultados.”</aside>
+  <aside class="notes">[≈80 s] Navegação pelos botões 1–4 ou “Avançar” (as setas do teclado mudam de slide). Fala: “Para descobrir o processamento mais adequado, combinamos três janelas — um, três ou sete quadros — com três calibrações: sem ajuste, parcial ou completa.” [1 · Combinações; tocar em P1 e P9] “São nove configurações de pipeline por detector. A P1 mantém tudo como está: a pipeline pode escolher não processar.” [2 · Validação] “Nos mesmos três de validação, comparamos as nove pelo F1, com os pesos congelados; o limiar de decisão é reescolhido em cada combinação. Este é o YOLO11s na dobra 0: venceu 7 quadros com calibração parcial, 0,8765 contra 0,8729 sem processamento — diferenças pequenas, típicas da validação.” Seletores trocam sistema e dobra (dados reais). Empate: fica o mais simples (menos quadros, α mais próximo de 1, limiar mais alto). [3 · Frequências] “Com nove sistemas e cinco dobras, são 45 seleções. Em 12, a validação preferiu não processar nada; nas outras 33, usou ao menos uma técnica.” Tocar em linhas/colunas: 23 de 45 com agregação; 26 de 45 com calibração (podem coincidir); 11 de 45 em 7 quadros + parcial. “Isso é preferência da validação: ainda era preciso ver se melhorava no teste.” [4 · Teste final; Avançar três vezes: congelamento → dobra 0 → cinco dobras (reprodução automática, ou ◀/▶) → consolidação; “◀ Voltar” recua] “Só depois de congelar as duas escolhas usamos os quatro de teste de cada dobra, nas duas trilhas. Repetindo nas cinco dobras, cada um dos 20 participantes é testado uma vez. Somamos TP, FP e FN de cada sistema e trilha e calculamos o F1 — não é a média dos cinco F1.” Contagem: 405 avaliações de combinações principais (9 × 5 × 9), cada uma com sua grade de limiares quando há escore. Fonte: resultados/comparacao_justa/round0/posprocessamento/&lt;sistema&gt;/fold&lt;n&gt;.json. Transição: “Vamos aos resultados.”</aside>
 </section>
 
 <section class="slide tone" data-title="Perguntas revisitadas" data-part="Meio · Como chegamos lá">

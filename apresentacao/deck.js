@@ -551,8 +551,14 @@
     const draw = () => {
       pq.dataset.st = st; pq.dataset.sub = sub;
       document.querySelectorAll('#pq-seg button').forEach((b) => b.setAttribute('aria-pressed', String(+b.dataset.s === st)));
-      document.getElementById('pq-next').disabled = st === 4 && sub === 2;
-      if (st === 4) { document.getElementById('pq-title').textContent = ''; return; }
+      document.getElementById('pq-next').disabled = st === 4 && sub === 3;
+      document.getElementById('pq-prev').hidden = st !== 4;
+      document.getElementById('pq-prev').disabled = st === 4 && sub === 0;
+      const h2 = document.getElementById('pq-h2'), lead = document.getElementById('pq-lead');
+      h2.textContent = st === 4 ? 'Como avaliamos os 20 participantes?' : 'Nove combinações para cada detector selecionado';
+      lead.textContent = st === 4 ? 'Em cada dobra, as duas trilhas são avaliadas nos mesmos quatro participantes reservados para teste.' : '3 janelas temporais × 3 ajustes de caixa, nos mesmos 3 participantes de validação.';
+      if (st === 4) { document.getElementById('pq-title').textContent = ''; drawFolds(); return; }
+      stopPlay();
       const f = PV[sysSel.value][+foldSel.value];
       const best = f.g[f.c[0]][f.c[1]];
       document.getElementById('pq-title').textContent = { 1: 'As nove possibilidades (P1–P9 são rótulos didáticos)', 2: 'F1 de validação das nove combinações · dados reais', 3: 'Quantas vezes cada combinação foi escolhida? · 9 sistemas × 5 dobras = 45 seleções' }[st];
@@ -574,10 +580,43 @@
       }
       document.getElementById('pq-sel').classList.toggle('on', st === 2);
     };
-    segment(document.getElementById('pq-seg'), (b) => { st = +b.dataset.s; sub = 0; draw(); });
-    document.getElementById('pq-next').addEventListener('click', () => { if (st < 4) { st++; sub = 0; } else sub = Math.min(2, sub + 1); draw(); });
+    // stage 4: real outer folds (scripts/comparacao_justa/plano.json; same FOLDS/PARTS as the participant-split slide)
+    let fold = 0, timer = null;
+    const mat = document.getElementById('fx-mat');
+    mat.innerHTML = '<span class="fx-c h"></span>' + PARTS.map((p) => `<span class="fx-c h">${p}</span>`).join('') +
+      FOLDS.map((f, i) => `<span class="fx-c lab" data-r="${i}">Dobra ${i}</span>` + PARTS.map((p) => `<span class="fx-c cv-cell ${f.teste.includes(p) ? 'teste' : f.val.includes(p) ? 'val' : 'treino'}" data-r="${i}"></span>`).join('')).join('') +
+      '<span class="fx-c lab cov">testados</span>' + PARTS.map((p) => `<span class="fx-c ok" data-fold="${FOLDS.findIndex((f) => f.teste.includes(p))}">✓</span>`).join('');
+    function stopPlay() { if (timer) { clearInterval(timer); timer = null; } }
+    function drawFolds() {
+      const shown = sub >= 3 ? 4 : sub >= 1 ? fold : -1;
+      const fx = document.getElementById('fx');
+      fx.dataset.sub = sub;
+      mat.querySelectorAll('[data-r]').forEach((c) => { const r = +c.dataset.r; c.classList.toggle('past', r < shown && sub < 3); c.classList.toggle('cur', r === shown && sub < 3); c.classList.toggle('fut', r > shown); });
+      mat.querySelectorAll('.ok').forEach((c) => c.classList.toggle('on', +c.dataset.fold <= shown));
+      const n = 4 * (shown + 1);
+      document.getElementById('fx-cnt').textContent = `${Math.max(0, n)}/20`;
+      document.getElementById('fx-bar').style.width = `${Math.max(0, n) * 5}%`;
+      document.getElementById('fx-ctl').classList.toggle('on', sub === 2);
+    }
+    const play = () => { stopPlay(); fold = 0; drawFolds(); timer = setInterval(() => { if (fold >= 4) { stopPlay(); return; } fold++; drawFolds(); }, 1300); };
+    document.getElementById('fx-ctl').addEventListener('click', (e) => {
+      const a = e.target.closest('button')?.dataset.a; if (!a) return;
+      if (a !== 'play') stopPlay();
+      if (a === 'prev') fold = Math.max(0, fold - 1);
+      if (a === 'next') fold = Math.min(4, fold + 1);
+      if (a === 'reset') fold = 0;
+      if (a === 'play') return play();
+      drawFolds();
+    });
+    segment(document.getElementById('pq-seg'), (b) => { st = +b.dataset.s; sub = 0; fold = 0; stopPlay(); draw(); });
+    document.getElementById('pq-next').addEventListener('click', () => {
+      if (st < 4) { st++; sub = 0; fold = 0; draw(); return; }
+      if (sub === 2 && fold < 4) { stopPlay(); fold = 4; drawFolds(); return; }
+      sub = Math.min(3, sub + 1); if (sub === 2) { draw(); play(); return; } stopPlay(); draw();
+    });
+    document.getElementById('pq-prev').addEventListener('click', () => { stopPlay(); sub = Math.max(0, sub - 1); fold = sub === 2 ? 4 : 0; draw(); });
     sysSel.addEventListener('change', draw); foldSel.addEventListener('change', draw);
-    const reset = () => { st = 1; sub = 0; pick = null; hl = null; sysSel.value = 'yolo11s'; foldSel.value = '0'; draw(); };
+    const reset = () => { stopPlay(); st = 1; sub = 0; fold = 0; pick = null; hl = null; sysSel.value = 'yolo11s'; foldSel.value = '0'; draw(); };
     reset();
     onEnter['Pipeline e teste'] = reset;
     window.addEventListener('beforeprint', () => { st = 3; draw(); });
