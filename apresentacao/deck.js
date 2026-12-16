@@ -293,7 +293,7 @@
       html += `<span class="g-r">${k} ${k === 1 ? 'quadro' : 'quadros'}</span>`;
       as.forEach((a) => { const n = count[`${k}|${a}`] || 0; html += `<span class="g-c${k === 1 && a === 1 ? ' plain' : ''}" style="--w:${n / 12}">${n}<small>${k === 1 && a === 1 ? 'sem alteração' : ''}</small></span>`; });
     });
-    document.getElementById('grid33').innerHTML = html + '<span class="g-note">vezes escolhida nas 45 seleções (9 sistemas × 5 dobras)</span>';
+    const g33 = document.getElementById('grid33'); if (g33) g33.innerHTML = html + '<span class="g-note">vezes escolhida nas 45 seleções (9 sistemas × 5 dobras)</span>';
   });
 
   /* ---------- 8: IoU playground ---------- */
@@ -494,6 +494,93 @@
     const reset = () => { pick('peq-seg', 'k', 'cand'); tab('cand'); pick('peq-sens', 'v', '0'); sens(false); pick('peq-scale', 's', '1'); scale(1); };
     reset();
     onEnter['Pequenos ciclo'] = reset;
+  });
+
+  /* ---------- fair comparison: raw vs pipeline tracks (didactic demo) ---------- */
+  safe('trilhas', () => {
+    const pp = document.getElementById('pp');
+    const tab = (k) => pp.querySelectorAll('.pp-pane').forEach((p) => p.classList.toggle('on', p.dataset.k === k));
+    segment(document.getElementById('pp-seg'), (b) => tab(b.dataset.k));
+    const KSAY = { 1: 'K = 1: sem agregação; o detector recebe o próprio quadro t.', 3: 'Vizinhos t−1 e t+1 alinhados a t (fluxo óptico de Farnebäck) e mediana pixel a pixel: uma única imagem para t.', 7: 'De t−3 a t+3, alinhados a t e combinados pela mediana: uma única imagem para t.' };
+    const strip = document.getElementById('dm-strip');
+    let k = 1, a = 1;
+    const draw = () => {
+      const offs = { 1: [0], 3: [-1, 0, 1], 7: [-3, -2, -1, 0, 1, 2, 3] }[k];
+      strip.innerHTML = offs.map((o) => `<span class="fr${o === 0 ? ' on' : ''}">${o === 0 ? 't' : (o < 0 ? `t−${-o}` : `t+${o}`)}</span>`).join('') + (k > 1 ? '<i>→ mediana → 1 imagem</i>' : '');
+      document.getElementById('dm-img').classList.toggle('agg', k > 1);
+      const side = a * 30 + (1 - a) * 20;
+      document.getElementById('dm-det').style.setProperty('--s', side);
+      const iou = (20 * 20) / (side * side);
+      document.getElementById('dm-read').innerHTML = `${k} ${k === 1 ? 'quadro' : 'quadros'} · caixa ${fmt(side, 0)} × ${fmt(side, 0)} px · IoU <b>${fmt(iou)}</b>`;
+      document.getElementById('dm-ksay').textContent = KSAY[k];
+    };
+    segment(document.getElementById('dm-k'), (b) => { k = +b.dataset.k; draw(); });
+    segment(document.getElementById('dm-a'), (b) => { a = parseFloat(b.dataset.a); draw(); });
+    const gtc = document.getElementById('dm-gt');
+    gtc.addEventListener('change', () => pp.classList.toggle('no-gt', !gtc.checked));
+    const reset = () => {
+      k = 1; a = 1; gtc.checked = true; pp.classList.remove('no-gt');
+      [['pp-seg', 'k', 'flow'], ['dm-k', 'k', '1'], ['dm-a', 'a', '1']].forEach(([id, at, v]) => document.querySelectorAll(`#${id} button`).forEach((x) => x.setAttribute('aria-pressed', String(x.dataset[at] === v))));
+      tab('flow'); draw();
+    };
+    reset();
+    onEnter['O que chega ao teste'] = reset;
+  });
+
+  /* ---------- fair comparison: nine pipelines, real validation grids and the 45 choices ---------- */
+  safe('pipelines', () => {
+    // resultados/comparacao_justa/round0/posprocessamento/<system>/fold<n>.json: best validation F1 over the threshold grid
+    // for each (k, alpha); c = chosen [k_index, a_index]
+    const PV = {"limiar_classico":[{"g":[[0.53241,0.56046,0.54686],[0.5286,0.55833,0.54652],[0.52539,0.55869,0.54943]],"c":[0,1]},{"g":[[0.43633,0.4209,0.36286],[0.43082,0.41719,0.36417],[0.42253,0.41329,0.3662]],"c":[0,0]},{"g":[[0.25669,0.29156,0.42521],[0.24843,0.2867,0.42685],[0.23813,0.28108,0.42982]],"c":[2,2]},{"g":[[0.42808,0.43807,0.37637],[0.41352,0.42976,0.37663],[0.40233,0.42325,0.37692]],"c":[0,1]},{"g":[[0.43256,0.53181,0.57112],[0.41868,0.52732,0.57244],[0.40208,0.51965,0.57619]],"c":[2,2]}],"blobs_classico":[{"g":[[0.65739,0.67097,0.65558],[0.65478,0.6688,0.65354],[0.65261,0.66619,0.65117]],"c":[0,1]},{"g":[[0.66398,0.665,0.45006],[0.6668,0.66599,0.45128],[0.66927,0.66552,0.452]],"c":[2,0]},{"g":[[0.68406,0.66981,0.49248],[0.6826,0.66771,0.49301],[0.68008,0.66497,0.49378]],"c":[0,0]},{"g":[[0.57965,0.58666,0.40454],[0.58062,0.58825,0.40489],[0.58361,0.58856,0.40786]],"c":[2,1]},{"g":[[0.59935,0.65234,0.64968],[0.60066,0.65576,0.65292],[0.60407,0.65638,0.65473]],"c":[2,1]}],"watershed_classico":[{"g":[[0.6228,0.65694,0.63961],[0.61923,0.65483,0.63951],[0.61597,0.65358,0.64061]],"c":[0,1]},{"g":[[0.50939,0.5048,0.35972],[0.50579,0.50277,0.3606],[0.50528,0.50053,0.3614]],"c":[0,0]},{"g":[[0.44358,0.43304,0.39428],[0.42879,0.42466,0.39857],[0.40988,0.4122,0.40075]],"c":[0,0]},{"g":[[0.52942,0.52479,0.36642],[0.52441,0.52096,0.36403],[0.51856,0.51645,0.36439]],"c":[0,0]},{"g":[[0.51861,0.55391,0.56328],[0.51029,0.5482,0.56257],[0.50139,0.54301,0.56454]],"c":[2,2]}],"limiar_hibrido":[{"g":[[0.53304,0.7212,0.68571],[0.53744,0.72305,0.68795],[0.54084,0.72514,0.6896]],"c":[2,1]},{"g":[[0.64371,0.68391,0.44421],[0.64636,0.6844,0.44365],[0.65104,0.68557,0.44125]],"c":[2,1]},{"g":[[0.64435,0.69378,0.50203],[0.64263,0.6927,0.49886],[0.64159,0.69108,0.4957]],"c":[0,1]},{"g":[[0.59962,0.63736,0.41755],[0.59903,0.6378,0.4184],[0.60256,0.64036,0.42005]],"c":[2,1]},{"g":[[0.55578,0.65756,0.6562],[0.55655,0.65938,0.65695],[0.56013,0.66325,0.66012]],"c":[2,1]}],"blobs_hibrido":[{"g":[[0.78184,0.80899,0.78631],[0.78244,0.80962,0.78734],[0.78324,0.80888,0.78814]],"c":[1,1]},{"g":[[0.69893,0.67782,0.47931],[0.7024,0.68057,0.47418],[0.70036,0.6789,0.47417]],"c":[1,0]},{"g":[[0.46231,0.48831,0.50216],[0.46306,0.48716,0.49846],[0.46387,0.48733,0.49799]],"c":[0,2]},{"g":[[0.64892,0.64395,0.44498],[0.64994,0.64449,0.44452],[0.6497,0.64369,0.44515]],"c":[1,0]},{"g":[[0.69807,0.70186,0.68889],[0.70161,0.70431,0.68617],[0.70436,0.70539,0.68837]],"c":[2,1]}],"watershed_hibrido":[{"g":[[0.63129,0.64586,0.61823],[0.63394,0.64934,0.62184],[0.63555,0.655,0.62708]],"c":[2,1]},{"g":[[0.56592,0.58397,0.3971],[0.56428,0.58022,0.39701],[0.56707,0.57827,0.39498]],"c":[0,1]},{"g":[[0.49259,0.48463,0.44342],[0.47622,0.47271,0.44403],[0.4547,0.45877,0.44385]],"c":[0,0]},{"g":[[0.58173,0.59845,0.4118],[0.57558,0.59329,0.41045],[0.56802,0.58648,0.40948]],"c":[0,1]},{"g":[[0.56752,0.58962,0.58972],[0.55991,0.58342,0.59011],[0.55326,0.57956,0.59019]],"c":[2,2]}],"yolo11s":[{"g":[[0.87294,0.87337,0.84184],[0.87406,0.87501,0.84233],[0.87498,0.87652,0.84396]],"c":[2,1]},{"g":[[0.82323,0.7914,0.52545],[0.8238,0.79513,0.52583],[0.82072,0.79449,0.5241]],"c":[1,0]},{"g":[[0.72412,0.67042,0.53913],[0.7213,0.6652,0.54033],[0.70605,0.65446,0.53926]],"c":[0,0]},{"g":[[0.75731,0.70893,0.49319],[0.75965,0.71251,0.4935],[0.75969,0.71393,0.49444]],"c":[2,0]},{"g":[[0.73067,0.72694,0.72121],[0.73186,0.72553,0.71862],[0.72629,0.7202,0.71218]],"c":[1,0]}],"faster_rcnn":[{"g":[[0.87251,0.87201,0.8417],[0.87504,0.87496,0.84312],[0.87422,0.87563,0.84373]],"c":[2,1]},{"g":[[0.82232,0.80921,0.53748],[0.82048,0.80873,0.53494],[0.81879,0.80929,0.53588]],"c":[0,0]},{"g":[[0.65225,0.61919,0.53973],[0.64392,0.61265,0.54078],[0.63505,0.60474,0.54216]],"c":[0,0]},{"g":[[0.71736,0.71635,0.49477],[0.69441,0.71232,0.4991],[0.65992,0.70493,0.50014]],"c":[0,0]},{"g":[[0.72456,0.72632,0.7216],[0.72124,0.72597,0.72198],[0.71298,0.72135,0.71773]],"c":[0,1]}],"ssdlite_mobilenet":[{"g":[[0.60729,0.62505,0.59959],[0.60844,0.62493,0.60049],[0.60818,0.62586,0.60099]],"c":[2,1]},{"g":[[0.59699,0.55057,0.36462],[0.59813,0.54921,0.36359],[0.59695,0.54967,0.36244]],"c":[1,0]},{"g":[[0.54124,0.50819,0.39321],[0.53898,0.5035,0.39235],[0.53352,0.49722,0.39185]],"c":[0,0]},{"g":[[0.51446,0.48498,0.33709],[0.51143,0.48401,0.33695],[0.50564,0.4812,0.33465]],"c":[0,0]},{"g":[[0.45696,0.46584,0.45289],[0.45704,0.46539,0.45408],[0.45761,0.46383,0.4525]],"c":[0,1]}]};
+    const KS = ['1 quadro', '3 quadros', '7 quadros'], AS = ['Sem ajuste', 'Parcial', 'Completo'], AL = ['α = 1', 'α = 0,5', 'α = 0'];
+    const DESC = (ki, ai) => `${KS[ki]}${ki ? ' agregados' : ', sem agregação temporal'} e ${ai === 0 ? 'sem calibração' : ai === 1 ? 'calibração parcial' : 'calibração completa'}.`;
+    const nome = (k) => (S[k].familia === 'classico' ? (k === 'limiar_classico' ? 'Limiarização clássica' : `${S[k].nome} clássico`) : S[k].nome);
+    const sysSel = document.getElementById('pq-sys'), foldSel = document.getElementById('pq-fold');
+    sysSel.innerHTML = Object.keys(PV).map((k) => `<option value="${k}">${nome(k)}</option>`).join('');
+    const FREQ = [[0, 0, 0], [0, 0, 0], [0, 0, 0]];
+    Object.values(PV).forEach((fs) => fs.forEach((f) => { FREQ[f.c[0]][f.c[1]]++; }));
+    const mx = document.getElementById('mx'), side = document.getElementById('pq-side'), pq = document.getElementById('pq');
+    let st = 1, sub = 0, pick = null, hl = null;
+    const shell = (cell) => `<span></span>${AS.map((a, i) => `<span class="mx-h" data-col="${i}">${a}<small>${AL[i]}</small></span>`).join('')}` +
+      KS.map((kk, ki) => `<span class="mx-h r" data-row="${ki}">${kk}</span>` + [0, 1, 2].map((ai) => cell(ki, ai)).join('')).join('');
+    const sideHTML = {
+      1: () => `<p class="pq-big"><b>3</b> janelas × <b>3</b> calibrações = <b>9</b></p><p class="pq-say" id="pq-say">${pick ? `<b>P${pick[0] * 3 + pick[1] + 1}:</b> ${DESC(...pick)}` : 'Toque em uma célula. <b>P1</b> mantém o quadro e as caixas originais: a pipeline pode escolher não processar.'}</p>`,
+      2: () => `<p class="pq-flow"><span>9 pipelines</span><i>↓</i><span><span class="cv-cell val">3</span> mesmos de validação</span><i>↓</i><span>maior F1</span><i>↓</i><span class="k">1 pipeline</span></p><p class="pq-note">Detector congelado, sem novo treino; o limiar é reescolhido em cada combinação. Empate: fica a mais simples.</p>`,
+      3: () => `<p class="pq-stat"><b>12</b> de 45 <span>sem processamento adicional (26,7%)</span></p><p class="pq-stat"><b>33</b> de 45 <span>com ao menos uma técnica (73,3%)</span></p><p class="pq-say" id="pq-say">${hl || 'Toque em uma linha ou coluna.'}</p><p class="pq-note">Frequência de escolha na validação, não F1 nem ganho no teste.</p>`,
+    };
+    const draw = () => {
+      pq.dataset.st = st; pq.dataset.sub = sub;
+      document.querySelectorAll('#pq-seg button').forEach((b) => b.setAttribute('aria-pressed', String(+b.dataset.s === st)));
+      document.getElementById('pq-next').disabled = st === 4 && sub === 2;
+      if (st === 4) { document.getElementById('pq-title').textContent = ''; return; }
+      const f = PV[sysSel.value][+foldSel.value];
+      const best = f.g[f.c[0]][f.c[1]];
+      document.getElementById('pq-title').textContent = { 1: 'As nove possibilidades (P1–P9 são rótulos didáticos)', 2: 'F1 de validação das nove combinações · dados reais', 3: 'Quantas vezes cada combinação foi escolhida? · 9 sistemas × 5 dobras = 45 seleções' }[st];
+      mx.innerHTML = shell((ki, ai) => {
+        if (st === 1) return `<button class="mx-c p${pick && pick[0] === ki && pick[1] === ai ? ' on' : ''}${ki + ai === 0 ? ' p1' : ''}" data-ki="${ki}" data-ai="${ai}">P${ki * 3 + ai + 1}</button>`;
+        if (st === 2) return `<span class="mx-c v${f.c[0] === ki && f.c[1] === ai ? ' win' : ''}">${fmt(f.g[ki][ai], 4)}${f.c[0] === ki && f.c[1] === ai ? '<small>★ escolhida</small>' : ''}</span>`;
+        const n = FREQ[ki][ai];
+        return `<span class="mx-c q" style="--w:${n / 12}">${n}</span>`;
+      });
+      side.innerHTML = sideHTML[st]();
+      mx.querySelectorAll('button.mx-c').forEach((b) => b.addEventListener('click', () => { pick = [+b.dataset.ki, +b.dataset.ai]; draw(); }));
+      if (st === 3) {
+        const stat = { row0: '<b>22 de 45</b> mantiveram 1 quadro: 12 sem calibração, 10 com calibração.', row1: '<b>6 de 45</b> usaram 3 quadros.', row2: '<b>17 de 45</b> usaram 7 quadros; <b>11</b> deles com calibração parcial (24,4%).', col0: '<b>19 de 45</b> sem calibração: 12 com 1 quadro, 7 com agregação.', col1: '<b>21 de 45</b> com calibração parcial.', col2: '<b>5 de 45</b> com calibração completa.' };
+        stat.row1 = '<b>23 de 45</b> usaram agregação temporal (3 ou 7 quadros, 51,1%): 6 com 3 quadros e 17 com 7.';
+        stat.row2 = stat.row1 + ' Destaque: <b>11 de 45</b> em 7 quadros + parcial (24,4%).';
+        stat.col1 = '<b>26 de 45</b> usaram calibração (parcial ou completa, 57,8%): 21 parcial e 5 completa. Agregação e calibração podem ocorrer juntas.';
+        stat.col2 = stat.col1;
+        mx.querySelectorAll('.mx-h').forEach((h) => h.addEventListener('click', () => { const key = h.dataset.row != null ? `row${h.dataset.row}` : `col${h.dataset.col}`; hl = stat[key]; draw(); }));
+      }
+      document.getElementById('pq-sel').classList.toggle('on', st === 2);
+    };
+    segment(document.getElementById('pq-seg'), (b) => { st = +b.dataset.s; sub = 0; draw(); });
+    document.getElementById('pq-next').addEventListener('click', () => { if (st < 4) { st++; sub = 0; } else sub = Math.min(2, sub + 1); draw(); });
+    sysSel.addEventListener('change', draw); foldSel.addEventListener('change', draw);
+    const reset = () => { st = 1; sub = 0; pick = null; hl = null; sysSel.value = 'yolo11s'; foldSel.value = '0'; draw(); };
+    reset();
+    onEnter['Pipeline e teste'] = reset;
+    window.addEventListener('beforeprint', () => { st = 3; draw(); });
   });
 
   /* ---------- fair comparison: classic/hybrid terms and the SVM threshold demo ---------- */

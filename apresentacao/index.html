@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://api.fontshare.com">
 <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
 <link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600,700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=26">
+<link rel="stylesheet" href="style.css?v=27">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='3' y='3' width='18' height='18' fill='none' stroke='%232f9e44' stroke-width='4'/%3E%3Crect x='12' y='12' width='17' height='17' fill='%23f08c00'/%3E%3C/svg%3E">
 </head>
 <body>
@@ -418,7 +418,7 @@
     <p class="peq-k" style="font-size:31px"><b>Rejeitamos o ajuste.</b> Os falsos positivos aumentaram quase seis vezes e o F1 caiu mais da metade.</p>
     <p class="peq-promo"><b>Resultado dos seis sistemas</b> · Só o Watershed com SVM passou pelo critério de seleção. Seu F1 subiu de 0,341 para 0,343, mas ele localizou dois pequenos a menos (44 → 42).</p>
   </div>
-  <aside class="notes">[≈55 s] Contexto: painel de seleção histórico, participantes 13, 29, 52 e 54, 5.850 quadros e 5.973 ocorrências pequenas anotadas; só clássicos e híbridos, pois as redes ainda não existiam. Em cada sistema comparamos a referência (o detector já congelado no ciclo temporal) com uma candidata do ciclo; a candidata só seria promovida se superasse estritamente os dois controles. Fala: “Algumas estratégias recuperaram mais pequenos, mas quase sempre com mais falsos positivos. O exemplo mais evidente é o Watershed clássico: de 133 para 344 ocorrências pequenas localizadas. Os falsos positivos passaram de 64.529 para 370.015 e o F1 global caiu de 0,338 para 0,155.” “A única candidata promovida foi a do Watershed híbrido, com ganho de dois décimos de ponto — dentro do ruído — e com dois pequenos a menos.” “Portanto, nenhuma estratégia trouxe recuperação ampla e consistente. Mantivemos a localização agrupada das classes 0 e 2 como objetivo principal — ela já tinha sido definida no ciclo temporal, em outubro — e a recuperação dos pequenos como diagnóstico separado.” Cuidado: não dizer que mudamos a métrica depois de ver o resultado. Tabela completa: G 4 0. Transição: “Diante dessas limitações, passamos a investigar uma abordagem capaz de aprender diretamente as características visuais e a localização dos objetos. Foi nesse momento que introduzimos o YOLO11s.”</aside>
+  <aside class="notes">[≈55 s] Contexto: painel de seleção histórico, participantes 13, 29, 52 e 54, 5.850 quadros e 5.973 ocorrências pequenas anotadas; só clássicos e híbridos, pois as redes ainda não existiam. Em cada sistema comparamos a referência (o detector já congelado no ciclo temporal) com uma candidata do ciclo; a candidata só seria promovida se superasse estritamente os dois controles. Fala: “Algumas estratégias recuperaram mais pequenos, mas quase sempre com mais falsos positivos. O exemplo mais evidente é o Watershed clássico: de 133 para 344 ocorrências pequenas localizadas. Os falsos positivos passaram de 64.529 para 370.015 e o F1 global caiu de 0,338 para 0,155.” “A única candidata promovida foi a do Watershed híbrido, com ganho de dois décimos de ponto — dentro do ruído — e com dois pequenos a menos.” “Portanto, nenhuma estratégia trouxe recuperação ampla e consistente. Mantivemos a localização agrupada das classes 0 e 2 como objetivo principal — ela já tinha sido definida no ciclo temporal, em outubro — e a recuperação dos pequenos como diagnóstico separado.” Cuidado: não dizer que mudamos a métrica depois de ver o resultado. Tabela completa: G 4 1. Transição: “Diante dessas limitações, passamos a investigar uma abordagem capaz de aprender diretamente as características visuais e a localização dos objetos. Foi nesse momento que introduzimos o YOLO11s.”</aside>
 </section>
 
 <section class="slide" data-title="YOLO11s" data-stage="5" data-part="Meio · Ciclos históricos">
@@ -703,25 +703,106 @@
   <aside class="notes">[≈80 s] Fala: “Nas redes, combinamos quatro fatores da taxa de aprendizado com dois conjuntos de aumento de dados: oito configurações por arquitetura. Os fatores multiplicam a taxa de referência de cada arquitetura; não são taxas absolutas. A taxa controla o tamanho dos passos de ajuste dos pesos; o aumento de dados cria variações das imagens de treino.” [CLICAR A0 e A1] “A0 é mais leve: brilho ±10%, escala ±20%, translação de até 10%. A1 é mais forte: brilho ±20%, escala ±50%, translação de até 20%. Os dois espelham na horizontal e na vertical com probabilidade de 50%; sem mosaico. Aqui é um sorteio fixo, para ilustrar; no treino, cada imagem recebe um sorteio diferente.” [CLICAR EM “Avançar” — cada clique é uma etapa] “Usamos a redução sucessiva. As oito treinam 25 épocas nos 13 participantes; uma época é uma passagem pelo treino.” [Avançar] “Avaliamos nos três de validação: vale o melhor F1 até a época 25.” [Avançar] “Ficam as duas melhores.” [Avançar] “Elas continuam o mesmo treino, até no máximo 100 épocas — mas param antes se passarem 20 épocas sem melhorar.” [Avançar] “Escolhemos, na validação, a configuração, a época dos pesos e o limiar de confiança.” Os números são reais, da dobra 0 (resultados/comparacao_justa/round0/treino/&lt;rede&gt;/fold0/selecao.json); o seletor troca a arquitetura. Na Faster R-CNN as sobreviventes pararam nas épocas 43 e 38; no SSDLite, em 98 e 55; no YOLO11s, quase logo após a 25ª. Os quatro de teste nunca participaram. Transição: “Com o detector selecionado, conseguimos melhorar suas detecções? Atenção aos três níveis: as oito configurações, o limiar escolhido sem retreino e, no próximo slide, as nove opções de processamento adicional.”</aside>
 </section>
 
-<section class="slide" data-title="O que chega ao teste" data-stage="8" data-part="Meio · Comparação justa">
+<section class="slide" data-title="O que chega ao teste" data-stage="8" data-part="Meio · Comparação justa" data-steps="2">
   <div class="head">
-    <h2 class="in">Duas trilhas chegam ao teste</h2>
-    <p class="lead in d1">O detector vencedor é congelado. Depois, os mesmos 3 participantes escolhem o processamento em volta dele.</p>
-  </div>
-  <div class="tracks grow">
-    <div class="track-col in d2">
-      <h3>Bruta</h3>
-      <p>Quadro individual e operações próprias do detector.</p>
-      <div class="flow"><span>quadro</span><span class="key">detector</span><span>caixas</span></div>
-    </div>
-    <div class="track-col in d3">
-      <h3>Pipeline</h3>
-      <div class="flow"><span>alinhar vizinhos + mediana</span><span class="key">detector</span><span>ajustar tamanho, mesmo centro</span></div>
-      <div class="grid33" id="grid33"></div>
+    <h2 class="in">O que muda quando adicionamos processamento ao detector?</h2>
+    <div class="pp-top in d1">
+      <p class="lead">O mesmo detector selecionado em duas trilhas, sem novo treinamento.</p>
+      <div class="seg seg-sm" role="group" aria-label="Parte" id="pp-seg">
+        <button aria-pressed="true" data-k="flow">Fluxo das duas trilhas</button>
+        <button aria-pressed="false" data-k="demo">Demonstração</button>
+      </div>
     </div>
   </div>
-  <div class="eval-line in d4"><span>Escolhas congeladas</span><span>→ teste nos 4 participantes</span><span>→ 5 dobras</span><span>→ soma de TP, FP e FN dos 20</span><span>→ F1 global</span></div>
-  <aside class="notes">[≈90 s] Ordem das operações sobre um quadro na trilha pipeline: primeiro alinhamos os vizinhos ao quadro de referência por fluxo óptico de Farnebäck e tiramos a mediana pixel a pixel da janela de 1, 3 ou 7 quadros; depois roda o detector, com os mesmos pesos; por fim ajustamos o tamanho das caixas em direção ao tamanho típico anotado, cerca de 20 × 20, preservando o centro — sem ajuste, parcial ou completo. São 3 × 3 = 9 opções, incluindo a que não altera nada. O limiar é reescolhido para cada opção; empates favorecem a mais simples. Os números na grade contam quantas vezes cada opção foi escolhida nas 45 seleções (9 sistemas × 5 dobras). Só depois de tudo congelado medimos as duas trilhas no teste. Não fazemos média dos F1 das dobras: somamos as contagens dos 20 participantes. Transição: “Agora dá para fazer as perguntas do início com precisão.”</aside>
+  <div class="pp grow in d2 no-swipe" id="pp">
+    <div class="pp-pane on" data-k="flow">
+      <div class="tt">
+        <div class="tt-root"><span class="lock">🔒</span><b>Detector selecionado</b><small>escolhido entre as 8 · pesos congelados</small></div>
+        <svg class="tt-split" viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true"><path d="M50 0 V12 M50 12 H20 V40" data-show="1"/><path d="M50 12 H80 V40" data-show="2"/></svg>
+        <div class="tt-cols">
+          <div class="tt-col bruta" data-show="1">
+            <h3>Trilha bruta</h3>
+            <div class="tt-step"><span class="th one"></span><p>quadro t <em>sem vizinhos</em></p></div><i>↓</i>
+            <div class="tt-step det"><b>detector</b></div><i>↓</i>
+            <div class="tt-step"><span class="bx">caixas previstas</span><p><em>tamanho original</em></p></div>
+          </div>
+          <div class="tt-col pipe" data-show="2">
+            <h3>Trilha pipeline</h3>
+            <div class="tt-step"><span class="th many"></span><p>quadros vizinhos <em>alinhar + mediana · K = 1, 3 ou 7</em></p></div><i>↓</i>
+            <div class="tt-step det"><b>mesmo detector</b></div><i>↓</i>
+            <div class="tt-step"><span class="bx cal">caixas calibradas</span><p><em>mesmo centro · α = 1; 0,5 ou 0</em></p></div>
+          </div>
+        </div>
+      </div>
+      <p class="pp-end" data-show="2"><b>Mesmo detector, mesmos pesos, sem novo treinamento.</b> Mas qual combinação devemos utilizar?</p>
+    </div>
+    <div class="pp-pane" data-k="demo">
+      <div class="dm">
+        <div class="dm-side">
+          <h3>Bruta <small>referência fixa</small></h3>
+          <div class="dm-strip"><span class="fr on">t</span></div>
+          <div class="dm-view"><div class="dm-img"></div><div class="dm-box det" style="--s:30"></div><div class="dm-box gt" style="--s:20"></div><span class="dm-c"></span></div>
+          <p class="dm-read">1 quadro · caixa 30 × 30 px · IoU <b>0,444</b></p>
+        </div>
+        <div class="dm-side">
+          <h3>Pipeline <small>responde aos controles</small></h3>
+          <div class="dm-strip" id="dm-strip"></div>
+          <div class="dm-view"><div class="dm-img" id="dm-img"></div><div class="dm-box det" id="dm-det" style="--s:30"></div><div class="dm-box gt" style="--s:20"></div><span class="dm-c"></span></div>
+          <p class="dm-read" id="dm-read"></p>
+        </div>
+        <div class="dm-ctl">
+          <p class="dm-lab">Agregação temporal</p>
+          <div class="seg seg-sm" role="group" aria-label="Janela" id="dm-k"><button aria-pressed="true" data-k="1">1 quadro</button><button aria-pressed="false" data-k="3">3 quadros</button><button aria-pressed="false" data-k="7">7 quadros</button></div>
+          <p class="dm-say" id="dm-ksay"></p>
+          <p class="dm-lab">Calibração das caixas</p>
+          <div class="seg seg-sm" role="group" aria-label="Calibração" id="dm-a"><button aria-pressed="true" data-a="1">Sem ajuste</button><button aria-pressed="false" data-a="0.5">Parcial</button><button aria-pressed="false" data-a="0">Completa</button></div>
+          <p class="dm-f">lado = α × previsto + (1 − α) × referência do treino</p>
+          <label class="dm-chk"><input type="checkbox" id="dm-gt" checked> mostrar anotação</label>
+          <span class="tag-exp">demonstração didática · valores ilustrativos</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <aside class="notes">[≈60 s] Dois cliques (→) montam o fluxo: primeiro a trilha bruta, depois a pipeline. Fala: “Após selecionarmos a melhor configuração de cada detector, estabelecemos dois caminhos de avaliação: a trilha bruta e a trilha pipeline. Na bruta, o detector roda direto sobre um quadro individual, com suas operações próprias.” [→] “Na pipeline, recuperamos duas estratégias dos ciclos anteriores.” [CLICAR EM “Demonstração”, depois em 3 e 7 quadros] “A primeira vem antes da detecção: alinhamos os quadros vizinhos por fluxo óptico de Farnebäck e tiramos a mediana pixel a pixel. O detector recebe uma única imagem para o instante t; com K = 1 não há agregação.” [CLICAR EM Parcial e Completa] “A segunda vem depois: ajustamos largura e altura das caixas, preservando o centro, na direção do tamanho de referência — a mediana das anotações dos participantes de treino da dobra; o teste nunca entra nesse cálculo.” “É exatamente o mesmo detector nas duas trilhas, sem novo treinamento. A questão seguinte era: qual combinação usar para cada detector?” Cuidados: a demonstração é didática — o quadro é real (participante 29), mas a pilha de vizinhos e as caixas são esquemáticas; não é uma predição real. No exemplo, 30 × 30 contra 20 × 20 dá IoU 0,444; parcial 25 × 25 dá 0,640; completa 1,000 — a calibração pode melhorar ou piorar, conforme o objeto. Nos registros, a referência varia por dobra e fica em torno de 20 × 20 px (YOLO11s, dobra 0: 21 × 20).</aside>
+</section>
+
+<section class="slide" data-title="Pipeline e teste" data-stage="8" data-part="Meio · Comparação justa">
+  <div class="head">
+    <h2 class="in">Nove combinações para cada detector selecionado</h2>
+    <div class="pp-top in d1">
+      <p class="lead">3 janelas temporais × 3 ajustes de caixa, nos mesmos 3 participantes de validação.</p>
+    </div>
+  </div>
+  <div class="pq-nav in d1 no-swipe">
+    <div class="seg seg-sm" role="group" aria-label="Etapa" id="pq-seg">
+      <button aria-pressed="true" data-s="1">1 · Combinações</button>
+      <button aria-pressed="false" data-s="2">2 · Validação</button>
+      <button aria-pressed="false" data-s="3">3 · Frequências</button>
+      <button aria-pressed="false" data-s="4">4 · Teste final</button>
+    </div>
+    <button class="pq-go" id="pq-next">Avançar ▶</button>
+  </div>
+  <div class="pq grow in d2 no-swipe" id="pq">
+    <div class="pq-main">
+      <p class="pq-title" id="pq-title"></p>
+      <div class="pq-sel" id="pq-sel">
+        <label>Detector <select id="pq-sys"></select></label>
+        <label>Dobra <select id="pq-fold"><option>0</option><option>1</option><option>2</option><option>3</option><option>4</option></select></label>
+      </div>
+      <div class="mx" id="mx"></div>
+    </div>
+    <div class="pq-side" id="pq-side"></div>
+    <div class="fx" id="fx">
+      <div class="fx-row r1"><span class="fx-b">Trilha bruta <small>já escolhida</small></span><span class="fx-b">9 pipelines <i>→</i> <span class="cv-cell val">3</span> validação <i>→</i> melhor pipeline</span></div>
+      <div class="fx-row r1"><span class="fx-lock">🔒 Congelamento das duas escolhas</span></div>
+      <div class="fx-row r2"><span class="fx-test"><span class="cv-cell teste">4</span> participantes de teste liberados</span></div>
+      <div class="fx-row r2"><span class="fx-b">resultado bruto</span><span class="fx-b">resultado pipeline</span></div>
+      <div class="fx-row r3"><span class="fx-b">× 5 dobras → <b>20 participantes</b>, cada um testado uma vez</span></div>
+      <div class="fx-row r3"><span class="fx-sum">Somar TP, FP e FN por sistema e trilha <i>→</i> <b>F1 = 2TP / (2TP + FP + FN)</b></span></div>
+      <div class="fx-row r3"><span class="fx-b out">F1 bruto</span><span class="fx-b out">F1 pipeline</span><span class="fx-note">não é a média dos 5 F1 · trilhas não se misturam</span></div>
+    </div>
+  </div>
+  <aside class="notes">[≈80 s] Navegação pelos botões 1–4 ou “Avançar” (as setas do teclado mudam de slide). Fala: “Para descobrir o processamento mais adequado, combinamos três janelas — um, três ou sete quadros — com três calibrações: sem ajuste, parcial ou completa.” [1 · Combinações; tocar em P1 e P9] “São nove configurações de pipeline por detector. A P1 mantém tudo como está: a pipeline pode escolher não processar.” [2 · Validação] “Nos mesmos três de validação, comparamos as nove pelo F1, com os pesos congelados; o limiar de decisão é reescolhido em cada combinação. Este é o YOLO11s na dobra 0: venceu 7 quadros com calibração parcial, 0,8765 contra 0,8729 sem processamento — diferenças pequenas, típicas da validação.” Seletores trocam sistema e dobra (dados reais). Empate: fica o mais simples (menos quadros, α mais próximo de 1, limiar mais alto). [3 · Frequências] “Com nove sistemas e cinco dobras, são 45 seleções. Em 12, a validação preferiu não processar nada; nas outras 33, usou ao menos uma técnica.” Tocar em linhas/colunas: 23 de 45 com agregação; 26 de 45 com calibração (podem coincidir); 11 de 45 em 7 quadros + parcial. “Isso é preferência da validação: ainda era preciso ver se melhorava no teste.” [4 · Teste final; Avançar duas vezes] “Só depois de congelar as duas escolhas usamos os quatro de teste de cada dobra, nas duas trilhas. Repetindo nas cinco dobras, cada um dos 20 participantes é testado uma vez. Somamos TP, FP e FN de cada sistema e trilha e calculamos o F1 — não é a média dos cinco F1.” Contagem: 405 avaliações de combinações principais (9 × 5 × 9), cada uma com sua grade de limiares quando há escore. Fonte: resultados/comparacao_justa/round0/posprocessamento/&lt;sistema&gt;/fold&lt;n&gt;.json. Transição: “Vamos aos resultados.”</aside>
 </section>
 
 <section class="slide tone" data-title="Perguntas revisitadas" data-part="Meio · Como chegamos lá">
@@ -747,7 +828,7 @@
     <div class="legend"><span><i style="background:var(--classico)"></i>clássico</span><span><i style="background:var(--hibrido)"></i>híbrido</span><span><i style="background:var(--profundo)"></i>profundo</span></div>
   </div>
   <div class="bars in d3" id="chart-f1"></div>
-  <aside class="notes">[≈75 s] Trilha bruta: Faster R-CNN 0,725 e YOLO11s 0,717. Clicar em pipeline: as duas ficam em 0,719, arredondado. Na pipeline vêm depois Blobs + SVM (0,643) e Limiarização + SVM (0,630). Diferença entre as duas redes na pipeline: −0,0003, intervalo de −0,076 a 0,070; o YOLO vence em 13 dos 20 participantes. Não conseguimos ordenar as duas com segurança — o que não é o mesmo que provar equivalência. Os híbridos superam os clássicos nas três famílias, mas o efeito isolado da SVM só fica próximo de isolado no Watershed. O SSDLite fica abaixo dos híbridos. Se perguntarem sobre variação entre treinamentos: tela de reserva (G 3 8). Transição: “Vamos ver isso em vídeo.”</aside>
+  <aside class="notes">[≈75 s] Trilha bruta: Faster R-CNN 0,725 e YOLO11s 0,717. Clicar em pipeline: as duas ficam em 0,719, arredondado. Na pipeline vêm depois Blobs + SVM (0,643) e Limiarização + SVM (0,630). Diferença entre as duas redes na pipeline: −0,0003, intervalo de −0,076 a 0,070; o YOLO vence em 13 dos 20 participantes. Não conseguimos ordenar as duas com segurança — o que não é o mesmo que provar equivalência. Os híbridos superam os clássicos nas três famílias, mas o efeito isolado da SVM só fica próximo de isolado no Watershed. O SSDLite fica abaixo dos híbridos. Se perguntarem sobre variação entre treinamentos: tela de reserva (G 3 9). Transição: “Vamos ver isso em vídeo.”</aside>
 </section>
 
 <section class="slide dark videos" data-title="Vídeos" data-part="Fim · O que obtivemos">
@@ -815,7 +896,7 @@
     </div>
     <div style="flex:1" class="in d3"><div class="bars" id="chart-small"></div><p class="small" style="margin-top:16px">Recuperação da classe 2, trilha pipeline</p></div>
   </div>
-  <aside class="notes">[≈60 s] Distinguir duas medidas: a recuperação da classe 2 (quantas ocorrências de pequenos ganharam par válido) e o F1 agrupado de indivíduos. Como os pequenos são raros, uma recuperação baixa pesa pouco no agregado — o problema fica invisível se olharmos só o F1. As redes, mesmo treinadas com uma única classe, localizam mais pequenos que os métodos por regras de área: YOLO 3.169, SSDLite 2.813; nenhum clássico ou híbrido passa de 1.400. Nenhum sistema localiza mais de um quinto. Mapa por participante na reserva (G 3 9). Transição: “Respondendo às três perguntas.”</aside>
+  <aside class="notes">[≈60 s] Distinguir duas medidas: a recuperação da classe 2 (quantas ocorrências de pequenos ganharam par válido) e o F1 agrupado de indivíduos. Como os pequenos são raros, uma recuperação baixa pesa pouco no agregado — o problema fica invisível se olharmos só o F1. As redes, mesmo treinadas com uma única classe, localizam mais pequenos que os métodos por regras de área: YOLO 3.169, SSDLite 2.813; nenhum clássico ou híbrido passa de 1.400. Nenhum sistema localiza mais de um quinto. Mapa por participante na reserva (G 4 0). Transição: “Respondendo às três perguntas.”</aside>
 </section>
 
 <section class="slide" data-title="Respostas" data-part="Fim · O que aprendemos">
@@ -898,7 +979,7 @@
     <p><b>Código</b><a href="https://github.com/LeandroJerse/visem-sperm-tracking">github.com/LeandroJerse/visem-sperm-tracking</a></p>
     <p><b>Apresentação</b><a href="https://leandrojerse.github.io/visem-sperm-tracking/">leandrojerse.github.io/visem-sperm-tracking</a></p>
   </div>
-  <aside class="notes">[≈30 s] Deixar esta tela durante as perguntas. Atalhos: G + número vai a uma tela — G 6 simulador de IoU, G 1 7 ajuste das caixas, G 2 1 divisão por participante, G 2 8 vídeos, G 3 8 sementes (reserva), G 3 9 mapa por participante (reserva), G 4 0 pequenos (reserva).</aside>
+  <aside class="notes">[≈30 s] Deixar esta tela durante as perguntas. Atalhos: G + número vai a uma tela — G 6 simulador de IoU, G 1 7 ajuste das caixas, G 2 1 divisão por participante, G 2 9 vídeos, G 3 9 sementes (reserva), G 4 0 mapa por participante (reserva), G 4 1 pequenos (reserva).</aside>
 </section>
 
 <section class="slide tone reserve" data-title="Reserva · Sementes" data-part="Reserva">
@@ -948,14 +1029,14 @@
 <div id="progress"></div>
 <nav id="nav" aria-label="Navegação dos slides">
   <button id="prev" aria-label="Slide anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
-  <span id="count">1 / 40</span>
+  <span id="count">1 / 41</span>
   <button id="next" aria-label="Próximo slide"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
   <button id="notes-btn" aria-label="Notas do apresentador"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v16H5z"/><path d="M8 9h8M8 13h8M8 17h5"/></svg></button>
   <button id="full-btn" aria-label="Tela cheia"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
 </nav>
 <div id="notes" role="region" aria-label="Notas do apresentador"><p class="notes-title" id="notes-title"></p><div id="notes-text"></div></div>
 
-<script src="data/dados.js?v=26"></script>
-<script src="deck.js?v=26"></script>
+<script src="data/dados.js?v=27"></script>
+<script src="deck.js?v=27"></script>
 </body>
 </html>
