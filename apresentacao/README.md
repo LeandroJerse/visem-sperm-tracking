@@ -10,7 +10,7 @@ workflow `.github/workflows/apresentacao-pages.yml`.
 | → · espaço · PageDown | próximo slide |
 | ← · PageUp | slide anterior |
 | Home · End | primeiro · último |
-| G + número | ir ao slide (ex.: G 2 6 para os vídeos) |
+| G + número | ir ao slide (ex.: G 2 8 para os vídeos) |
 | N | notas do apresentador |
 | F | tela cheia |
 

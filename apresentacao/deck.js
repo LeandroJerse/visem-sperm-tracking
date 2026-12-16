@@ -115,7 +115,7 @@
   let tx = null;
   stage.addEventListener('touchstart', (e) => { tx = e.touches[0].clientX; }, { passive: true });
   stage.addEventListener('touchend', (e) => {
-    if (tx == null || e.target.closest('#iou-board')) return;
+    if (tx == null || e.target.closest('#iou-board, .no-swipe, input')) return;
     const dx = e.changedTouches[0].clientX - tx;
     if (Math.abs(dx) > 60) advance(dx < 0 ? 1 : -1);
     tx = null;
@@ -181,9 +181,50 @@
       selecao: { limiar_classico: 0.257, blobs_classico: 0.669, watershed_classico: 0.338, limiar_hibrido: 0.630, blobs_hibrido: 0.539, watershed_hibrido: 0.343, yolo11s: 0.639, faster_rcnn: 0.591, ssdlite_mobilenet: 0.185 },
       final: { limiar_classico: 0.020, blobs_classico: 0.497, watershed_classico: 0.577, limiar_hibrido: 0.453, blobs_hibrido: 0.782, watershed_hibrido: 0.608, yolo11s: 0.812, faster_rcnn: 0.850, ssdlite_mobilenet: 0.205 },
     };
-    const draw = (p) => bars(document.getElementById('chart-panels'), keys.map((k) => ({ key: k, label: S[k].nome, value: CICLOS[p][k], color: COLOR[S[k].familia] })));
-    draw('selecao');
-    segment(bySlide('Ordem instável').querySelector('.seg'), (b) => draw(b.dataset.panel));
+    const META = { selecao: 'Participantes 13, 29, 52 e 54 · 5.850 quadros', final: 'Participantes 14, 24, 38 e 82 · 5.910 quadros' };
+    const HL = { blobs_classico: 1, faster_rcnn: 1 };
+    const rk = document.getElementById('rk');
+    const ROW = 100 / keys.length;
+    const rows = {};
+    keys.forEach((k) => {
+      const r = document.createElement('div');
+      r.className = 'rk-row' + (HL[k] ? ' hl' : '');
+      r.innerHTML = `<span class="rk-pos"></span><span class="rk-name">${S[k].familia === 'classico' ? (k === 'limiar_classico' ? 'Limiarização clássica' : S[k].nome + ' clássico') : S[k].nome}</span><span class="rk-track"><span class="rk-fill" style="background:${COLOR[S[k].familia]}"></span></span><span class="rk-val"></span><span class="rk-move"></span>`;
+      r.style.height = `${ROW}%`;
+      rk.appendChild(r); rows[k] = { el: r, v: 0 };
+    });
+    const rankOf = (p) => { const o = [...keys].sort((a, b) => CICLOS[p][b] - CICLOS[p][a]); return Object.fromEntries(o.map((k, i) => [k, i + 1])); };
+    const R = { selecao: rankOf('selecao'), final: rankOf('final') };
+    const tween = (o, to, el) => {
+      const from = o.v, t0 = performance.now(), D = 850;
+      cancelAnimationFrame(o.raf);
+      const step = (t) => { const x = Math.min(1, (t - t0) / D), e = 1 - Math.pow(1 - x, 3); o.v = from + (to - from) * e; el.textContent = fmt(o.v); if (x < 1) o.raf = requestAnimationFrame(step); };
+      o.raf = requestAnimationFrame(step);
+    };
+    const draw = (p, instant) => {
+      const other = p === 'final' ? 'selecao' : 'final';
+      document.getElementById('rk-who').textContent = META[p];
+      rk.classList.toggle('instant', !!instant);
+      keys.forEach((k) => {
+        const o = rows[k], r = R[p][k], v = CICLOS[p][k];
+        o.el.style.top = `${(r - 1) * ROW}%`;
+        o.el.querySelector('.rk-pos').textContent = `${r}º`;
+        o.el.querySelector('.rk-fill').style.width = `${v * 100}%`;
+        const val = o.el.querySelector('.rk-val');
+        if (instant) { o.v = v; val.textContent = fmt(v); } else tween(o, v, val);
+        const mv = o.el.querySelector('.rk-move');
+        if (HL[k] && p === 'final') {
+          const d = R.selecao[k] - r;
+          mv.innerHTML = `${d > 0 ? '▲' : '▼'} ${R.selecao[k]}º → ${r}º <small>(${fmt(CICLOS.selecao[k])} → ${fmt(v)})</small>`;
+          mv.className = 'rk-move on ' + (d > 0 ? 'up' : 'down');
+        } else mv.className = 'rk-move';
+      });
+      void other;
+    };
+    draw('selecao', true);
+    segment(document.getElementById('rk-seg'), (b) => draw(b.dataset.panel));
+    onEnter['Ordem instável'] = () => { document.querySelectorAll('#rk-seg button').forEach((x) => x.setAttribute('aria-pressed', String(x.dataset.panel === 'selecao'))); draw('selecao', true); };
+    window.addEventListener('beforeprint', () => draw('final', true));
   });
 
   /* ---------- box calibration demo: same centre, size pulled toward ~20 px ---------- */
@@ -453,6 +494,127 @@
     const reset = () => { pick('peq-seg', 'k', 'cand'); tab('cand'); pick('peq-sens', 'v', '0'); sens(false); pick('peq-scale', 's', '1'); scale(1); };
     reset();
     onEnter['Pequenos ciclo'] = reset;
+  });
+
+  /* ---------- fair comparison: classic/hybrid terms and the SVM threshold demo ---------- */
+  safe('limiar-svm', () => {
+    const ch = document.getElementById('ch');
+    const tab = (k) => ch.querySelectorAll('.ch-pane').forEach((p) => p.classList.toggle('on', p.dataset.k === k));
+    segment(document.getElementById('ch-seg'), (b) => tab(b.dataset.k));
+    const TERMS = {
+      lin: '<b>Linear:</b> a SVM separa aceitos e rejeitados com uma fronteira reta.',
+      rbf: '<b>RBF:</b> permite fronteiras curvas, não lineares.',
+      a20: '<b>20 atributos:</b> geometria, intensidade, contraste e gradientes do recorte.',
+      a308: '<b>308 atributos:</b> os 20 compactos + 288 do HOG, que descreve a orientação dos gradientes — bordas e forma.',
+      c: '<b>C:</b> quanto a SVM é penalizada por errar no treino. Pequeno: fronteira mais simples; grande: mais ajustada ao treino.',
+    };
+    const say = document.getElementById('term-say');
+    const base = say.innerHTML;
+    ch.querySelectorAll('.term').forEach((t) => t.addEventListener('click', () => {
+      const on = t.classList.contains('on');
+      ch.querySelectorAll('.term').forEach((x) => x.classList.remove('on'));
+      if (!on) { ch.querySelectorAll(`.term[data-t="${t.dataset.t}"]`).forEach((x) => x.classList.add('on')); say.innerHTML = TERMS[t.dataset.t]; } else say.innerHTML = base;
+    }));
+    // illustrative candidates: label, truth, score
+    const C = [['A', 1, 1.8, 'espermatozoide'], ['B', 1, 1.2, 'espermatozoide'], ['C', 1, 0.7, 'espermatozoide'], ['D', 0, 0.3, 'detrito'], ['E', 1, -0.2, 'espermatozoide'], ['F', 0, -0.8, 'ruído']];
+    const svg = document.getElementById('lim-line');
+    const X0 = -1.2, X1 = 2.0, L = 60, R = 1540;
+    const x = (v) => L + ((v - X0) / (X1 - X0)) * (R - L);
+    const GRID = [-1, -0.75, -0.5, -0.25, 0, 0.25, 0.5, 0.75, 1, 1.5];
+    let h = `<line x1="${L}" x2="${R}" y1="150" y2="150" stroke="#14181b" stroke-width="3"/>`;
+    for (let v = -1; v <= 2.001; v += 0.5) h += `<line x1="${x(v)}" x2="${x(v)}" y1="150" y2="162" stroke="#14181b" stroke-width="2"/><text x="${x(v)}" y="190" text-anchor="middle" font-size="24" fill="#4a5257">${fmt(v, 1)}</text>`;
+    GRID.forEach((v) => { h += `<circle cx="${x(v)}" cy="150" r="5" fill="#4a5257"/>`; });
+    h += `<rect id="lim-acc" x="0" y="20" height="125" fill="rgba(47,158,68,0.10)"/>`;
+    C.forEach(([n, t, v, what]) => { h += `<g class="lim-c" data-n="${n}" transform="translate(${x(v)},72)"><circle r="34" class="${t ? 'pos' : 'neg'}"/><text y="10" text-anchor="middle" font-size="30" font-weight="700">${n}</text><text class="st" y="-46" text-anchor="middle" font-size="22" font-weight="700"></text><text y="60" text-anchor="middle" font-size="19" fill="#4a5257">${what}</text></g>`; });
+    h += `<g id="lim-th"><line y1="10" y2="170" stroke="#14181b" stroke-width="4" stroke-dasharray="10 6"/><text y="232" text-anchor="middle" font-size="24" font-weight="700">limiar</text></g>`;
+    svg.innerHTML = h;
+    const range = document.getElementById('lim-range');
+    const show = (th) => {
+      th = Math.round(th * 100) / 100;
+      document.getElementById('lim-val').textContent = fmt(th, 2);
+      document.getElementById('lim-th').setAttribute('transform', `translate(${x(th)},0)`);
+      const acc = document.getElementById('lim-acc'); acc.setAttribute('x', x(th)); acc.setAttribute('width', R - x(th));
+      let tp = 0, fp = 0, fn = 0;
+      C.forEach(([n, t, v]) => {
+        const a = v >= th, g = svg.querySelector(`.lim-c[data-n="${n}"]`);
+        const kind = a ? (t ? 'tp' : 'fp') : (t ? 'fn' : 'tn');
+        if (kind === 'tp') tp++; else if (kind === 'fp') fp++; else if (kind === 'fn') fn++;
+        g.setAttribute('class', `lim-c ${kind}`);
+        g.querySelector('.st').textContent = { tp: '✓ TP', fp: '✗ FP', fn: '○ FN', tn: '— rejeitado' }[kind];
+      });
+      const pr = tp + fp ? tp / (tp + fp) : null, rc = tp + fn ? tp / (tp + fn) : null, f1 = 2 * tp + fp + fn ? (2 * tp) / (2 * tp + fp + fn) : null;
+      document.getElementById('lim-m').innerHTML = `<span>TP <b>${tp}</b></span><span>FP <b>${fp}</b></span><span>FN <b>${fn}</b></span><span>Precisão <b>${pr == null ? '—' : fmt(pr)}</b></span><span>Revocação <b>${rc == null ? '—' : fmt(rc)}</b></span><span class="f1">F1 <b>${f1 == null ? '—' : fmt(f1)}</b></span>`;
+      document.querySelectorAll('#lim-pre button').forEach((b) => b.setAttribute('aria-pressed', String(parseFloat(b.dataset.v) === th)));
+    };
+    range.addEventListener('input', () => show(parseFloat(range.value)));
+    segment(document.getElementById('lim-pre'), (b) => { range.value = b.dataset.v; show(parseFloat(b.dataset.v)); });
+    const reset = () => { document.querySelectorAll('#ch-seg button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.k === 'cfg'))); tab('cfg'); range.value = 0; show(0); ch.querySelectorAll('.term').forEach((t) => t.classList.remove('on')); say.innerHTML = base; };
+    reset();
+    onEnter['Clássicos e híbridos'] = reset;
+  });
+
+  /* ---------- fair comparison: networks, augmentation and successive halving (real fold-0 records) ---------- */
+  safe('halving', () => {
+    const img = document.getElementById('aug-img');
+    const AUG = {
+      o: ['none', 'Quadro sem alteração.'],
+      a0: ['scale(1.2) translate(-8%, 6%) scaleX(-1)', 'A0 (um sorteio fixo): espelhado, brilho +10%, escala +20%, deslocado ~10%.'],
+      a1: ['scale(1.5) translate(12%, -14%) scale(-1, -1)', 'A1 (um sorteio fixo): espelhado, brilho +20%, escala +50%, deslocado ~20%.'],
+    };
+    const BR = { o: 1, a0: 1.1, a1: 1.2 };
+    segment(document.getElementById('aug-seg'), (b) => { const a = b.dataset.a; img.style.transform = AUG[a][0]; img.style.filter = `brightness(${BR[a]})`; document.getElementById('aug-say').textContent = AUG[a][1]; });
+    // resultados/comparacao_justa/round0/treino/<net>/fold0/selecao.json — rung F1 (best up to epoch 25), epochs trained
+    const NETS = {
+      yolo: { rung: [0.864, 0.873, 0.871, 0.869, 0.859, 0.858, 0.863, 0.857], ep: [25, 25, 30, 25, 25, 25, 25, 25], surv: ['c01', 'c02'], pick: ['c01', 3, '0,40', 0.873] },
+      frcnn: { rung: [0.847, 0.859, 0.829, 0.849, 0.833, 0.862, 0.852, 0.873], ep: [25, 25, 25, 25, 25, 43, 25, 38], surv: ['c07', 'c05'], pick: ['c07', 18, '0,70', 0.873] },
+      ssd: { rung: [0.425, 0.465, 0.557, 0.533, 0.427, 0.478, 0.524, 0.521], ep: [25, 25, 98, 55, 25, 25, 25, 25], surv: ['c02', 'c03'], pick: ['c02', 78, '0,25', 0.607] },
+    };
+    const ID = ['c00', 'c01', 'c02', 'c03', 'c04', 'c05', 'c06', 'c07'];
+    const LAB = ['× 0,1 · A0', '× 0,3 · A0', '× 1 · A0', '× 3 · A0', '× 0,1 · A1', '× 0,3 · A1', '× 1 · A1', '× 3 · A1'];
+    const sh = document.getElementById('sh');
+    sh.innerHTML = `<div class="sh-axis"><span style="left:0">0</span><span style="left:25%">25</span><span style="left:100%">100 épocas</span></div>` + ID.map((c, i) => `<div class="sh-row" data-c="${c}"><span class="sh-id">${c}<small>${LAB[i]}</small></span><span class="sh-track"><i class="sh-rung"></i><span class="sh-bar"></span></span><span class="sh-f"></span></div>`).join('');
+    const SAY = [
+      'Oito configurações, prontas para treinar.',
+      '<b>1.</b> As oito treinam <b>25 épocas</b> nos 13 participantes. Época = uma passagem pelo treino.',
+      '<b>2.</b> Avaliação nos <b>3 participantes de validação</b>: melhor F1 até a época 25.',
+      '<b>3.</b> Seguem só as <b>2 melhores</b>; as outras seis param.',
+      '<b>4.</b> As duas <b>continuam o mesmo treino</b> até 100 épocas, ou param após 20 épocas sem melhora.',
+      '',
+    ];
+    let net = 'frcnn', st = 0;
+    const draw = () => {
+      const N = NETS[net];
+      sh.dataset.st = st;
+      ID.forEach((c, i) => {
+        const row = sh.querySelector(`[data-c="${c}"]`), sv = N.surv.includes(c);
+        const ep = st === 0 ? 0 : st < 4 ? 25 : (sv ? N.ep[i] : 25);
+        row.querySelector('.sh-bar').style.width = `${ep}%`;
+        row.querySelector('.sh-bar').textContent = st >= 4 && sv ? `${N.ep[i]}` : '';
+        row.querySelector('.sh-f').textContent = st >= 2 ? fmt(N.rung[i]) : '';
+        row.classList.toggle('surv', st >= 3 && sv);
+        row.classList.toggle('out', st >= 3 && !sv);
+        row.classList.toggle('pick', st >= 5 && c === N.pick[0]);
+      });
+      const p = N.pick;
+      document.getElementById('sh-say').innerHTML = st < 5 ? SAY[st] : `<b>5.</b> Escolhidos na validação: <b>${p[0]}</b> · pesos da <b>época ${p[1]}</b> · confiança <b>${p[2]}</b> → F1 de validação ${fmt(p[3])}. <em>1 rede + época + limiar.</em>`;
+      document.querySelectorAll('#sh-fl span').forEach((x) => x.classList.toggle('on', +x.dataset.s === st));
+      document.getElementById('sh-prev').disabled = st === 0;
+      document.getElementById('sh-next').disabled = st === 5;
+    };
+    document.getElementById('sh-next').addEventListener('click', () => { st = Math.min(5, st + 1); draw(); });
+    document.getElementById('sh-prev').addEventListener('click', () => { st = Math.max(0, st - 1); draw(); });
+    document.getElementById('sh-reset').addEventListener('click', () => { st = 0; draw(); });
+    segment(document.getElementById('sh-arch'), (b) => { net = b.dataset.n; draw(); });
+    const reset = () => {
+      net = 'frcnn'; st = 0;
+      document.querySelectorAll('#sh-arch button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.n === net)));
+      document.querySelectorAll('#aug-seg button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.a === 'o')));
+      img.style.transform = 'none'; img.style.filter = 'none'; document.getElementById('aug-say').textContent = AUG.o[1];
+      draw();
+    };
+    reset();
+    onEnter['Redes candidatas'] = reset;
+    window.addEventListener('beforeprint', () => { st = 5; draw(); });
   });
 
   /* ---------- classic parameters: tabs and three didactic demos ---------- */

@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://api.fontshare.com">
 <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
 <link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600,700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=25">
+<link rel="stylesheet" href="style.css?v=26">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='3' y='3' width='18' height='18' fill='none' stroke='%232f9e44' stroke-width='4'/%3E%3Crect x='12' y='12' width='17' height='17' fill='%23f08c00'/%3E%3C/svg%3E">
 </head>
 <body>
@@ -402,27 +402,23 @@
 </section>
 
 <section class="slide tone" data-title="Pequenos resultado" data-stage="4" data-part="Meio · Ciclos históricos">
-  <div class="head"><h2 class="in">Conseguimos recuperar os pequenos?</h2><p class="lead in d1"><i class="pn sel"></i>Painel de seleção · 4 participantes · 5.850 quadros · 5.973 pequenos anotados · clássicos e híbridos, antes das redes.</p></div>
-  <div class="row grow in d2" style="gap:80px; align-items:stretch">
-    <div class="col" style="flex:1.15; gap:16px">
-      <p class="peq-case">Watershed clássico · referência → candidata</p>
-      <div class="pair">
-        <div class="vb"><p>Pequenos localizados</p><div class="vb-bars"><div><b style="bottom:calc(calc(133/344*100%) * 0.85 + 6px)">133</b><i style="height:calc(calc(133/344*100%) * 0.85)"></i><span>referência</span></div><div class="up"><b style="bottom:calc(100% * 0.85 + 6px)">344</b><i style="height:calc(100% * 0.85)"></i><span>candidata</span></div></div></div>
-        <div class="vb"><p>F1 de indivíduos (0 + 2)</p><div class="vb-bars"><div><b style="bottom:calc(calc(0.338/0.4*100%) * 0.85 + 6px)">0,338</b><i style="height:calc(calc(0.338/0.4*100%) * 0.85)"></i><span>referência</span></div><div class="down"><b style="bottom:calc(calc(0.155/0.4*100%) * 0.85 + 6px)">0,155</b><i style="height:calc(calc(0.155/0.4*100%) * 0.85)"></i><span>candidata</span></div></div></div>
-      </div>
-      <p class="small">Mais pequenos, porém muito mais falsos positivos: o detector como um todo piorou. Não foi promovida.</p>
-    </div>
-    <div class="col" style="flex:1; gap:22px">
-      <p class="peq-promo"><b>Única promovida pela regra:</b> Watershed híbrido, F1 0,341 → 0,343, com pequenos 44 → 42.</p>
-      <ul class="why peq-concl">
-        <li>Nenhuma estratégia produziu recuperação ampla e consistente.</li>
-        <li>Mais sensibilidade trouxe risco de mais falsos positivos.</li>
-        <li>Mantivemos a localização de indivíduos (0 + 2) como objetivo principal e acompanhamos separadamente a recuperação dos pequenos.</li>
-      </ul>
-      <p class="small">Tabela dos seis sistemas: reserva, G 3 8.</p>
-    </div>
+  <div class="head"><h2 class="in">Mais pequenos, mas a que custo?</h2>
+    <p class="lead in d1" style="max-width:none"><i class="pn sel"></i>Painel de seleção · 4 participantes · 5.850 quadros · 5.973 ocorrências de pequenos</p>
   </div>
-  <aside class="notes">[≈55 s] Contexto: painel de seleção histórico, participantes 13, 29, 52 e 54, 5.850 quadros e 5.973 ocorrências pequenas anotadas; só clássicos e híbridos, pois as redes ainda não existiam. Em cada sistema comparamos a referência (o detector já congelado no ciclo temporal) com uma candidata do ciclo; a candidata só seria promovida se superasse estritamente os dois controles. Fala: “Algumas estratégias recuperaram mais pequenos, mas quase sempre com mais falsos positivos. O exemplo mais evidente é o Watershed clássico: de 133 para 344 ocorrências pequenas localizadas, mas o F1 global caiu de 0,338 para 0,155.” “A única candidata promovida foi a do Watershed híbrido, com ganho de dois décimos de ponto — dentro do ruído — e com dois pequenos a menos.” “Portanto, nenhuma estratégia trouxe recuperação ampla e consistente. Mantivemos a localização agrupada das classes 0 e 2 como objetivo principal — ela já tinha sido definida no ciclo temporal, em outubro — e a recuperação dos pequenos como diagnóstico separado.” Cuidado: não dizer que mudamos a métrica depois de ver o resultado. Tabela completa: G 3 8. Transição: “Diante dessas limitações, passamos a investigar uma abordagem capaz de aprender diretamente as características visuais e a localização dos objetos. Foi nesse momento que introduzimos o YOLO11s.”</aside>
+  <div class="col grow in d2" style="gap:26px;justify-content:center">
+    <p class="peq-h">Watershed clássico</p>
+    <table style="font-size:30px;font-variant-numeric:tabular-nums" aria-label="Watershed clássico antes e depois dos ajustes para pequenos">
+      <thead><tr><th>Indicador</th><th>Antes dos ajustes</th><th>Após os ajustes</th><th>Variação</th></tr></thead>
+      <tbody>
+        <tr><td>Pequenos localizados</td><td>133 (2,23%)</td><td><b>344 (5,76%)</b></td><td>+211</td></tr>
+        <tr><td>Falsos positivos de indivíduos</td><td>64.529</td><td><b>370.015</b></td><td style="color:#a3291c">+305.486</td></tr>
+        <tr><td>F1 de indivíduos (0 + 2)</td><td>0,338</td><td><b>0,155</b></td><td style="color:#a3291c">−0,183</td></tr>
+      </tbody>
+    </table>
+    <p class="peq-k" style="font-size:31px"><b>Rejeitamos o ajuste.</b> Os falsos positivos aumentaram quase seis vezes e o F1 caiu mais da metade.</p>
+    <p class="peq-promo"><b>Resultado dos seis sistemas</b> · Só o Watershed com SVM passou pelo critério de seleção. Seu F1 subiu de 0,341 para 0,343, mas ele localizou dois pequenos a menos (44 → 42).</p>
+  </div>
+  <aside class="notes">[≈55 s] Contexto: painel de seleção histórico, participantes 13, 29, 52 e 54, 5.850 quadros e 5.973 ocorrências pequenas anotadas; só clássicos e híbridos, pois as redes ainda não existiam. Em cada sistema comparamos a referência (o detector já congelado no ciclo temporal) com uma candidata do ciclo; a candidata só seria promovida se superasse estritamente os dois controles. Fala: “Algumas estratégias recuperaram mais pequenos, mas quase sempre com mais falsos positivos. O exemplo mais evidente é o Watershed clássico: de 133 para 344 ocorrências pequenas localizadas. Os falsos positivos passaram de 64.529 para 370.015 e o F1 global caiu de 0,338 para 0,155.” “A única candidata promovida foi a do Watershed híbrido, com ganho de dois décimos de ponto — dentro do ruído — e com dois pequenos a menos.” “Portanto, nenhuma estratégia trouxe recuperação ampla e consistente. Mantivemos a localização agrupada das classes 0 e 2 como objetivo principal — ela já tinha sido definida no ciclo temporal, em outubro — e a recuperação dos pequenos como diagnóstico separado.” Cuidado: não dizer que mudamos a métrica depois de ver o resultado. Tabela completa: G 4 0. Transição: “Diante dessas limitações, passamos a investigar uma abordagem capaz de aprender diretamente as características visuais e a localização dos objetos. Foi nesse momento que introduzimos o YOLO11s.”</aside>
 </section>
 
 <section class="slide" data-title="YOLO11s" data-stage="5" data-part="Meio · Ciclos históricos">
@@ -483,19 +479,31 @@
 
 <section class="slide" data-title="Ordem instável" data-stage="8" data-part="Meio · Ciclos históricos">
   <div class="head">
-    <h2 class="in">Com quatro vídeos, a ordem se invertia</h2>
-    <p class="lead in d1">Os nove sistemas nos dois painéis históricos, de 4 participantes cada, sem ajuste de caixas.</p>
+    <h2 class="in">O melhor detector dependia dos participantes avaliados</h2>
+    <p class="lead in d1">Ciclos históricos, antes da comparação justa: os nove detectores em dois grupos distintos de quatro participantes, sem calibração das caixas.</p>
   </div>
-  <div class="controls in d2" style="margin-bottom:24px">
-    <div class="seg" role="group" aria-label="Painel">
-      <button aria-pressed="true" data-panel="selecao"><i class="pn sel"></i>Painel de seleção</button>
-      <button aria-pressed="false" data-panel="final"><i class="pn fin"></i>Painel final</button>
+  <div class="rk-top in d2">
+    <div class="seg rk-seg" role="group" aria-label="Painel" id="rk-seg">
+      <button aria-pressed="true" data-panel="selecao">Painel de seleção</button>
+      <button aria-pressed="false" data-panel="final">Painel final</button>
     </div>
+    <p class="rk-who" id="rk-who">Participantes 13, 29, 52 e 54 · 5.850 quadros</p>
     <span class="tag-exp">exploratório</span>
   </div>
-  <div class="bars bars-tight in d3" id="chart-panels"></div>
-  <ul class="why in d4"><li>Só <b>4 participantes</b> por painel</li><li>A ordem <b>dependia dos vídeos</b> avaliados</li><li>Famílias com <b>orçamentos de ajuste diferentes</b></li></ul>
-  <aside class="notes">[≈60 s] Clicar nos dois painéis e ver as barras trocarem de lugar. Blobs clássico: primeiro na seleção, sexto no final. Faster R-CNN: quarta na seleção, primeira no final. Reforçar os três limites da faixa inferior: cada painel tinha só quatro participantes; a ordem mudava conforme os vídeos avaliados; e as famílias receberam oportunidades de ajuste diferentes — os clássicos, cinco rodadas e 355 configurações; as redes, poucos treinamentos cada. Conclusão: com quatro vídeos e orçamentos desiguais, não dá para ordenar. Fala de transição: “Durante o desenvolvimento, percebemos que a classificação dos algoritmos mudava muito conforme os participantes avaliados. Como comparar os nove sistemas de maneira mais consistente, usando todos os participantes disponíveis?”</aside>
+  <div class="rk-meta in d2">
+    <span class="rk-metric">F1 de localização de indivíduos (classes 0 + 2) · IoU ≥ 0,50</span>
+    <span class="rk-legend"><i style="background:var(--classico)"></i>Clássico <i style="background:var(--hibrido)"></i>Híbrido <i style="background:var(--profundo)"></i>Rede profunda</span>
+  </div>
+  <div class="rk grow in d3" id="rk" aria-live="polite"></div>
+  <div class="rk-foot in d4">
+    <ul class="rk-why">
+      <li><b>Poucos participantes</b>apenas quatro em cada painel</li>
+      <li><b>Classificação instável</b>o melhor detector mudou entre os painéis</li>
+      <li><b>Ajustes desiguais</b>cada família teve uma quantidade diferente de experimentações</li>
+    </ul>
+    <p class="rk-q">Como comparar os nove sistemas sob as mesmas condições?</p>
+  </div>
+  <aside class="notes">[≈60 s] Começa no painel de seleção. Fala: “Após desenvolvermos os nove sistemas, reunimos os resultados dos ciclos históricos para ver como se comportavam diante de participantes diferentes. No painel de seleção, o melhor foi o Blobs clássico, com F1 de 0,669, acima inclusive das redes profundas.” [CLICAR EM PAINEL FINAL — as barras se reordenam] “Mas, avaliando os mesmos sistemas em outros quatro participantes, a classificação mudou muito: o Blobs caiu da primeira para a sexta posição, e a Faster R-CNN subiu da quarta para a primeira, de 0,591 para 0,850.” “Vimos duas limitações: o resultado era sensível à escolha dos participantes, e cada família tinha recebido uma quantidade diferente de experimentações — os clássicos, cinco rodadas e 355 configurações; as redes, poucos treinamentos. Isso motivou um protocolo mais padronizado: validação cruzada por participante e um orçamento comum de configurações.” Pode voltar ao painel de seleção para mostrar o movimento inverso. Cuidados, se perguntarem: (1) resultados exploratórios; (2) os participantes dos dois painéis são diferentes (13, 29, 52, 54 × 14, 24, 38, 82), então a mudança de F1 não é evolução de treinamento; (3) dois painéis de quatro vídeos não permitem concluir superioridade geral de nenhuma arquitetura; (4) os vídeos já tinham sido vistos em experimentos anteriores ao reinício da pesquisa; (5) o YOLO11s aparece com 0,812, sem a calibração de caixas do sexto ciclo. Valores: monografia/tabelas/nove_sistemas_selection.tex e nove_sistemas_final.tex (F1 micro). Transição: “Como comparar os nove sistemas sob as mesmas condições? É o que mostra o próximo slide.”</aside>
 </section>
 
 <section class="slide" data-title="Evolução do protocolo" data-stage="8" data-part="Meio · Comparação justa">
@@ -546,45 +554,153 @@
   <aside class="notes">[≈90 s] Clicar dobra por dobra. A faixa de cima mostra a dobra atual agrupada; a matriz embaixo mostra o rodízio: cada participante aparece em laranja exatamente uma vez. Em cada dobra há uma única divisão interna 13/3, fixa — não há rodízio interno. O sorteio das dobras usou semente 42. Treino supervisionado: quadros a cada dez dos 13 participantes, de 1.904 a 1.924 por dobra; validação: os três participantes amostrados da mesma forma; teste: todos os quadros anotados dos quatro. Ressalva honesta: os 20 vídeos já tinham sido vistos nos ciclos de desenvolvimento, então isso limita a generalização. Transição: “Dentro de cada dobra, como cada família escolhe seu melhor detector?”</aside>
 </section>
 
-<section class="slide" data-title="Oito candidatas" data-stage="8" data-part="Meio · Comparação justa">
+<section class="slide" data-title="Oito candidatas" data-stage="8" data-part="Meio · Comparação justa" data-steps="3">
   <div class="head">
-    <h2 class="in">Oito candidatas por sistema e por dobra</h2>
-    <p class="lead in d1">Cada família gera suas oito de um jeito; a escolha é sempre nos mesmos 3 de validação.</p>
+    <h2 class="in">Como comparamos métodos tão diferentes?</h2>
+    <p class="lead in d1">Cada sistema recebeu oito configurações candidatas por dobra, avaliadas nos mesmos três participantes de validação.</p>
   </div>
-  <div class="fam3 grow">
-    <div class="famcol classico in d2">
-      <h3><span class="swatch" style="background:var(--classico)"></span>Clássicos</h3>
-      <ol>
-        <li><b>5</b> finalistas dos ciclos + <b>3</b> sorteadas (semente 42)</li>
-        <li>Sem pesos a ajustar</li>
-        <li>As 8 são avaliadas direto na validação</li>
-      </ol>
-      <div class="pick">→ 1 configuração</div>
-    </div>
-    <div class="famcol hibrido in d3">
-      <h3><span class="swatch" style="background:var(--hibrido)"></span>Híbridos</h3>
-      <p class="fc-sub">Gerador de propostas fixo da família; variam as SVMs treinadas nos 13</p>
-      <div class="svm8">
-        <div><span>Linear · 20 atributos</span><b>C 0,1 · 1 · 10</b><em>3</em></div>
-        <div><span>Linear · 20 + HOG = 308</span><b>C 0,1 · 1 · 10</b><em>3</em></div>
-        <div><span>RBF · 20 atributos</span><b>C 1 · 10</b><em>2</em></div>
+  <div class="cvg in d2">
+    <div class="lanes">
+      <div class="lane classico">
+        <p class="ln-h"><span class="swatch" style="background:var(--classico)"></span>Clássicos <small>regras, sem pesos</small></p>
+        <p class="fl"><span>5 finalistas + 3 sorteadas</span><i>→</i><span class="k">8 configurações</span></p>
       </div>
-      <p class="fc-then">Depois, sem retreinar: 10 limiares de margem (−1,0 a 1,5) avaliados na validação</p>
-      <div class="pick">→ 1 SVM + limiar</div>
-    </div>
-    <div class="famcol profundo in d4">
-      <h3><span class="swatch" style="background:var(--profundo)"></span>Redes</h3>
-      <div class="lr8" aria-label="4 fatores de taxa de aprendizado vezes 2 aumentos de dados">
-        <span></span><span class="h">A0</span><span class="h">A1</span>
-        <span class="r">× 0,1</span><i></i><i></i><span class="r">× 0,3</span><i></i><i></i><span class="r">× 1</span><i></i><i></i><span class="r">× 3</span><i></i><i></i>
+      <div class="lane hibrido" data-show="1">
+        <p class="ln-h"><span class="swatch" style="background:var(--hibrido)"></span>Híbridos <small>SVM treinada nos 13</small></p>
+        <p class="fl"><span>gerador fixo</span><i>→</i><span class="k">8 SVMs</span><i>×</i><span>10 limiares</span><i>=</i><span>80 combinações</span></p>
       </div>
-      <p class="fc-sub"><b>4 × 2 = 8</b> · taxa de aprendizado × aumento de dados</p>
-      <p class="fc-then">Depois, como treinar: redução sucessiva — 8 treinam 25 épocas, as 2 melhores seguem até 100</p>
-      <div class="pick">→ 1 rede + época + limiar</div>
+      <div class="lane profundo" data-show="2">
+        <p class="ln-h"><span class="swatch" style="background:var(--profundo)"></span>Redes <small>treinadas nos 13</small></p>
+        <p class="fl"><span>4 taxas × 2 aumentos</span><i>→</i><span class="k">8 configurações</span><i>→</i><span>25 épocas</span><i>→</i><span>2 melhores</span><i>→</i><span>até 100</span></p>
+      </div>
+    </div>
+    <svg class="cv-lines" viewBox="0 0 100 300" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 50 C 60 50, 40 150, 100 150"/><path class="l2" data-show="1" d="M0 150 L 100 150"/><path class="l3" data-show="2" d="M0 250 C 60 250, 40 150, 100 150"/>
+    </svg>
+    <div class="cv-node" data-show="3">
+      <p class="cv-val"><span class="cv-cell val">3</span><b>mesmos participantes de validação</b> em cada dobra</p>
+      <p class="cv-arrow">↓ maior F1 de indivíduos</p>
+      <p class="cv-out">1 detector bruto por sistema</p>
+      <p class="cv-test"><span class="cv-cell teste">4</span> de teste reservados, fora da escolha</p>
     </div>
   </div>
-  <p class="small in d5" style="margin-top:22px">Três níveis distintos: <b>8 configurações</b> (este slide) → <b>limiar de decisão</b> escolhido depois, sem retreino → <b>9 opções de processamento adicional</b> (próximo slide).</p>
-  <aside class="notes">[≈2 min] Clássicos: cinco finalistas históricas e três configurações sorteadas com semente 42 entre as demais levadas à seleção; não há treino supervisionado. Híbridos: o gerador é fixo; as oito SVMs são três lineares com os 20 atributos (C = 0,1; 1; 10), três lineares com HOG adicional (mesmos C) e duas RBF (C = 1; 10). Os 20 atributos compactos descrevem geometria, intensidade e gradiente do recorte; o HOG acrescenta 288 dimensões de orientação de bordas, totalizando 308. O C controla a regularização: pequeno, fronteira mais simples; grande, ajusta-se mais ao treino. O núcleo RBF permite fronteiras curvas. Os dez limiares de margem, de −1,0 a 1,5, são avaliações dos modelos já treinados, não novos modelos — por isso não contam como configurações. Redes: fator da taxa de aprendizado 0,1; 0,3; 1; 3 × A0 ou A1. A0 e A1 têm espelhamentos, brilho, escala e translação, com intensidades diferentes (A1 mais forte). Mostrar a grade 4 × 2 = 8: a taxa de aprendizado controla o tamanho dos passos do treino; o aumento de dados gera variações das imagens (espelhamentos, brilho, escala, translação), e A1 é mais forte que A0. A redução sucessiva não define configurações: é só a forma de gastar o treino entre as oito. Só as redes usam redução sucessiva, porque treinar uma rede custa muito mais que uma SVM. A cada época, a rede é avaliada nos três de validação; os quatro de teste nunca escolhem sobreviventes. Transição: “Com o detector escolhido, falta decidir o processamento em volta dele.”</aside>
+  <div class="bf-calc bf-wide" data-show="3"><p><b>9</b> sistemas × <b>8</b> configurações × <b>5</b> dobras = <strong>360</strong> avaliações de candidatas</p><p class="bf-note">não são 360 treinamentos: os clássicos não treinam</p></div>
+  <p class="small bud-foot" data-show="3">O protocolo iguala o número de configurações e as condições de avaliação; não iguala o custo computacional de cada sistema.</p>
+  <aside class="notes">[≈40 s] Três cliques (→): híbridos, redes e, por fim, a convergência com o cálculo. Fala: “Para reduzir as diferenças de esforço experimental entre os métodos, estabelecemos um orçamento comum: oito configurações candidatas por sistema e por dobra. Como cada família funciona de um jeito, essas oito foram construídas de formas distintas. Nos clássicos, variamos os parâmetros das regras de detecção.” [→] “Nos híbridos, as configurações da SVM.” [→] “Nas redes, os parâmetros de treinamento.” [→] “Independentemente da abordagem, usamos os mesmos três participantes de validação e o mesmo critério, o F1 de indivíduos. Com nove sistemas e cinco dobras, são 360 avaliações de configurações candidatas — não 360 treinamentos, porque os clássicos não treinam. Os quatro de teste ficam de fora de toda essa escolha.” Cuidado: o protocolo iguala o número de configurações e as condições de avaliação; não iguala custo computacional nem o número de decisões internas de cada sistema. Transição: “Mas como essas oito foram construídas em cada família?”</aside>
+</section>
+
+<section class="slide" data-title="Clássicos e híbridos" data-stage="8" data-part="Meio · Comparação justa">
+  <div class="head">
+    <h2 class="in">Das regras de detecção à decisão da SVM</h2>
+    <div class="controls in d1" style="margin-top:14px">
+      <div class="seg seg-sm" role="group" aria-label="Parte" id="ch-seg">
+        <button aria-pressed="true" data-k="cfg">Configurações</button>
+        <button aria-pressed="false" data-k="lim">Como funciona o limiar?</button>
+      </div>
+    </div>
+  </div>
+  <div class="ch grow in d2 no-swipe" id="ch">
+    <div class="ch-pane on" data-k="cfg">
+      <div class="ch-cls">
+        <h3><span class="swatch" style="background:var(--classico)"></span>Clássicos</h3>
+        <div class="blk8"><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><span>+</span><i class="r">6</i><i class="r">7</i><i class="r">8</i></div>
+        <p class="blk-cap"><b>5</b> finalistas dos ciclos históricos + <b>3</b> sorteadas (semente 42) = <b>8</b></p>
+        <dl class="ch-par">
+          <dt>Limiarização</dt><dd>Otsu ou limiar manual · área mínima · morfologia</dd>
+          <dt>Blobs</dt><dd>detector e escala · área · distância mínima · limiar de resposta</dd>
+          <dt>Watershed</dt><dd>deslocamento do Otsu · fração de semente · área mínima</dd>
+        </dl>
+        <p class="fl"><span>5 + 3</span><i>→</i><span class="k">8 configurações</span><i>→</i><span>validação</span><i>→</i><span class="k">a melhor</span></p><p class="ch-note">sem treino de pesos</p>
+      </div>
+      <div class="ch-hyb">
+        <h3><span class="swatch" style="background:var(--hibrido)"></span>Híbridos</h3>
+        <p class="ch-pipe"><span>gerador clássico <b>fixo</b></span><i>→</i><span>candidatos</span><i>→</i><span>atributos</span><i>→</i><span><b>8 SVMs</b></span></p>
+        <table class="tbl ch-tbl"><thead><tr><th>Kernel</th><th>Atributos</th><th>C</th><th class="n">Total</th></tr></thead><tbody>
+          <tr><td><button class="term" data-t="lin">Linear</button></td><td><button class="term" data-t="a20">20</button></td><td><button class="term" data-t="c">0,1 · 1 · 10</button></td><td class="n">3</td></tr>
+          <tr><td><button class="term" data-t="lin">Linear</button></td><td><button class="term" data-t="a308">308</button></td><td>0,1 · 1 · 10</td><td class="n">3</td></tr>
+          <tr><td><button class="term" data-t="rbf">RBF</button></td><td>20</td><td>1 · 10</td><td class="n">2</td></tr>
+          <tr class="tot"><td colspan="3">configurações treinadas</td><td class="n"><b>8</b></td></tr>
+        </tbody></table>
+        <p class="term-say" id="term-say">Toque em um termo da tabela para ver o que ele significa.</p>
+        <p class="fl"><span class="k">8 SVMs</span><i>×</i><span>10 limiares</span><i>=</i><span>80 combinações</span><i>→</i><span class="k">melhor SVM + limiar</span></p><p class="ch-note">escolha na validação; limiares sem retreinar: só 8 treinos por sistema e dobra</p>
+      </div>
+    </div>
+    <div class="ch-pane" data-k="lim">
+      <div class="lim">
+        <div class="lim-top">
+          <p class="lim-q">Cada candidato recebe uma <b>pontuação de decisão</b> da SVM já treinada (margem, não probabilidade).</p>
+          <span class="tag-exp">demonstração didática — valores ilustrativos</span>
+        </div>
+        <svg class="lim-line" id="lim-line" viewBox="0 0 1600 250" aria-label="Linha de pontuações e limiar"></svg>
+        <div class="lim-ctl">
+          <span class="lim-end">mais permissivo</span>
+          <input type="range" id="lim-range" min="-1" max="1.5" step="0.05" value="0" aria-label="Limiar de decisão">
+          <span class="lim-end">mais rigoroso</span>
+          <strong class="lim-val">limiar <b id="lim-val">0,00</b></strong>
+          <div class="seg seg-sm" role="group" aria-label="Exemplos" id="lim-pre">
+            <button aria-pressed="false" data-v="-0.5">Permissivo −0,5</button>
+            <button aria-pressed="true" data-v="0">Intermediário 0</button>
+            <button aria-pressed="false" data-v="0.5">Rigoroso 0,5</button>
+          </div>
+        </div>
+        <div class="lim-out">
+          <p class="lim-m" id="lim-m"></p>
+          <p class="lim-f">Precisão = TP / (TP + FP) · Revocação = TP / (TP + FN) · F1 = 2TP / (2TP + FP + FN)</p>
+        </div>
+        <p class="lim-real">No experimento: <b>10 limiares</b> fixos (−1,0 · −0,75 · −0,5 · −0,25 · 0 · 0,25 · 0,5 · 0,75 · 1,0 · 1,5). Mudar o limiar muda quem é aceito, <b>sem alterar os pesos da SVM</b>.</p>
+      </div>
+    </div>
+  </div>
+  <aside class="notes">[≈80 s] Abre na aba “Configurações”. Fala: “Nos clássicos, pegamos as cinco finalistas dos ciclos históricos e acrescentamos três configurações sorteadas, de forma reproduzível, com semente 42, entre as que tinham ido aos vídeos de seleção. Como não há pesos aprendidos, as oito vão direto para a validação.” Parâmetros, se perguntarem: limiarização varia Otsu ou limiar manual 90, área mínima 1, 24 ou 48 e a morfologia; Blobs varia o detector (SimpleBlob, LoG), áreas, distância mínima 3, 6 ou 12 e limiar de resposta; Watershed varia o deslocamento do Otsu (−20 a 0), a fração de semente (0,35 a 0,9), a área mínima e a política de aglomerados. “Nos híbridos, o gerador de candidatos de cada família fica fixo, e treinamos oito SVMs: três lineares com 20 atributos, três lineares com 308 e duas RBF.” Termos clicáveis na tabela: linear = fronteira reta; RBF = fronteira curva; 20 atributos = geometria, intensidade, contraste e gradiente do recorte; 308 = esses 20 + 288 do HOG, orientações dos gradientes, ligadas a bordas e forma; C = quanto se penaliza errar no treino. [CLICAR EM “Como funciona o limiar?”] “Depois do treino, cada candidato recebe uma pontuação. Os valores aqui são didáticos.” [ARRASTAR PARA A ESQUERDA ou clicar em Permissivo] “Com limiar baixo, aceitamos mais — inclusive o detrito D, um falso positivo.” [CLICAR EM Rigoroso] “Subindo o limiar, eliminamos o indesejado, mas podemos perder um verdadeiro, o E.” “Por isso avaliamos dez limiares por SVM, buscando o equilíbrio entre precisão e revocação: 80 combinações, mas só oito treinamentos de SVM por sistema e por dobra. Fica uma SVM e um limiar, pelo F1 de validação.” Cuidado: a pontuação é a margem da SVM, não uma probabilidade. Transição: “E nas redes, que custam muito mais para treinar?”</aside>
+</section>
+
+<section class="slide" data-title="Redes candidatas" data-stage="8" data-part="Meio · Comparação justa">
+  <div class="head">
+    <h2 class="in">Como selecionamos o melhor treinamento?</h2>
+    <p class="lead in d1">O mesmo procedimento para YOLO11s, Faster R-CNN e SSDLite.</p>
+  </div>
+  <div class="nn grow in d2 no-swipe">
+    <div class="nn-left">
+      <div class="nn-grid" aria-label="4 fatores de taxa de aprendizado vezes 2 aumentos de dados">
+        <span class="h">taxa de aprendizado</span><span class="h">A0</span><span class="h">A1</span>
+        <span class="r">× 0,1</span><b data-c="c00">c00</b><b data-c="c04">c04</b>
+        <span class="r">× 0,3</span><b data-c="c01">c01</b><b data-c="c05">c05</b>
+        <span class="r">× 1</span><b data-c="c02">c02</b><b data-c="c06">c06</b>
+        <span class="r">× 3</span><b data-c="c03">c03</b><b data-c="c07">c07</b>
+      </div>
+      <p class="nn-eq"><b>4</b> fatores × <b>2</b> aumentos = <b>8</b> por arquitetura</p>
+      <p class="nn-def">Fatores multiplicam a taxa de referência de cada arquitetura: controlam o tamanho dos passos de ajuste dos pesos.</p>
+      <div class="aug">
+        <div class="seg seg-sm" role="group" aria-label="Aumento de dados" id="aug-seg">
+          <button aria-pressed="true" data-a="o">Original</button>
+          <button aria-pressed="false" data-a="a0">A0</button>
+          <button aria-pressed="false" data-a="a1">A1</button>
+        </div>
+        <div class="aug-frame"><img id="aug-img" src="assets/video/p29_original.jpg" alt="Quadro de microscopia usado para ilustrar o aumento de dados"></div>
+        <p class="aug-say" id="aug-say">Quadro sem alteração.</p>
+      </div>
+    </div>
+    <div class="nn-right">
+      <div class="sh-head">
+        <div class="seg seg-sm" role="group" aria-label="Arquitetura" id="sh-arch">
+          <button aria-pressed="false" data-n="yolo">YOLO11s</button>
+          <button aria-pressed="true" data-n="frcnn">Faster R-CNN</button>
+          <button aria-pressed="false" data-n="ssd">SSDLite</button>
+        </div>
+        <span class="sh-src">dados reais · dobra 0</span>
+      </div>
+      <p class="fl sh-fl" id="sh-fl"><span data-s="0">4 × 2 = 8</span><i>→</i><span data-s="1">25 épocas</span><i>→</i><span data-s="2">validação</span><i>→</i><span data-s="3">2 melhores</span><i>→</i><span data-s="4">até 100 épocas</span><i>→</i><span data-s="5">melhor modelo</span></p>
+      <div class="shv" id="sh"></div>
+      <div class="sh-ctl">
+        <button id="sh-prev" aria-label="Voltar etapa">◀</button>
+        <button id="sh-next" class="sh-go">Avançar ▶</button>
+        <button id="sh-reset" aria-label="Reiniciar">↺</button>
+        <p class="sh-say" id="sh-say"></p>
+      </div>
+    </div>
+  </div>
+  <p class="nn-next in d3">Com o detector selecionado, conseguimos melhorar suas detecções? <span>1 · 8 configurações → 2 · limiar sem retreino → 3 · 9 opções de processamento adicional</span></p>
+  <aside class="notes">[≈80 s] Fala: “Nas redes, combinamos quatro fatores da taxa de aprendizado com dois conjuntos de aumento de dados: oito configurações por arquitetura. Os fatores multiplicam a taxa de referência de cada arquitetura; não são taxas absolutas. A taxa controla o tamanho dos passos de ajuste dos pesos; o aumento de dados cria variações das imagens de treino.” [CLICAR A0 e A1] “A0 é mais leve: brilho ±10%, escala ±20%, translação de até 10%. A1 é mais forte: brilho ±20%, escala ±50%, translação de até 20%. Os dois espelham na horizontal e na vertical com probabilidade de 50%; sem mosaico. Aqui é um sorteio fixo, para ilustrar; no treino, cada imagem recebe um sorteio diferente.” [CLICAR EM “Avançar” — cada clique é uma etapa] “Usamos a redução sucessiva. As oito treinam 25 épocas nos 13 participantes; uma época é uma passagem pelo treino.” [Avançar] “Avaliamos nos três de validação: vale o melhor F1 até a época 25.” [Avançar] “Ficam as duas melhores.” [Avançar] “Elas continuam o mesmo treino, até no máximo 100 épocas — mas param antes se passarem 20 épocas sem melhorar.” [Avançar] “Escolhemos, na validação, a configuração, a época dos pesos e o limiar de confiança.” Os números são reais, da dobra 0 (resultados/comparacao_justa/round0/treino/&lt;rede&gt;/fold0/selecao.json); o seletor troca a arquitetura. Na Faster R-CNN as sobreviventes pararam nas épocas 43 e 38; no SSDLite, em 98 e 55; no YOLO11s, quase logo após a 25ª. Os quatro de teste nunca participaram. Transição: “Com o detector selecionado, conseguimos melhorar suas detecções? Atenção aos três níveis: as oito configurações, o limiar escolhido sem retreino e, no próximo slide, as nove opções de processamento adicional.”</aside>
 </section>
 
 <section class="slide" data-title="O que chega ao teste" data-stage="8" data-part="Meio · Comparação justa">
@@ -631,7 +747,7 @@
     <div class="legend"><span><i style="background:var(--classico)"></i>clássico</span><span><i style="background:var(--hibrido)"></i>híbrido</span><span><i style="background:var(--profundo)"></i>profundo</span></div>
   </div>
   <div class="bars in d3" id="chart-f1"></div>
-  <aside class="notes">[≈75 s] Trilha bruta: Faster R-CNN 0,725 e YOLO11s 0,717. Clicar em pipeline: as duas ficam em 0,719, arredondado. Na pipeline vêm depois Blobs + SVM (0,643) e Limiarização + SVM (0,630). Diferença entre as duas redes na pipeline: −0,0003, intervalo de −0,076 a 0,070; o YOLO vence em 13 dos 20 participantes. Não conseguimos ordenar as duas com segurança — o que não é o mesmo que provar equivalência. Os híbridos superam os clássicos nas três famílias, mas o efeito isolado da SVM só fica próximo de isolado no Watershed. O SSDLite fica abaixo dos híbridos. Se perguntarem sobre variação entre treinamentos: tela de reserva (G 3 6). Transição: “Vamos ver isso em vídeo.”</aside>
+  <aside class="notes">[≈75 s] Trilha bruta: Faster R-CNN 0,725 e YOLO11s 0,717. Clicar em pipeline: as duas ficam em 0,719, arredondado. Na pipeline vêm depois Blobs + SVM (0,643) e Limiarização + SVM (0,630). Diferença entre as duas redes na pipeline: −0,0003, intervalo de −0,076 a 0,070; o YOLO vence em 13 dos 20 participantes. Não conseguimos ordenar as duas com segurança — o que não é o mesmo que provar equivalência. Os híbridos superam os clássicos nas três famílias, mas o efeito isolado da SVM só fica próximo de isolado no Watershed. O SSDLite fica abaixo dos híbridos. Se perguntarem sobre variação entre treinamentos: tela de reserva (G 3 8). Transição: “Vamos ver isso em vídeo.”</aside>
 </section>
 
 <section class="slide dark videos" data-title="Vídeos" data-part="Fim · O que obtivemos">
@@ -699,7 +815,7 @@
     </div>
     <div style="flex:1" class="in d3"><div class="bars" id="chart-small"></div><p class="small" style="margin-top:16px">Recuperação da classe 2, trilha pipeline</p></div>
   </div>
-  <aside class="notes">[≈60 s] Distinguir duas medidas: a recuperação da classe 2 (quantas ocorrências de pequenos ganharam par válido) e o F1 agrupado de indivíduos. Como os pequenos são raros, uma recuperação baixa pesa pouco no agregado — o problema fica invisível se olharmos só o F1. As redes, mesmo treinadas com uma única classe, localizam mais pequenos que os métodos por regras de área: YOLO 3.169, SSDLite 2.813; nenhum clássico ou híbrido passa de 1.400. Nenhum sistema localiza mais de um quinto. Mapa por participante na reserva (G 3 7). Transição: “Respondendo às três perguntas.”</aside>
+  <aside class="notes">[≈60 s] Distinguir duas medidas: a recuperação da classe 2 (quantas ocorrências de pequenos ganharam par válido) e o F1 agrupado de indivíduos. Como os pequenos são raros, uma recuperação baixa pesa pouco no agregado — o problema fica invisível se olharmos só o F1. As redes, mesmo treinadas com uma única classe, localizam mais pequenos que os métodos por regras de área: YOLO 3.169, SSDLite 2.813; nenhum clássico ou híbrido passa de 1.400. Nenhum sistema localiza mais de um quinto. Mapa por participante na reserva (G 3 9). Transição: “Respondendo às três perguntas.”</aside>
 </section>
 
 <section class="slide" data-title="Respostas" data-part="Fim · O que aprendemos">
@@ -782,7 +898,7 @@
     <p><b>Código</b><a href="https://github.com/LeandroJerse/visem-sperm-tracking">github.com/LeandroJerse/visem-sperm-tracking</a></p>
     <p><b>Apresentação</b><a href="https://leandrojerse.github.io/visem-sperm-tracking/">leandrojerse.github.io/visem-sperm-tracking</a></p>
   </div>
-  <aside class="notes">[≈30 s] Deixar esta tela durante as perguntas. Atalhos: G + número vai a uma tela — G 6 simulador de IoU, G 1 7 ajuste das caixas, G 2 1 divisão por participante, G 2 6 vídeos, G 3 6 sementes (reserva), G 3 7 mapa por participante (reserva), G 3 8 pequenos (reserva).</aside>
+  <aside class="notes">[≈30 s] Deixar esta tela durante as perguntas. Atalhos: G + número vai a uma tela — G 6 simulador de IoU, G 1 7 ajuste das caixas, G 2 1 divisão por participante, G 2 8 vídeos, G 3 8 sementes (reserva), G 3 9 mapa por participante (reserva), G 4 0 pequenos (reserva).</aside>
 </section>
 
 <section class="slide tone reserve" data-title="Reserva · Sementes" data-part="Reserva">
@@ -832,14 +948,14 @@
 <div id="progress"></div>
 <nav id="nav" aria-label="Navegação dos slides">
   <button id="prev" aria-label="Slide anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
-  <span id="count">1 / 38</span>
+  <span id="count">1 / 40</span>
   <button id="next" aria-label="Próximo slide"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
   <button id="notes-btn" aria-label="Notas do apresentador"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v16H5z"/><path d="M8 9h8M8 13h8M8 17h5"/></svg></button>
   <button id="full-btn" aria-label="Tela cheia"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
 </nav>
 <div id="notes" role="region" aria-label="Notas do apresentador"><p class="notes-title" id="notes-title"></p><div id="notes-text"></div></div>
 
-<script src="data/dados.js?v=25"></script>
-<script src="deck.js?v=25"></script>
+<script src="data/dados.js?v=26"></script>
+<script src="deck.js?v=26"></script>
 </body>
 </html>
