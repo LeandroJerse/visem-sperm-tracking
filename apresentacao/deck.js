@@ -46,13 +46,35 @@
   /* ---------- navigation ---------- */
   const notesEl = document.getElementById('notes');
   const onEnter = {};
-  function go(n, push = true) {
+  /* progressive reveal: a slide with data-steps="N" consumes → and ← until its steps run out.
+     Elements carry data-show="k" (visible from step k), data-dim="k1 k2" (dimmed at those steps)
+     and data-on="k1 k2" (class st-on at those steps). With no class the final state shows (print/PDF). */
+  const stepsOf = (s) => parseInt(s.dataset.steps || '0', 10);
+  function setStep(s, k) {
+    s.dataset.step = String(k);
+    const has = (e, attr) => e.dataset[attr].split(' ').includes(String(k));
+    s.querySelectorAll('[data-show]').forEach((e) => e.classList.toggle('st-hide', k < parseInt(e.dataset.show, 10)));
+    s.querySelectorAll('[data-dim]').forEach((e) => e.classList.toggle('st-dim', has(e, 'dim')));
+    s.querySelectorAll('[data-on]').forEach((e) => e.classList.toggle('st-on', has(e, 'on')));
+  }
+  function advance(d) {
+    const s = slides[current], n = stepsOf(s);
+    if (n) {
+      const k = parseInt(s.dataset.step || String(n), 10);
+      if (d > 0 && k < n) { setStep(s, k + 1); return; }
+      if (d < 0 && k > 0) { setStep(s, k - 1); return; }
+    }
+    go(current + d, true, d);
+  }
+  window.addEventListener('beforeprint', () => slides.forEach((s) => { if (stepsOf(s)) setStep(s, stepsOf(s)); }));
+  function go(n, push = true, dir = 1) {
     n = Math.max(0, Math.min(slides.length - 1, n));
     slides[current].classList.remove('active');
     slides[current].querySelectorAll('video').forEach((v) => v.pause());
     current = n;
     const s = slides[current];
     s.classList.add('active');
+    if (stepsOf(s)) { s.classList.add('st-instant'); setStep(s, dir < 0 ? stepsOf(s) : 0); requestAnimationFrame(() => requestAnimationFrame(() => s.classList.remove('st-instant'))); }
     s.querySelectorAll('video[autoplay]').forEach((v) => { v.currentTime = 0; v.play().catch(() => {}); });
     document.getElementById('count').textContent = `${current + 1} / ${slides.length}`;
     document.getElementById('progress').style.width = `${((current + 1) / slides.length) * 100}%`;
@@ -68,8 +90,8 @@
     if (tg && tg.matches('input, textarea')) return;
     if (tg && tg.id === 'iou-det' && e.key.startsWith('Arrow')) return;
     const k = e.key;
-    if (['ArrowRight', 'PageDown', ' '].includes(k)) { e.preventDefault(); go(current + 1); }
-    else if (['ArrowLeft', 'PageUp'].includes(k)) { e.preventDefault(); go(current - 1); }
+    if (['ArrowRight', 'PageDown', ' '].includes(k)) { e.preventDefault(); advance(1); }
+    else if (['ArrowLeft', 'PageUp'].includes(k)) { e.preventDefault(); advance(-1); }
     else if (k === 'Home') go(0);
     else if (k === 'End') go(slides.length - 1);
     else if (k === 'n' || k === 'N') notesEl.classList.toggle('open');
@@ -81,8 +103,8 @@
       go.t = setTimeout(() => { go(parseInt(jump.slice(1), 10) - 1); jump = ''; }, 600);
     }
   });
-  document.getElementById('prev').onclick = () => go(current - 1);
-  document.getElementById('next').onclick = () => go(current + 1);
+  document.getElementById('prev').onclick = () => advance(-1);
+  document.getElementById('next').onclick = () => advance(1);
   document.getElementById('notes-btn').onclick = () => notesEl.classList.toggle('open');
   document.getElementById('full-btn').onclick = toggleFull;
   function toggleFull() {
@@ -94,7 +116,7 @@
   stage.addEventListener('touchend', (e) => {
     if (tx == null || e.target.closest('#iou-board')) return;
     const dx = e.changedTouches[0].clientX - tx;
-    if (Math.abs(dx) > 60) go(current + (dx < 0 ? 1 : -1));
+    if (Math.abs(dx) > 60) advance(dx < 0 ? 1 : -1);
     tx = null;
   });
 
@@ -401,6 +423,99 @@
     });
     el.addEventListener('focusin', (e) => e.target.dispatchEvent(new MouseEvent('mouseover', { bubbles: true })));
     el.addEventListener('mouseleave', () => { read.textContent = base; });
+  });
+
+  /* ---------- classic parameters: tabs and three didactic demos ---------- */
+  safe('parametros', () => {
+    const par = document.getElementById('par');
+    segment(document.getElementById('par-seg'), (b) => par.querySelectorAll('.par-pane').forEach((p) => p.classList.toggle('on', p.dataset.f === b.dataset.f)));
+    const val = (id) => parseFloat(document.querySelector(`#${id} [aria-pressed="true"]`).dataset.v);
+    const valS = (id) => document.querySelector(`#${id} [aria-pressed="true"]`).dataset.v;
+
+    // thresholding: real frame, mask computed in the browser
+    const cl = document.getElementById('dm-limiar'), cx = cl.getContext('2d', { willReadFrequently: true });
+    const img = new Image();
+    let gray = null, base = null;
+    img.onload = () => {
+      cx.drawImage(img, 0, img.height * 0.09, img.width, img.height * 0.8125, 0, 0, cl.width, cl.height);
+      base = cx.getImageData(0, 0, cl.width, cl.height);
+      gray = new Uint8ClampedArray(cl.width * cl.height);
+      for (let i = 0; i < gray.length; i++) gray[i] = 0.299 * base.data[4 * i] + 0.587 * base.data[4 * i + 1] + 0.114 * base.data[4 * i + 2];
+      drawL();
+    };
+    img.src = 'assets/video/p29_original.jpg';
+    function drawL() {
+      if (!gray) return;
+      const t = val('dm-l-t'), light = valS('dm-l-p') === 'claro';
+      const out = cx.createImageData(cl.width, cl.height);
+      for (let i = 0; i < gray.length; i++) {
+        const fg = light ? gray[i] > t : gray[i] < t;
+        const g = fg ? 255 : gray[i] * 0.3;
+        out.data[4 * i] = out.data[4 * i + 1] = out.data[4 * i + 2] = g; out.data[4 * i + 3] = 255;
+      }
+      cx.putImageData(out, 0, 0);
+    }
+    segment(document.getElementById('dm-l-t'), drawL);
+    segment(document.getElementById('dm-l-p'), drawL);
+
+    // blobs: drawn ellipses (rx, ry in px of a 640x480 board, area scaled /16 to "image px²")
+    const BL = [[80, 90, 10, 9], [190, 70, 9, 9], [300, 110, 11, 10], [430, 80, 10, 8], [540, 130, 9, 9], [120, 230, 3, 3], [250, 260, 2, 2], [380, 220, 4, 3],
+      [500, 260, 22, 5], [90, 380, 10, 10], [220, 380, 18, 4], [350, 360, 9, 8], [470, 400, 30, 26], [580, 380, 3, 2], [600, 220, 10, 9]];
+    const svg = document.getElementById('dm-blobs');
+    function drawB() {
+      const amin = val('dm-b-a'), cmin = val('dm-b-c');
+      let h = '<rect width="640" height="480" fill="#1c2226"/>';
+      BL.forEach(([x, y, rx, ry]) => {
+        const area = Math.PI * rx * ry / 1.0, per = Math.PI * (3 * (rx + ry) - Math.sqrt((3 * rx + ry) * (rx + 3 * ry)));
+        const circ = (4 * Math.PI * area) / (per * per);
+        const imgArea = area / 4; // board px to image px² (didactic scale)
+        const ok = imgArea >= amin && imgArea <= 5000 / 4 && circ >= cmin;
+        h += `<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="${ok ? '#e8e6df' : '#59636a'}"/>`;
+        if (ok) h += `<rect x="${x - rx - 6}" y="${y - ry - 6}" width="${2 * rx + 12}" height="${2 * ry + 12}" fill="none" stroke="#f08c00" stroke-width="3"/>`;
+      });
+      svg.innerHTML = h;
+    }
+    drawB();
+    segment(document.getElementById('dm-b-a'), drawB);
+    segment(document.getElementById('dm-b-c'), drawB);
+
+    // watershed: distance transform on drawn discs, seeds by fraction of the component max, labels by BFS from seeds
+    const cw = document.getElementById('dm-ws'), wx = cw.getContext('2d');
+    const W = 160, H = 97, CELL = 4;
+    const discs = [[58, 50, 26], [96, 52, 19], [132, 28, 11]];
+    const mask = new Uint8Array(W * H);
+    for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) if (discs.some(([a, b, r]) => (x - a) ** 2 + (y - b) ** 2 <= r * r)) mask[y * W + x] = 1;
+    const dist = new Float32Array(W * H), border = [];
+    for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) if (!mask[y * W + x]) border.push([x, y]);
+    for (let i = 0; i < W * H; i++) if (mask[i]) { const x = i % W, y = (i / W) | 0; let m = 1e9; for (const [bx, by] of border) { const d = (x - bx) ** 2 + (y - by) ** 2; if (d < m) m = d; } dist[i] = Math.sqrt(m); }
+    const comp = new Int32Array(W * H).fill(-1), cmax = [];
+    const N4 = [[1, 0], [-1, 0], [0, 1], [0, -1]];
+    const flood = (lab, start, ok, arr) => { const q = [start]; arr[start] = lab; while (q.length) { const i = q.pop(), x = i % W, y = (i / W) | 0; for (const [dx, dy] of N4) { const nx = x + dx, ny = y + dy; if (nx < 0 || ny < 0 || nx >= W || ny >= H) continue; const j = ny * W + nx; if (arr[j] === -1 && ok(j)) { arr[j] = lab; q.push(j); } } } };
+    for (let i = 0; i < W * H; i++) if (mask[i] && comp[i] === -1) { flood(cmax.length, i, (j) => mask[j], comp); cmax.push(0); }
+    for (let i = 0; i < W * H; i++) if (mask[i]) cmax[comp[i]] = Math.max(cmax[comp[i]], dist[i]);
+    const COLORS = ['#f08c00', '#3d7ea6', '#2f9e44', '#c2255c', '#7048e8'];
+    function drawW() {
+      const f = val('dm-w-f');
+      const seed = new Int32Array(W * H).fill(-1);
+      let n = 0;
+      for (let i = 0; i < W * H; i++) if (mask[i] && seed[i] === -1 && dist[i] >= f * cmax[comp[i]]) flood(n++, i, (j) => mask[j] && dist[j] >= f * cmax[comp[j]], seed);
+      const lab = Int32Array.from(seed), q = [];
+      for (let i = 0; i < W * H; i++) if (lab[i] >= 0) q.push(i);
+      for (let h = 0; h < q.length; h++) { const i = q[h], x = i % W, y = (i / W) | 0; for (const [dx, dy] of N4) { const nx = x + dx, ny = y + dy; if (nx < 0 || ny < 0 || nx >= W || ny >= H) continue; const j = ny * W + nx; if (mask[j] && lab[j] === -1) { lab[j] = lab[i]; q.push(j); } } }
+      wx.fillStyle = '#1c2226'; wx.fillRect(0, 0, cw.width, cw.height);
+      for (let i = 0; i < W * H; i++) {
+        if (!mask[i]) continue;
+        const x = i % W, y = (i / W) | 0;
+        wx.fillStyle = seed[i] >= 0 ? '#ffffff' : lab[i] >= 0 ? COLORS[lab[i] % COLORS.length] : '#59636a';
+        wx.globalAlpha = seed[i] >= 0 ? 1 : 0.75;
+        wx.fillRect(x * CELL, y * CELL, CELL, CELL);
+      }
+      wx.globalAlpha = 1;
+      wx.fillStyle = '#ecebe5'; wx.font = '600 26px system-ui, sans-serif';
+      wx.fillText(`${n} ${n === 1 ? 'objeto' : 'objetos'} (3 cabeças desenhadas)`, 20, 372);
+    }
+    drawW();
+    segment(document.getElementById('dm-w-f'), drawW);
   });
 
   /* any other looping clip pauses or resumes on click */
