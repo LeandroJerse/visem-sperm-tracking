@@ -684,3 +684,60 @@ tbody tr:nth-child(odd) { background: rgba(0,0,0,0.04); }
 .slide > .trio.grow figure > :not(.frame) { flex-shrink: 0; }
 [data-title="Clássicos"] .trio p { min-height: 2.6em; }
 .lr8 i { height: 26px; }
+
+/* ===== v25: small-object cycle ===== */
+.peq { position: relative; min-height: 0; }
+.peq-pane { position: absolute; inset: 0; display: grid; grid-template-columns: 1fr 560px; gap: 72px; opacity: 0; visibility: hidden; transition: opacity 0.35s var(--ease); }
+.peq-pane.on { opacity: 1; visibility: visible; }
+.peq-txt { display: flex; flex-direction: column; gap: 22px; }
+.peq-h { font-size: 36px; font-weight: 650; line-height: 1.2; }
+.peq-list { display: grid; grid-template-columns: 170px 1fr; gap: 12px 24px; font-size: 25px; line-height: 1.3; }
+.peq-list dt { font-weight: 650; color: var(--muted, #55626a); }
+.peq-k { font-size: 26px; padding-left: 18px; border-left: 6px solid var(--det); }
+.peq-demo { display: flex; flex-direction: column; gap: 12px; align-items: flex-start; }
+.peq-svg { width: 560px; height: 330px; display: block; }
+.peq-svg .peq-more { opacity: 0; transition: opacity 0.4s var(--ease); }
+.peq-svg.on .peq-more { opacity: 1; }
+.peq-read { font-size: 24px; }
+.peq-board { position: relative; width: 560px; height: 330px; background: var(--slate); overflow: hidden; }
+.peq-demo .cal-read { font-size: 26px; } .peq-demo .cal-read b { font-size: 32px; }
+.peq-w { justify-content: center; gap: 26px; }
+.peq-wrow { display: grid; grid-template-columns: 230px 1fr 70px; align-items: center; gap: 18px; width: 560px; font-size: 25px; }
+.peq-wrow i { display: block; height: 40px; width: calc(var(--w) * 50%); background: var(--hibrido); }
+.peq-wrow.small2 i { background: var(--det); }
+.peq-wrow b { font-size: 30px; }
+.peq-case { font-size: 28px; font-weight: 650; }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; flex: 1; min-height: 0; }
+.vb { display: flex; flex-direction: column; gap: 10px; min-height: 0; }
+.vb > p { font-size: 24px; }
+.vb-bars { flex: 1; display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: end; min-height: 300px; border-bottom: 3px solid var(--ink); }
+.vb-bars > div { position: relative; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; }
+.vb-bars i { display: block; width: 100%; background: #9aa6ac; }
+.vb-bars .up i { background: var(--gt); } .vb-bars .down i { background: #b42318; }
+.vb-bars b { order: -1; font-size: 32px; font-variant-numeric: tabular-nums; margin-bottom: 6px; }
+.vb-bars span { position: absolute; bottom: -36px; font-size: 20px; }
+.peq-promo { font-size: 26px; line-height: 1.35; padding: 18px 22px; background: rgba(0,0,0,0.05); }
+.peq-concl li { font-size: 26px; }
+@media print {
+  .peq-pane { position: relative; inset: auto; opacity: 1; visibility: visible; grid-template-columns: 1fr; gap: 0; }
+  .peq-pane .peq-demo { display: none; }
+  .peq { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; }
+  .peq-h { font-size: 26px; } .peq-list { font-size: 19px; grid-template-columns: 120px 1fr; } .peq-k { font-size: 19px; }
+  #peq-seg { display: none; }
+}
+[data-title="Pequenos ciclo"] .head { margin-bottom: 20px; } [data-title="Pequenos ciclo"] .controls { margin-bottom: 16px !important; }
+.peq-svg, .peq-board { height: 300px; } .peq-demo { gap: 8px; }
+.peq-demo { position: relative; } .peq-demo .tag-exp { position: absolute; top: 4px; right: 0; }
+.peq-demo .cal-read { font-size: 23px; } .peq-demo .cal-read b { font-size: 28px; }
+.vb-bars { margin-bottom: 40px; min-height: 0; }
+.vb-bars b { order: 0; font-size: 30px; }
+.vb-bars > div { height: 100%; }
+.vb-bars i { flex: none; }
+.vb-bars span { bottom: -34px; }
+ul.peq-concl { display: flex; flex-direction: column; gap: 18px; grid-template-columns: none; }
+ul.peq-concl li { padding: 4px 0 4px 20px; }
+.vb-bars > div { display: block; }
+.vb-bars i { position: absolute; left: 0; right: 0; bottom: 0; }
+.vb-bars b { position: absolute; left: 0; right: 0; text-align: center; margin: 0; }
+.vb-bars span { left: 0; right: 0; text-align: center; }
+.peq-demo .tag-exp { position: static; font-size: 16px; padding: 4px 10px; }

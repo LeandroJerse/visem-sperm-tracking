@@ -426,6 +426,35 @@
     el.addEventListener('mouseleave', () => { read.textContent = base; });
   });
 
+  /* ---------- small-object cycle: strategy tabs and didactic demos ---------- */
+  safe('pequenos', () => {
+    const root = document.getElementById('peq');
+    const pick = (id, attr, v) => document.querySelectorAll(`#${id} button`).forEach((x) => x.setAttribute('aria-pressed', String(x.dataset[attr] === v)));
+    const tab = (k) => root.querySelectorAll('.peq-pane').forEach((p) => p.classList.toggle('on', p.dataset.k === k));
+    segment(document.getElementById('peq-seg'), (b) => tab(b.dataset.k));
+    const svg = document.getElementById('peq-svg');
+    const sens = (on) => {
+      svg.classList.toggle('on', on);
+      document.getElementById('peq-read').innerHTML = on ? 'pequenos encontrados <b>2 de 2</b> · ruído aceito <b>6</b>' : 'pequenos encontrados <b>0 de 2</b> · ruído aceito <b>0</b>';
+    };
+    segment(document.getElementById('peq-sens'), (b) => sens(b.dataset.v === '1'));
+    // box scaling: annotation 6x6, prediction 10x10, same centre (illustrative)
+    const PX = 28, W = 560, H = 300;
+    const place = (el, side) => { el.style.width = el.style.height = `${side * PX}px`; el.style.left = `${W / 2 - side * PX / 2}px`; el.style.top = `${H / 2 - side * PX / 2}px`; };
+    const scale = (f) => {
+      const side = 10 * f, iou = 36 / (side * side);
+      place(document.getElementById('peq-gt'), 6); place(document.getElementById('peq-det'), side);
+      document.getElementById('peq-size').textContent = `${fmt(side, side % 1 ? 1 : 0)} × ${fmt(side, side % 1 ? 1 : 0)} px`;
+      document.getElementById('peq-iou').textContent = fmt(iou, 3);
+      const v = document.getElementById('peq-verdict');
+      v.textContent = iou >= 0.5 ? 'par válido' : 'sem par'; v.className = 'verdict ' + (iou >= 0.5 ? 'ok' : 'no');
+    };
+    segment(document.getElementById('peq-scale'), (b) => scale(parseFloat(b.dataset.s)));
+    const reset = () => { pick('peq-seg', 'k', 'cand'); tab('cand'); pick('peq-sens', 'v', '0'); sens(false); pick('peq-scale', 's', '1'); scale(1); };
+    reset();
+    onEnter['Pequenos ciclo'] = reset;
+  });
+
   /* ---------- classic parameters: tabs and three didactic demos ---------- */
   safe('parametros', () => {
     const par = document.getElementById('par');

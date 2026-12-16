@@ -324,22 +324,105 @@
 </section>
 
 <section class="slide tone" data-title="Pequenos ciclo" data-stage="4" data-part="Meio · Ciclos históricos">
-  <div class="row grow" style="align-items:center; gap:96px">
-    <div class="col" style="flex:1.1">
-      <h2 class="in">Um ciclo só para os pequenos</h2>
-      <p class="lead in d1" style="margin-top:28px">A classe 2 é rara e mal localizada pelos clássicos e híbridos.</p>
-      <ol class="tries in d2">
-        <li>Propostas com perfis para objetos menores</li>
-        <li>Redução do tamanho das caixas</li>
-        <li>Peso maior para a classe 2</li>
-      </ol>
-    </div>
-    <div class="col in d3" style="flex:1">
-      <p class="statement">Nenhuma tentativa produziu recuperação ampla.</p>
-      <p class="lead" style="margin-top:24px">A decisão: avaliar 0 e 2 juntos como indivíduos e relatar os pequenos à parte.</p>
+  <div class="head"><h2 class="in">Como tentamos recuperar os pequenos?</h2><p class="lead in d1">Classe 2: rara (93 de 2.965 indivíduos anotados) e com pouca informação visual.</p></div>
+  <div class="controls in d2" style="margin-bottom:20px">
+    <div class="seg" role="group" aria-label="Estratégia" id="peq-seg">
+      <button aria-pressed="true" data-k="cand">1 · Gerar candidatos</button>
+      <button aria-pressed="false" data-k="box">2 · Reduzir caixas</button>
+      <button aria-pressed="false" data-k="peso">3 · Peso da classe 2</button>
     </div>
   </div>
-  <aside class="notes">[≈40 s] Quarto ciclo, ainda antes das redes. Novos perfis de proposta, caixas menores e peso maior para a classe 2 não produziram recuperação ampla dos pequenos. A partir daí, o alvo principal passou a ser localizar indivíduos (0 e 2 agrupados), com os pequenos relatados separadamente. As redes ainda tentariam separar os pequenos mais adiante. Transição: “Até aqui, tudo eram regras escritas à mão. O passo seguinte foi deixar uma rede aprender.”</aside>
+  <div class="peq grow in d3" id="peq">
+    <div class="peq-pane on" data-k="cand">
+      <div class="peq-txt">
+        <p class="peq-h">Os pequenos são descartados antes da classificação?</p>
+        <dl class="peq-list">
+          <dt>Limiarização</dt><dd>Otsu com área mínima 4 ou 8 px² · adaptativa gaussiana, janela 15 ou 31 · top-hat branco 11 ou 21</dd>
+          <dt>Blobs</dt><dd>LoG e DoG · sigma 0,7–2,8 ou 1–4 · resposta 0,02 ou 0,04</dd>
+          <dt>Watershed</dt><dd>máscara Otsu ou adaptativa · distância entre marcadores 2, 4 ou 6 px</dd>
+        </dl>
+        <p class="peq-k">Mais sensível acha mais pequenos — e mais ruído.</p>
+      </div>
+      <div class="peq-demo">
+        <div class="seg seg-sm" role="group" aria-label="Sensibilidade" id="peq-sens">
+          <button aria-pressed="true" data-v="0">perfil original</button>
+          <button aria-pressed="false" data-v="1">perfil sensível</button>
+        </div>
+        <svg class="peq-svg" id="peq-svg" viewBox="0 0 560 330" aria-label="Esquema ilustrativo de geração de candidatos">
+          <rect width="560" height="330" fill="#20292e"/>
+          <g fill="#e9eef0"><ellipse cx="110" cy="90" rx="17" ry="12"/><ellipse cx="300" cy="200" rx="18" ry="12"/><ellipse cx="450" cy="80" rx="16" ry="11"/>
+          <ellipse cx="200" cy="250" rx="7" ry="5"/><ellipse cx="400" cy="270" rx="7" ry="5"/></g>
+          <g fill="#7d8a90"><circle cx="60" cy="200" r="3"/><circle cx="250" cy="70" r="3"/><circle cx="350" cy="120" r="2.5"/><circle cx="500" cy="190" r="3"/><circle cx="150" cy="300" r="2.5"/><circle cx="470" cy="300" r="3"/></g>
+          <g fill="none" stroke="var(--det)" stroke-width="3"><rect x="88" y="73" width="44" height="34"/><rect x="277" y="183" width="46" height="34"/><rect x="429" y="64" width="42" height="32"/></g>
+          <g class="peq-more" fill="none" stroke-width="3"><g stroke="var(--det)"><rect x="189" y="241" width="22" height="18"/><rect x="389" y="261" width="22" height="18"/></g>
+          <g stroke="#e5484d" stroke-dasharray="6 4"><rect x="50" y="190" width="20" height="20"/><rect x="240" y="60" width="20" height="20"/><rect x="340" y="110" width="20" height="20"/><rect x="490" y="180" width="20" height="20"/><rect x="140" y="290" width="20" height="20"/><rect x="460" y="290" width="20" height="20"/></g></g>
+        </svg>
+        <p class="peq-read" id="peq-read">pequenos encontrados <b>0 de 2</b> · ruído aceito <b>0</b></p>
+        <span class="tag-exp">ilustrativo</span>
+      </div>
+    </div>
+    <div class="peq-pane" data-k="box">
+      <div class="peq-txt">
+        <p class="peq-h">O detector acha o pequeno, mas a caixa é grande demais para IoU ≥ 0,50?</p>
+        <dl class="peq-list">
+          <dt>Escalas</dt><dd>1,00 original · 0,90 (−10%) · 0,75 (−25%) da largura e da altura</dd>
+          <dt>Centro</dt><dd>preservado</dd>
+        </dl>
+        <p class="peq-k">Redução proporcional. Não é a calibração do 6º ciclo, que aproxima cada caixa de um tamanho de referência.</p>
+      </div>
+      <div class="peq-demo">
+        <div class="seg seg-sm" role="group" aria-label="Escala da caixa" id="peq-scale">
+          <button aria-pressed="true" data-s="1">1,00</button>
+          <button aria-pressed="false" data-s="0.9">0,90</button>
+          <button aria-pressed="false" data-s="0.75">0,75</button>
+        </div>
+        <div class="peq-board"><div class="cal-gt" id="peq-gt"></div><div class="cal-det" id="peq-det"></div><span class="cal-c"></span></div>
+        <p class="cal-read peq-read">previsão <span id="peq-size">10 × 10 px</span> · IoU <b id="peq-iou">0,360</b> <span id="peq-verdict" class="verdict no">sem par</span></p>
+        <span class="tag-exp">ilustrativo · anotação 6 × 6 px</span>
+      </div>
+    </div>
+    <div class="peq-pane" data-k="peso">
+      <div class="peq-txt">
+        <p class="peq-h">A raridade da classe 2 faz a SVM dar pouca importância a ela?</p>
+        <dl class="peq-list">
+          <dt>Onde</dt><dd>só nos híbridos, no treino da SVM que aceita ou rejeita propostas</dd>
+          <dt>O quê</dt><dd>multiplicador 2 nos exemplos positivos da classe 2</dd>
+          <dt>Não mudou</dt><dd>imagens (sem duplicar), anotações e o F1 principal</dd>
+        </dl>
+      </div>
+      <div class="peq-demo peq-w">
+        <div class="peq-wrow"><span>Indivíduo normal</span><i style="--w:1"></i><b>× 1</b></div>
+        <div class="peq-wrow small2"><span>Indivíduo pequeno</span><i style="--w:2"></i><b>× 2</b></div>
+        <p class="peq-k">Errar um pequeno pesa o dobro na parcela de custo desse exemplo.</p>
+      </div>
+    </div>
+  </div>
+  <p class="small in d3">Executado em 5 rodadas, só nos 9 participantes de desenvolvimento (133 quadros).</p>
+  <aside class="notes">[≈80 s] Quarto ciclo, ainda antes das redes. Fala: “Apesar das melhorias com os híbridos e a agregação temporal, os indivíduos pequenos continuavam sendo perdidos. Investigamos três hipóteses.” Aba 1 (clicar em “perfil sensível”): “A primeira: eles eram descartados já na geração de candidatos. Testamos limiares menores, limiarização adaptativa e top-hat, que realça objetos pequenos e claros; LoG e DoG em escalas menores; e marcadores mais próximos no watershed. O esquema é só ilustrativo: ficar mais sensível recupera pequenos, mas aceita ruído.” Aba 2 (clicar 1,00 → 0,90 → 0,75): “A segunda: o detector encontrava o pequeno, mas a caixa era grande demais. Reduzimos a caixa mantendo o centro. Com anotação 6 × 6 e previsão 10 × 10, a IoU vai de 0,36 a 0,64 — números didáticos. Isso é diferente da calibração que veremos no sexto ciclo, que puxa cada caixa para um tamanho de referência.” Aba 3: “A terceira: a SVM dava pouca importância a uma classe tão rara. Nos híbridos, demos peso 2 aos positivos da classe 2 no treino. Não duplicamos imagens, não mudamos anotações nem a métrica.” Se perguntarem: tudo rodou nos 9 participantes de desenvolvimento, sem usar seleção nem final; perfis adaptativos que passaram de 2.048 propostas por quadro foram registrados como não executáveis, sem truncar caixas. Transição: “E funcionou?”</aside>
+</section>
+
+<section class="slide tone" data-title="Pequenos resultado" data-stage="4" data-part="Meio · Ciclos históricos">
+  <div class="head"><h2 class="in">Conseguimos recuperar os pequenos?</h2><p class="lead in d1"><i class="pn sel"></i>Painel de seleção · 4 participantes · 5.850 quadros · 5.973 pequenos anotados · clássicos e híbridos, antes das redes.</p></div>
+  <div class="row grow in d2" style="gap:80px; align-items:stretch">
+    <div class="col" style="flex:1.15; gap:16px">
+      <p class="peq-case">Watershed clássico · referência → candidata</p>
+      <div class="pair">
+        <div class="vb"><p>Pequenos localizados</p><div class="vb-bars"><div><b style="bottom:calc(calc(133/344*100%) * 0.85 + 6px)">133</b><i style="height:calc(calc(133/344*100%) * 0.85)"></i><span>referência</span></div><div class="up"><b style="bottom:calc(100% * 0.85 + 6px)">344</b><i style="height:calc(100% * 0.85)"></i><span>candidata</span></div></div></div>
+        <div class="vb"><p>F1 de indivíduos (0 + 2)</p><div class="vb-bars"><div><b style="bottom:calc(calc(0.338/0.4*100%) * 0.85 + 6px)">0,338</b><i style="height:calc(calc(0.338/0.4*100%) * 0.85)"></i><span>referência</span></div><div class="down"><b style="bottom:calc(calc(0.155/0.4*100%) * 0.85 + 6px)">0,155</b><i style="height:calc(calc(0.155/0.4*100%) * 0.85)"></i><span>candidata</span></div></div></div>
+      </div>
+      <p class="small">Mais pequenos, porém muito mais falsos positivos: o detector como um todo piorou. Não foi promovida.</p>
+    </div>
+    <div class="col" style="flex:1; gap:22px">
+      <p class="peq-promo"><b>Única promovida pela regra:</b> Watershed híbrido, F1 0,341 → 0,343, com pequenos 44 → 42.</p>
+      <ul class="why peq-concl">
+        <li>Nenhuma estratégia produziu recuperação ampla e consistente.</li>
+        <li>Mais sensibilidade trouxe risco de mais falsos positivos.</li>
+        <li>Mantivemos a localização de indivíduos (0 + 2) como objetivo principal e acompanhamos separadamente a recuperação dos pequenos.</li>
+      </ul>
+      <p class="small">Tabela dos seis sistemas: reserva, G 3 8.</p>
+    </div>
+  </div>
+  <aside class="notes">[≈55 s] Contexto: painel de seleção histórico, participantes 13, 29, 52 e 54, 5.850 quadros e 5.973 ocorrências pequenas anotadas; só clássicos e híbridos, pois as redes ainda não existiam. Em cada sistema comparamos a referência (o detector já congelado no ciclo temporal) com uma candidata do ciclo; a candidata só seria promovida se superasse estritamente os dois controles. Fala: “Algumas estratégias recuperaram mais pequenos, mas quase sempre com mais falsos positivos. O exemplo mais evidente é o Watershed clássico: de 133 para 344 ocorrências pequenas localizadas, mas o F1 global caiu de 0,338 para 0,155.” “A única candidata promovida foi a do Watershed híbrido, com ganho de dois décimos de ponto — dentro do ruído — e com dois pequenos a menos.” “Portanto, nenhuma estratégia trouxe recuperação ampla e consistente. Mantivemos a localização agrupada das classes 0 e 2 como objetivo principal — ela já tinha sido definida no ciclo temporal, em outubro — e a recuperação dos pequenos como diagnóstico separado.” Cuidado: não dizer que mudamos a métrica depois de ver o resultado. Tabela completa: G 3 8. Transição: “Diante dessas limitações, passamos a investigar uma abordagem capaz de aprender diretamente as características visuais e a localização dos objetos. Foi nesse momento que introduzimos o YOLO11s.”</aside>
 </section>
 
 <section class="slide" data-title="YOLO11s" data-stage="5" data-part="Meio · Ciclos históricos">
@@ -548,7 +631,7 @@
     <div class="legend"><span><i style="background:var(--classico)"></i>clássico</span><span><i style="background:var(--hibrido)"></i>híbrido</span><span><i style="background:var(--profundo)"></i>profundo</span></div>
   </div>
   <div class="bars in d3" id="chart-f1"></div>
-  <aside class="notes">[≈75 s] Trilha bruta: Faster R-CNN 0,725 e YOLO11s 0,717. Clicar em pipeline: as duas ficam em 0,719, arredondado. Na pipeline vêm depois Blobs + SVM (0,643) e Limiarização + SVM (0,630). Diferença entre as duas redes na pipeline: −0,0003, intervalo de −0,076 a 0,070; o YOLO vence em 13 dos 20 participantes. Não conseguimos ordenar as duas com segurança — o que não é o mesmo que provar equivalência. Os híbridos superam os clássicos nas três famílias, mas o efeito isolado da SVM só fica próximo de isolado no Watershed. O SSDLite fica abaixo dos híbridos. Se perguntarem sobre variação entre treinamentos: tela de reserva (G 3 1). Transição: “Vamos ver isso em vídeo.”</aside>
+  <aside class="notes">[≈75 s] Trilha bruta: Faster R-CNN 0,725 e YOLO11s 0,717. Clicar em pipeline: as duas ficam em 0,719, arredondado. Na pipeline vêm depois Blobs + SVM (0,643) e Limiarização + SVM (0,630). Diferença entre as duas redes na pipeline: −0,0003, intervalo de −0,076 a 0,070; o YOLO vence em 13 dos 20 participantes. Não conseguimos ordenar as duas com segurança — o que não é o mesmo que provar equivalência. Os híbridos superam os clássicos nas três famílias, mas o efeito isolado da SVM só fica próximo de isolado no Watershed. O SSDLite fica abaixo dos híbridos. Se perguntarem sobre variação entre treinamentos: tela de reserva (G 3 6). Transição: “Vamos ver isso em vídeo.”</aside>
 </section>
 
 <section class="slide dark videos" data-title="Vídeos" data-part="Fim · O que obtivemos">
@@ -616,7 +699,7 @@
     </div>
     <div style="flex:1" class="in d3"><div class="bars" id="chart-small"></div><p class="small" style="margin-top:16px">Recuperação da classe 2, trilha pipeline</p></div>
   </div>
-  <aside class="notes">[≈60 s] Distinguir duas medidas: a recuperação da classe 2 (quantas ocorrências de pequenos ganharam par válido) e o F1 agrupado de indivíduos. Como os pequenos são raros, uma recuperação baixa pesa pouco no agregado — o problema fica invisível se olharmos só o F1. As redes, mesmo treinadas com uma única classe, localizam mais pequenos que os métodos por regras de área: YOLO 3.169, SSDLite 2.813; nenhum clássico ou híbrido passa de 1.400. Nenhum sistema localiza mais de um quinto. Mapa por participante na reserva (G 3 2). Transição: “Respondendo às três perguntas.”</aside>
+  <aside class="notes">[≈60 s] Distinguir duas medidas: a recuperação da classe 2 (quantas ocorrências de pequenos ganharam par válido) e o F1 agrupado de indivíduos. Como os pequenos são raros, uma recuperação baixa pesa pouco no agregado — o problema fica invisível se olharmos só o F1. As redes, mesmo treinadas com uma única classe, localizam mais pequenos que os métodos por regras de área: YOLO 3.169, SSDLite 2.813; nenhum clássico ou híbrido passa de 1.400. Nenhum sistema localiza mais de um quinto. Mapa por participante na reserva (G 3 7). Transição: “Respondendo às três perguntas.”</aside>
 </section>
 
 <section class="slide" data-title="Respostas" data-part="Fim · O que aprendemos">
@@ -699,7 +782,7 @@
     <p><b>Código</b><a href="https://github.com/LeandroJerse/visem-sperm-tracking">github.com/LeandroJerse/visem-sperm-tracking</a></p>
     <p><b>Apresentação</b><a href="https://leandrojerse.github.io/visem-sperm-tracking/">leandrojerse.github.io/visem-sperm-tracking</a></p>
   </div>
-  <aside class="notes">[≈30 s] Deixar esta tela durante as perguntas. Atalhos: G + número vai a uma tela — G 6 simulador de IoU, G 1 3 ajuste das caixas, G 1 6 divisão por participante, G 2 1 vídeos, G 3 1 sementes (reserva), G 3 2 mapa por participante (reserva).</aside>
+  <aside class="notes">[≈30 s] Deixar esta tela durante as perguntas. Atalhos: G + número vai a uma tela — G 6 simulador de IoU, G 1 7 ajuste das caixas, G 2 1 divisão por participante, G 2 6 vídeos, G 3 6 sementes (reserva), G 3 7 mapa por participante (reserva), G 3 8 pequenos (reserva).</aside>
 </section>
 
 <section class="slide tone reserve" data-title="Reserva · Sementes" data-part="Reserva">
@@ -730,19 +813,33 @@
   <aside class="notes">Usar se perguntarem sobre variação entre vídeos. No participante 60, a Faster R-CNN tem 0,24 e o Blobs + SVM 0,56; no 35, o Blobs + SVM cai para 0,14 com as redes perto de 0,80. Médias escondem isso.</aside>
 </section>
 
+<section class="slide reserve" data-title="Reserva · Pequenos" data-part="Reserva">
+  <div class="head"><h2 class="in">Ciclo dos pequenos: os seis sistemas</h2><p class="lead in d1"><i class="pn sel"></i>Painel de seleção · 5.850 quadros · pequenos localizados de 5.973 · F1 de indivíduos (0 + 2), IoU ≥ 0,50.</p></div>
+  <table class="tbl in d2"><thead><tr><th>Sistema</th><th>Candidata</th><th class="n">Pequenos ref.</th><th class="n">Pequenos cand.</th><th class="n">F1 ref.</th><th class="n">F1 cand.</th><th>Decisão</th></tr></thead><tbody>
+    <tr><td>Limiarização clássica</td><td>r4c01</td><td class="n">265</td><td class="n">265</td><td class="n">0,257</td><td class="n">0,210</td><td>referência mantida</td></tr>
+    <tr><td>Limiarização híbrida</td><td>r4c05</td><td class="n">105</td><td class="n">8</td><td class="n">0,630</td><td class="n">0,516</td><td>referência mantida</td></tr>
+    <tr><td>Blobs clássico</td><td>r4c01</td><td class="n">571</td><td class="n">571</td><td class="n">0,669</td><td class="n">0,669</td><td>referência mantida (candidata idêntica)</td></tr>
+    <tr><td>Blobs híbrido</td><td>r4c06</td><td class="n">417</td><td class="n">431</td><td class="n">0,539</td><td class="n">0,533</td><td>referência mantida</td></tr>
+    <tr><td>Watershed clássico</td><td>r4c01</td><td class="n">133</td><td class="n"><b>344</b></td><td class="n">0,338</td><td class="n"><b>0,155</b></td><td>referência mantida</td></tr>
+    <tr><td>Watershed híbrido</td><td>r4c01</td><td class="n">44</td><td class="n">42</td><td class="n">0,341</td><td class="n">0,343</td><td><b>promovida</b></td></tr>
+  </tbody></table>
+  <p class="small in d3" style="margin-top:28px">Referência: detector congelado no ciclo temporal. Regra: promover só se a candidata superar estritamente a referência e o controle k1; empate mantém a referência. No Blobs clássico, a candidata repete a referência k9. A diferença do Watershed híbrido (≈ 0,2 ponto) tem intervalo bootstrap exploratório que inclui zero.</p>
+  <aside class="notes">Reserva para perguntas sobre o ciclo dos pequenos. Valores de analise/analise_paineis_pequenos_20261020.md. Na limiarização híbrida a candidata perdeu quase todos os pequenos (105 → 8); no Blobs híbrido ganhou 14 pequenos, mas o F1 caiu. Painel exploratório: quatro participantes e dados já expostos.</aside>
+</section>
+
 </main>
 
 <div id="progress"></div>
 <nav id="nav" aria-label="Navegação dos slides">
   <button id="prev" aria-label="Slide anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
-  <span id="count">1 / 36</span>
+  <span id="count">1 / 38</span>
   <button id="next" aria-label="Próximo slide"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
   <button id="notes-btn" aria-label="Notas do apresentador"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v16H5z"/><path d="M8 9h8M8 13h8M8 17h5"/></svg></button>
   <button id="full-btn" aria-label="Tela cheia"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
 </nav>
 <div id="notes" role="region" aria-label="Notas do apresentador"><p class="notes-title" id="notes-title"></p><div id="notes-text"></div></div>
 
-<script src="data/dados.js?v=24"></script>
+<script src="data/dados.js?v=25"></script>
 <script src="deck.js?v=25"></script>
 </body>
 </html>
