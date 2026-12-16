@@ -40,6 +40,11 @@ video { cursor: pointer; }
   opacity: 0; visibility: hidden; transition: opacity 0.45s var(--ease), visibility 0s linear 0.45s;
 }
 .slide.active { opacity: 1; visibility: visible; transition: opacity 0.45s var(--ease); }
+/* An open tab may restore visibility inside a hidden slide. */
+@media screen {
+  .slide:not(.active), .slide:not(.active) * { pointer-events: none !important; }
+  .slide button { touch-action: manipulation; }
+}
 .slide.dark { background: var(--slate); color: var(--on-slate); }
 .slide.tone { background: var(--paper-2); }
 .slide aside.notes { display: none; }
