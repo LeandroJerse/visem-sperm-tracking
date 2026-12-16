@@ -390,10 +390,12 @@
     const el = document.getElementById('dumb');
     const lo = 0.35, hi = 0.8, x = (v) => ((v - lo) / (hi - lo)) * 100;
     const order = [...keys].sort((a, b) => S[b].pipeline.f1 - S[a].pipeline.f1);
+    // difference of the values as displayed (3 decimals), so the label matches the numbers on screen
+    const dpp = (b, p) => { const d = Math.round(p * 1000) - Math.round(b * 1000); return `${d >= 0 ? '+' : '−'}${fmt(Math.abs(d) / 10, 1)} p.p.`; };
     let html = '<div class="d-axis">' + [0.4, 0.5, 0.6, 0.7, 0.8].map((t) => `<span style="left:${x(t)}%">${fmt(t, 1)}</span>`).join('') + '</div>';
     order.forEach((k) => {
       const b = S[k].bruta.f1, p = S[k].pipeline.f1, up = p >= b;
-      html += `<div class="d-row"><span class="label">${S[k].nome}</span><span class="d-track"><span class="d-line ${up ? 'up' : 'down'}" style="left:${x(Math.min(b, p))}%; width:${Math.abs(x(p) - x(b))}%"></span><span class="d-dot" style="left:${x(b)}%; background:${COLOR[S[k].familia]}"></span><span class="d-arrow ${up ? 'up' : 'down'}" style="left:${x(p)}%; color:${COLOR[S[k].familia]}">${up ? '▶' : '◀'}</span></span><span class="value">${fmt(b)} → ${fmt(p)}</span></div>`;
+      html += `<div class="d-row"><span class="label">${S[k].nome}</span><span class="d-track"><span class="d-line ${up ? 'up' : 'down'}" style="left:${x(Math.min(b, p))}%; width:${Math.abs(x(p) - x(b))}%"></span><span class="d-dot" style="left:${x(b)}%; background:${COLOR[S[k].familia]}"></span><span class="d-arrow ${up ? 'up' : 'down'}" style="left:${x(p)}%; color:${COLOR[S[k].familia]}">${up ? '▶' : '◀'}</span></span><span class="value">${fmt(b)} → ${fmt(p)} <em class="${up ? 'up' : 'down'}">${dpp(b, p)}</em></span></div>`;
     });
     el.innerHTML = html;
   });
@@ -401,20 +403,37 @@
   /* ---------- 16: cost ---------- */
   safe('custo', () => {
     const rows = D.custo.filter((r) => (S[r.sistema].familia === 'profundo' ? r.dispositivo === 'cuda' : true)).sort((a, b) => (a.dispositivo === b.dispositivo ? a.mediana - b.mediana : a.dispositivo === 'cuda' ? -1 : 1));
-    const post = (r) => (r.k > 1 ? `${r.k} quadros (alinhados)` : '1 quadro') + (r.a < 1 ? `, a = ${fmt(r.a, 1)}` : '');
+    const post = (r) => (r.k > 1 ? `${r.k} quadros (alinhados)` : '1 quadro') + (r.a < 1 ? `, α = ${fmt(r.a, 1)}` : '');
     const el = document.getElementById('cost-table');
-    el.classList.add('cost');
-    el.innerHTML = `<table><thead><tr><th>Sistema</th><th>Dispositivo</th><th>Janela e ajuste escolhidos (dobra 1)</th><th class="n">Mediana (ms)</th><th class="n">p95 (ms)</th></tr></thead><tbody>${rows.map((r) => `<tr class="${r.k > 1 ? 'nb' : ''}"><td>${S[r.sistema].nome}</td><td>${r.dispositivo === 'cuda' ? 'GPU' : 'CPU'}</td><td>${post(r)}</td><td class="n">${fmt(r.mediana, 1)}</td><td class="n">${fmt(r.p95, 1)}</td></tr>`).join('')}</tbody></table>`;
+    // log scale: 1 ms .. 3000 ms
+    const lx = (v) => (Math.log10(v) / Math.log10(3000)) * 100;
+    el.classList.add('cost2');
+    el.innerHTML = '<div class="c2-axis">' + [1, 10, 100, 1000].map((t) => `<span style="left:${lx(t)}%">${t >= 1000 ? '1 s' : `${t} ms`}</span>`).join('') + '</div>' +
+      rows.map((r) => `<div class="c2-row${r.k > 1 ? ' nb' : ''}"><span class="c2-l"><b>${S[r.sistema].nome}</b><small>${r.dispositivo === 'cuda' ? 'GPU' : 'CPU'} · ${post(r)}</small></span><span class="c2-t"><i style="width:${lx(r.mediana)}%; background:${COLOR[S[r.sistema].familia]}"></i></span><span class="c2-v num">${fmt(r.mediana, 1)} ms</span></div>`).join('') +
+      '<div class="c2-key"><span><i class="nb"></i>com vizinhos alinhados (3 ou 7 quadros)</span><span><i></i>1 quadro</span></div>';
   });
 
   /* ---------- 17: sensitivity ---------- */
   safe('sensibilidade', () => {
     const draw = (c) => bars(document.getElementById('chart-sens'), keys.map((k) => ({ key: k, label: S[k].nome, value: S[k].pipeline[c], color: COLOR[S[k].familia] })));
     draw('f1');
-    segment(bySlide('Geometria das caixas').querySelector('.seg'), (b) => draw(b.dataset.crit));
+    segment(document.getElementById('crit-seg'), (b) => draw(b.dataset.crit));
   });
 
   /* ---------- 18: small individuals ---------- */
+  safe('waffle', () => {
+    const f = S.faster_rcnn.pipeline, n = Math.round((f.pequenos / f.pequenos_total) * 100);
+    document.getElementById('waffle').innerHTML = Array.from({ length: 100 }, (_, i) => `<i class="${i < n ? 'on' : ''}" style="--d:${i * 12}ms"></i>`).join('');
+  });
+  document.querySelectorAll('[data-tabs]').forEach((seg) => {
+    const slide = seg.closest('.slide');
+    const show = (k) => { slide.querySelectorAll('.tab-pane').forEach((p) => p.classList.toggle('on', p.dataset.k === k)); slide.dataset.tab = k; };
+    segment(seg, (b) => show(b.dataset.k));
+    const first = seg.querySelector('button').dataset.k;
+    const prev = onEnter[slide.dataset.title];
+    onEnter[slide.dataset.title] = () => { seg.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', String(x.dataset.k === first))); show(first); if (prev) prev(); };
+    show(first);
+  });
   safe('pequenos', () => {
     bars(document.getElementById('chart-small'), keys.map((k) => ({ key: k, label: S[k].nome, value: S[k].pipeline.pequenos / S[k].pipeline.pequenos_total, color: COLOR[S[k].familia] })),
       { max: 0.25, format: (v) => (v < 0.01 ? `${(v * 100).toFixed(1).replace('.', ',')}%` : `${Math.round(v * 100)}%`) });
@@ -444,6 +463,8 @@
   safe('mapa', () => {
     const el = document.getElementById('heat');
     const order = [...keys].sort((a, b) => S[b].pipeline.f1 - S[a].pipeline.f1);
+    // difference of the values as displayed (3 decimals), so the label matches the numbers on screen
+    const dpp = (b, p) => { const d = Math.round(p * 1000) - Math.round(b * 1000); return `${d >= 0 ? '+' : '−'}${fmt(Math.abs(d) / 10, 1)} p.p.`; };
     el.style.gridTemplateColumns = `260px repeat(${PARTS.length}, 1fr)`;
     let html = '<span></span>' + PARTS.map((p) => `<span class="h">${p}</span>`).join('');
     const shade = (v) => `hsl(205 45% ${92 - Math.max(0, Math.min(1, v)) * 62}%)`;
