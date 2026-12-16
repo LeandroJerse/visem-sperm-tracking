@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://api.fontshare.com">
 <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
 <link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600,700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=24">
+<link rel="stylesheet" href="style.css?v=25">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='3' y='3' width='18' height='18' fill='none' stroke='%232f9e44' stroke-width='4'/%3E%3Crect x='12' y='12' width='17' height='17' fill='%23f08c00'/%3E%3C/svg%3E">
 </head>
 <body>
@@ -277,13 +277,13 @@
 </section>
 
 <section class="slide" data-title="Clássicos" data-stage="1" data-part="Meio · Ciclos históricos">
-  <div class="head"><h2 class="in">Regras de imagem acham candidatos, e detritos também</h2><p class="lead in d1">Três detectores escritos à mão, sem aprendizado.</p></div>
+  <div class="head"><h2 class="in">Os clássicos também detectam detritos</h2><p class="lead in d1">Três métodos usam regras de imagem para localizar candidatos.</p></div>
   <div class="trio grow in d2">
     <figure><h3>Limiarização</h3><p>Separa objeto e fundo pela intensidade de cada pixel.</p><div class="frame"><img src="assets/video/p29_limiar_classico.jpg" alt="Detecções da limiarização no participante 29"></div><figcaption><span><i class="pn sel"></i>Painel de seleção <b>0,257</b></span><span><i class="pn fin"></i>Painel final <b>0,020</b></span></figcaption></figure>
     <figure><h3>Blobs</h3><p>Procura manchas pelo contraste com o entorno, em várias escalas.</p><div class="frame"><img src="assets/video/p29_blobs_classico.jpg" alt="Detecções do Blobs no participante 29"></div><figcaption><span><i class="pn sel"></i>Painel de seleção <b>0,669</b></span><span><i class="pn fin"></i>Painel final <b>0,497</b></span></figcaption></figure>
     <figure><h3>Watershed</h3><p>Trata a imagem como relevo e separa objetos encostados.</p><div class="frame"><img src="assets/video/p29_watershed_classico.jpg" alt="Detecções do Watershed no participante 29"></div><figcaption><span><i class="pn sel"></i>Painel de seleção <b>0,338</b></span><span><i class="pn fin"></i>Painel final <b>0,577</b></span></figcaption></figure>
   </div>
-  <p class="small in d3">F1 de indivíduos da escolha congelada de cada família nos ciclos históricos (4 participantes por painel). Imagens: participante 29, mesmo quadro, saída da comparação final.</p>
+  <p class="small in d3">F1 histórico por método · 4 participantes por painel<br>Imagens da comparação final · mesmo quadro do participante 29</p>
   <aside class="notes">[≈75 s] Os três primeiros detectores, do primeiro ciclo: são as escolhas congeladas depois das cinco rodadas e da seleção que acabamos de ver. Azul é o painel de seleção, laranja o painel final — ambos com quatro participantes. Mostrar nas imagens: todas encontram as cabeças, mas também marcam detritos e manchas — falsos positivos. A limiarização chega a 0,020 no painel final: 181 mil falsos positivos para 3 mil acertos. E a ordem entre elas muda de painel para painel: o Blobs lidera a seleção e cai no final. Transição: “Se o problema é excesso de candidatos, por que não ensinar uma máquina a filtrá-los?”</aside>
 </section>
 
@@ -743,6 +743,6 @@
 <div id="notes" role="region" aria-label="Notas do apresentador"><p class="notes-title" id="notes-title"></p><div id="notes-text"></div></div>
 
 <script src="data/dados.js?v=24"></script>
-<script src="deck.js?v=24"></script>
+<script src="deck.js?v=25"></script>
 </body>
 </html>

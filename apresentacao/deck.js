@@ -14,7 +14,8 @@
 
   /* ---------- scaling ---------- */
   function fit() {
-    const s = Math.min(window.innerWidth / 1920, window.innerHeight / 1080);
+    const viewport = document.documentElement;
+    const s = Math.min(viewport.clientWidth / 1920, viewport.clientHeight / 1080);
     stage.style.transform = `scale(${s}) translate(-50%, -50%)`;
   }
   window.addEventListener('resize', fit);

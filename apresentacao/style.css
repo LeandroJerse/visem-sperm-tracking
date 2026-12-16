@@ -676,4 +676,11 @@ tbody tr:nth-child(odd) { background: rgba(0,0,0,0.04); }
 #dm-blobs { background: #1c2226; }
 .seg-sm button { padding: 7px 11px; font-size: 20px; } .par-ctl { gap: 8px 10px; }
 [data-title="Parâmetros clássicos"] > .small { margin-left: 616px; }
+
+[data-title="Clássicos"] h2 { max-width: none; font-size: 68px; }
+.slide > .trio.grow { grid-template-rows: minmax(0, 1fr); margin-bottom: 26px; }
+.slide > .trio.grow figure { min-height: 0; }
+.slide > .trio.grow .frame { min-height: 0; flex: 0 1 auto; }
+.slide > .trio.grow figure > :not(.frame) { flex-shrink: 0; }
+[data-title="Clássicos"] .trio p { min-height: 2.6em; }
 .lr8 i { height: 26px; }
