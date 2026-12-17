@@ -344,11 +344,71 @@
     upd();
   });
 
-  /* ---------- 13: main F1 ---------- */
+  /* ---------- 13: main F1 — animated ranking, raw track as fixed reference (same mechanism as 'Ordem instável') ---------- */
   safe('f1', () => {
-    const draw = (t) => bars(document.getElementById('chart-f1'), keys.map((k) => ({ key: k, label: S[k].nome, value: S[k][t].f1, ci: S[k][t].ic, color: COLOR[S[k].familia] })));
-    draw('bruta');
-    segment(bySlide('Resultado principal').querySelector('.seg'), (b) => draw(b.dataset.track));
+    const el = document.getElementById('chart-f1');
+    const take = document.getElementById('f1-take');
+    const TAKE_BRUTA = take.innerHTML;
+    const ROW = 100 / keys.length;
+    const rankOf = (t) => { const o = [...keys].sort((a, b) => S[b][t].f1 - S[a][t].f1); return Object.fromEntries(o.map((k, i) => [k, i + 1])); };
+    const R = { bruta: rankOf('bruta'), pipeline: rankOf('pipeline') };
+    // differences from the exact (unrounded) F1 of both tracks
+    const DF = Object.fromEntries(keys.map((k) => [k, S[k].pipeline.f1 - S[k].bruta.f1]));
+    const sgn = (x) => `${x >= 0 ? '+' : '−'}${fmt(Math.abs(x))}`;
+    const rows = {};
+    keys.forEach((k) => {
+      const r = document.createElement('div');
+      r.className = 'rk-row rf-row';
+      r.innerHTML = `<span class="rk-pos"></span><span class="rk-name">${S[k].nome}</span><span class="rk-track"><span class="rk-fill" style="background:${COLOR[S[k].familia]}"></span><span class="ci"></span></span><span class="rk-val"></span><span class="rf-d"></span><span class="rk-move"></span>`;
+      r.style.height = `${ROW}%`;
+      el.appendChild(r); rows[k] = { el: r, v: 0, d: 0 };
+    });
+    const DUR = 1200;
+    const tween = (o, prop, to, node, f) => {
+      const from = o[prop], t0 = performance.now();
+      cancelAnimationFrame(o['raf' + prop]);
+      const step = (t) => { const x = Math.min(1, (t - t0) / DUR), e = 1 - Math.pow(1 - x, 3); o[prop] = from + (to - from) * e; node.textContent = f(x < 1 ? o[prop] : to); if (x < 1) o['raf' + prop] = requestAnimationFrame(step); };
+      o['raf' + prop] = requestAnimationFrame(step);
+    };
+    const nm = (k) => S[k].nome;
+    const pipeTake = () => {
+      const moved = keys.filter((k) => R.bruta[k] !== R.pipeline[k]).sort((a, b) => R.pipeline[a] - R.pipeline[b]);
+      const best = keys.reduce((a, k) => (DF[k] > DF[a] ? k : a), keys[0]);
+      const up = keys.filter((k) => DF[k] > 0).length, down = keys.filter((k) => DF[k] < 0).length, eq = keys.length - up - down;
+      const mv = moved.length
+        ? moved.map((k) => `${nm(k)} ${R.pipeline[k] < R.bruta[k] ? 'sobe' : 'cai'} para ${R.pipeline[k]}º`).join(' e ') + '; as demais posições se mantêm'
+        : 'nenhuma posição muda';
+      return `<b>${mv}.</b> Maior ganho: ${nm(best)} (${sgn(DF[best])}). ${up} de ${keys.length} sistemas melhoram, ${down} pioram${eq ? `, ${eq} ficam iguais` : ''}. Diferenças pontuais não implicam significância; entre as duas redes, a ordem segue indefinida.`;
+    };
+    const draw = (t, instant) => {
+      el.classList.toggle('instant', !!instant);
+      el.classList.toggle('is-pipe', t === 'pipeline');
+      keys.forEach((k) => {
+        const o = rows[k], r = R[t][k], x = S[k][t];
+        o.el.style.top = `${(r - 1) * ROW}%`;
+        o.el.querySelector('.rk-pos').textContent = `${r}º`;
+        o.el.querySelector('.rk-fill').style.width = `${x.f1 * 100}%`;
+        const ci = o.el.querySelector('.ci');
+        ci.style.left = `${x.ic[0] * 100}%`; ci.style.width = `${(x.ic[1] - x.ic[0]) * 100}%`;
+        ci.title = `IC 95%: ${fmt(x.ic[0])} – ${fmt(x.ic[1])}`;
+        const val = o.el.querySelector('.rk-val'), dn = o.el.querySelector('.rf-d');
+        const d = t === 'pipeline' ? DF[k] : 0;
+        dn.className = 'rf-d ' + (d > 0 ? 'up' : d < 0 ? 'down' : '');
+        if (instant) { o.v = x.f1; o.d = d; val.textContent = fmt(x.f1); dn.textContent = sgn(d); }
+        else { tween(o, 'v', x.f1, val, fmt); tween(o, 'd', d, dn, sgn); }
+        const mv = o.el.querySelector('.rk-move');
+        const dr = R.bruta[k] - r;
+        mv.textContent = dr > 0 ? `▲ ${dr}` : dr < 0 ? `▼ ${-dr}` : '—';
+        mv.className = 'rk-move ' + (t === 'pipeline' ? 'on ' : '') + (dr > 0 ? 'up' : dr < 0 ? 'down' : 'same');
+        mv.setAttribute('aria-label', dr > 0 ? `subiu ${dr} posição` : dr < 0 ? `caiu ${-dr} posição` : 'manteve a posição');
+      });
+      take.innerHTML = t === 'pipeline' ? pipeTake() : TAKE_BRUTA;
+    };
+    const seg = bySlide('Resultado principal').querySelector('.seg');
+    draw('bruta', true);
+    segment(seg, (b) => draw(b.dataset.track));
+    onEnter['Resultado principal'] = () => { seg.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', String(x.dataset.track === 'bruta'))); draw('bruta', true); };
+    window.addEventListener('beforeprint', () => draw('pipeline', true));
   });
 
   /* ---------- 14: synchronized videos (same participant for every system) ---------- */

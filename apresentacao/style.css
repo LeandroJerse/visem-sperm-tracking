@@ -1185,3 +1185,28 @@ ul.peq-concl li { padding: 4px 0 4px 20px; }
 .c2-axis { margin-left: 520px; margin-right: 140px; }
 .c2-key { margin-left: 520px; }
 [data-title="Reprodutibilidade e IA"] h2 { font-size: 60px; }
+
+/* slide 27: animated F1 ranking (reuses .rk rows of 'Ordem instável') */
+.rf-head, .rf .rk-row { grid-template-columns: 64px 290px 1fr 92px 130px 100px; gap: 16px; }
+.rf-head { display: grid; font-size: 19px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); margin-bottom: 4px; }
+.rf-head > :first-child { text-align: right; } .rf-head > :nth-child(2) { text-align: right; }
+.rf-head small { text-transform: none; letter-spacing: 0; font-size: 17px; }
+.rf-head .rf-hd { opacity: 0.35; transition: opacity 0.4s; }
+.slide:has(.rf.is-pipe) .rf-head .rf-hd { opacity: 1; }
+.rf .rk-row { font-size: 26px; transition: top 1.2s cubic-bezier(0.65, 0, 0.35, 1); }
+.rf .rk-pos { color: var(--ink); }
+.rf .rk-track { height: 72%; max-height: 38px; }
+.rf .rk-fill { transition: width 1.2s cubic-bezier(0.65, 0, 0.35, 1); }
+.rf .ci { position: absolute; top: 50%; height: 4px; background: var(--ink); transform: translateY(-50%); transition: left 1.2s cubic-bezier(0.65, 0, 0.35, 1), width 1.2s cubic-bezier(0.65, 0, 0.35, 1); }
+.rf .ci::before, .rf .ci::after { content: ""; position: absolute; top: -9px; width: 4px; height: 22px; background: var(--ink); }
+.rf .ci::before { left: 0; } .rf .ci::after { right: 0; }
+.rf-d { font-weight: 600; font-variant-numeric: tabular-nums; font-size: 24px; color: var(--muted); opacity: 0; transition: opacity 0.4s; }
+.rf.is-pipe .rf-d { opacity: 1; }
+.rf-d.up { color: var(--gt); } .rf-d.down { color: #b42318; }
+.rf .rk-move { font-size: 24px; transition: opacity 0.4s 1.0s, transform 0.4s 1.0s; }
+.rf .rk-move.same { color: var(--muted); }
+.rf .rk-row:has(.rk-move.on.up) .rk-name, .rf .rk-row:has(.rk-move.on.down) .rk-name { font-weight: 700; }
+.rf.instant .rk-row, .rf.instant .rk-fill, .rf.instant .ci, .rf.instant .rk-move, .rf.instant .rf-d { transition: none; }
+[data-title="Resultado principal"] .controls { margin-bottom: 14px !important; }
+@media print { .rf .rk-row, .rf .rk-fill, .rf .ci, .rf .rk-move, .rf .rf-d { transition: none !important; } }
+@media (prefers-reduced-motion: reduce) { .rf .rk-row, .rf .rk-fill, .rf .ci { transition-duration: 0.01s !important; } }

@@ -843,8 +843,9 @@
     </div>
     <div class="legend"><span><i style="background:var(--classico)"></i>clássico</span><span><i style="background:var(--hibrido)"></i>híbrido</span><span><i style="background:var(--profundo)"></i>profundo</span><span class="ci-leg"><i></i>intervalo de 95% · bootstrap pareado por participante</span></div>
   </div>
-  <div class="bars in d3" id="chart-f1"></div>
-  <p class="take in d4"><b>Faster R-CNN e YOLO11s lideram</b>, sem evidência suficiente para estabelecer uma superioridade segura entre elas.</p>
+  <div class="rf-head in d3" aria-hidden="true"><span>Posição</span><span>Detector</span><span>F1</span><span></span><span class="rf-hd">ΔF1 <small>vs. bruta</small></span><span class="rf-hd">Ranking</span></div>
+  <div class="rk rf grow in d3" id="chart-f1" aria-live="polite"></div>
+  <p class="take in d4" id="f1-take"><b>Faster R-CNN e YOLO11s lideram</b>, sem evidência suficiente para estabelecer uma superioridade segura entre elas.</p>
   <aside class="notes">[≈60 s] Transição vinda do slide anterior: “Com o protocolo definido e as avaliações concluídas, podemos responder às três perguntas do início. Começando pela primeira: qual abordagem localizou melhor os espermatozoides?” (As perguntas são as do slide 5; não há mais uma tela só para repeti-las.) Trilha bruta: Faster R-CNN 0,725 e YOLO11s 0,717; Blobs + SVM 0,668. [CLICAR EM Trilha pipeline] As duas redes ficam em 0,719 (arredondado); Blobs + SVM 0,643 e Limiarização + SVM 0,630. Os híbridos superam os clássicos nas três famílias; o SSDLite fica abaixo dos híbridos. Sobre os traços pretos: o F1 global vem das contagens acumuladas (TP, FP, FN) dos 20 participantes de teste; o intervalo usa 2.000 reamostragens de participantes com reposição, sem retreinar nada, e os mesmos participantes sorteados servem para todos os sistemas (bootstrap pareado). Para comparar dois modelos, olhamos o intervalo da diferença, não a sobreposição das barras: na pipeline, Faster − YOLO = −0,0003, IC [−0,076; 0,070]; o YOLO vence em 13 dos 20 participantes. Não dá para ordenar as duas — e empatar no arredondamento não prova equivalência. Intervalos descritivos: os 20 vídeos já tinham sido vistos nos ciclos. Variação entre treinamentos: reserva (G 3 4). Transição: “Vamos ver isso em vídeo.”</aside>
 </section>
 
